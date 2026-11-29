@@ -32,6 +32,8 @@ Each file is one flat record combining the book's catalog metadata with text ext
 
 In the 1,000-book dataset, 672 books have a table of contents, 633 an introduction, 94 a conclusion and 210 index terms; 971 have all six passages. Seven books (copyright registers, a list of post offices and four short Bible books) have no extracted text at all, only metadata.
 
+For the other languages, headings are matched in the book's own language (`HEADING_WORDS` in `ingest.py`). French, Italian, Spanish and Portuguese books usually put the table of contents at the end, so it's looked for there too. In a sample of 50 books per language, 18 (Dutch) to 39 (French, Finnish, Italian) have a table of contents and 16 to 29 an introduction; conclusions and back-of-book indexes are rare.
+
 ## Raw data
 
 `data/raw/` is not committed. It holds the Gutenberg catalog (`pg_catalog.csv` and the RDF archive) and `summaries.json`, the book summaries pulled out of the RDF archive on the first run. Delete `summaries.json` if you re-download the archive, or new books will have no summary.

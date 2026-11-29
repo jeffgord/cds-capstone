@@ -37,18 +37,70 @@ END_MARKER = re.compile(r"\*{3,} ?END OF TH(E|IS) PROJECT GUTENBERG", re.M)
 
 def heading(names):
     """Regex for a heading line with one of `names`. Either the line is only that word (any case,
-    optional trailing period, optionally in _italics_), or it's an all-caps line containing it, like
+    optional trailing period or colon, optionally marked up as _italics_, =bold= or ~spaced~), or it's an all-caps line containing it, like
     "AUTHOR'S PREFACE." or "V. CONCLUSION--BENEFITS OF SUNDAY-SCHOOLS." All-caps title-page credits
     ending in "BY" ("WITH AN INTRODUCTION BY") don't count."""
-    exact = rf"^[ \t]*_?(?:{names})\.?_?\.?[ \t]*$"
+    exact = rf"^[ \t]*[_=~]?(?:{names})[.:]?[_=~]?[.:]?[ \t]*$"
     all_caps = rf"^(?=[^\n]*\b(?:{names})\b)(?![^\n]*\bBY[ \t]*$)[^a-z\n]{{1,70}}$"
     return re.compile(rf"(?i:{exact})|{all_caps}", re.M)
 
 
-TOC_HEADING = heading("CONTENTS|TABLE OF CONTENTS")
-INTRO_HEADING = heading("INTRODUCTION|INTRODUCTORY|PREFACE|PREFATORY|FOREWORD|PROLOGUE")
-CONCLUSION_HEADING = heading("CONCLUSION|CONCLUDING|AFTERWORD|EPILOGUE|FINALE|FINAL THOUGHTS")
-INDEX_HEADING = heading("INDEX")
+# Section heading words per book language, from a survey of 50 books per language. Accents are often
+# missing or old-fashioned ("INTRODUCÇÃO"), so both spellings are listed. In Italian, Spanish and
+# Portuguese a bare "INDICE" is the table of contents; only "INDICE ALFABETICO" and the like is an index.
+HEADING_WORDS = {
+    "en": {
+        "toc": "CONTENTS|TABLE OF CONTENTS",
+        "intro": "INTRODUCTION|INTRODUCTORY|PREFACE|PREFATORY|FOREWORD|PROLOGUE",
+        "conclusion": "CONCLUSION|CONCLUDING|AFTERWORD|EPILOGUE|FINALE|FINAL THOUGHTS",
+        "index": "INDEX",
+    },
+    "fr": {
+        # Not "TABLE DES NOMS" or "TABLE DES GRAVURES": an index or a list of illustrations.
+        "toc": "TABLE DES MATIÈRES|TABLE DES MATIERES|TABLE(?![ \t]+DES[ \t]+(?:NOMS|GRAVURES|ILLUSTRATIONS|PLANCHES|FIGURES|CARTES))|SOMMAIRE",
+        "intro": "INTRODUCTION|PRÉFACE|PREFACE|AVANT-PROPOS|AVERTISSEMENT|PROLOGUE",
+        "conclusion": "CONCLUSION|ÉPILOGUE|EPILOGUE",
+        "index": "INDEX|TABLE ALPHABÉTIQUE|TABLE ALPHABETIQUE|TABLE DES NOMS",
+    },
+    "de": {
+        "toc": "INHALT|INHALTSVERZEICHNIS|INHALTSVERZEICHNISS|INHALTSVERZEICHNIß|INHALTS-VERZEICHNIS"
+        "|INHALTS-VERZEICHNISS|INHALTS-VERZEICHNIß|INHALTSÜBERSICHT|INHALTS-ÜBERSICHT",
+        "intro": "EINLEITUNG|VORWORT|VORREDE|EINFÜHRUNG|VORBEMERKUNG",
+        "conclusion": "SCHLUSS|SCHLUSSWORT|SCHLUSSBETRACHTUNG|NACHWORT",
+        "index": "REGISTER|SACHREGISTER|NAMENREGISTER|PERSONENREGISTER|INDEX",
+    },
+    "nl": {
+        "toc": "INHOUD|INHOUDSOPGAVE|INHOUDSTAFEL",
+        "intro": "INLEIDING|VOORWOORD|VOORREDE|VOORBERICHT",
+        "conclusion": "BESLUIT|SLOTWOORD|NAWOORD|SLOTBESCHOUWING",
+        "index": "REGISTER|NAAMREGISTER|ZAAKREGISTER|BLADWIJZER",
+    },
+    "fi": {
+        "toc": "SISÄLLYS|SISÄLLYSLUETTELO|SISÄLTÖ",
+        "intro": "JOHDANTO|JOHDATUS|ESIPUHE|ALKULAUSE|ALKUSANAT",
+        "conclusion": "LOPPUSANAT|LOPPULAUSE|JÄLKISANAT|LOPPUPÄÄTÖS",
+        "index": "HAKEMISTO|HENKILÖHAKEMISTO|ASIAHAKEMISTO",
+    },
+    "it": {
+        "toc": "INDICE|SOMMARIO",
+        "intro": "INTRODUZIONE|PREFAZIONE|PROEMIO|AVVERTENZA|PREMESSA|PROLOGO",
+        "conclusion": "CONCLUSIONE|CONCLUSIONI|EPILOGO",
+        "index": "INDICE ALFABETICO|INDICE DEI NOMI|INDICE ANALITICO|INDICE ONOMASTICO",
+    },
+    "es": {
+        "toc": "ÍNDICE|INDICE|SUMARIO",
+        "intro": "INTRODUCCIÓN|INTRODUCCION|PRÓLOGO|PROLOGO|PREFACIO|PROEMIO|ADVERTENCIA",
+        "conclusion": "CONCLUSIÓN|CONCLUSION|EPÍLOGO|EPILOGO",
+        "index": "ÍNDICE ALFABÉTICO|INDICE ALFABETICO|ÍNDICE ONOMÁSTICO|INDICE ONOMASTICO",
+    },
+    "pt": {
+        "toc": "ÍNDICE|INDICE|SUMMARIO|SUMÁRIO",
+        "intro": "INTRODUCÇÃO|INTRODUÇÃO|PREFÁCIO|PREFACIO|PRÓLOGO|PROLOGO|ADVERTÊNCIA|ADVERTENCIA|PREÂMBULO|PREAMBULO",
+        "conclusion": "CONCLUSÃO|EPÍLOGO|EPILOGO",
+        "index": "ÍNDICE ALFABÉTICO|INDICE ALFABETICO|INDICE ALPHABETICO|ÍNDICE ONOMÁSTICO|INDEX",
+    },
+}
+HEADINGS = {lang: {kind: heading(names) for kind, names in words.items()} for lang, words in HEADING_WORDS.items()}
 MIN_INDEX_TERMS = 10  # fewer means the "index" heading was something else, like a table column
 
 SPREAD_POINTS = 6  # evenly spaced points through the body to take a short passage from
@@ -58,17 +110,34 @@ INLINE_MARKERS = re.compile(r"\[(?:Illustration|Page|Pg\.?|Footnote|Sidenote)[^\
 # Paragraphs that aren't the book's own text: digitization credits, transcriber's notes, and lists of
 # illustrations.
 CREDITS = re.compile(
-    r"produced by|transcribed|transcriber|proofread|scanned|e-?text|@|www\.|https?:|italic|frontispiece|to face page",
+    r"produced by|transcribed|transcriber|proofread|scanned|e-?text|@|www\.|https?:|italic|frontispiece|to face page"
+    r"|transkription|trascrittore|trascrizione|transcripción|transcrição|transcriptor",
     re.I,
 )
 MAX_DIGIT_SHARE = 0.05  # paragraphs with more digits than this are tables, errata or lists of page numbers
 MIN_WORDS = 20  # shorter paragraphs are title-page lines, headings or separators
-# "Chapter 1.", "CHAP. II.--", "10." at the start of a ToC entry. Roman numerals are uppercase only, so
-# words like "Mill." aren't mistaken for one.
-TOC_LABEL = re.compile(r"^(?:(?i:chapter|chap\.?|part|book|lecture|section|letter)\s+)?(?:[IVXLCDM]+|\d+)\s*[.:)\]—-]+\s*")
-# Trailing page number or range, with padding, dot leaders or a colon, sometimes labelled ("Page 1", "pp. 1-5").
-TOC_PAGE_NUMBER = re.compile(r"(?:\s+|\s*\.{2,}\s*|\s*[:,]\s*)(?:page\s+|pp?\.\s*)?\d+(?:\s*[-–]\s*\d+)?$", re.I)
-TOC_JUNK = re.compile(r"(?:chapter|chap|part|book|lecture|section|letter|page|contents)?\.?\s*[\dIVXLCDM.]*", re.I)
+# Words for "chapter", "part", "book", "letter" in our languages, and for "page(s)" in ToC entries.
+TOC_WORDS = (
+    "chapter|chap|part|book|lecture|section|letter|chapitre|livre|partie|lettre|kapitel|abschnitt|teil|buch"
+    "|brief|hoofdstuk|deel|boek|luku|osa|kirja|capitolo|capítulo|capitulo|cap|parte|libro|lettera|carta"
+)
+PAGE_WORDS = r"pages?|pp?\.|pag\.?|pág\.?|págs\.?|s\.|seite|blz\.?|bladz\.?|sivu"
+# "Chapter 1.", "CHAP. II.--", "10.", "§ I.", or a ditto mark for the label above ('"  II.--') at the start
+# of a ToC entry. Roman numerals are uppercase only, so words like "Mill." aren't mistaken for one.
+TOC_LABEL = re.compile(rf"^(?:[\"»]\s*)?(?:§\s*)?(?:(?i:(?:{TOC_WORDS})\.?)\s+)?(?:[IVXLCDM]+|\d+)\s*[.:)\]—-]+\s*")
+# Trailing page number or range, with padding, dot leaders or a colon, sometimes labelled ("Page 1",
+# "pp. 1-5", "Pag. 3") or with a ditto mark for the label above ('Pag. 3' then '"  12'). Lowercase roman
+# page numbers ("Prefazione.... Pag. v") only after dot leaders or a label, so words like "civil" survive.
+TOC_PAGE_NUMBER = re.compile(
+    rf"(?:\s+|\s*\.{{2,}}\s*|\s*[:,]\s*)(?:(?:{PAGE_WORDS})\s*)?(?:[\"»]\s*)?\d+(?:\s*[-–]\s*\d+)?$"
+    rf"|(?:\s*\.{{2,}}\s*|\s+(?:{PAGE_WORDS})\s*)(?-i:[ivxlc]+)$",
+    re.I,
+)
+TOC_JUNK = re.compile(
+    rf"(?:{TOC_WORDS}|page|pages|páginas|págs|pag|seite|bladz|blz|sivu|contents|inhalt|inhoud|sisällys|indice|índice"
+    rf"|table|sommaire|sommario)?\.?\s*[\dIVXLCDM.]*",
+    re.I,
+)
 
 
 def load_summaries():
@@ -220,7 +289,7 @@ def toc_entries(block):
     return kept
 
 
-def extract_sample(body):
+def extract_sample(body, language="en"):
     """Parts of the book that represent its content, as separate fields (empty/None when not found):
     table of contents, introduction, short passages from evenly spaced points through the book,
     conclusion, and terms from the back-of-book index.
@@ -229,10 +298,21 @@ def extract_sample(body):
     intro in the first 30 pages and the conclusion in the last 50. There is no fallback for a missing
     introduction or conclusion: a book's first page of prose is often a catalogue heading or a
     dedication, and its last page is usually footnotes, an index or a bibliography.
+
+    `language` picks the heading words (HEADING_WORDS). French, Italian, Spanish and Portuguese books
+    usually put the ToC at the end, so the last 30% is searched when there's none near the start.
     """
+    h = HEADINGS[language]
+    indexes = list(h["index"].finditer(body, int(len(body) * 0.7)))
+    index_starts = {m.start() for m in indexes}  # "INDICE ALFABETICO" also matches the Italian ToC word
+    tocs = [m for m in h["toc"].finditer(body) if m.start() not in index_starts]
+    front = [m for m in tocs if m.start() < min(30 * PAGE, len(body) // 2)]
+    back = [m for m in tocs if m.start() > len(body) * 0.7]
+    toc = front[0] if front else back[0] if back else None
+    back_toc = toc.start() if toc and not front else None
+
     toc_list = []
-    after_toc = 0
-    toc = TOC_HEADING.search(body, 0, 30 * PAGE)
+    after_toc = toc_end = 0  # where the body starts after a front ToC; where any ToC ends
     if toc:
         # The ToC ends at the first run of 3+ blank lines, or a separator line like "* * * * *", not
         # counting blank lines right after the heading. Capped at 10 pages for ToCs that run straight
@@ -240,18 +320,22 @@ def extract_sample(body):
         toc_start = toc.end() + len(re.match(r"\s*", body[toc.end() :]).group())
         block = re.split(r"\n(?:[ \t]*\n){3,}|\n[ \t]*(?:\* *){3,}\n", body[toc_start:], maxsplit=1)[0][: 10 * PAGE]
         toc_list = toc_entries(block)
-        after_toc = toc_start + len(block)
+        toc_end = toc_start + len(block)
+        if back_toc is None:
+            after_toc = toc_end
 
     # A preface often comes before the ToC, so search from the start, skipping headings inside the ToC.
     intro = next(
-        (m for m in INTRO_HEADING.finditer(body, 0, 30 * PAGE) if not toc or not toc.start() <= m.start() < after_toc),
+        (m for m in h["intro"].finditer(body, 0, 30 * PAGE) if not toc or not toc.start() <= m.start() < toc_end),
         None,
     )
     introduction = prose(body[intro.end() :]) if intro else ""
 
-    # The body ends at the index if there is one, otherwise skip the last 10% (notes, appendices, etc.).
-    indexes = list(INDEX_HEADING.finditer(body, int(len(body) * 0.7)))
-    body_end = indexes[-1].start() if indexes else int(len(body) * 0.9)
+    # The text ends at an index or a ToC at the back, whichever comes first. The passages also skip the
+    # last 10% when there's neither (notes, appendices, etc.).
+    ends = [m.start() for m in indexes[-1:]] + ([back_toc] if back_toc is not None else [])
+    text_end = min(ends, default=len(body))
+    body_end = text_end if ends else int(len(body) * 0.9)
     passages = []
     for i in range(1, SPREAD_POINTS + 1):
         point = after_toc + (body_end - after_toc) * i // (SPREAD_POINTS + 1)
@@ -259,17 +343,20 @@ def extract_sample(body):
         if 0 <= paragraph_start < body_end:
             passages.append(prose(body[paragraph_start : paragraph_start + 10 * PAGE], SPREAD_CHARS))
 
-    # Unlike the passages, the conclusion can be in the last 10%; it just has to come before any index.
-    text_end = indexes[-1].start() if indexes else len(body)
-    conclusions = list(CONCLUSION_HEADING.finditer(body, max(after_toc, text_end - 50 * PAGE), text_end))
+    # Unlike the passages, the conclusion can be in the last 10%; it just has to come before any index
+    # or back ToC.
+    conclusions = list(h["conclusion"].finditer(body, max(after_toc, text_end - 50 * PAGE), text_end))
     conclusion = prose(body[conclusions[-1].end() : text_end]) if conclusions else ""
+
+    # A French index ("TABLE ALPHABÉTIQUE") often comes just before the ToC at the back.
+    index = body[indexes[-1].end() : back_toc if back_toc and back_toc > indexes[-1].start() else None] if indexes else ""
 
     return {
         "table_of_contents": toc_list,
         "introduction": introduction or None,
         "passages": [p for p in passages if p],
         "conclusion": conclusion or None,
-        "index_terms": index_terms(body[indexes[-1].end() :]) if indexes else [],
+        "index_terms": index_terms(index) if index else [],
     }
 
 
@@ -303,7 +390,7 @@ def main():
             skipped += 1
             continue
 
-        book = {**build_metadata(row, summaries.get(book_id, "")), **extract_sample(body)}
+        book = {**build_metadata(row, summaries.get(book_id, "")), **extract_sample(body, row["Language"])}
         (BOOKS / f"{book_id}.json").write_text(json.dumps(book, indent=2, ensure_ascii=False), encoding="utf-8")
         written[row["Language"]] += 1
         progress.update()
