@@ -1,4 +1,20 @@
+"""Build a cosine-similarity FAISS index for Project Gutenberg books by variant.
+
+Supports three document variants (`baseline`, `sections`, and `fulltext`) from
+`data/books`, routing `sections` and `fulltext` to `$SCRATCH` by default while
+`baseline` writes to `gutenberg_faiss_test`, using `BAAI/bge-base-en-v1.5`
+with normalized embeddings.
+
+Examples:
+    python build_index.py --variant baseline
+    python build_index.py --variant sections --limit 50
+    python build_index.py --variant fulltext --index-dir /scratch/$USER/gutenberg_faiss_fulltext
+"""
+
+import argparse
 from pathlib import Path
+import os
+
 from embedding.create_embed_document import build_documents
 from langchain_community.vectorstores import FAISS
 from langchain_community.vectorstores.faiss import DistanceStrategy
@@ -6,13 +22,59 @@ from langchain_huggingface import HuggingFaceEmbeddings
 
 ROOT_DIR = Path(__file__).resolve().parent
 DATA_DIR = ROOT_DIR / "data" / "books"
-INDEX_DIR = ROOT_DIR / "gutenberg_faiss_test"
+SCRATCH_DIR = Path(os.environ.get("SCRATCH") or f"/scratch/{os.environ.get('USER', 'user')}")
 
+DEFAULT_DIRS = {
+    "baseline": ROOT_DIR / "gutenberg_faiss_test",
+    "sections": SCRATCH_DIR / "gutenberg_faiss_sections",
+    "fulltext": SCRATCH_DIR / "gutenberg_faiss_fulltext",
+}
+
+def parse_args() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Build a FAISS index for a document variant.")
+    parser.add_argument(
+        "--variant",
+        choices=["baseline", "sections", "fulltext"],
+        default="baseline",
+        help="Document set to embed.",
+    )
+    parser.add_argument(
+        "--index-dir",
+        type=Path,
+        default=None,
+        help="Override output FAISS directory.",
+    )
+    parser.add_argument(
+        "--limit",
+        type=int,
+        default=None,
+        help="Optional limit on number of books for quick tests.",
+    )
+    return parser.parse_args()
+
+
+def load_docs_for_variant(variant: str, limit: int | None):
+    if variant == "baseline":
+        return build_documents(DATA_DIR, limit=limit, include_sections=False)
+    if variant == "sections":
+        return build_documents(DATA_DIR, limit=limit, include_sections=True)
+    if variant == "fulltext":
+        # Import your sandbox full-text builder here so full-text stays isolated
+        from embedding.create_embed_document_fulltext import (
+            build_documents as build_fulltext_documents,
+        )
+
+        return build_fulltext_documents(DATA_DIR, limit=limit)
+    raise ValueError(f"Unknown variant: {variant}")
 
 def main():
-    # 1. Load all books and create summary + passage Documents
-    docs = build_documents(DATA_DIR, limit=None)
-    print(f"Total documents built (summaries + passages): {len(docs)}")
+    args = parse_args()
+    out_dir = args.index_dir or DEFAULT_DIRS[args.variant]
+
+    # 1. Load documents for the selected variant
+    limit = getattr(args, "limit", None)
+    docs = load_docs_for_variant(args.variant, limit=limit)
+    print(f"[{args.variant}] Total documents built: {len(docs)}")
 
     # 2. Initialize the embedding model (512-token limit, 768 dims)
     embeddings = HuggingFaceEmbeddings(
@@ -21,7 +83,7 @@ def main():
     )
 
     # 3. Embed all documents and build the FAISS index
-    print("Embedding documents and building FAISS index...")
+    print(f"[{args.variant}] Embedding documents and building FAISS index...")
     vectorstore = FAISS.from_documents(
         docs,
         embeddings,
@@ -29,8 +91,9 @@ def main():
     )
 
     # 4. Save the index to disk so the API and search_cli.py can load it instantly
-    vectorstore.save_local(str(INDEX_DIR))
-    print(f"Saved FAISS index to {INDEX_DIR}")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    vectorstore.save_local(str(out_dir))
+    print(f"[{args.variant}] Saved FAISS index to {out_dir}")
 
 
 if __name__ == "__main__":
