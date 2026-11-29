@@ -1,8 +1,8 @@
 """Choose which Gutenberg books we use, fetch their texts, and save full texts for inspecting the data.
 
-The subset is English nonfiction in a fixed random order (books are ordered by a hash of their ID),
-so a larger --limit keeps the same books and adds more. This script saves the first N of them to
-data/raw/full-texts/{id}.txt, skipping books already saved. ingest.py imports the subset and text
+The subset is nonfiction in the languages in LIMITS, in a fixed random order (books are ordered by a
+hash of their ID), so a larger --limit keeps the same books and adds more. This script saves the first
+N of each language to data/raw/full-texts/{id}.txt, skipping books already saved. ingest.py imports the subset and text
 fetching from here, and reads texts from that folder when present instead of downloading them again.
 
 Usage: python ingestion/download_full_texts.py [--limit 25]
@@ -27,7 +27,17 @@ DATA = Path(__file__).resolve().parent.parent / "data"
 RAW = DATA / "raw"
 FULL_TEXTS = RAW / "full-texts"
 
-LATER_VOLUME = re.compile(r"\bvol(?:ume|\.)?\s+([0-9]+|[ivxlc]+)\b", re.I)
+# Most books per language. English, French and German have more nonfiction than this; the rest are
+# taken whole (about 220-370 each).
+LIMITS = {"en": 1000, "fr": 400, "de": 400, "nl": 400, "fi": 400, "it": 400, "es": 400, "pt": 400}
+
+# Volume, part or chapter numbers in titles, e.g. "Vol. 2", "t. 3/4", "Tome II", "Band 2", "Deel 2",
+# "Hoofdstuk 02", "Tomo 2", "parte 2". Spelled-out ordinals ("Zweiter Band") aren't caught. Up to 3
+# digits, so Finnish "v. 1808" (a year) isn't read as a volume.
+LATER_VOLUME = re.compile(
+    r"\b(?:vol(?:ume|\.)?|v\.|t\.|tome|tomo|band|teil|buch|deel|hoofdstuk|kapitel|osa|parte)\s+([0-9]{1,3}|[ivxlc]+)\b",
+    re.I,
+)
 
 
 def download(url):
@@ -47,18 +57,16 @@ def fetch(url, path):
 
 
 def wanted(row):
-    """English nonfiction books, excluding periodicals and volumes after the first."""
-    if row["Type"] != "Text" or row["Language"] != "en":
+    """Nonfiction books in our languages, excluding periodicals and volumes after the first."""
+    if row["Type"] != "Text" or row["Language"] not in LIMITS:
         return False
     # LoC class P is language & literature (novels, poetry, drama).
     if any(c.strip().startswith("P") for c in row["LoCC"].split(";")):
         return False
-    if re.search(r"\bfiction\b", row["Subjects"], re.I) or re.search(r"\bPeriodicals\b", row["Subjects"]):
+    if re.search(r"\bfiction\b", row["Subjects"], re.I) or re.search(r"\bperiodicals\b", row["Subjects"], re.I):
         return False
-    volume = LATER_VOLUME.search(row["Title"])
-    if volume and volume.group(1).lower() not in ("1", "01", "i"):
-        return False
-    return True
+    # Any number that isn't 1: "Deel 1, Hoofdstuk 02" is a later part.
+    return all(n.lower() == "i" or n.isdigit() and int(n) == 1 for n in LATER_VOLUME.findall(row["Title"]))
 
 
 def load_subset():
@@ -79,27 +87,33 @@ def download_text(book_id):
         return saved.read_text(encoding="utf-8")
     digits = str(book_id)
     folder = "/".join(digits[:-1]) or "0"  # mirror layout: 2701 -> 2/7/0/2701/
-    # {id}-0.txt is UTF-8; older books only have {id}.txt, which is plain ASCII.
-    for filename in (f"{digits}-0.txt", f"{digits}.txt"):
+    # {id}-0.txt is UTF-8. Older books have {id}-8.txt in Latin-1 and/or {id}.txt, which for non-English
+    # books is often ASCII with the accents stripped, so -8 comes first.
+    for filename in (f"{digits}-0.txt", f"{digits}-8.txt", f"{digits}.txt"):
         try:
-            return download(f"{MIRROR}/{folder}/{digits}/{filename}").decode("utf-8", errors="replace")
+            data = download(f"{MIRROR}/{folder}/{digits}/{filename}")
         except urllib.error.HTTPError as e:
             if e.code != 404:
                 raise
+            continue
+        try:
+            return data.decode("utf-8")
+        except UnicodeDecodeError:
+            return data.decode("latin-1")
     return None
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--limit", type=int, default=25, help="number of books to save (default: 25)")
+    parser.add_argument("--limit", type=int, default=25, help="number of books to save per language (default: 25)")
     args = parser.parse_args()
 
     FULL_TEXTS.mkdir(parents=True, exist_ok=True)
-    saved = 0
-    progress = tqdm(total=args.limit, unit="book")
+    saved = dict.fromkeys(LIMITS, 0)
+    progress = tqdm(total=args.limit * len(LIMITS), unit="book")
     for row in load_subset():
-        if saved >= args.limit:
-            break
+        if saved[row["Language"]] >= args.limit:
+            continue
         book_id = int(row["Text#"])
         path = FULL_TEXTS / f"{book_id}.txt"
         if not path.exists():
@@ -108,11 +122,11 @@ def main():
                 tqdm.write(f"[Skipped] {book_id}: no plain text on mirror")
                 continue
             path.write_text(text, encoding="utf-8")
-        saved += 1
+        saved[row["Language"]] += 1
         progress.update()
     progress.close()
 
-    print(f"Done. {saved} full texts in {FULL_TEXTS}")
+    print(f"Done. {sum(saved.values())} full texts in {FULL_TEXTS}")
 
 
 if __name__ == "__main__":

@@ -1,13 +1,13 @@
 # Ingestion
 
-`ingest.py` downloads a random subset of English nonfiction books from Project Gutenberg and writes one file per book to `data/books/{id}.json`. Run it from the repo root with the virtual environment activated:
+`ingest.py` downloads a random subset of nonfiction books from Project Gutenberg in eight languages (English, French, German, Dutch, Finnish, Italian, Spanish, Portuguese) and writes one file per book to `data/books/{id}.json`. Run it from the repo root with the virtual environment activated:
 
 ```sh
-python ingestion/ingest.py            # 1,000 books (~25 minutes the first time)
-python ingestion/ingest.py --limit 50 # a quick sample
+python ingestion/ingest.py            # up to the per-language caps in LIMITS
+python ingestion/ingest.py --limit 50 # a quick sample: at most 50 books per language
 ```
 
-The subset order is fixed, so a larger `--limit` keeps the same books and adds more. Each run clears and rewrites `data/books/`, which is committed so the dataset is ready to use without running anything.
+`LIMITS` in `download_full_texts.py` caps each language: 1,000 English books and 400 for each other language. French and German have more nonfiction than that; Dutch is just over; Finnish, Italian, Spanish and Portuguese are taken whole (about 220-370 each). The subset order is fixed, so a larger `--limit` keeps the same books and adds more. Each run clears and rewrites `data/books/`, which is committed so the dataset is ready to use without running anything.
 
 ## Fields
 
@@ -39,7 +39,7 @@ In the 1,000-book dataset, 672 books have a table of contents, 633 an introducti
 Full book texts aren't saved by `ingest.py`; it downloads them each run and keeps only the extracts. To look at the source data, save some full texts first:
 
 ```sh
-python ingestion/download_full_texts.py            # first 25 books of the subset
+python ingestion/download_full_texts.py            # first 25 books of each language
 python ingestion/download_full_texts.py --limit 100
 ```
 

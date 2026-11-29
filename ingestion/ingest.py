@@ -1,6 +1,6 @@
 """Build a Project Gutenberg dataset modelled on OpenSquare's ingestion output.
 
-For a random subset of English nonfiction books, writes data/books/{id}.json with, in one flat record:
+For a random subset of nonfiction books in several languages, writes data/books/{id}.json with, in one flat record:
   - bibliographic metadata, including Gutenberg's summary and subject headings
   - parts extracted from the book: ToC, introduction, passages from across the book, conclusion,
     index terms
@@ -9,7 +9,7 @@ Which books are used, and how their texts are fetched, lives in download_full_te
 in data/raw/full-texts/ by that script are reused; others are downloaded and processed in memory
 without being saved. data/books/ is cleared on each run so it always matches the current subset.
 
-Usage: python ingestion/ingest.py [--limit 1000]
+Usage: python ingestion/ingest.py [--limit N]   (at most N books per language; default: LIMITS)
 """
 
 import argparse
@@ -18,10 +18,11 @@ import json
 import re
 import shutil
 import tarfile
+from collections import Counter
 
 from tqdm import tqdm
 
-from download_full_texts import DATA, RAW, download_text, fetch, load_subset
+from download_full_texts import DATA, LIMITS, RAW, download_text, fetch, load_subset
 
 RDF_URL = "https://www.gutenberg.org/cache/epub/feeds/rdf-files.tar.bz2"
 SUMMARIES = RAW / "summaries.json"
@@ -274,21 +275,24 @@ def extract_sample(body):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--limit", type=int, default=1000, help="number of books to write (default: 1000)")
+    parser.add_argument("--limit", type=int, help="most books to write per language (default: LIMITS in download_full_texts.py)")
     args = parser.parse_args()
 
     rows = load_subset()
     summaries = load_summaries()
-    print(f"{len(rows)} English nonfiction texts in the catalog; writing {args.limit}.", flush=True)
+    limits = {lang: min(n, args.limit or n) for lang, n in LIMITS.items()}
+    print(f"{len(rows)} nonfiction texts in the catalog; writing up to {limits}.", flush=True)
 
     shutil.rmtree(BOOKS, ignore_errors=True)
     BOOKS.mkdir(parents=True)
 
-    written = skipped = 0
-    progress = tqdm(total=args.limit, unit="book")
+    written = dict.fromkeys(LIMITS, 0)
+    skipped = 0
+    available = Counter(row["Language"] for row in rows)
+    progress = tqdm(total=sum(min(n, available[lang]) for lang, n in limits.items()), unit="book")
     for row in rows:
-        if written >= args.limit:
-            break
+        if written[row["Language"]] >= limits[row["Language"]]:
+            continue
         book_id = int(row["Text#"])
 
         text = download_text(book_id)
@@ -301,7 +305,7 @@ def main():
 
         book = {**build_metadata(row, summaries.get(book_id, "")), **extract_sample(body)}
         (BOOKS / f"{book_id}.json").write_text(json.dumps(book, indent=2, ensure_ascii=False), encoding="utf-8")
-        written += 1
+        written[row["Language"]] += 1
         progress.update()
     progress.close()
 
