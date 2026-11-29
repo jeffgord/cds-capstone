@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 gutenberg_faiss_test/
 graph/cache/
+.DS_Store
