@@ -1,0 +1,44 @@
+{
+  "gutenberg_id": 48352,
+  "title": "Discorso sopra la calamita",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Castelli, Benedetto, 1578?-1643",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Favaro, Antonio, 1847-1922",
+      "role": "Editor",
+      "order": 2
+    }
+  ],
+  "language": "it",
+  "issued": "2015-02-24",
+  "description": "\"Discorso sopra la calamita\" by Benedetto Castelli is a scientific publication written in the early 17th century during the early period of modern science. The book discusses the properties and theories surrounding magnetism, particularly focusing on the natural magnet (the Earth) and its similarity to the man-made magnet (calamità). Castelli's work is notable for its engagement with contemporaneous scientific thought, particularly referencing the theories of Galileo and William Gilbert, and it serves as an exploration of the physical universe through a magnetism lens.  In this discourse, Castelli addresses a Roman prelate, examining the remarkable qualities of magnets and their interaction with various bodies. He elaborates on the principles of magnetism, outlining definitions and propositions that describe how magnetic properties can influence and relate to both terrestrial and celestial bodies. Throughout the text, Castelli emphasizes the structured order of the universe and the intrinsic properties of the Earth as a grand magnet, leading to discussions about the significance of orientation, attraction, and the role of experiential understanding in science. The work represents an early foray into systematic scientific inquiry and reflects the growing interest in natural philosophy during this pivotal time in scientific history.",
+  "subjects": [
+    "IT Scienza",
+    "History - Early Modern (c. 1450-1750)",
+    "Science - Physics"
+  ],
+  "topic_subjects": [
+    "Magnetism"
+  ],
+  "locc": [
+    "QC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/48352",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Un primo brano dal Caverni riprodotto si riferisce ad un esperimento, per il quale viene per la prima volta posto in evidenza il fatto dell'irraggiamento magnetico[15]; gli altri vennero da lui aggruppati in una nota[16], nella quale fornisce una idea generale del contenuto del Discorso.",
+    "Se sarà qualsivoglia parte di qualsiasi grandezza, che sia vera, genuina e connaturale a tutto il Globo terrestre o Gran Calamita, essa ancora avrà parti di virtù tali che cospireranno alla costruzione ordinata di tutto il Globo.",
+    "Se un corpo calamitico in primo significato, dopo essere stato calamitato col toccamento di una parte della calamita, sarà di nuovo rivoltato con l'altra sua parte opposta verso la stessa parte della calamita, può essere che perda la virtù calamitica in modo che nè si congiungerà più con altri corpi calamitici, nè si adatterà per se stesso alla retta costruzione della Gran Calamita.",
+    "La qual cosa deve essere molto ben considerata ed osservata per le nobili e sottili conseguenze che da essa dependono. Adunque ecc. che era quello che si doveva dimostrare.",
+    "Prima dunque dico che quello, che noi abbiamo spiegato della nostra calamita, si verifica ancora tutto nel Globo Terrestre della Natura, e prima è manifesto che il Globo Terrestre della Natura ha due parti principali opposte fra di loro, le quali si mantengono perpetuamente rivoltate verso determinate parti dell'Universo, cioè una verso la costellazione dell'orsa minore e l'altra verso le opposte",
+    "E però ritirandosi noi a più interna contemplazione di tutti i corpi naturali che sono congiunti, adiacenti, o circunfusi a questo globo terrestre, essendo eglino composti di terra, come di materia principalissima e fondamentale, non ci parrà totalmente improbabile di dire che per essi tutti siano sparsi e disseminati corpuscoli di calamita, alcuni anzi moltissimi de' quali come sottilissimi e"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

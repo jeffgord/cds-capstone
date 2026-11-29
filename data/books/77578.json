@@ -1,0 +1,82 @@
+{
+  "gutenberg_id": 77578,
+  "title": "Kansojen historia 1",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Grimberg, Carl Gustaf, 1875-1941",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Pakarinen, Weikko, 1884-1930",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2025-12-30",
+  "description": "\"Kansojen historia 1\" by Carl Gustaf Grimberg is a historical account written in the early 20th century. It traces the dawn of civilization from human prehistory to the earliest Near Eastern cultures, especially Egypt, Mesopotamia, Israel, and Phoenicia. Drawing on archaeology and cultural history, it explains how environment, technology, religion, and social organization shaped early societies.\n\nThe opening of the volume begins with a preface in which the author sets out his aim to write a widely accessible world history grounded in site visits and expert review. It then surveys human origins, assessing major fossil finds (Neanderthals, Aurignacians, and the debated Java and Piltdown remains), urging scientific caution and concluding that no definitive “missing link” has been found. From there it highlights fire as the first decisive cultural tool, notes the role of metals, and widens the cradle-of-civilization discussion beyond Egypt and Babylonia by citing shared Neolithic ceramics from China across western Eurasia. The narrative finally turns to Egypt: the Nile’s life-giving floods, irrigation and state coordination, the country’s striking landscapes, and beliefs about death—mummification practices, scarab amulets, moral judgment before Osiris, and the function of the Book of the Dead—illustrated with moral ideals quoted from tomb inscriptions.",
+  "subjects": [],
+  "topic_subjects": [
+    "World history"
+  ],
+  "locc": [
+    "D"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/77578",
+  "table_of_contents": [
+    "Esipuhe",
+    "Sivistyksen sarastus",
+    "Alkuihmisestä kulttuuri-ihmiseksi",
+    "Egyptiläiset",
+    "Niilinmaa",
+    "Vainajien maa",
+    "Niilinmaan historialliset aikakaudet",
+    "Historian sarastusaika ja vanha valtakunta (noin 3400—2500 e.Kr.)",
+    "Keskimmäinen valtakunta (noin 2100—1800 e.Kr.)",
+    "Uusi valtakunta (noin 1600—1100 e.Kr.)",
+    "Uudistusaika (663—525 e.Kr.)",
+    "Kuinka Egyptin muinaisuus heräsi eloon",
+    "Miten korvaamattomia muinaisajan muistoarvoja on tuhoutunut,",
+    "ja miten sen aarteita on tuotu ilmi",
+    "Laki ja oikeus",
+    "Muinaisten egyptiläisten eläintenpalvelus",
+    "Vanhain egyptiläisten kirjallisuus ja elämänkatsomus",
+    "Egyptiläisten tieteellinen kyky",
+    "Vanhan Egyptin elinkeinoelämä",
+    "Maailmanhistorian ensimmäinen lakko",
+    "Egyptin esihistoriallinen aika",
+    "Assyrialaiset ja babylonialaiset",
+    "Kaksoisvirtain lahja",
+    "Vanhin Babylonian valtakunta",
+    "Assyrian valtakunta",
+    "Uus-Babylonian valtakunta",
+    "Kuinka olemme saaneet tietoja Assyrian ja Babylonian muinaisuudesta",
+    "Kaksoisvirtainmaan elinkeinoelämä",
+    "Babylonian yhteiskunnalliset olot",
+    "Uskonnollista kansaa",
+    "Moraali ja elämänviisaus",
+    "Vainajat",
+    "Babylonialaisia tarinoita maailman luomisesta, vedenpaisumuksesta",
+    "ja paratiisista",
+    "Tähtitieteen syntymäseutu",
+    "Lääkintätaito Babyloniassa",
+    "Israelilaiset ja foinikialaiset",
+    "Syyrian kansat",
+    "Israelilaiset",
+    "Foinikialaiset",
+    "Aakkosten synty"
+  ],
+  "introduction": "Täten tulee julkisuuteen ensimmäinen nidos teosta, jonka suunnitelma on vuodelta 1918 ja joka siitä lähtien »Svenska folkets underbara öden» teokseni ohella on vienyt pääosan työajastani. Ajatus kirjoittaa kerran maailmanhistoria heräsi minussa jo opintoaikanani, joskin kului kauan, ennenkuin suunnitelmat saivat kiinteämmän muodon. Professori Ludvig Stavenowin harvinainen kyky antaa luennoiden yhteydessä ja alkulähteitten tutkimiseen opastaessaan uusia näkökohtia maailmanhistoriallisista tapahtumista ja ennen kaikkea historiallisesta yhteydestä, herätti minussa ajatuksen, jos aika ja voimat riittäisivät tarpeeksi laajoihin valmisteluihin, koettaa tulevaisuudessa suuremmallekin yleisölle avata uusia näköaloja ihmiskunnan edistyksestä.\n\nMutta ennen muuta minä halusin silloin omin silmin nähdä, mitä kuvaisin; ja heti kun tilaisuuksia tarjoutui, minä käytin niitä vanhojen kulttuurimaiden omalla maaperällä suoritettuihin opiskeluihin, tutkien niin hyvin muistomerkkejä ja muita muinaisesineitä kuin myöskin nykyajan kansojen kulttuuria ja kunkin erikoislaatua. Melkoista suuremman osan ajastani kuin aikaisemmin olen viimeisten seitsemän vuoden aikana voinut omistaa näihin ulkomailla suoritettuihin historiallisiin ja eritoten kulttuurihistoriallisiin tutkimuksiin. Ilman tällaisia asianomaisissa paikoissa tehtyjä havaintoja minun kuvaukseni kansojen historiasta ei voisi tulla siksi, joksi minä tahdoin sen muodostuvan. Tätä teostani ei toisin sanoen koskaan olisi syntynyt. Että niin on käynyt tai ainakin alkanut käydä, riippuu yksinomaan siitä, että kahdeksan vuotta sitten P.A. Norstedt & Söner Ab:n ja minun välilläni tehdystä sopimuksesta tuli sellainen, että minä voin turvallisesti toteuttaa suunnittelemani opintomatkat.\n\nSuuressa kiitollisuudenvelassa olen myöskin niille hyvin arvoisille asiantuntijoille, jotka ovat käyttäneet aikaansa ja voimiansa esitykseni tarkastamiseen, nimittäin ensimmäisen kappaleen tarkastajille, professoreille Wilhelm Lechelle ja Martin Ramströmille, egyptiläisiä kuvailevalta osalta fil.toht. Pehr Lugnille ja seemiläisiä kansoja esittävältä osalta professori K.V. Zetterstéenille. He ovat kaikki antaneet minulle monta arvokasta neuvoa ja opastusta.",
+  "passages": [
+    "Lopuksi faarao kiroaa sen seuraajansa, joka miekaniskutta siirtäisi rajan takaisin, vaikka se olisi hänen oma poikansa: »hän ei ole minun poikani, hän ei ole minun siittämäni.»[34]",
+    "Faaraoitten valtakunnan uudistamisunelma kesti hiukan yli vuosisadan. Vuonna 525 persialaiset kukistivat Egyptin. Kun Persian valtakunnan sitten vuorostaan valtasi nuori kreikkalainen valloittaja Aleksanteri Suuri, seurasi Egypti mukana voittosaaliina. Aleksanterin kuoleman jälkeen hänen nopeasti koottu maailmanvaltansa hajosi ja jaettiin hänen sotapäällikköjensä kesken.",
+    "Yksityiskohtaisemmat tiedot on meillä Ramses III:n vanhuudenpäiviltä samanlaisesta oikeudenkäynnistä, joka koski faaraon haaremissa suunniteltua suurta salaliittoa. Tälläkään kertaa kuningas ei uskonut ikävää oikeustapausta tavallisille tuomareille, vaan sen sijaan asetti uskotuistansa erikoisen tuomioistuimen, joka sai rajattoman vallan päättää rikollisten elämästä.",
+    "Muumiot ovat itsekin myöhäisen ajan uteliaille lapsille paljastaneet osan niitä sairauksia ja ruumiin raihnauksia, jotka ahdistivat vanhoja egyptiläisiä. Muuan Englannin etevimpiä anatomeja on äskettäin monien vuosien kokeilujen jälkeen päässyt, siihen, että hän eräänlaisella suolaliuoksella, johon on lisätty jokin määrä alkoholia, voi pehmittää muumioiden kivikovat kudokset ja saada ne",
+    "Antautumalla ilman mainittavaa vastarintaa lempeälle ja ylevämieliselle valloittajalle Baabel vältti Niniven kohtalon. Se pysyi useiden vuosisatojen ajan yhä edelleenkin Itämaiden huomattavimpana kaupunkina, joka oli kuuluisa uhkeudestaan ja turmeltuneista tavoistaan. Vähitellen kuitenkin sivistyksellinen johtoasema siirtyi muille kaupungeille. Baabel oli hylätty ja rappeutunut.",
+    "Parhaimpana apuna sekä pahojen henkien että velhojen ja noita-akkojen ilkeyttä vastaan olivat pappien loitsut. Kuten rukouksilla ja uhreilla yritettiin loitsuilla murtaa pahojen henkien voima ja estää niitä tuottamasta ihmisille sairautta ja tuhoa. Henkienmanaajia ja loitsupappeja kasvoi kuin sieniä sateella, ja heidän maineensa levisi kauas Eufratinmaan rajojen ulkopuolelle."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,43 @@
+{
+  "gutenberg_id": 24809,
+  "title": "Traité des Arènes",
+  "subtitle": "construites au Pays de Liége, pour l'écoulement et l'épuisement des eaux dans les ouvrages souterrains des exploitations de mines de houille",
+  "contributors": [
+    {
+      "name": "Crassier, L.-M.-G de",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2008-03-12",
+  "description": "\"Traité des Arènes\" by L.-M.-G. de Crassier is a scientific publication written in the early 19th century. This treatise delves into the construction and management of underground drainage systems, known as \"arènes,\" in the coal mining region of Liège. It explores the rights and responsibilities of various stakeholders involved in mining, particularly focusing on the arènier, the individual responsible for maintaining these critical water drainage structures.  At the start of the treatise, the author introduces the concept of arènes and traces their origins back to the 12th century, explaining how their construction became essential for mining operations as water accumulation in mines posed significant challenges. De Crassier elaborates on the technical aspects of arène construction and the legal framework governing the rights of arèniers and the disputes that arise with exploiters of coal. The opening chapters set the stage for a detailed examination of the historical, legal, and practical implications of arènes, aiming to clarify their importance in ensuring the safety and efficiency of coal extraction in Liège.",
+  "subjects": [
+    "FR Sciences et Techniques",
+    "History - Early Modern (c. 1450-1750)",
+    "History - Modern (1750+)",
+    "Engineering & Technology",
+    "Law & Criminology"
+  ],
+  "topic_subjects": [
+    "Coal mines and mining -- Belgium -- Liège (Province)"
+  ],
+  "locc": [
+    "TN"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/24809",
+  "table_of_contents": [
+    "CHAPITRE PREMIER"
+  ],
+  "introduction": null,
+  "passages": [
+    "Toutefois plusieurs considérations portent à réduire ce calcul : d'abord une couche ne peut être totalement exploitée si ce n'est alors que l'exploitation tire à sa fin. Il est nécessaire d'y laisser des massifs et des piliers pour le soutien du toit (1) et la conservation des accès.",
+    "Le Record de la Cour des Voir-Jurés de 1607, déclare formellement que \"les arènes sont la cause mouvante et efficiente des ouvrages de mine, et des vuids, et des vacuités produits par ces ouvrages, et que sans ces arènes, ces vuids et vacuités n'auraient pas été faits.\"",
+    "On a cru remarquer, dans les art. 7 et 8 de ce Record ci-dessus transcrits, une espèce de contradiction : d'une part, il est interdit aux exploitans de percer ou communiquer d'une arène à l'autre, sans obtenir licence des seigneurages arèniers ou enseignement de justice, sous peine d'avoir forfait et de payer deux cens d'arène; (1) d'autre part, et nonobstant le bénéfice d'une arène inférieure",
+    "Telles étaient les bases de la législation liégeoise sur lesquelles reposent, depuis le onzième siècle, toutes les transactions entre particuliers. Cette législation a donné lieu à des milliers de contrats et de partages qui forment encore aujourd'hui les titres secondaires en vertu desquels se sont établies un grand nombre d'exploitations; contrats que l'article 552 du code civil avait pris sous",
+    "\"Est d'avis qu'attendu que la question a été portée devant les tribunaux suivant les anciens usages établis, et jugée suivant les formes adoptées dans le pays de Liége; que le nouveau systême adopté par la loi sur les mines qui doit être portée à la prochaine session du corps législatif, déterminera les mesures à prendre à l'avenir en pareille circonstance et que la question présentée par le",
+    "[74] peuvent être expropriés dans les cas et selon les formes prescrites pour les autres propriétés, pourquoi les arèniers n'auraient-ils pas, comme le Rendeur d'un fond, le droit de faire déguerpir? Les droits des arèniers le cèderaient-ils à celui d'un prêteur de fond ou de tout autre créancier?"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

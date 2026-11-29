@@ -1,0 +1,49 @@
+{
+  "gutenberg_id": 17538,
+  "title": "Les lois sociologiques",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Greef, Guillaume de, 1842-1924",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2006-02-07",
+  "description": "\"Les lois sociologiques\" by Guillaume de Greef is a scientific publication written in the late 19th century. The book explores the foundations and methodologies of social sciences, emphasizing the need for a systematic approach to understanding sociological laws in the context of existing scientific disciplines. It serves as an analytical framework for the complex phenomena associated with legal and political systems and their social environments.  The opening of the text introduces the fundamental questions surrounding the classification of sciences and the methods employed within social sciences. It discusses the importance of establishing a clear methodology and logical framework to investigate sociological phenomena. The author critiques the existing confusion among legal and political scholars regarding the concept of laws in social contexts and highlights the necessity of using principles derived from previous sciences to develop a coherent understanding of societal laws. By outlining the relationship between various scientific fields, the text sets the stage for a deeper exploration of the interactions between society, law, and methodology as it progresses.",
+  "subjects": [
+    "FR Sciences et Techniques",
+    "Law & Criminology",
+    "Sociology"
+  ],
+  "topic_subjects": [
+    "Social psychology",
+    "Sociological jurisprudence"
+  ],
+  "locc": [
+    "K"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/17538",
+  "table_of_contents": [
+    "CHAPITRE PREMIER.--La classification des sciences",
+    "Les lois scientifiques",
+    "Les méthodes",
+    "Analyse et classification naturelle sociologiques",
+    "Lois sociologiques élémentaires",
+    "Lois sociologiques composées",
+    "Les croyances et les doctrines politiques",
+    "Lois sociologiques progressives et régressives"
+  ],
+  "introduction": null,
+  "passages": [
+    "Ici se place naturellement une observation applicable à toutes les sciences, y compris la sociologie: non seulement l'enseignement scientifique doit être encyclopédique à tous les degrés, mais cet enseignement doit être méthodique, c'est-à-dire conforme aux procédés rationnels qu'imposent les lois logiques, lesquelles sont elles-mêmes des lois tirées de notre constitution physiologique et",
+    "A l'observation directe, les sciences physico-chimiques ajoutent un instrument nouveau rendu nécessaire et devenu possible par suite même des conditions et des variations plus nombreuses, des phénomènes que ces sciences embrassent; ce procédé qu'elles inaugurent est en rapport avec la nécessité et la possibilité de reproduire artificiellement, dans cet ordre scientifique, les conditions et les",
+    "Dans les diverses combinaisons auxquelles a donné jusqu'ici et continue à donner lieu la contexture sociale élémentaire, nous reconnaissons donc qu'il y a des phénomènes qui se rapportent principalement à la vie nutritive des sociétés, d'autres à leur vie reproductive et affective, d'autres à leur vie émotionnelle et esthétique, d'autres à leur activité intellectuelle proprement dite, un certain",
+    "Il existe des rapports nécessaires entre le chiffre des naissances illégitimes dans un pays quelconque et les autres conditions sociales de ce pays, notamment sa situation économique et tout particulièrement le taux des salaires; les variations de ces conditions correspondent à des variations dans la cohérence des liens familiaux.",
+    "Les rapports et les lois sociologiques les plus simples sont tout d'abord ceux qui existent entre des faits de la même classe. Ainsi, dans le groupe des phénomènes économiques, il y a, comme nous l'avons montré, des rapports et des lois statiques et dynamiques relatifs à la circulation des produits et des signes représentatifs de ces produits.",
+    "Les croyances et les doctrines politiques font donc elles-mêmes partie intégrante d'une structure sociale générale, elles concourent à la dynamique d'ensemble des sociétés; cette seule considération suffit à démontrer qu'elles sont régies par des lois statiques et fonctionnelles comme tous les autres phénomènes organiques."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,60 @@
+{
+  "gutenberg_id": 74991,
+  "title": "Sosialistisen filosofian juuret",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Engels, Friedrich, 1820-1895",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Lewis, Austin, 1865?-1944",
+      "role": "Author of introduction, etc.",
+      "order": 2
+    },
+    {
+      "name": "Marx, Karl, 1818-1883",
+      "role": "Contributor",
+      "order": 3
+    },
+    {
+      "name": "Puro, H.",
+      "role": "Translator",
+      "order": 4
+    }
+  ],
+  "language": "fi",
+  "issued": "2024-12-29",
+  "description": "\"Sosialistisen filosofian juuret: Feuerbachin filosofian kritiikkiä\" by Friedrich Engels is a philosophical work written in the late 19th century. The text explores the roots of socialist philosophy by analyzing the critiques of Ludwig Feuerbach and situating them within the broader context of Hegelian dialectics. Engels aims to dissect and refine philosophical ideas that have influenced socialist thought, particularly in relation to religion and materialism.  The opening of the work introduces the historical backdrop of the 1848 revolutions and the development of radical philosophy in Germany. Engels details the important figures of Marx and himself who sought to articulate a materialistic philosophy that opposed the idealism of Hegel. He emphasizes Feuerbach's impact on socialist ideology by challenging existing religious and philosophical constructs, leading to a philosophical shift towards materialism. The early sections also hint at the significant debates occurring in the philosophical realm at the time, setting the stage for a detailed examination of Feuerbach’s contributions and the subsequent development of Engels' materialist perspectives.",
+  "subjects": [
+    "History - European",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Socialism",
+    "Feuerbach, Ludwig, 1804-1872",
+    "Dialectical materialism"
+  ],
+  "locc": [
+    "B"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/74991",
+  "table_of_contents": [
+    "Austin Lewisin alkulause",
+    "Tekijän Johdanto",
+    "Feuerbach",
+    "Liite: Marx Feuerbachista"
+  ],
+  "introduction": "Tämä teos kuljettaa meidät ajassa takaisin yli seitsemänkymmentä vuotta, aikaan, jolloin se liike, millä nykyisin on yleismaailmallinen merkitys, oli lapsuusasteellaan. Hegel ja vuoden 1848 vallankumous; nämä olivat käännekohtia. Edelliselle me olemme velkaa sosialististen oppien filosofisen muodon, viime mainitulle sen käytännöllisen toiminnan liikkeenä.\n\nNoiden päivien levottomuuksien ja taisteluiden ja näennäisen, häviön keskellä kaksi miestä, Marx ja Engels, maanpakolaisina ja ilman vaikutusvaltaa, istuivat kirjainsa ääreen ja ryhtyivät laboratorisesti antamaan muotoa ja perusteita kaikkien aikojen vaikutus viimeisimmälle intellektuaaliset ja poliittiselle liikkeelle. Tämän tehtävänsä suorittamisessa he asettivat suuren lahjakkuutensa, oppineisuutensa ja kyvykkäisyytensä ankaraan työhön ja väsymättömään tutkiskeluun. Kaikissa näissä avulla heidän lahjakkuutensa olivat suuria. Marx omasi jättiläismäisen järjen; ei yksikään toinen yhteiskunnallisten kysymysten tutkija, ei edes Herbert Spencer, ole voinut voittaa häntä, sillä ainoastaan sosialisti voi omata kyllin suuren laaja-antoisuuden, suhteellisuuksien älyämisen ja yleisyyden käsityskyvyn, näihin yhdistyen käsitysten suoruus, jotka kaikki tekijät asettavat Marxin omaan erikoisluokkaansa. Engels oli kyvykäs apulainen ja kanssatyöskentelijä Marxille. Hän oli syvällinen ja tarkka ajattelija, mitä kärsivällisin tutkija ja huolekas kirjoittaja. Ollen käytännöllisempi kuin hänen ystävänsä, kykeni hän paremmin suoriutumaan aineellisista probleemeista, hänen neuvonsa ja kukkaronsa oli aina Marxin käytettävänä.\n\nMarx olisi tuskin voinut työskennellä vaikeimmissa oloissa mitä hän oli pakotettu tekemään. Köyhyys, tilaisuuksien puute, innostavan seuran kaipuu ja täydellinen puute kaikenlaisesta rohkaisusta ja sympatiasta, sellaisesta mitä hänen herkkä mielenlaatunsa kaipasi, kaikki nämä puutteet olivat hänen osansa. Hänen mitä suurinta oppineisuutta osottavat teoksensa, olivat kirjoitetut ryhmälle työmiehiä, hänen mitä ahkerimmat ponnistelun olivat tehdyt vailla minkäänlaista toivoa saada tunnustusta oppineilta ja vaikutusvaltaisilta henkilöiltä.\n\nKaikkien näiden vuosien varrella pysyi Engels hänen uskollisena ystävänä ja auttoi häntä monissa vaikeassa pulassa, kun hänen perhehuolensa ja kireät olosuhteet painoivat ankarasti vanhaa vallankumousmiestä.",
+  "passages": [
+    "Marx, eräässä lyhyessä kritikoivassa arvostelussaan Feuerbach'sta, lausuu: \"Se materialistinen oppi — jonka mukaan ihminen on vissien olosuhteiden ja vissin kasvatuksen tulos, ja niinmuodoin toisenlainen ihminen erilaisten olosuhteiden ja kasvatuksen tuote — unohtaa että ihminen voi muuttaa olosuhteet ja että kasvattajakin voidaan kasvattaa.\" Toisin sanoen, tämä probleemi, samoin kuin kaikki",
+    "Mutta juuri tässä lepääkin hegeliläisen filosofian merkitys ja sen vallankumouksellinen luonne (johon meidän täytyy tässä kiinnittää huomiomme, koska siihen päättyy sitten Kantin saavutettu edistys), sillä siinä kerta kaikkiaan annetaan siunaus inhimillisen järjen ja toiminnan tuloksille.",
+    "Kysymyksellä ajattelun suhteesta ihmiseen, hengen suhteella luontoon — universaalisen filosofian korkein kysymys — ei siis ole vähemmän kuin kaikilla uskonnoillakaan, juurensa raakalaisajan rajoitetuissa ja tiedottomissa ajatuksissa.",
+    "Se pohjaton olettamus, että filosofinen idealismi heiluu moraaliin uskomisen ympärillä, se on yhteiskunnallisissa ihanteissa, ilmestyi saksalaisen filosofiavastaisen filistealaisen mukana, joka syöksi muististaan muutamia filosofisia vajavaisuuksia, jotka hän oli löytänyt Schillerin runoista.",
+    "Edelleen, Feuerbachin siveysopin mukaan on pörssi moraalisuuden korkein temppeli, edellyttäen että henkilö keinottelee siellä oikeudenmukaisesti. Jos siis minun onnellisuustaipumukseni johtaa minut pörssiin, ja minä, liikealallani, hoidan asiani niin hyvin, että minä otan ainoastaan sen mikä on minulle kuuluvaa eikä millään tavoin minulle vahingollista, se on, jos minä voitan jatkuvasti, on",
+    "Yhteiskunnan laajentamishistoria näyttää kuitenkin aivan erilaiselta kuin luonnonhistoria. Luonnossa on löydettävissä, mikäli jätämme pois näköpiiristä ihmisen taantumuksen luonnon suhteen — pelkät tiedottomat sokeat tekijät jotka vaikuttavat toinen toisiinsa, ja niiden keskinäisissä vuorovaikutuksessa maailmankaikkeudellinen laki toteuttaa itsensä."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

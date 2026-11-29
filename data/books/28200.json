@@ -1,0 +1,58 @@
+{
+  "gutenberg_id": 28200,
+  "title": "Renan, Taine, Michelet: Les maîtres de l'histoire",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Monod, Gabriel, 1844-1912",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2009-02-26",
+  "description": "\"Renan, Taine, Michelet: Les maîtres de l'histoire\" by Gabriel Monod is a historical account written in the late 19th century. The book delves into the lives and works of three key figures in French historiography: Ernest Renan, Hippolyte Taine, and Jules Michelet, analyzing their unique contributions to the field of history. The author presents a biographical exploration of each thinker, seeking to illustrate the relationships between their personal experiences and their professional legacies.  At the start of the work, Monod introduces the overarching theme of studying the lives of these historical figures, highlighting their significance in shaping modern historical thought. He acknowledges the varying perspectives each scholar brings—Renan as a critical historian, Taine as a philosophical historian, and Michelet as a creative historian. Monod articulates his admiration for these individuals, setting the stage for a nuanced examination of their influence, as he aims to provide a balanced view that appreciates their strengths while subtly indicating their limitations. The opening establishes the intent to explore not just their theories, but their human experiences and the context from which their ideas emerged.",
+  "subjects": [
+    "FR Biographie, Mémoires, Journal intime, Correspondance",
+    "Biographies",
+    "French Literature",
+    "History - European"
+  ],
+  "topic_subjects": [
+    "Renan, Ernest, 1823-1892",
+    "Taine, Hippolyte, 1828-1893",
+    "Michelet, Jules, 1798-1874",
+    "Historians -- France"
+  ],
+  "locc": [
+    "CT",
+    "DC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/28200",
+  "table_of_contents": [
+    "Dédicace.--À Charles de Pomairols",
+    "Préface",
+    "ERNEST RENAN",
+    "HIPPOLYTE TAINE",
+    "La vie de Taine.--Les années d'apprentissage",
+    "Les années de maitrise",
+    "L'homme et l'œuvre",
+    "JULES MICHELET",
+    "La vie de Michelet",
+    "L'homme et l'œuvre",
+    "APPENDICE",
+    "Michelet éducateur",
+    "Le Journal intime de Michelet"
+  ],
+  "introduction": "Les trois maîtres dont je me suis proposé d'étudier l'œuvre et la vie, résument, à mes yeux, ce qu'il y a d'essentiel dans l'œuvre historique de notre pays et de notre siècle. Ils se complètent, tout en s'opposant sur certains points. Je ne veux certes pas diminuer le mérite et la gloire d'Augustin Thierry, de Guizot, de Mignet, de Tocqueville, de Fustel de Coulanges; mais leur effort ne me semble pas avoir une portée aussi étendue, aussi générale, aussi profonde que celui de Renan, Taine et Michelet. L'histoire se propose trois objets principaux: critiquer les traditions, les documents et les faits; dégager la philosophie des actions humaines en découvrant les lois scientifiques qui les régissent; rendre la vie au passé. Renan est par excellence l'historien critique, Taine l'historien philosophe, Michelet l'historien créateur. Non sans doute que Renan et Michelet aient manqué du sens philosophique, Taine et Renan du sens de la vie, Michelet et Taine du sens critique; mais c'est à Renan qu'il faut demander des leçons de critique; c'est chez Taine que nous verrons la tentative la plus considérable qui ait été faite pour constituer l'histoire en science au nom d'une conception philosophique, et c'est à Michelet qu'il faut demander le secret de la vision et de la résurrection du passé.",
+  "passages": [
+    "Le moment n'est pas encore venu, je l'ai dit en commençant, d'apprécier l'œuvre et les idées d'Ernest Renan. Il est cependant impossible, après avoir dit ce que fut sa vie, de ne pas chercher à indiquer quelles ont été les causes de son immense renommée, quelle place il tient dans notre siècle, et en quoi il a mérité les honneurs exceptionnels que la France lui a rendus au moment de ses",
+    "Ainsi trempé pour la lutte par la longue habitude de l'effort et de la méditation solitaires et par une série de déboires stoïquement supportés; ainsi armé de tout un arsenal de connaissances précises, patiemment accumulées depuis des années; ayant déjà dans l'esprit, sinon la formule, du moins la conception très nette des idées génératrices de son œuvre entière, Taine se trouvait brusquement",
+    "Taine a justifié par sa vie entière la justesse du jugement porté sur lui par M. Vacherot en 1850. Il a vécu pour penser. Il a servi ce qu'il a cru la vérité avec une fermeté indomptable, désintéressée et résignée. On peut trouver en lui des lacunes, on n'y trouvera pas une tache.",
+    "Pour moi, je ne puis songer qu'à une chose c'est à l'impression laissée dans mon esprit par la lecture de ses livres. Ceux dont l'enfance et l'adolescence se sont écoulées pendant les douze premières années du second empire se rappelleront toujours la froideur et le morne ennui qui accablait les âmes pendant cette triste époque.",
+    "Le dernier volume de l'Histoire de France avait paru en 1867. Transformé, rajeuni par ses études de sciences naturelles et de psychologie morale, Michelet avait fourni, comme historien, une nouvelle carrière.",
+    "«Et le temps est venu--où la mort me plaît moins,--où je lui dis: Attends.--Parlé-je ainsi pour moi?--Oui, pour moi, j'aime encore.--Pourtant j'ai fait beaucoup.--Comme œuvres et labeurs,--j'ai dépassé trois vies.--J'accepterais le sort,--si parmi ces pensées--une autre ne venait--une autre inquiétude--au point si vulnérable--où bat, vibre mon cœur[86].»"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,43 @@
+{
+  "gutenberg_id": 46340,
+  "title": "Émile eli Kasvatuksesta",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Rousseau, Jean-Jacques, 1712-1778",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Hahl, Jalmari, 1869-1929",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2014-07-20",
+  "description": "\"Émile eli Kasvatuksesta\" by Jean-Jacques Rousseau is a treatise published in 1762. This controversial work explores how individuals might preserve their natural goodness while living in corrupt society. Through the fictional story of a boy named Emile and his tutor, Rousseau presents a revolutionary vision of education from infancy through adulthood. The book's radical ideas sparked immediate controversy—it was banned and publicly burned in Paris and Geneva. Yet it profoundly influenced educational systems during the French Revolution and shaped early American thinking about public schooling.",
+  "subjects": [
+    "Philosophy & Ethics",
+    "Teaching & Education"
+  ],
+  "topic_subjects": [
+    "Education -- Early works to 1800"
+  ],
+  "locc": [
+    "LB"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/46340",
+  "table_of_contents": [],
+  "introduction": "Aloin kirjoittaa tätä miete- ja havaintokokoelmaa, joka kaipaa järjestystä, melkeinpä yhtenäisyyttäkin, hyödyttääkseni erästä hyvää ja arvostelukykyistä äitiä.[1] Alkusuunnitelmanani oli ainoastaan muutaman sivun pituinen kirjoitelma; mutta kun aineeni vasten tahtoani tempasi minut mukaansa, tämä kirjoitelma huomaamattani paisui kokonaiseksi teokseksi, joka epäilemättä on liiankin suuri siihen nähden, mitä se sisältää, mutta liian pieni käsittelemäänsä aineeseen nähden. Olin kauan kahden vaiheilla, julkaisisinko sen, vai en, ja usein olen tullut sitä kirjoittaessani ajatelleeksi, ettei vielä se, joka on kyhännyt muutamia lentokirjasia, ole kykenevä kirjaa kirjoittamaan. Turhaan koeteltuani teostani parannella, luulen olevani velvollinen julkaisemaan sen tämänkuntoisena, sillä pidän tärkeänä, että yleinen huomio kääntyy näihin kysymyksiin; enkä luule, vaikka esittämäni aatteet olisivatkin tehottomat, kokonaan hukanneeni aikaani, jos niiden kautta toisissa herätän hyviä aatteita. Miehen, joka syrjäisestä asemastaan levittää kirjoituksia yleisöön, ollen vailla ylistelijöitä ja hengenheimolaisia, jotka niitä puolustaisivat, ja tietämättä edes mitä niistä ajatellaan tai sanotaan, ei tarvitse pelätä, että jos erehtyy, hänen erehdyksiään hyväksytään tutkimatta.\n\nEn aio puhua paljoa hyvän kasvatuksen tärkeydestä; en myöskään aio pitkään viipyä todistelemassa, että nykyään käytännössä oleva kasvatus on huono. Tuhannet muut ovat sen tehneet ennen minua, eikä minun ollenkaan tee mieli täyttää kirjaa seikoilla, jotka kaikki tuntevat. Tahdon vaan huomauttaa, että ammoisista ajoista on yleisesti moitittu käytännössä olevaa kasvatustapaa ilman, että kukaan olisi ehdottanut parempaa. Vuosisatamme kirjallisuus ja tiede tähtää melkoisesti enemmän hajoittamiseen kuin rakentamiseen. Käytetään arvostelijan mahtipontista kieltä; mutta sen, joka tekee uusia ehdotuksia, tulee asettaa puheensa toisin ja tavalla joka eroaa oppineisuuden ongelmista. Huolimatta siitä, että on julaistu koko joukko kirjoitelmia, joiden yksinomainen tarkoitus muka on yhteishyödyn saavuttaminen, on kuitenkin unhotettu kaikista hyödyllisin seikka, nimittäin ihmisten kasvattamistaito. Aineeni oli vallan uusi, huolimatta siitä, että jo Locke sitä oli kirjassaan käsitellyt, ja pelkään suuresti, että niin on oleva vielä senkin jälkeen, kun minä olen julaissut kirjani.",
+  "passages": [
+    "Tulee siis palata omistusoikeuden alkuperään; sillä tästä on ensi käsitys noudettava. Lapsi, joka elää maalla, on varmaankin saanut jonkun käsityksen maatöistä; sitä varten tarvitaan ainoastaan silmiä ja joutoaikaa, joita kumpiakaan siltä ei puutu. Joka iässä, etenkin lapsuudessa, tahdomme luoda, jäljitellä, tuottaa, antaa voiman- ja toiminnanmerkkejä.",
+    "Mutta kun kuvittelen kymmen- tai kaksitoista vuotiasta lasta, joka on voimakas ja ikäisekseen hyvin kehittynyt, niin ei se minussa herätä yhtään epämieluista ajatusta, ei nykyajan eikä tulevaisuuden suhteen. Näen sen edessäni telmivänä, vilkkaana, iloisena, ilman kalvavia huolia ja pitkällistä ja vaivalloista varokeinojen noudattamista.",
+    "Jos siis tahdotte herättää ja ylläpitää nuorukaisen sydämessä alkavan tunne-elämän ensi ilmauksia ja taivuttaa hänen luonteensa hyväntekeväisyyteen ja hyvyyteen, niin älkää näyttämällä hänelle inhimillisen onnen pettävää kuvaa saattako hänessä itämään ylpeyttä, turhamielisyyttä ja kateutta.",
+    "Jos ihminen on toimiva ja vapaa, hän toimii itsestään. Ei mikään kaikesta siitä, minkä hän tekee vapaasta tahdostaan, sovellu kaitselmuksen järjestettyyn järjestelmään, eikä sitä voida pitää sen aiheuttamana.",
+    "Tutkistellessaan ihmisiä heidän tapojensa ja esiintymisensä muodossa samoin kuin hän aikaisemmin tutki heitä heidän historiassa ilmaantuvien intohimojensa muodossa, on hänellä usein oleva aihetta tuumia sitä, mikä tekee miellyttävän tai vastenmielisen vaikutuksen ihmissydämeen. Hän pohtii nyt filosofisesti maun perusteita, ja tämäntapainen henkinen työ hänelle sopii tämän kehitysajan kuluessa.",
+    "\"Ei mikään ole vaikeampaa kuin hyvän aviomiehen valinta, -- jollei kenties hyvän aviovaimon valinta. Sophie, sinä olet oleva tällainen harvinainen nainen, sinä olet oleva elämämme kunnia ja vanhojen päiviemme onni. Mutta olkoon sinulla mitä avuja tahansa, ei maailmasta puutu miehiä, joilla niitä on vielä enemmän kuin sinulla."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

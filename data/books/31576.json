@@ -1,0 +1,40 @@
+{
+  "gutenberg_id": 31576,
+  "title": "Memoria sobre a descoberta das ilhas de Porto Santo e Madeira 1418-1419",
+  "subtitle": "(Fragmento de um livro inedito)",
+  "contributors": [
+    {
+      "name": "Bettencourt, Emiliano Augusto de, 1825-1886",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "pt",
+  "issued": "2010-03-09",
+  "description": "\"Memoria sobre a descoberta das ilhas de Porto Santo e Madeira 1418-1419\" by E. A. Bettencourt is a historical account produced in the late 19th century. The book examines the discoveries of the islands of Porto Santo and Madeira, detailing the voyages of Portuguese navigators during the early 15th century. Bettencourt explores the contributions of notable figures, such as Prince Henry the Navigator, and recounts the series of events that led to these significant maritime discoveries.  In this account, the author highlights the adventures of João Gonçalves Zarco and Tristão Vaz Teixeira, who, initially aiming for Guinea, were driven off course by a storm and stumbled upon the island of Porto Santo. After recognizing this new land, they returned to report their findings to Prince Henry, who later authorized further exploration leading to the eventual discovery of Madeira. Bettencourt intricately discusses the various narratives surrounding these discoveries, addressing legends, discrepancies in historical accounts, and the impact of these voyages on navigation and colonization. Through careful analysis, he attempts to establish the validity of the explorers' claims against competing theories, ultimately underscoring the significance of the Portuguese exploration era in the broader context of maritime history.",
+  "subjects": [
+    "PT Navegações e Explorações",
+    "History - European",
+    "History - Early Modern (c. 1450-1750)"
+  ],
+  "topic_subjects": [
+    "Vila de Porto Santo (Madeira Islands)",
+    "Madeira Islands"
+  ],
+  "locc": [
+    "DP"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/31576",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Falta, portanto, nos primeiros escriptores d'este acontecimento, base em que se funde a ligação da descoberta da Madeira por Zarco e Tristão com a lenda de Machico, que Antonio Galvão e Francisco Manoel de Mello referem no «Tractado dos descobrimentos antigos e modernos» e nas «Epanaphoras de varia historia».",
+    "Por amor, pois, da verdade e com o mais profundo respeito nós vamos, segundo a nossa opinião, defender como primordial a descoberta das ilhas de Porto Santo e Madeira por Zarco e Tristão, com prejuizo da pretendida descoberta de Machico.",
+    "Nós, porém, tendo pela experiencia conhecido quanto importa consultar um escripto, em que se pretende basear a veracidade de uma allegação, vamos pela primeira vez dar á estampa a integra da referida lenda, que nos foi permittido tirar de uma cópia authentica do livro de Valentim Fernandes, feita em 1848, e existente na bibliotheca particular de sua magestade el-rei de Portugal.",
+    "«A mançeba enterrada entremeteose com seos criados a cortar huum pao grosso e grande de que fizerom huum batel com algumas ajudas de paos cavados com tornos de pao. E assi calafetavam com limas de pedras. E estiverom nysso seys meses em aquella terra. Entam matarom muyto peixe e secaramno, e muytas aves que escalarom e secarom.",
+    "Fernandes não deu cabo do seu Machico na ilha da Madeira. N'este ponto Galvão e Fernandes estão de accordo, mas em contraposição com Mello que, para crear a entidade Morales, fez morrer Machico na Madeira, 5 dias depois da morte de Anna de Arfet. Ainda assim Fernandes diz «e com o traquete da tenda fizeram vela e partiram»; e Galvão diz «foi dar á Costa d'Africa sem velas nem remos.»",
+    "Para que hoje possamos fazer ideia do conceito em que então era tido em Hespanha o genio cavalleiroso dos portuguezes basta o que fica transcripto sob a authoridade de La Clede."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

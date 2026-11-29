@@ -1,0 +1,51 @@
+{
+  "gutenberg_id": 52954,
+  "title": "Architettura comacina",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Treves, Vittorio",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "it",
+  "issued": "2016-09-01",
+  "description": "\"Architettura comacina\" by Vittorio Treves is a scholarly publication focused on architecture, likely written in the late 19th century. This book delves into the characteristics and significance of Lombard architecture, particularly that of the region of Como, exploring its historical development and unique style. With a blend of historical analysis and architectural critique, it aims to highlight the contributions of the “magistri comacini,” the master builders who shaped this architectural tradition.  In \"Architettura comacina,\" Vittorio Treves examines the evolution of Lombard architecture, tracing its roots back to the early medieval period with significant landmarks like the Basilica of Sant'Ambrogio in Milan. The book emphasizes the original and practical elements of the comacina style, such as its structural designs, ornamentation, and functional harmony with the community. Treves discusses various architectural features, such as the use of vaults, piers, and decorative sculptures, elucidating how the architecture reflects the culture and needs of the time. He highlights the simplicity and robustness of Lombard buildings, their integration in the landscape, and their evolution influenced by historical and social factors, reinforcing the idea that this architecture stands as a testament to the ingenuity of its creators and their enduring legacy.",
+  "subjects": [
+    "IT Architettura",
+    "History - Medieval/Middle Ages",
+    "Architecture"
+  ],
+  "topic_subjects": [
+    "Church architecture -- Italy -- Como, Lake, Region",
+    "Como, Lake, Region (Italy) -- Buildings, structures, etc."
+  ],
+  "locc": [
+    "NA"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/52954",
+  "table_of_contents": [
+    "Fianco della chiesa di Santa Maria del Tiglio in",
+    "Gravedona (Lago di Como)",
+    "Cortile del chiostro di Piona (Lago di Como)",
+    "Particolari delle arcate nel chiostro di Piona",
+    "Fregio di coronamento e zoccolo nella chiesa di Santa",
+    "Maria del Tiglio in Gravedona",
+    "Porta del battistero di Varese",
+    "Veduta del battistero di Lenno (Lago di Como)",
+    "Capitelli e architravi nella chiesa di Santa Maria",
+    "del Tiglio in Gravedona"
+  ],
+  "introduction": null,
+  "passages": [
+    "Lo stile al quale oggi tutti convengono nell'attribuire il nome di lombardo o di comacino, che a ragione gli spetta, per le analogie che presenta con altri stili stranieri, per l'epoca in cui maggiormente si è svolto, per la derivazione sua dalle architetture più antiche, fu chiamato anche romanzo, sassone, carlovingio, gotico antico e romano-bizantino.",
+    "La porta principale, vale a dire la più grande e la più riccamente ornata, si apre, ordinariamente, sull'asse della facciata principale. Altre porte più piccole danno accesso alle navi minori; non c'è chiesa di villaggio nè battistero lombardo che non abbia almeno due porte; le chiese monumentali ne hanno cinque o sei, senza contare quelle di servizio.",
+    "Un altro tipo fu tuttavia adottato per le chiese minori e, particolarmente, per i battisteri: la rotonda, a pianta circolare, anulare o poligonale, coperta totalmente a vôlta, a differenza delle prime basiliche, le quali non erano coperte a vôlta che nelle absidi, nella tribuna e nel coro: in ogni altro luogo, l'armatura del tetto appariva intieramente scoperta all'interno.",
+    "I capitelli, nelle colonne e nei pilastri, quando non hanno la forma di un cubo scantonato o di un cesto rozzamente scolpito, imitano, più o meno felicemente, le forme del capitello corinzio. Sono, per lo più, formati di due pezzi distinti: l'uno comprende il corpo del capitello e il collarino, l'altro costituisce l'abaco ed è sovente assai massiccio, tanto da trasformarsi in un membro",
+    "Le sculture che rivestono le pareti delle chiese lombarde somigliano alle sculture bizantine dalle quali derivano. Non hanno alcun carattere deciso, e la loro esecuzione è assai trascurata nei monumenti più antichi; l'arte del profilare non si perfezionò in Lombardia che nel duodecimo secolo, quando ai piatti e magri rilievi dell'epoca longobarda succedettero rilievi più decisi, a contorni vivi o",
+    "Ma noi non dobbiamo oggi copiare i monumenti del medio evo; dobbiamo studiarli per ritornare a quei principii, che da più centinaia di anni sembriamo avere dimenticati, per ricordarci: che le forme architettoniche devono derivare dal sistema di costruzione, dalla qualità dei materiali impiegati, dalla distribuzione dell'edificio; accusarne l'ossatura, non coprirla, ma confessarla per convertirla"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

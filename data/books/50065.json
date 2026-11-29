@@ -1,0 +1,42 @@
+{
+  "gutenberg_id": 50065,
+  "title": "Peloponneesolais-sota",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Thucydides, 456? BCE-396 BCE",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Hårdh, Emil",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2015-09-27",
+  "description": "\"Peloponneesolais-sota\" by Thucydides is a historical account written in the 5th century BC. It chronicles the devastating Peloponnesian War between Athens and Sparta, two mighty Greek powers locked in conflict. Written by an Athenian general who fought in the war, this unfinished work pioneered rigorous historical methodology through careful chronology and eyewitness testimony. Thucydides strips away divine intervention to reveal war's human causes, creating a stark, analytical record that strives for lasting truth rather than immediate entertainment.",
+  "subjects": [
+    "History - Ancient"
+  ],
+  "topic_subjects": [
+    "Greece -- History -- Peloponnesian War, 431-404 B.C."
+  ],
+  "locc": [
+    "DF"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/50065",
+  "table_of_contents": [],
+  "introduction": "Thukydides syntyi Ateenassa v. 472 e.Kr. Hänen isänsä oli Ateenaan muuttanut Trakialainen, nimeltään Oloros; äiti tunnetun Kimoonin sisar, Hegesipyle. Perheellä oli sangen rikkaat kultakaivokset Trakiassa. Peloponneesolais-sodan aikana johti Thukydides Tasoksen vesillä purjehtivan Ateenalaisen laivaston toista osaa, kun Brasidas ahdisti Amfipolista, jossa eripuraisuus vallitsi kaupunkilaisten kesken. Osa heistä pyysi Thukydidesta apuun. Mutta kun hän laivastoineen saapui Amfipoliin vesille, oli tämä kaupunki jo antautunut Lakedaimonilaisille. Tämän johdosta, muka kavaluudesta, karkottivat hänet Ateenalaiset maanpakoon. Hän tähti silloin Trakiaan, jossa hän maanpakolaisena eli 20 vuotta. Siellä hän tarkoin seurasi sodan tapahtumia ja ryhtyi kirjottamaan mainiota teostaan. Sodan päätyttyä, muutti hän takaisin Ateenaan, jossa hän jatkoi historiansa kirjottamista. Mutta hän ei ehtinyt sitä saada valmiiksi, vaan keskeytyi hänen kertomuksensa sodan 21 vuoden tapahtumien esitykseen. Hän otaksutaan saaneen surmansa murhaajan kädestä, ehkä noin 396 e.Kr.\n\nThukydides oli siis paraammassa iässään syntymäkaupunkinsa loistoaikana, jolloin Perikles ilman kansan hänelle antamaa valtakirjaa \"ensimmäisenä kansalaisena\" johti valtion asioita, jolloin Sokratees ja Platon, Aiskhylos ja Sofoklees, Feidias, Apelleen ja joukko muita neroja panivat nykyisen sivistyksemme perustuskiviä.\n\nMutta juuri tällä loistoajalla alkoi se kateuden aiheuttama Peloponneesolais-sota, joka tuhosi tämän sivistyksen emäkaupungin, jos kohtakin se jonkun aikaa myöhemmin veti muutamia vaivaloisia itsenäisyyden henkäyksiä, kunnes Makedonian Filippos teki siitä tykkänään lopun.\n\nTämän tuhoisan sodan vaiheet on Thukydides kertonut, ja kertonut ne semmoisella tarkkuudella ja nerolla, että hän tämän kertomuksensa kautta on perustanut historiallisen \"tieteen\", sillä kohonnut nykyajan suurimpien historioitsijoin rinnalle, ja epäilemättä on muinaisajan \"suurin\" historioitsija.",
+  "passages": [
+    "Muutamia vuosia tämän jälkeen tapahtuivat edelläkerrotut selkkaukset Kerkyyralaisten ja Potidaialaisten kanssa ja ne seikat, jotka antoivat aihetta tähän sotaan. Kaikki nämät Helleenien taistelut toisiansa ja barbareja vastaan tapahtuivat noin 50 vuoden sisään Xerxeen lähdöstä tämän sodan alkuun.",
+    "Siellä he pystyttivät voitonmerkin Rionin niemelle ja palasivat Naupaktokseen, uhrattuansa laivan Poseidoonille. Peloponneesolaiset purjehtivat niinikään jälellä olevilla laivoillansa Dymeestä ja Patraista Eeliläisten Kylleene nimiseen satamaan. Leukaasta saapui myöskin Stratoksen tappelun jälkeen Kylleeneen Kneemos laivoineen, joitten oli ollut tarkoitus yhtyä edellämainittuihin.",
+    "Kun kaikki oli valmiina ja panttivangit olivat viedyt Doorilaiseen Kytinion nimiseen kaupunkiin, marssi Eyrylokos sotajoukollaan Dooriksen läpi Naupaktosta vastaan, valloittaen matkalla Oineoonin ja Eupalionin, koska nämät eivät liittyneet häneen.",
+    "Tämän kuultua muuttui kansan mielipide aivan toiseksi, varsinkin kun kaupungin asukkaista ainoastaan vähäinen lukumäärä oli Ateenalaisia, vaan enemmistö sekalaiskansaa, ja kun vangituilla oli kaupungissa sukulaisia. He pitivät julistusta kohtuullisena vallitsevaan pelkoon verraten.",
+    "\"Koskemme saa puhua kansalle, jottei kansa, keskeytetyssä puheessa kuultuansa meidän kumoomattomia ja hyväksyttäviä ehdotuksiamme, tulisi niitä kannattamaan, sillä ymmärrämme, että siinä tarkoituksessa olette kutsuneet meidät ylimyksien eteen, niin olkaa tekin, tämän neuvoksen jäsenet, vielä varovaisempia puheessanne.",
+    "Kun kaupunkiin paenneet Syrakuusalaiset huomasivat tämän, rohkaistuivat he ja ryntäsivät uudestaan ulos kaupungista heitä ahdistavia Ateenalaisia vastaan. Osa heistä lähetettiin valloittamaan Epipolailla olevaa ympyrämuuria, koska he arvelivat sen olevan ilman puolustajia."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

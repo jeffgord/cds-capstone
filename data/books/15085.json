@@ -1,0 +1,37 @@
+{
+  "gutenberg_id": 15085,
+  "title": "Metodin esitys",
+  "subtitle": "Mielenliikutuksien tutkistelu. Metafyysillisiä mietelmiä.",
+  "contributors": [
+    {
+      "name": "Descartes, René, 1596-1650",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2005-02-16",
+  "description": "\"Metodin esitys\" by René Descartes is a philosophical text written in the early 17th century. In this work, Descartes presents foundational ideas regarding methodical reasoning and the pursuit of knowledge. The book delves into critical examination of existing philosophical thoughts and emphasizes the importance of systematic doubt and inquiry in achieving certainty and understanding of truths.  At the start of the work, Descartes reflects on his life and early education, describing the influences that shaped his philosophical journey. He discusses his realization of the limits and inadequacies of the knowledge he acquired through traditional schooling, which leads him to seek a new method for discovering truth. Descartes intends to outline this method of reasoning in a systematic way, emphasizing the necessity of doubt and personal experience as tools for insightful thinking. This sets the stage for his broader philosophical arguments, which would later challenge established norms and pave the way for modern scientific and analytical thought.",
+  "subjects": [
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Philosophy"
+  ],
+  "locc": [
+    "B"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/15085",
+  "table_of_contents": [],
+  "introduction": "René Descartes syntyi Maaliskuun 31 päivänä v. 1596 Touraine'n maakunnassa sijaitsevassa pikkukaupungissa, Lahaye'ssa. Descartes'n perhe oli vanhaa Touraine'n aatelia. Filosofin isoisä oli soturi, mutta tämän poika, filosofin isä, valitsi rauhallisen ammatin, ja nimitettiin v. 1586 Rennes'n parlamentin neuvokseksi. Descartes'n äiti kuoli rintatautiin joku päivä senjälkeen kuin oli hänet synnyttänyt. Poika peri äidiltä kuivan yskänsä ja kalpeutensa, jotka pysyivät hänessä hänen kahdenteenkymmenenteen ikävuoteensa saakka. Tämän johdosta lääkärit luulivat, että hän kuolisi nuorena. Isä omisti sentähden kivuloiselle pojalleen hellää huolta; imettäjä korvasi äidin hoitoa. Tämän hoitajattarensa vaivoja Descartes ei unhottanut, vaan osotti vielä täysi-ikäiseksi vartuttuaan kiitollisuuttaan häntä kohtaan antamalla hänelle elinkautisen eläkkeen. Kahdeksanteen vuoteensa asti sai poika vapaasti leikitellä; ei tahdottu opinnoilla eikä millään työllä rasittaa hänen ruumiillisia ja henkisiä voimiaan. Nuori Descartes osottautui kuitenkin jo tällä ijällään miettiväiseksi ja tiedonhaluiseksi, kysellen selityksiä ja syitä kaikkeen, niin että hänen isänsä kutsui häntä pieneksi filosofikseen.\n\nKahdeksanvuotiaana pantiin poika La Flèche'n kouluun, jossa hänen runsaat hengenlahjansa alusta pitäen herättivät suurta huomiota. Monilla kysymyksillään ja nerokkailla huomautuksillaan hän usein saattoi filosofianopettajansa suuresti hämille, sillä poika vaati aina perinpohjaista ja järkiperäistä selitystä. Vaikka filosofia oli nuoren Renén lempiaine, ei siihen aikaan vallalla oleva filosofia, eikä sen opettamistapa häntä tyydyttäneet. Sillä hänessä oli jo aikaiseen herännyt kriitillinen henki. Jo myöhempinä kouluvuosinaan rupesi Descartes itsenäisesti mietiskelemään sekä panemaan paperille mietiskelynsä tuloksia. Kouluaikanaan hän luki kaikenlaisia teoksia, mitkä suinkin joutuivat hänen käsiinsä. Myöhemmin, kun hän käytti miltei kaiken työaikansa laajoihin tutkimuksiinsa, hän ei juuri lukenut kirjoja, eikä hänen kirjastossaan ollut muita teoksia kuin ne, jotka muut tekijät olivat hänelle lahjoittaneet. Filosofiassa siis Descartes'lla jo kouluajalla rupesi olemaan omat mielipiteensä, koska hän ei pannut suurta arvoa opettajiensa esittämään filosofiaan. Muista aineista viehätti häntä runous ja ennen kaikkea matematiikki, koska sen perusteet hänen mielestään olivat kaikista selvimmät.",
+  "passages": [
+    "[1] Tämä yleisten suhteiden tarkastaminen abstraheeraamalla erityisistä suureista, on Descartes'n keksimän n. k. yleisen matematiikin (la mathématique universelle) esineenä. Suom. huom.",
+    "Saattaisimme välttää lukemattomia tauteja, sekä ruumiillisia että henkisiä, jopa kenties vanhuuden heikkouden, jos tarpeeksi tuntisimme niiden syyt ja kaikki ne parannuskeinot, jotka luonto on tarjonnut käytettäväksemme.",
+    "Tahtomme voima ei voi välittömästi herättää eikä lakkauttaa mielenliikutuksiamme; mutta tahto voi tehdä sen välillisesti kiintyen mielteisiin niistä esineistä, jotka tavallisesti liittyvät tavoittelemiimme mielenliikutuksiin ja jotka ovat vastakkaiset niille mielenliikutuksille, jotka haluamme poistaa.",
+    "Pyörtyminen ei ole kaukana kuolemasta, sillä kuolema tulee, kun sydäntuli kokonaan sammuu, ja pyörtyminen syntyy silloin, kun sydäntuli on niin tukahtunut, että vain jää vähän lämpöä jälelle, joka myöhemmin saattaa sytyttää sydäntulen uudelleen. Moni ruumiin sairaudentila saattaa aiheuttaa pyörtymisen.",
+    "Kiitollisuus on myöskin rakkauden laji, jonka meissä on herättänyt kiitollisuutemme esineenä oleva henkilö sellaisella teolla, jonka arvelemme tuottaneen meille jotakin hyvää, tai jolla luulemme hänen ainakin sitä tarkoittaneen. Sillä on siis sama sisällys kuin suosiolla ja vielä suuremmassa määrässä, koska sen on aiheuttanut meitä koskeva seikka, jota tahdomme palkita.",
+    "--Se on samaa kuin epäilevä, käsittävä, väittävä, kieltävä, tahtova, hylkivä, kuvitteleva ja aistiva olio. Tämä ei tosiaankaan ole vähän, jos vaan nuo ominaisuudet kaikki todellakin minuun kuuluvat. Mutta miksi ne eivät kuuluisi? Enkö minä itse ole juuri se, joka epäilen melkein kaikkea, joka jonkun verran kuitenkin jotakin käsitän, joka väitän tämän ainoan käsittämäni seikan todeksi, kiellän"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

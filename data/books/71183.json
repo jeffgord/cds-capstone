@@ -1,0 +1,43 @@
+{
+  "gutenberg_id": 71183,
+  "title": "Diderot",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Hirn, Y. (Yrjö), 1870-1952",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Lehtonen, J. V. (Johannes Vihtori), 1883-1948",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2023-07-13",
+  "description": "\"Diderot\" by Y. Hirn is a historical account written in the early 20th century. The book explores the life of Denis Diderot, a notable thinker and writer of the 18th century known for his contributions to literature, philosophy, and the arts. It delves into Diderot's upbringing, his struggles in pursuit of literary fame, and the significant works that defined his legacy.  The opening of the text provides an overview of Diderot's early life, referencing his humble origins in Langres, where he was born to a family of knife makers. It describes the warmth and generosity of his father's household, highlighting the supportive family environment that influenced his character and future endeavors. It also addresses the conflicts Diderot experienced when he pursued a literary career against his family's expectations, as his choice to focus on arts rather than pursuing a profession like law or theology led to financial struggles and familial tensions. Themes of familial love, social expectations, and the desire for intellectual freedom are evident as the chapter sets the stage for Diderot's journey as a prominent figure of the Enlightenment.",
+  "subjects": [
+    "Biographies",
+    "History - European"
+  ],
+  "topic_subjects": [
+    "Diderot, Denis, 1713-1784"
+  ],
+  "locc": [
+    "B"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/71183",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Niinikään puhuu rouva Diderot'n puolesta se seikka, että hänen onnistui saavuttaa rehellisten appivanhempainsa täydellinen suosio. Kun uutinen Diderot'n naimisesta oli saapunut Langres'iin höystettynä tarpeellisilla nuoren rouvan luonnetta selittelevillä juoruilla, havaitsi mies sopivimmaksi kumota panettelut lähettämällä vaimonsa omassa hahmossaan nähtäväksi.",
+    "Nimiensä puolesta vastaavat nämä kirjeet, niinkuin näkyy, varsin hyvin toisiaan. Ja sisällöltäänkin koskettavat ne toisiaan muutamissa seikoissa. Niinkuin hän oli sokeain siveyskäsitteissä yrittänyt tutkia sellaisen ihmisen sielunelämää, joilta puuttui muuan tärkeimpiä aistejamme, niin käytti hän myöskin kuuromykkiä jonkinlaisena erittelevän sielutieteen havaintoainehistona.",
+    "Kun puhutaan siitä hengestä, joka kannatti tätä maailmankirjallisuudessa yksinäistä tietosanakirjaa, ei tule kuitenkaan luulla, että ranskalaiset ensyklopedistat olisivat saarnanneet ilmikapinaa valtiota tai kirkkoa vastaan.",
+    "Aikaisemmin on jo mainittu, että Voltaire oli d'Alembert'in välityksellä joutunut ottamaan osaa sanakirjayritykseen. Hänen nähdäkseen edusti juuri d'Alembert tätä yritystä, ja hän vaati sentähden käsikirjoituksiaan takaisin vähän senjälkeen kun hänen ystävänsä oli eronnut toimituksesta.",
+    "Että Grimm'in kirjevaihto tuli sisällöltään niin runsaaksi ja vaihtelevaksi kuin se tuli, johtui kyllä jossain määrin toimittajan omista ansioista, sillä Grimm oli monipuolinen ja kyvykäs kynäilijä, vaikkei häntä voidakaan lukea ajattelijain tai runoilijain joukkoon.",
+    "Nämä Diderot'n ohjelman kohdat toteutuivatkin ennenpitkää varsin yleisesti 18. v. s:n näytelmäkirjallisuudessa. Diderot saa hyvin suuressa määrässä kantaa edesvastuun kaikista niistä traagillista ylevyyttä puuttuvista murhenäytelmistä ja koomillista hilpeyttä kaipaavista huvinäytelmistä, jotka valtasivat eurooppalaiset teatterit 1700-luvun lopussa, siksi kunnes niiden vallan mursivat Goethen ja"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

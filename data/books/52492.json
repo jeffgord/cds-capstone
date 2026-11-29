@@ -1,0 +1,61 @@
+{
+  "gutenberg_id": 52492,
+  "title": "James Watt und die Erfindung der Dampfmaschine",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Biedenkapp, Georg, 1868-1924",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2016-07-03",
+  "description": "\"James Watt und die Erfindung der Dampfmaschine\" by Georg Biedenkapp is a biographical sketch written in the early 20th century. This work narrates the life and contributions of James Watt, highlighting his pivotal role in the invention of the steam engine. The book delves into Watt's background, upbringing in Scotland, and the various challenges he faced throughout his career as an inventor and engineer.   The opening of the text introduces the technical magazine \"Technische Monatshefte,\" under which this volume is published, indicating its aim to educate both laypeople and professionals in technical fields. It briefly outlines the content of the book, which will cover various aspects of Watt's life, such as his education, early inventions, and collaborations, leading up to his significant contributions to mechanical engineering. The author hints at the profound impact Watt's work had on industrialization and the broader societal changes it spurred, setting the stage for a detailed exploration of the inventor's legacy.",
+  "subjects": [
+    "Biographies",
+    "German Literature",
+    "History - Modern (1750+)",
+    "Engineering & Technology"
+  ],
+  "topic_subjects": [
+    "Watt, James, 1736-1819",
+    "Steam-engines -- History"
+  ],
+  "locc": [
+    "TA"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/52492",
+  "table_of_contents": [
+    "Watt und Nietzsche",
+    "Watts engere Heimat und ihre berühmten Männer",
+    "Watts Vorfahren",
+    "Watts Jugend",
+    "Watts Lehrzeit",
+    "Watt als Universitätsmechaniker",
+    "Geschichte der Dampfmaschine bis auf Watt",
+    "Eine verbesserte Newcomenmaschine im Roman",
+    "Watt erfindet den Kondensator",
+    "Watts erste Maschine im Modell",
+    "~Many a clip 'twixt cup and lip~",
+    "»Mein Herz blutet für ihn«",
+    "Boulton",
+    "Die Retterin der Cornwallgruben",
+    "Drehbewegung, Doppelwirkung, Dampfsteuerung, Drosselklappe",
+    "Prozesse",
+    "Andre Entdeckungen und Erfindungen Watts",
+    "Watt, Darwins Großvater und Goethe",
+    "Watts Lebensabend und Tod"
+  ],
+  "introduction": null,
+  "passages": [
+    "In die Jugendzeit Watts fiel das letzte Aufflackern der schottischen Rebellion gegen die britische Herrschaft. Bis in die unmittelbare Nähe von Greenock kam eine Streifschar wilder Bewohner der Hochlande. So lernte der Knabe denn die Aufregungen des Krieges, die ihm aus vielen Erzählungen bekannt waren, auch aus dem unmittelbaren Erleben in der engeren Heimat kennen.",
+    "In sehr anmutiger Weise wird diese Schilderung des Charakters Robisons durch dessen Worte über Watt ergänzt. Wir müssen sie hierhersetzen, schon weil sie uns den bezaubernden Eindruck beschreiben, den der junge Feinmechaniker auf seine studierte oder studierende Umgebung ausübte.",
+    "Savery, um die gleiche Zeit wie Papin geboren, entstammte einer in Devon ansässigen Familie, war also nicht weit von dem großen Bergwerksgebiet Cornwall entfernt, in dem seine, Newcomens und Watts Maschinen der Reihe nach ihre erste Verbreitung fanden.",
+    "An Wasserstandsgläsern, die Watt statt der Probierhähne bei den Dampfkesseln einführte, konnte er jederzeit ablesen, wieviel Wasser verdampft war. Er konnte also auch feststellen, wievielmal eine bestimmte Menge Wassers den Zylinder mit Dampf füllte. Den Schluß, den er nun aus allen diesen mehrfach abgeänderten Versuchen und Feststellungen zog, hätte er vielleicht auch ohne sie gewinnen können.",
+    "Der finanzielle Zusammenbruch Roebucks war die Ursache, daß Boulton sich entschloß, der Wattschen Erfindung auch als Teilhaber näher zu treten. Roebuck hatte das Vermögen seiner Frau und seiner Verwandten herangezogen, um seine weitangelegten, riesigen Unternehmungen über Wasser zu halten. Der Zusammenbruch verschlang alles.",
+    "Ein Schwungrad gestaltete den Gang der doppeltwirkenden Maschine möglichst gleichmäßig. Es glich aber nur periodische Schwankungen von Kraft und Widerstand aus, wie sie die Kurbelbewegung mit sich brachte. Für plötzlich eintretende Änderungen des Dampfdruckes oder der Belastung durch die in Bewegung gesetzten oder ausgerückten Arbeitsmaschinen bedurfte es des Regulators (Abb. 20)."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

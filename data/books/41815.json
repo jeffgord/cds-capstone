@@ -1,0 +1,74 @@
+{
+  "gutenberg_id": 41815,
+  "title": "Le web, une encyclopédie multilingue",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lebert, Marie",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2013-01-10",
+  "description": "\"Le web, une encyclopédie multilingue\" by Marie Lebert is a historical account likely written in the early 21st century. The work chronicles the evolution and significance of the internet and the web from its inception in the 1970s to its growing multilingual capabilities by 2010. The book focuses on key developments in internet technology, language encoding, and the emergence of online resources that promote language diversity and accessibility.  At the start of the book, the introduction presents a vision for the internet as a global encyclopedia created for and by the world. It sets the stage for a chronological examination of major milestones from 1974, when the internet was first conceptualized, through various developments such as the creation of the World Wide Web by Tim Berners-Lee in 1990, the introduction of Unicode for universal character encoding, and the growth of multilingual online dictionaries and tools. The opening highlights the necessity of language accessibility and the impact of these advancements on global communication and understanding.",
+  "subjects": [
+    "FR Langues",
+    "FR Sciences et Techniques",
+    "History - Modern (1750+)",
+    "Language & Communication",
+    "Encyclopedias/Dictionaries/Reference"
+  ],
+  "topic_subjects": [
+    "World Wide Web"
+  ],
+  "locc": [
+    "TK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/41815",
+  "table_of_contents": [
+    "1974 > Les débuts de l’internet",
+    "1986 > Des extensions pour l’ASCII",
+    "1990 > Le web booste l’internet",
+    "1990 > La LINGUIST List",
+    "1991 > L’Unicode, système d’encodage universel",
+    "1994 > Travlang, des langues pour voyager",
+    "1995 > L’Internet Dictionary Project",
+    "1995 > NetGlos, glossaire de l’internet",
+    "1995 > Plusieurs langues sur notre écran",
+    "1995 > Global Reach, pour localiser les sites web",
+    "1995 > OneLook Dictionaries, point d’accès commun",
+    "1997 > Un web anglophone à 82,3%",
+    "1997 > Une liste de langues européennes minoritaires",
+    "1997 > Une base terminologique européenne",
+    "1997 > Babel Fish, logiciel de traduction gratuit",
+    "1997 > Les outils de la société de traduction Logos",
+    "1997 > Des bases terminologiques spécialisées",
+    "1998 > La nécessité d’une «démocratie linguistique»",
+    "1999 > Les dictionnaires bilingues de WordReference.com",
+    "1999 > L’internet, outil indispensable pour les traducteurs",
+    "1999 > La nécessité d’une information bilingue",
+    "2000 > Encyclopédies et dictionnaires en ligne",
+    "2000 > Le portail yourDictionary.com",
+    "2000 > Le Projet Gutenberg et les langues",
+    "2001 > Wikipédia, encyclopédie collaborative",
+    "2001 > L’UNL, projet de métalangage numérique",
+    "2001 > Un marché pour les logiciels de traduction",
+    "2004 > Le web 2.0, communauté et partage",
+    "2007 > La norme ISO 639-3 pour identifier les langues",
+    "2007 > Google Traduction",
+    "2009 > 6.909 langues vivantes dans l’Ethnologue",
+    "2010 > Un atlas de l’UNESCO pour les langues menacées"
+  ],
+  "introduction": "«Le web sera une encyclopédie du monde faite par le monde pour le monde. Il n'y aura plus d'informations ni de connaissances utiles qui ne soient pas disponibles, si bien que l'obstacle principal à la compréhension internationale et interpersonnelle et au développement personnel et institutionnel sera levé. Il faudrait une imagination plus débordante que la mienne pour prédire l'effet de ce développement sur l'humanité.» (Robert Beard, créateur du site A Web of Online Dictionaries, septembre 1998)\n\nCe livre se présente sous la forme d’une chronologie en 32 chapitres de 1974 à 2010. Merci à toutes les personnes qui sont citées ici, pour leur temps et pour leur amitié. Sauf indication contraire, les citations proviennent des Entretiens du NEF (Net des études françaises), menés par l’auteure au fil des ans.\n\n[Résumé] L'internet naît en 1974, quinze ans avant le web. Vinton Cerf est souvent appelé le père de l'internet parce qu'il est le co-auteur en 1974 avec Bob Kahn du protocole TCP/IP (Transmission Control Protocol / Internet Protocol) nécessaire au bon fonctionnement du réseau. L’internet est d’abord mis en place aux États-Unis pour relier les agences gouvernementales, les universités et les centres de recherche, avant de débuter sa progression mondiale en 1983. L’internet trouve ensuite un nouveau souffle avec l'invention du web par Tim Berners-Lee en 1990 puis le lancement du premier navigateur Mosaic en 1993. Vinton Cerf fonde l'Internet Society (ISOC) en 1992 pour promouvoir le développement du réseau. Interviewé en janvier 1998 par le quotidien Libération, il explique: «Le réseau fait deux choses (...): comme les livres, il permet d'accumuler de la connaissance. Mais, surtout, il la présente sous une forme qui la met en relation avec d'autres informations. Alors que, dans un livre, l'information est maintenue isolée.»\n\nL'internet naît en 1974 suite à la création du protocole TCP/IP (Transmission Control Protocol / Internet Protocol) par Vinton Cerf et Bob Kahn pour les échanges de données sur le réseau, quinze ans avant l’invention du web.\n\nVinton Cerf est souvent appelé le père de l'internet parce qu'il est le co-auteur en 1974 avec Bob Kahn du protocole TCP/IP (Transmission Control Protocol / Internet Protocol) nécessaire au bon fonctionnement du réseau.",
+  "passages": [
+    "Helen Dry, co-modératrice de la LINGUIST List depuis 1991, explique en août 1998: «La LINGUIST List, que je modère, a pour politique d'accepter les informations dans toutes les langues, puisque c'est une liste pour linguistes.",
+    "[Résumé] Comment se débrouiller pour afficher plusieurs langues à l’écran? Yoshi Mikami, informaticien à Fujisawa (Japon), lance d’abord un site web en décembre 1995 avant d’écrire le premier livre sur le sujet en août 1997.",
+    "Qu’en est-il des langues menacées? D’après Caoimhín, «l’internet accélère les choses dans les deux sens. Si les gens ne se soucient pas de préserver ces langues, l’internet et la mondialisation qui l’accompagne accéléreront considérablement leur disparition. Si les gens se soucient vraiment de les préserver, l’internet constituera une aide irremplaçable.»",
+    "Bill Dunlap écrit en décembre 1998: «Il y a très peu de gens aux États-Unis qui sont intéressés de communiquer dans plusieurs langues. Pour la plupart, ils pensent encore que le monde entier parle anglais. Par contre, en Europe, les pays sont petits, si bien que, depuis des siècles, une perspective internationale est nécessaire», d’où l’intérêt de son travail sur les deux continents.",
+    "[Résumé] Les premières encyclopédies de référence disponibles sur le web émanent de versions imprimées. C’est aussi le cas des dictionnaires en ligne. WebEncyclo est mis en ligne par les éditions Atlas en décembre 1999 avec accès libre et gratuit, tout comme l’Encyclopaedia Universalis, mais avec accès payant.",
+    "Créée en juin 2003, la Wikimedia Foundation gère non seulement Wikipédia mais aussi Wiktionary, un dictionnaire et thésaurus multilingue lancé en décembre 2002, Wikibooks (livres et manuels en cours de rédaction) lancé en juin 2003, auxquels s'ajoutent ensuite Wikiquote (répertoire de citations), Wikisource (textes appartenant au domaine public), Wikimedia Commons (sources multimédia),"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

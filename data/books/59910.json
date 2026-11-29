@@ -1,0 +1,62 @@
+{
+  "gutenberg_id": 59910,
+  "title": "Collezione dell'opere del Cavaliere Conte Alessandro Volta - Tomo I, Parte I",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Volta, Alessandro, 1745-1827",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Antinori, Vincenzio, 1792-1865",
+      "role": "Editor",
+      "order": 2
+    }
+  ],
+  "language": "it",
+  "issued": "2019-07-13",
+  "description": "\"Collezione dell'opere del Cavaliere Conte Alessandro Volta - Tomo I, Parte I\" is a scientific publication written in the early 19th century. This work is a collection celebrating the contributions and discoveries of the prominent Italian physicist Alessandro Volta, particularly focusing on his innovations in electricity. The compilation highlights Volta’s profound impact on the field of physics, especially regarding the development of electric theories and experiments.  The opening of this collection introduces the reader to the esteem in which Volta is held, both as a contributor to the scientific community and as a national figure for Italy. It elaborates on the historical context of electricity in the country, referencing notable figures and developments that influenced Volta's work. The text discusses key experiments and theories related to electricity, emphasizing Volta's inventive spirit and his breakthroughs, such as the concept of \"Elettricità Vindice,\" thereby setting the stage for a comprehensive exploration of his scientific achievements.",
+  "subjects": [
+    "IT Scienza",
+    "Biographies",
+    "History - European",
+    "History - Modern (1750+)",
+    "Science - Physics"
+  ],
+  "topic_subjects": [
+    "Electricity -- Early works to 1850",
+    "Gases"
+  ],
+  "locc": [
+    "QC",
+    "QD"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/59910",
+  "table_of_contents": [
+    "DELLE MATERIE CONTENUTE IN QUESTA",
+    "PARTE PRIMA DEL TOMO PRIMO",
+    "De Vi Attractiva Ignis Electrici ad Joannem",
+    "Baptistam Beccariam. Dissertatio Epistolaris",
+    "Novus ac simplicissimus Electricorum tentaminum",
+    "apparatus etc",
+    "Lettere sull'Elettroforo perpetuo",
+    "Sopra la capacità de' Conduttori Elettrici",
+    "Lettera al Sig. De Saussure",
+    "Del Condensatore. Memoria letta alla Società",
+    "R. di Londra",
+    "[Illustrazione: T. I. — Tav. I.]",
+    "[Illustrazione: T. I. — Tav. II.]"
+  ],
+  "introduction": "L'Italia situata sotto un Celo temperato e puro fu sempremai feconda d'ingegni sublimi, valevoli ad inventare e perfezionare qualsiasi scienza od arte liberale. Sebbene si sia trovato alcun tempo, in cui l'Europa tutta fu ingombrata dalle tenebre dell'ignoranza; non pertanto ella ricevè sempre qualche debil raggio di luce, per cui sovra l'altre nazioni elevar si potesse. Ma non sì tosto comparve in questa bella Firenze la celebre Accademia del Cimento sorta dalle ceneri ancor calde del nostro divin Galileo, che dessa con la maniera di sperimentare risvegliò i talenti degli stranieri popoli, e come maestra additò loro il vero sentiero che seguir doveano nelle fisiche discipline. Di quì pur sorsero i Viviani, i Castelli, i Torricelli, i Redi, che con le loro esperienze insegnarono la vera maniera di consultare e d'interrogar la Natura evitando maisempre di sostituire i loro sogni al maestoso silenzio della medesima. Il genio invero dello sperimento, che come cantò il nostro Alighieri[1]\n\npare che tralucesse in questo bel paese nei tempi ancora i più remoti e si stimasse il fondamento d'ogni cognizione.\n\nRiconobbero dunque gl'Italiani fin dall'età più tenebrose dello spirito umano, che le due maestre del vero sapere erano l'Osservazione e l'Esperienza. Dietro a queste con sicurezza avanzandosi pervennero non solo ad aggrandire le Matematiche discipline, l'Astronomia, a far risorgere la Meccanica, l'Idrostatica fin dopo l'inventore Archimede neglette e quasi poste in oblio, ma ancora ad estendere le Fisiche cognizioni, perlochè assai rami delle scienze naturali doverono all'Italia il loro lustro e perfezionamento.\n\nUno di questi si fu al certo l'Elettricità, che dopo essere stata sistemata e formatone un ramo novello della Fisica dall'Americano Beniamino Franklin, per cui s'ebbe un'epoca distinta e gloriosa nell'istoria della medesima, sortì il di lei più grande avanzamento dai celebratissimi sperimentatori Italiani. Ed invero non solo in Italia si riconobbe e fu posta in tutto il di lei chiarore l'Elettricità così detta Vindice mercè de' due valenti Fisici Cigna e Beccaria, ma ancora fu scoperta la vera di lei sorgente e natura dal nostro Fisico Alessandro Volta.",
+  "passages": [
+    "At dicent aliqui, si unaquaeque superficies vitri portione ignis instruitur, quae suis viribus respondet, quid faciei B intererit, si copia ignis quae pertinet ad oppositam superficiem A vel augeatur, vel minuatur? Quaecumque huic acciderint, nonne illa in eodem statu manere perget, contenta respectivam portionem fluidi possidere? Num ex mutatione, quae inducitur superficiei A, vires in B mutari",
+    "XVII. Equidem hujus subitanei trajectus saepe me certiorem facit crepitus inopinatus furtivae veluti ac spontaneae explosionis, quae per mediam assiculi crassitiem existit, dum electricitatem in una facie usque et usque urgere pergo. Quod si quadro ex charta utar; tunc crebrissimi hi ictus spontanei emicantes: ac per hoc longe debilius quatior dum digitis explosionem cieo.",
+    "È cosa troppo nota che si può caricar una lastra per mezzo d'un'altra lastra, o caraffa già caricata, col compartire a quella la carica di questa. Or bene, io non cerco di più; imperciocchè se col mio scudo, allora pure che non mi dà se non scintille deboli, giungo a caricare anche debolmente una caraffa, posso contare d'avere in questa caraffa un ristoratore dell'elettricità indebolita, e di",
+    "Ritornando ora al mio apparato, mi pare aver lasciato abbastanza intendere, che io ne riduco tutta la novità, per quanto è della sua costruzione, alla miglior foggia d'armatura, ed allo strato resinoso sostituito alla lastra di vetro: quanto poi sia degli effetti, all'intensità costante dei segni elettrici, e vera perennità di essi: ciò che vale ad esprimere per se solo il nome di Elettroforo",
+    "Gli accidenti tutti di questo sperimento si spiegano da se, supposta nel Conduttore e nella boccetta eguale la capacità. Siccome quanto soprabbondava di fuoco nel Conduttore elettrico in più, tanto ne mancava all'interior superficie della boccetta elettrica in meno, ed altrettanto di bel nuovo ve ne aveva di accumulato sulla superficie esteriore della medesima (conforme a quel che vuole la teoria",
+    "XIX. Qual vantaggio adunque mi si dirà un'altra volta, nell'adoperare in luogo di un piatto incrostato, al solito degli Ettrofori, di resina, un piatto solamente verniciato? Altronde si è pur detto che vuol preferirsi un piatto nudo di marmo (§. XI. e seg.)."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

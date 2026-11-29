@@ -1,0 +1,41 @@
+{
+  "gutenberg_id": 35643,
+  "title": "Les grandes chroniques de France (3/6)",
+  "subtitle": "selon que elles sont conservées en l'Eglise de Saint-Denis",
+  "contributors": [
+    {
+      "name": "Paris, Paulin, 1800-1881",
+      "role": "Editor",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2011-03-21",
+  "description": "\"Les grandes chroniques de France (3/6)\" by Paulin Paris is a medieval chronicle first commissioned around 1250. This monumental work traces the history of French monarchy from the legendary Trojan ancestors through the Merovingian, Carolingian, and Capetian dynasties up to 1461. Compiled initially by monks at Saint-Denis and later expanded by royal historians, it became the centerpiece of official French historiography. Many surviving manuscripts feature exquisite illuminations by master artists, reflecting the work's importance to French kings and nobility.",
+  "subjects": [
+    "FR Histoire",
+    "History - European",
+    "History - Medieval/Middle Ages"
+  ],
+  "topic_subjects": [
+    "France -- History -- To 987",
+    "France -- History -- Medieval period, 987-1515",
+    "France -- History -- Sources"
+  ],
+  "locc": [
+    "DC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/35643",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Note 114: La phrase précédente a été mal rendue. Voici le latin: «Multi autem qui effugere poterant impediti sunt, quoniam omnes Sagmæ imperatoris et aliorum qui cum eo erant, sed et mercatores ac scuta vendentes, imperatorem et hostem sequebantur, et in angusto itinere fugientibus viam clauserunt.»",
+    "En cel an meisme, oient conseil les moines qui revenus estoient, que il rapporteraient le corps monsieur saint Beneoist en une nef parmy Loire, de la cité d'Orléans où il avoit esté porté, et le remestroient arrière au moustier, en son propre lieu qui pas n'avoit esté ars par la volonté nostre Seigneur. Au commencement des Avans establirent lieu et temps de ce faire.",
+    "Note 308: Notre traducteur n'est pas exact ici; Guillaume de Jumièges ne dit pas que Dreux fût situé sur la rivière d'Avre, mais que le duc de Normandie donna, avec la moitié du château de Dreux les terrains qui touchoient au fleuve d'Avre.",
+    "Note 406: A ost banie, et non pas banié, comme on lit dans le texte de dom Brial. A armée convoquée.\n\nNote 408: De navie. Il y a dans le latin manuali congressione, et l'auteur aura lu navali au lieu de manuali. La rédaction du temps de Philippe-le-Bel traduit mieux: d'envaïr. (Msc. 8396. 2.)",
+    "Au dernier, quant le desloyal murtrier les eut gettés et habandonnés comme porceaux et se fu saoullé de sang humain à guise de beste sauvage, si se refrena atant. Adont commença à regarder et à louer le chasteau plus qu'il n'avoit oncques mais fait, et à remirer le siège et la force de la Roche et se conseilloit à luy-mesme coment il pourroit grever et espoventer les François et les Normans.",
+    "Après ceulx fist la quinte[576] bataille le conte Thibaut de Champaigne, avec son oncle le noble conte Huon de Troyes qui avec le roy Henry d'Angleterre maintenoit la guerre contre le roy Loys, et touteffois estoit-il là venu[577] pour la besongne du royaume contre les estranges nacions. Et le duc d'Acquittaine[578] et le conte de Nevers la sixiesme, et ceulx furent establis en l'avangarde."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

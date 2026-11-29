@@ -1,0 +1,83 @@
+{
+  "gutenberg_id": 77713,
+  "title": "Kansojen historia 3",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Grimberg, Carl Gustaf, 1875-1941",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Pakarinen, Weikko, 1884-1930",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2026-01-16",
+  "description": "Kansojen historia 3 by Carl Gustaf Grimberg is a historical account written in the early 20th century. It surveys the Greek world after the Peloponnesian War through the Hellenistic era and the concurrent rise of Rome, weaving political history with intellectual and cultural portraits—especially of the Sophists, Socrates, Plato, and Aristotle—to show how ideas and power reshaped the ancient Mediterranean.\n\nThe opening of this volume begins with a brief preface of acknowledgments, then launches into “the first great age of science” by examining the Sophists. It presents Protagoras’s fame and the civic force of rhetoric, contrasts early pedagogical aims with later verbal showmanship and logical tricks, and illustrates both through vivid scenes drawn from Plato’s dialogues. The narrative then pivots to Socrates—his austere habits, maieutic method, and ironic cross-examinations of figures like Hippias and Euthyphro; his influence on youths such as Alcibiades; and his ethical claim that to know the good is to do the good. It closes this opening stretch by setting Socrates firmly against sophistic relativism and empty oratory (as in Gorgias), foreshadowing the hostility that leads toward his trial.",
+  "subjects": [],
+  "topic_subjects": [
+    "World history"
+  ],
+  "locc": [
+    "D"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/77713",
+  "table_of_contents": [
+    "Esipuhe",
+    "Tieteen ensimmäinen suuruudenaika",
+    "Sofistat",
+    "Antiikin jaloin ja viisain ihmisystävä",
+    "Sokrateslaiset koulukunnat",
+    "Platon",
+    "Aristoteles",
+    "»Lääkitsemistaidon isä»",
+    "Vanha attikalainen huvinäytelmä",
+    "Aristophanes",
+    "Kreikan valtiollinen rappio",
+    "Helleenit Persian herruuden alaisina",
+    "Sisilian olot ateenalaisten Syrakusan luona kärsimän tappion jälkeen",
+    "Makedonian johtovalta",
+    "Makedonian kuningas Philippos",
+    "Aleksanteri Suuri",
+    "Maailmanvaltakunta hajoaa",
+    "Hellenistinen aika",
+    "Maailman taloudellisen kehityksen uusi vaihe",
+    "Hellenistinen kulttuuri",
+    "Hellenististen valtakuntain häviö",
+    "Lännen helleenit ja barbaarit",
+    "Italia ennen roomalaisia",
+    "Etruskit",
+    "Rooman taruaika",
+    "Romulus ja Remus",
+    "Rooman kuningastarut",
+    "Brutus",
+    "Horatius Cocles ja Mucius Scaevola",
+    "Patriisien ja plebeijien välinen taistelu",
+    "Cincinnatus",
+    "Gallialaiset hävittävät Rooman",
+    "Aito talonpoikaiskansaa",
+    "Rooman historiaa tarun ja tieteen valossa",
+    "Rooman sankari- ja suuruusaika",
+    "Roomalaiset pääsevät koko niemimaan herroiksi",
+    "Roomasta tulee suurvalta",
+    "Roomalaiset pääsevät itäisenkin Välimerenmaailman valtiaiksi",
+    "Scipio ja Cato",
+    "Hannibalin viimeiset vaiheet",
+    "Kolmas puunilaissota",
+    "Numantia — toinen Karthago"
+  ],
+  "introduction": "Kreikkalaisten historian kuvauksessa professori Ernst Nachmanson on edelleenkin hyväntahtoisesti auttanut minua tarkastajana ja neuvonantajana. Kiitollisuudenvelkani hänelle on kasvanut suhteellisesti nopeammin kuin hänen tarkastamansa sivumäärä. Erikoisesti hänen asiantunteva opastuksensa hellenististä aikaa koskevan runsaan kirjallisuuden suhteen on ollut minulle verrattomaksi hyödyksi.\n\nRooman historiassa minulla on ollut yhtä suuri etu kuin ilokin saada turvautua lehtori Harald Hagendahlin apuun. Osaston »Tieteen ensimmäinen suuruudenaika» Aristoteleeseen asti on suosiollisesti tarkastanut myöskin fil. tri Alf Ahlberg. Kaikille näille avustajille sydämellinen kiitos!\n\n»Tänä yönä — tai oikeammin varhaisena aamuhetkenä — tuli Hippokrātēs, Apollódōroksen poika, ja kolkutti sangen kovasti kepillään ulko-oveani. Hänelle avattiin ovi; hän ryntäsi heti sisään ja huusi kovaäänisesti: Sokrates, oletko hereillä vai nukutko?'»\n\nNykyaikaisessa kielenkäytössä »sofista» merkitsee samaa kuin sanojen vääristelyä: henkilö, joka viisasteluilla ja sanansutkauksilla voi muuttaa mustan valkoiseksi ja yhtä helposti ja sujuvasti voi todistaa saman väitteen vääräksi tai oikeaksi.\n\nJos sofista sattui näkemään jonkun kurittavan koiraansa, niin hän saattoi — käyttääksemme antiikin aikaista esimerkkiä — miehen hämmästykseksi todistaa hänen lyövän omaa isäänsä: »Koirahan on sinun, ja isä se myöskin on — nimittäin pentujensa. Siispä koira on sinun isäsi.»\n\nEnsimmäiset tunnetut sofistat eivät kuitenkaan olleet sellaisia sanojen vääntelijöitä. »Sofista» samoinkuin »tyranni» ovat sanoja, jotka aikojen kuluessa ovat saaneet huonomman kaiun, kuin niillä alkujaan oli. Oikeastaan sofista merkitsee »viisasta ja taitavaa miestä», ja Protagoras oli sellainen. Perikleen päivinä, kansanvallan kulta-aikana, Ateenassa ja muissa Kreikan kaupungeissa esiintyi kokonainen sarja samanlaisia viisaudenopettajia, jotka käyttivät itsestään sofistan nimeä. Tätä he tietenkään eivät olisi tehneet, ellei se olisi ollut kunnianimi.\n\nSofistoilla, viisailla ja taitavilla miehillä, on ollut suuri sivistyksellinen merkitys. He ovat tuoneet aikansa tieteen tulokset yhteisen kansan ulottuville: he olivat yleistajuistieteellisiä luennoitsijoita ja opettajia, »puoleksi professoreja, puoleksi sanomalehtimiehiä», kuten Gomperz sanoo. Heidän aloittamansa uusi aika on valistusaikaa ja henkisesti sukua 1700-luvun suurelle samannimiselle sivistysvirtaukselle.[1]",
+  "passages": [
+    "Mutta luonnonfilosofien lääketieteellisten kysymysten pohdinnassa piili vaara: voidaan myöskin filosofoida liian paljon, niin että yhteys kokemuksen kiinteän maaperän kanssa häviää. Lääketieteen perustana ei saa olla ennakolta tehty irrallinen olettamus, sanoo Hippokrates eräässä jälkeensä jättämässään kirjoituksessa ja suhtautuu purevalla ivalla niihin, jotka vajoavat löyhiin havitteluihin.",
+    "Olympialaisissa kisoissa vuonna 388 Dionysioksen murhenäytelmille oli vuoroin vihelletty, vuoroin naurettu, ja kansan suussa kierteli hauska juttu sitä esittäneistä näyttelijöistä: kärsittyään kotimatkalla haaksirikon he arvelivat vastoinkäymistensä aiheutuvan yksinomaan jumalien harmista heille uskottujen viheliäisten osien vuoksi.",
+    "Suuria summia Aleksanteri myös asetti Aristoteleen tutkimuksiin käytettäväksi, ja suuren joukon ihmisiä hän itse pani kokoamaan vieraitten maitten eläimiä, niitä tutkimaan ja tarkkaamaan niiden tapoja. Hänen sotilaalliset urotyönsä eivät olleet oma päämääränsä — ne muokkasivat maata uudelle, yllättävän rikkaalle sivistyselämälle sekä tieteissä että taiteissa.",
+    "Myöskin Daphnis panee syrinksinsä[109] palkinnoksi, ja palkintotuomariksi he ottavat kolmannen paimenen. Laulukilpailussa tulee vuorotellen laulaa luonnon kauneudesta ja paimenten elämän ihanuudesta.",
+    "Mutta siihen aikaan, jolloin Ateena Perikleen vallitessa vietti ihanimman kukoistuksensa aikaa, Rooma oli vielä suuri talonpoikaiskylä, täynnä olkikattoja, kylä, jossa ei ollut ainoatakaan kotimaista taiteilijaa tai kirjailijaa. Vielä 300-sataluvun puolivälissä Rooma pohjoisempien rikkaitten etruskilaisten kaupunkien ja etelän kreikkalaisten kaupunkien rinnalla jäi ratkaisevasti varjoon.",
+    "Hannibal voi nyt esteettömästi marssia Roomaan, jos halusi. Täällä varustauduttiin äärimmäisen varalle. Tiberin yli johtavat sillat revittiin ja päätettiin ryhtyä toimenpiteeseen, jota ei oltu tehty kolmeenkymmeneen vuoteen: asetettiin diktaattori. Fābius Māximus oli sen miehen nimi, joka siihen toimeen nimitettiin."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

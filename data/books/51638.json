@@ -1,0 +1,53 @@
+{
+  "gutenberg_id": 51638,
+  "title": "Die Akkumulatoren: ihre Theorie, Herstellung, Behandlung und Verwendung.",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Bermbach, Willibald, 1860-",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2016-04-02",
+  "description": "\"Die Akkumulatoren: ihre Theorie, Herstellung, Behandlung und Verwendung\" by Prof. Dr. W. Bermbach is a scientific publication likely written during the early 20th century. The book delves into the theoretical and practical aspects of batteries, particularly the lead-acid accumulator, covering its theory, manufacturing processes, handling, and applications. The comprehensive treatment of electrochemical principles indicates a focus on both scientific understanding and practical usage.  The opening of the text presents the context for the discussion of accumulators, noting the absence of an accessible yet thorough resource on the subject. The author emphasizes the importance of a solid theoretical foundation in understanding the practical workings of lead-acid batteries, and outlines their intention to make complex electrochemical concepts more accessible to readers. The introductory section lays out the structure of the book, promising detailed discussions on various relevant topics, from electrolysis to battery design and maintenance, setting the stage for an in-depth exploration of accumulator technology.",
+  "subjects": [
+    "Science - Chemistry/Biochemistry",
+    "Engineering & Technology"
+  ],
+  "topic_subjects": [
+    "Storage batteries",
+    "Electric batteries"
+  ],
+  "locc": [
+    "TK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/51638",
+  "table_of_contents": [
+    "~Kapitel~. Theorie der Elektrolyse und der galvanischen",
+    "Elemente",
+    "~Kapitel~. Theorie des Bleiakkumulators",
+    "~Kapitel~. Kapazität, Wirkungsgrad, Nutzeffekt, innerer",
+    "Widerstand",
+    "~Kapitel~. Ladung und Entladung",
+    "~Kapitel~. Vorgänge im ruhenden Akkumulator",
+    "~Kapitel~. Plattenkonstruktionen, Herstellung der Platten,",
+    "Formation",
+    "~Kapitel~. Aufstellung der Batterie, Einbau der Platten,",
+    "Vorschriften über die Behandlung, Lebensdauer",
+    "~Kapitel~. Der alkalische Akkumulator",
+    "~Kapitel~. Die Verwendung der Akkumulatoren"
+  ],
+  "introduction": "Die Literatur über Akkumulatoren ist zwar eine ziemlich reichhaltige, jedoch fehlt es an einem nicht zu umfangreichen Buche, in dem sowohl die Theorie wie die Praxis, letztere, soweit sie größere Kreise interessiert, genügend berücksichtigt wird. Dieses dürfte in dem vorliegenden Werkchen geschehen sein.\n\nWenn irgendwo, so gilt für den Bleiakkumulator der Satz: Eine gute Theorie ist die beste Praxis. Denn hier gibt uns die Theorie Aufschluß über alle im Betriebe vorkommenden Erscheinungen. Aus diesem Grunde wurde die Theorie des Bleiakkumulators ausführlich behandelt. Damit sich nun auch solche Leser, denen die Grundbegriffe der modernen Elektrochemie nicht geläufig sind, zurechtfinden können, habe ich in dem ersten Kapitel die neueren Ansichten über die Elektrolyse und die Stromerzeugung in galvanischen Elementen gemeinverständlich behandelt.\n\nDie meisten Kapitel wurden neu bearbeitet, die beiden letzten Kapitel außerdem nicht unwesentlich erweitert. Über den ~Edison~-Akkumulator liegt jetzt genügend Material vor; dementsprechend wurde er in der neuen Auflage ausführlicher behandelt.\n\n~Vorläufige Erklärung der Vorgänge im Bleiakkumulator~. Ein Bleiakkumulator in seiner einfachsten Gestalt besteht aus zwei Bleiplatten, die in verdünnte Schwefelsäure eintauchen. Schickt man durch den elektrolytischen Apparat einen elektrischen Strom, so bildet sich an derjenigen Elektrode, die mit dem positiven Pole der Stromquelle verbunden ist, der Anode, Bleisuperoxyd, das eine braunrote Farbe hat; an der negativen Elektrode, der Kathode, wird Bleioxyd[1], das sich, bevor die Bleiplatten in die Säure getaucht wurden, an der Luft gebildet hatte, zu metallischem Blei reduziert.\n\nWenn an beiden Elektroden Gasentwicklung erfolgt -- was bei unserem Laboratoriumsversuch schon nach kurzer Zeit der Fall ist --, so unterbricht man den Ladestrom. Wir haben jetzt die Kombination vor uns Blei und Bleisuperoxyd in verdünnter Schwefelsäure:\n\nDas Minuszeichen unter Blei bedeutet, daß die betreffende Platte der negative Pol des Elementes ist. Unsere Kombination ist, wie wir leicht mittels eines Galvanoskops nachweisen können, ein galvanisches Element, ähnlich wie",
+  "passages": [
+    "Sobald die Elektrolyse der verdünnten Schwefelsäure beginnt, wird unser elektrolytischer Apparat in eine Knallgaskette umgewandelt. Die abgeschiedenen Gase haben das Bestreben, in den Ionenzustand zurückzukehren, und es wird eine elektromotorische Gegenkraft geweckt. Diese sucht einen Strom ins Leben zu rufen, der den Batteriestrom bekämpft.",
+    "Ein Akkumulator von etwa 14 Amperstunden Kapazität (bei 3stündiger Entladung) wurde mit einem Strome von 0,12 Amper geladen. Ein Millivoltmeter von Siemens und Halske mit Vorschaltwiderstand zeigte",
+    "~Wirkungsgrad~[62]. Nennt man die einem Elemente während der Ladung zugeführte Elektrizitätsmenge, ausgedrückt in Amperstunden (oder in Coulomb), Q₁ und die während der Entladung von der Zelle abgegebene Elektrizitätsmenge Q₂, so ist",
+    "d) ~Ladung mittels der Thermosäule.~ Die Verwendung der Thermosäule für die Ladung von Akkumulatoren ist besonders am Platze, wenn es sich um eine kleinere Anzahl von Zellen handelt. Das Verfahren ist höchst einfach, billig und mühelos: ein Vorschaltwiderstand ist überflüssig; die Einschaltung eines Ampermeters ist nicht erforderlich, einer Beaufsichtigung bedarf die Ladung nicht, man kann die",
+    "Fig. 15 zeigt den Querschnitt und die bildliche Darstellung der für Beleuchtungsbatterien zur Verwendung kommenden positiven Platten der ~Akkumulatoren-Fabrik Aktien-Gesellschaft~. Die Platte wird ohne Kern hergestellt. a b sind die Längsrippen; sie werden durch Stege c d zusammengehalten. Die Oberflächenentwickelung ist eine achtfache.",
+    "Zellen, die voraussichtlich längere Zeit nicht benutzt werden, sind gründlich aufzuladen (Selbstentladung); besonders schnell geht die Selbstentladung bei Großoberflächenplatten vor sich."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

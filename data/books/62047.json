@@ -1,0 +1,52 @@
+{
+  "gutenberg_id": 62047,
+  "title": "La libertà",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Mill, John Stuart, 1806-1873",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Agnelli, Arnaldo, 1876-1921",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "it",
+  "issued": "2020-05-07",
+  "description": "\"La libertà\" by John Stuart Mill is an essay published in 1859 that applies utilitarian philosophy to the relationship between individual freedom and government authority. Mill argues against the tyranny of the majority and proposes a single principle: power may only be exercised over individuals to prevent harm to others. He outlines three fundamental liberties—freedom of thought, freedom to pursue personal tastes, and freedom of association—while examining when society can legitimately restrict individual liberty. The work explores the tension between collective opinion and personal sovereignty.",
+  "subjects": [
+    "IT Filosofia",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Liberty"
+  ],
+  "locc": [
+    "JC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/62047",
+  "table_of_contents": [
+    "GIOVANNI STUART MILL",
+    "Introduzione",
+    "La libertà di pensiero e di discussione",
+    "L'individualità come elemento di",
+    "benessere",
+    "Dei limiti al potere della società",
+    "sull'individuo",
+    "Applicazioni"
+  ],
+  "introduction": "Il soggetto di questo lavoro non è il così detto libero arbitrio tanto infelicemente opposto a quella che mal si chiama dottrina di necessità filosofica, ma bensì la libertà sociale o civile, cioè la natura e i limiti del potere che la Società può legittimamente esercitare sull'individuo: questione posta di rado e forse non discussa mai in termini generali, ma che colla sua presenza inavvertita ha una profonda influenza sulle controversie pratiche del secolo e probabilmente sarà bentosto riconosciuta come la questione vitale dell'avvenire. Questa questione è sì lungi dall'esser nuova, che, in un certo senso, essa ha diviso l'umanità, fin quasi dai tempi più remoti. Ma essa si presenta sotto nuove forme nell'epoca di progresso in cui ora sono entrati i gruppi più civili della specie umana, ed è necessario trattarla in modo diverso e più fondamentale.\n\nLa lotta tra libertà ed autorità è la nota caratteristica di quelle epoche storiche che ci divengono a prima giunta familiari nelle storie greca, romana ed inglese. Ma, in altri tempi, la lotta era tra i sudditi, o qualche classe di sudditi, e il governo: per libertà, s'intendeva la protezione contro la tirannia dei governanti politici. Questi (tranne che in qualche città democratica di Grecia) sembravano in una posizione necessariamente nemica al popolo da essi governato. In altri tempi il governo era in generale tenuto da un uomo o da una tribù o da una casta che derivava la propria autorità dal diritto di conquista o di successione, — in nessun caso dal consenso dei governati — e di cui gli uomini non osavano, fors'anche non desideravano di porre in dubbio la supremazia, pure prendendo qualche precauzione contro l'esercizio oppressivo di essa. Si considerava allora il potere dei governanti come necessario, ma anche come altamente pericoloso: come un'arma ch'essi avrebbero tentato di usare tanto contro i loro sudditi quanto contro i nemici esterni. Per impedire che i membri più deboli della collettività fossero divorati da innumerevoli avoltoî, era indispensabile che un uccello da rapina più forte degli altri fosse incaricato di frenare questi animali voraci; ma poichè il re degli avoltoî non sarebbe stato meno disposto a divorare il greggie di nessuna delle arpie minori, così bisognava tenersi sempre sulla difensiva contro il suo becco e contro i suoi artigli.",
+  "passages": [
+    "D'altra parte, questo aspetto della questione è stato già così spesso trattato, e in modo così splendido, che qui non occorre d'insistervi più specialmente. Sebbene la legge inglese sulla stampa sia oggi così servile come lo era al tempo dei Tudor, pure v'è ben poco pericolo che oggi se ne faccia uso contro la discussione politica, salvo che durante qualche panico passeggiero, quando il timor",
+    "Gli uomini agli occhi dei quali questo silenzio degli eretici non è un male dovrebbero considerare anzitutto che, in conseguenza di un tal silenzio, le opinioni eterodosse non sono mai discusse e approfondite in modo leale, cosicchè quelle fra esse che non potrebbero sostenere una tale discussione non iscompajono, per quanto forse s'impedisca ad esse di estendersi.",
+    "Io sono ben lontano dall'affermare che questi difetti siano necessariamente inerenti alla dottrina cristiana, qualunque sia la forma in cui la si concepisce, o anche dall'affermare che quanto le manca per essere una dottrina completa sia con essa inconciliabile; e tanto meno pretendo d'insinuar questo a proposito delle dottrine e dei precetti di Cristo stesso.",
+    "E — novità ancora più grande — oggi la massa non si forma un'opinione sull'autorità dei dignitari della Chiesa o dello Stato, di qualche capo ostensibile o di qualche libro; la sua opinione è fatta da uomini press'a poco della sua levatura, che, per mezzo dei giornali, si rivolgono ad essa o parlano in suo nome sulla questione del momento.",
+    "Ma l'argomento più forte contro l'intervento del pubblico nella condotta personale è che, quando esso interviene, lo fa inconsideratamente. In questioni di moralità sociale o di dovere verso gli altri, l'opinione del pubblico (che è quanto dire di una maggioranza dominante) sebbene spesso falsa, ha qualche probabilità d'essere anche più spesso giusta, perchè il pubblico è chiamato così a",
+    "Questi argomenti hanno una forza considerevole; io per altro non oserei decidere s'essi bastino a giustificare l'anomalìa morale che vi è nel punire l'accessorio quando il principale è e deve essere libero, nel mettere in prigione, per esempio, chi tiene la casa di giuoco e non il giuocatore stesso."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,72 @@
+{
+  "gutenberg_id": 59140,
+  "title": "Étude sur les maladies éteintes et les maladies nouvelles",
+  "subtitle": "pour servir à l'histoire des évolutions séculaires de la pathologie",
+  "contributors": [
+    {
+      "name": "Anglada, Charles, 1809-1878",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2019-03-28",
+  "description": "\"Étude sur les maladies éteintes et les maladies nouvelles\" by Charles Anglada is a scientific publication written in the late 19th century. The work delves into the historical evolution of diseases, exploring the emergence of new diseases and the extinction of old ones. Anglada's study emphasizes the importance of understanding the context and chronology of diseases as they relate to human history and health.  The opening of the text serves as a preface, where the author outlines his dedication to thorough research while cautioning against the critique of his work. Anglada asserts that medicine has often disregarded its historical context and emphasizes the significance of studying past diseases to understand contemporary health issues. He introduces the central argument that new diseases emerge while others fade, and introduces the concept that there is a dynamic relationship between diseases and the societal, environmental, and historical conditions that influence their prevalence.",
+  "subjects": [
+    "FR Sciences et Techniques",
+    "History - Other",
+    "Health & Medicine"
+  ],
+  "topic_subjects": [
+    "Medicine -- History",
+    "Epidemics -- History"
+  ],
+  "locc": [
+    "RA"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/59140",
+  "table_of_contents": [
+    "DÉDICACE. V",
+    "PRÉFACE. VII",
+    "INTRODUCTION",
+    "CHAPITRE Ier.--De la grande épidémie du Ve siècle avant",
+    "l’ère chrétienne (peste d’Athènes)",
+    "II.--De la grande épidémie du IIe siècle de l’ère",
+    "chrétienne (peste Antonine)",
+    "III.--De la grande épidémie du IIIe siècle après",
+    "Jésus-Christ (peste sous Gallus)",
+    "IV.--De la grande épidémie du VIe siècle (peste",
+    "inguinale)",
+    "V.--Des épidémies de fièvres éruptives nouvelles",
+    "apparues au VIe siècle de l’ère chrétienne",
+    "SECTION Ire.--De la variole considérée comme",
+    "maladie nouvelle",
+    "II.--De la rougeole considérée comme",
+    "maladie nouvelle",
+    "III.--De la scarlatine considérée comme",
+    "maladie nouvelle",
+    "VI.--De la grande épidémie gangréneuse du moyen",
+    "âge (mal des ardents, feu Saint-Antoine)",
+    "VII.--De la grande épidémie du XIVe siècle (peste",
+    "noire)",
+    "VIII.--De la grande épidémie du XVe siècle (suette",
+    "anglaise)",
+    "IX.--De la grande épidémie syphilitique du",
+    "XVe siècle",
+    "X.--De la grande épidémie cholérique du",
+    "XIXe siècle",
+    "FIN DE LA TABLE DES MATIÈRES",
+    "IMPRIMERIE L. TOINON ET Ce, A SAINT-GERMAIN"
+  ],
+  "introduction": "Ce livre n’est qu’une étude: j’espère que les exigences de la critique ne dépasseront pas la mesure de mes prétentions.\n\nLa nature de mon sujet m’a imposé de longues et minutieuses recherches. Dès mes premiers pas, je me suis assuré que les auteurs ont perpétué, en se copiant, des erreurs acceptées sans contrôle, et je n’ai rien négligé pour échapper à ce reproche. Bien décidé à tout voir par moi-même, j’ai rejeté les matériaux de seconde main, et j’ai toujours puisé aux sources. Toutes les fois que la fidélité d’une traduction m’a paru suspecte, je l’ai refaite, et ce n’a pas été la partie la moins ingrate de ma tâche. J’ai tenu, par-dessus tout, à mettre entre les mains de mon lecteur, des pièces justificatives dignes de sa confiance.\n\nEn exprimant les opinions que j’ai cru devoir adopter, je me suis fait une loi d’éviter toute affirmation trop absolue. La mobilité du terrain de la discussion, la diversité des points de vue, le contraste ou l’incertitude des interprétations débattues, seront l’excuse de ma réserve. Quand j’ai pris la plume, je me suis bien promis de ne pas oublier «qu’il est dans la destinée de certaines questions de rester des questions[1].»\n\nPline prétend que l’histoire plaît de quelque façon qu’elle soit écrite: «Historia quoquo modo scripta delectat.» Si tout le monde pensait de même, je serais sans inquiétude sur l’accueil qui m’attend; mais j’ai de fortes raisons pour être moins rassuré.\n\nOn ne peut se dissimuler que l’histoire a perdu une grande partie de son prestige. La médecine actuelle se vante d’oublier son passé, et de sacrifier au présent l’héritage qu’elle en a reçu. Son idéal est de mettre l’observation des faits contemporains à la place des «fables traditionnelles» (le mot n’est pas de moi) qui ont bercé la naïve crédulité de nos pères.\n\nJe n’essaierai pas de désarmer des préventions qu’on élève à la hauteur d’un principe. Je réclamerai seulement contre le dédain irréfléchi d’un moyen d’étude, dont l’utilité me paraît trop manifeste dans certains cas, pour être méconnue.\n\nLa question que je traite, ne peut être évidemment éclairée et résolue que par l’histoire. Elle seule contient la révélation de cet aspect particulier de la pathologie, que l’observation, renfermée dans les limites d’un temps et d’un pays, n’aurait jamais soupçonné.",
+  "passages": [
+    "1º Les pustules varioleuses que nous connaissons ne se terminent pas par des ulcérations, mais restent pleines d’une sérosité puriforme jusqu’à la période de dessiccation.",
+    "Au milieu de tant de détails dont l’ensemble compose la monographie la plus complète qu’on pût tracer de la peste à l’époque de sa grande explosion, on s’étonnera peut-être que l’auteur ait passé sous silence les antécédents de l’épidémie, les influences de l’ordre externe qui en auraient préparé ou provoqué la venue.",
+    "[330] Ce fait est noté par Pierre Martyr d’Anghiera, le premier historien des voyages de Christophe Colomb: «Reliquos variolæ, morbilli eis ignoti hactenus superiore anno 1518, qui tanquam morbosos pecudes contagioso halitu eos invaserunt.» (De rebus oceanicis et de orbe novo decades).",
+    "Peut-on méconnaître ici le feu sacré ou mal des ardents qui sera plus tard le feu Saint-Antoine? Le sphacèle des membres et leur séparation ont-ils jamais compté parmi les effets habituels de la peste?",
+    "»On ne peut guère apprécier qu’approximativement, la mortalité générale du royaume, pendant le cours de cette période. Ce qu’on peut affirmer (et je le rappelle avec amertume), c’est que dans la ville, plus de 960 malades descendirent dans la tombe en très-peu de jours... J’étais témoin de ces scènes tragiques, et mon âme en était navrée.",
+    "Les poëtes latins, dont la plume est sans retenue, renferment, dit-on, des allusions directes à la vérole. Juvénal et Martial entre autres, ont désigné des désordres locaux, qu’on a voulu attribuer à cette origine.\n\nJuvénal reproche à un individu de s’être fait couper des marisques ou fics, sortes d’excroissances charnues qui siégent au fondement:"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

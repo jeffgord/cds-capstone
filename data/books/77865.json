@@ -1,0 +1,50 @@
+{
+  "gutenberg_id": 77865,
+  "title": "Tour en fer de 300 mètres de hauteur",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Eiffel, Gustave, 1832-1923",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Koechlin, Maurice, 1856-1946",
+      "role": "Author",
+      "order": 2
+    },
+    {
+      "name": "Nouguier, É. (Émile), 1840-1897",
+      "role": "Author",
+      "order": 3
+    },
+    {
+      "name": "Sauvestre, Stephen, 1847-1919",
+      "role": "Author",
+      "order": 4
+    }
+  ],
+  "language": "fr",
+  "issued": "2026-02-05",
+  "description": "Tour en fer de 300 mètres de hauteur by Eiffel, Koechlin, Nouguier, and Sauvestre is an engineering proposal and technical report written in the late 19th century. It outlines the conception of a 300‑meter iron tower for a world exposition, explaining its structural logic, construction approach, and intended public and scientific uses. The likely topic is the design, feasibility, and purpose of a monumental iron tower.\n\nThe text describes a new structural principle that curves the four iron corner uprights so wind forces are carried within them, avoiding heavy vertical lattice bracing. It details the form: four square-section legs set 100 meters apart, a grand entry arch, a first platform with large galleries for restaurants and gatherings, and a glazed summit with balconies and an electric beacon. It presents wind-load and stability calculations, total weight and foundation pressures, and predicts very small deflections under strong winds. It outlines elevators with controlled ascent, an electric lighting scheme, an erection schedule of about a year, and a total cost estimate including foundations and lifts, with smaller, cheaper variants possible. It argues iron or steel is practical while masonry is not, citing limits of mortar and the cautionary case of a very tall stone obelisk. Finally, it highlights scientific applications (astronomy, meteorology, physics, signaling) and proposes the tower as a lasting symbol of modern engineering.",
+  "subjects": [],
+  "topic_subjects": [
+    "Tour Eiffel (Paris, France)"
+  ],
+  "locc": [
+    "TH"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/77865",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "M. EIFFEL passe ensuite à la description de la tour, qui se compose essentiellement de quatre montants formant les arêtes d'une pyramide à faces courbes: chaque montant a une section carrée, variant depuis 15 mètres de côté à la base jusqu'à 5 mètres au sommet; l'écartement des pieds des montants est de 100 mètres d'axe en axe.",
+    "Les calculs de résistance ont été établis en comptant la presque totalité de la tour comme pleine, et dans la double hypothèse, soit d'un vent uniforme de 300 kilogrammes par mètre carré, soit d'un vent variant de 200 kilogrammes à la base jusqu'à 400 kilogrammes au sommet.",
+    "Ce sont là des flèches très faibles, et leur effet sera d'autant moins sensible que l'oscillation qui se produira sera d'une très grande lenteur en raison de la hauteur de la tour.\n\nL'ascension, dont la vitesse est volontairement réduite, durera 15 minutes et 400 personnes par heure pourront arriver à la plate-forme supérieure.",
+    "Dans le cas où l'une de ces tours serait, après la durée de l'Exposition, transférée en un point plus élevé de Paris, les dépenses relatives à ce déplacement seraient de:\n\nIl n'y a, du reste, de réellement occupée que la surface des quatre massifs d'angle formant la base de la pyramide.",
+    "Il cite, comme autre exemple, le monument qu'on vient d'inaugurer à Washington, et qui est un obélisque en granit de 169 mètres de hauteur, actuellement le plus haut monument du monde.",
+    "M. EIFFEL justifie l'utilité de cette tour, non seulement en rappelant la faveur du public pour les ascensions du ballon captif Giffard, mais encore en signalant toutes les applications scientifiques qu'elle peut recevoir, et il cite, à ce sujet, l'opinion de M. Hervé-Mangon et de M. l'amiral Mouchez, au point de vue spécial de la météorologie; de M. P."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

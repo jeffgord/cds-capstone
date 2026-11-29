@@ -1,0 +1,40 @@
+{
+  "gutenberg_id": 65092,
+  "title": "Histoire du Canal de Suez",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lesseps, Ferdinand de, 1805-1894",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2021-04-17",
+  "description": "\"Histoire du Canal de Suez\" by Ferdinand de Lesseps is a historical account written in the late 19th century. This book chronicles the events surrounding the construction of the Suez Canal, focusing on Lesseps’ personal experiences, the political negotiations, engineering challenges, and the historical significance of this monumental project.   In this work, Lesseps recounts the extensive preparations that preceded the construction of the canal, including his interactions with various political leaders, especially the vice-royalty of Egypt. He emphasizes the importance of careful studies and professional collaboration among engineers from different countries to overcome the technical hurdles of digging the canal. The narrative details the logistical challenges faced during the construction, the political opposition, especially from England, and the eventual triumph of opening the canal on November 17, 1869, which connected the Mediterranean Sea to the Red Sea and revolutionized global trade. Through his detailed and engaging storytelling, Lesseps not only highlights the significance of the Suez Canal but also advocates for perseverance and initiative in the face of obstacles.",
+  "subjects": [
+    "Biographies",
+    "History - European",
+    "History - Modern (1750+)",
+    "Engineering & Technology"
+  ],
+  "topic_subjects": [
+    "Suez Canal (Egypt) -- History"
+  ],
+  "locc": [
+    "HE"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/65092",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Deux semaines se passèrent et le jour indiqué, 30 novembre 1854, je me présentai dans la tente du vice-roi placée sur une éminence entourée d’une muraille en pierres sèches et formant une petite fortification, avec embrasures de canons.",
+    "Permettez moi, après cette digression, de reprendre ma narration. Lorsque nous eûmes accompli notre première exploration et que les ingénieurs du vice-roi eurent rédigé leur avant-projet, je me rendis à Constantinople pour préparer l’exécution du projet et n’être pas accusé d’avoir manifesté trop d’impatience.",
+    "La vengeance fut confiée par Méhémet-Ali à son gendre, le fameux Defderdar, qui commit dans ce pays de véritables atrocités; plus de 100 000 esclaves en furent arrachés pour être conduits en Égypte. Le nom de cet homme est resté comme le synonyme de fléau de Dieu. Croiriez-vous qu’il eut un jour la barbarie de faire ferrer un palefrenier qui avait mal ferré son cheval!",
+    "Après trois mois de voyage, nous revînmes au Caire où tout était menaçant. Le gouvernement anglais, par la bouche de lord Palmerston, avait prononcé, au Parlement, des paroles désobligeantes à mon adresse. Il m’avait présenté comme une espèce de pick-pocket voulant prendre aux actionnaires leur argent dans leurs poches.",
+    "Aussi, dès le lendemain, j’eus l’audace, du moins aux yeux du public, de faire chercher parmi les Européens les gens du pays qui étaient disposés à entrer à notre service. On avait chassé de nos chantiers tous les indigènes; il ne nous était resté que des Français.",
+    "Aussitôt que cette nouvelle fut connue dans Bethléem, ma porte ne cessa d’être assiégée par les femmes et les parents de ceux qui étaient détenus aux galères. Je ne pouvais pas sortir de chez moi sans être, comme les grands de l’antiquité, entouré d’une foule de malheureux qui venaient solliciter ma protection. Ils me pressaient de toutes parts, déchiraient mes habits."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

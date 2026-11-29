@@ -1,0 +1,84 @@
+{
+  "gutenberg_id": 77635,
+  "title": "Kansojen historia 2",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Grimberg, Carl Gustaf, 1875-1941",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Pakarinen, Weikko, 1884-1930",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2026-01-07",
+  "description": "\"Kansojen historia 2\" by Carl Gustaf Grimberg is a historical account written in the early 20th century. It surveys the ancient Near East and the Greek world up to the end of the Peloponnesian War, interweaving narrative history with myth, archaeology, linguistics, and classical sources. The volume concentrates on the rise of the Medes and Persians, the growth of Greek civilization, and the decisive encounters between East and West.\n\nThe opening of this volume provides translator’s notes, acknowledgments, and a table of contents that frames the journey from Iranian peoples and Aegean culture to Greek politics, literature, and wars. It then examines competing theories about the Indo-European homeland using comparative linguistics and cultural clues (temperate climate, barley, limited seafaring vocabulary, early copper use, wheeled transport), before turning to the Iranian branch. A substantial section outlines Zarathustra’s dualistic faith—Ormuzd versus Ahriman, strict purity, the moral worth of work, judgment after death, a final renewal—and notes its later echoes and contrasts with Judaism and Christianity. The narrative moves to political history: scarce early sources on Medes and Persians give way to fuller material from Cyrus onward, balancing Herodotean stories (Cyrus’s youth, Croesus, the Delphic oracle) with inscriptions such as the Babylonian cylinder that presents Marduk’s favor. It highlights Cyrus’s pragmatic tolerance—local autonomy and the Jews’ return to Jerusalem—and recounts his end in the campaign against the Massagetae under queen Tomyris. Finally, it covers Kambyses’s conquest of Egypt and the expedition toward Aithiopia, setting Herodotus’s dramatic tales (the Apis bull, cannibalism) against archaeological and textual evidence that challenges their veracity.",
+  "subjects": [],
+  "topic_subjects": [
+    "World history"
+  ],
+  "locc": [
+    "D"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/77635",
+  "table_of_contents": [
+    "Meedialaiset ja persialaiset",
+    "Indoeurooppalaisten alkukoti",
+    "Meedialaiset ja persialaiset",
+    "Aigeialainen kulttuuri",
+    "Kreetta, sivistyksen silta",
+    "Taru Theseuksesta ja hänen pääsystään labyrinttiin",
+    "Mykeneläinen sivistys",
+    "Maailmanliikenne kreettalais-mykeneläisellä ajalla",
+    "Aigeialaisen kulttuurin häviö",
+    "Helleenien tarukausi. Patriarkallisen kuningaskunnan aika",
+    "Sivistyksen ahjo siirtyy Vähään-Aasiaan",
+    "Troian sota",
+    "Satu Odysseuksen harharetkistä",
+    "Homeros ja homerolainen kysymys",
+    "Ensimmäinen talonpoikaisrunoilija",
+    "Elämä Homeroksen ja Hesiodoksen aikoina",
+    "Helleenien jumal'usko",
+    "Delphoin oraakkeli",
+    "Olympia ja olympialaiset kisat",
+    "Taloudellisia ja yhteiskunnallisia mullistuksia",
+    "Kreikan niemimaan talonpoikaisväestö kehittyy merenkulkijoiksi",
+    "Toinen kreikkalainen uudisasutus",
+    "Taru argonauttien retkestä",
+    "Hajanainen, mutta valtiollisesti valveutunut kansa",
+    "Kuningaskunnasta ylimysvaltaiseksi tasavallaksi",
+    "Spartta, järkkymättömän valtiomuodon yhteiskunta",
+    "Ateena, poliittisten mullistusten kaupunki",
+    "Joonialainen kulttuuri, lyriikka ja filosofia",
+    "Filosofian synty",
+    "Kreikkalaisen lyriikan loistoaika",
+    "Laulurunous ja filosofia",
+    "Ensimmäinen suuri voimainmittely idän ja lännen välillä",
+    "Helleenien vapaustaistelu",
+    "Attikalais-delolainen liitto",
+    "Helleenit ryhtyvät hyökkäämään persialaisia vastaan",
+    "Ateenan hegemonian aikana",
+    "Perikleen onnellinen aikakausi",
+    "Perikleen Ateena",
+    "Murhenäytelmän ensimmäinen suuruudenaika",
+    "Veljessota",
+    "»Kolmikymmenvuotinen rauha», joka olikin vain viisitoistavuotinen",
+    "Toinen peloponnesolaissota",
+    "Kolmas peloponnesolaissota"
+  ],
+  "introduction": null,
+  "passages": [
+    "Korkeampaa astetta mykeneläisen taiteen kehityksessä edustaa Mykenen kuninkaanlinnan muurin pääportti, n.s. leijonaportti, joka on saanut nimensä siitä, että sen yläosan koristeena on kahta pystyssä seisovaa leijonaa esittävä kohokuva. Tässä tapaamme todella monumentaalisen veistoksen, joka ennustaa suuren kreikkalaisen taiteen voimaa ja ilmeikkyyttä.",
+    "Hesiodosta on nimitetty »maailman ensimmäiseksi talonpoikais-runoilijaksi». Hän ei, kuten Homeros, ole runoillut seikkailunhaluisille ritareille, vaan Boiotian jäykille, hitaille talonpojille. Kaikkialla hänen runoudessaan puhuu terve, maahenkinen talonpoikaisjärki, mutta mielikuvituksen lennolle, sotaisten urotöitten viehätykselle siinä ei ole tilaa.",
+    "Kreikkalaisten omalta kannalta katsottuna siirtokunnat myös vaikuttivat rauhoittavasti sisäisiin levottomuuksiin. Kaikki, jotka kotona tunsivat olevansa yhteiskunnan lapsipuolia, saattoivat vieraissa maissa hankkia itselleen tyydyttävämmät olot.",
+    "Mutta, väitämme, luvutkaan eivät ilmaise mitään muuta kuin määrättyjä, kappaleitten välisiä suhteita. Miten pythagoralaiset saattoivat johtua pitämään niitä olioitten sisimpänä olemuksena ja aiheuttajana? Tätä ei selitä yksinomaan mestarin keksinnön herättämä ylenpalttinen ihastus, vaan se johtuu muistakin seikoista, ennen kaikkea filosofien tavasta pitää käsitettä sitä alkuperäisempänä,",
+    "Ruokatavaroiden ja sotatarpeiden saannin Kserkses oli turvannut perustamalla varastohuoneita sopiviin paikkoihin, etenkin Traakiaan ja Makedoniaan. Ja jotta laivaston ei tarvitsisi kulkea vaarallista kiertotietä myrskyille alttiin, kallioisen Athos-niemen ohitse, missä kaksitoista vuotta aikaisemmin 300 laivan suuruinen persialainen sotalaivasto oli tehnyt haaksirikon ja 20 000 ihmistä oli",
+    "Vastakohdaksi tälle jalolle, ylevälle naisolennolle Euripides kuvaa hänen vanhan appensa. Kun Admetos pyytää raihnaista ukkoa uhraamaan arvottoman elämänsä ainoan poikansa puolesta, tämä kieltäytyy siitä; mutta kun vanhus sitten alkaa Alkestiin paarien ääressä ilmaista syvää suruaan ja koettaa lohduttaa poikaa, antaa Admetos hänen kaunistelemattomin sanoin tietää, kuinka sydämetön, itsekäs"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,39 @@
+{
+  "gutenberg_id": 25069,
+  "title": "Vääpeli Lemminkäisen päiväkirja",
+  "subtitle": "Suomen kaartin retkestä Konstantinopolin muurien edustalle vuosina 1877-1878",
+  "contributors": [
+    {
+      "name": "Anonymous",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2008-04-14",
+  "description": "\"Vääpeli Lemminkäisen päiväkirja\" by Anonymous is a historical account written in the late 19th century. The narrative revolves around the experiences of the Finnish Guard during the war in the Balkans from 1877 to 1878, detailing the journey of the soldiers and their encounters. The book likely centers on the life of a soldier, providing insights into both the camaraderie and the harsh realities faced during wartime.  The beginning of the daybook introduces the reader to the context of the war, describing the turbulent situation in the Balkans with rising tensions against Ottoman rule. It presents a blend of military mobilization and personal stories, leading into the main character’s departure from Finland to join the frontline. As the soldiers prepare for their journey, we witness their thoughts, emotions, and societal connections back home, setting the stage for the unfolding challenges and experiences as they confront the reality of war in foreign lands. The text captures the essence of military life and the sacrifices made, as well as the spirit of camaraderie among the troops.",
+  "subjects": [
+    "Biographies",
+    "History - Modern (1750+)",
+    "History - Warfare"
+  ],
+  "topic_subjects": [
+    "Russo-Turkish War, 1877-1878"
+  ],
+  "locc": [
+    "DR"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/25069",
+  "table_of_contents": [],
+  "introduction": "Seuraava päiväkirja tarjoo lukijoillensa muutamia tietoja Suomen kaartin matkustuspaikoilta, viime itämaisen sodan aikana, ja sen toiminnoista siellä, niin myös kaikenlaisia hupaisia tapahtumia, päiväkäskyjä ja seikkailuja.\n\nKertomus on varmoista lähteistä, sen verran kuin sitä yksityisellä soturilla on tilaisuutta nähdä ja taitoa käsittää. Huomautan myös arvoisille lukijoille, että tässä parhaasta päästä puhutaan ainoastaan kolmannesta komppaniasta, syystä että kertoja koko sota-ajan oli mainitun komppanian rivissä, eikä siis voinut tarkoin seurata toisten komppanioin liikkeitä, koska sodassa hyvin usein yhdenkin pataljonan komppaniat toimivat eri paikoilla ja toisinaan eri tavallakin. Luonnollista on, että suuria erilaisuuksia siinä ei voi olla, jonkatähden tämä kertomus jotenkin kuvailee tapahtumia toisissakin komppanioissa. -- Kertomus ei ole mitään vakinaista kirjakieltä, onhan vaan semmoista suoranaista soturin juttua, jonkatähden yhdyn tuohon tunnettuun ja virvoittavaan lauseparteen: \"Vaikka voimia puuttuu, on tahto kuitenkin kiitettävä.\"\n\nJokainen muistan vielä ne hirmuiset rettelöt ja kapinat, joista syttyi 1877-1878 vuosien sota Balkanin niemimaalla, kun nuo pienet ruhtinaskunnat Herzegovina, Bosnia, Montenegro, Servia ja Bulgaria olivat nousneet kapinan, vapauttaaksensa itseänsä Turkkilaisten järjettömän sorron ja väkivallan alta. -- Turkkilaiset olivat voittaneet servialaiset ja sekä tulella että miekalla hävittäneet koko seutuja Bulgariassa autioiksi. Silloin Venäjä pakotti Turkin rauhasovintoon Servian kanssa ja suostutti kaikki Euroopan vallat yhteiseen neuvotteluun, miten nuot alinomaiset sortamiset sekä niistä syntyvät kapinat ja verenvuodatukset Turkinmaalla saataisiin estetyiksi.\n\nValtain lähettiläät laittoivat yhteisen ehdotuksen Europan yhteisen peräänkatsannon alle asetettavista parannussäännöistä, jonka he esittivät Turkille, mutta tämä kielsi jyrkästi, luottaen Englannin silminnähtävään häilyväisyyteen. Koko asia siis nyt olisi rauvennut mitättömäksi ja kristittyin tila jäänyt Jumala tiesi kuinka kauaksi aikaa vielä parantamatta. Muut vallat tyytyivät sultaanin tyhjiin lupauksiin eivätkä tahtoneet ankarampiin pakoituskeinoihin ryhtyä.",
+  "passages": [
+    "Lokakuun 15 päivän aamulla kello 8 saimme muuton päävahdista ja tulimme takaisin asentopaikkaan. Kello 12 päivällä pidettiin jumalanpalvelus asentopaikassamme, vaikka oli maanantai päivä; syystä että sunnuntain olimme palvelustoimessa.",
+    "Kaikki haavoitetut lähetettiin, niin meikäläisten kuin Turkkilaisienkin, Donavalle päin punaisen ristin lasaretteihin hoidettavaksi. Siellä sitten monta kertaa oli meikäläisten ja Turkkilaisten sairassängyt rinnakkain, vaan ei heidän kesken ollut enää harkkaa sanaa. Olivat kumpikin tyytyväiset kohtaloonsa, niinkuin kunnon soturien tulee olla.",
+    "Se onnistuikin erinomattain hyvin. Eivät partioretkeilijämme tulleetkaan tyhjinä takaisin, vaan hyvillä saaliilla, tuoden mukanansa: sikoja, pukkeja, lampaita, lehmiä, härkiä, vasikoita, juustoa, maissi- ja nisujauhoja, papuja, turkinpippuria ja tupakkaa sekä yhtä ja toista muuta ruokatavaraa, paitsi leipää ja suolaa, jotka Herran lahjat olivat jotenkin vähissä.",
+    "Komppaniamme päällikkö kapteeni Bremer otti hartaasti osaa tykin ohjaukseen, vetämiseen ja kiinnipitämiseen, nahkaset rasat käsissä, piippukynä suussa, vetäen itse eli kiini pitäen nuorasta ja kehoittaen meitä ahkeruuteen sekä varovaisuuteen, ett'emme vaan millään muotoa särkisi tahi tärvelisi tätä oivaa tykkiämme, joka ehkä on taas hyvään tarpeesen, kun paikalle päästään.",
+    "Ehtoopäivällä saavutimme taas pakenevan turkkilaisjoukon. Kiivas tykkituli aljettiin heti molemmin puolin ja jalkaväen ampujaketju lähetettiin ahdistamaan heitä. Tappelua kesti neljän tunnin paikoille, kunnes ehtoon pimeys teki lopun melskeestä ja kaikki hiljeni taas vähitellen.",
+    "Katossa riippui muhkea kynttilä-kruunu, sohvat ja tuolit olivat punaisella sametilla päällystetyt, joilla me sitte oikein \"herroiksi\" istuskeltiin ja maattiin, vedellen aika savupilviä oivasta turkin tupakasta. Talon piha oli myös kaunis kuin paratiisi; siellä kasvoi poppelipuita, myrttipensaita ja kaikenlaisia kauniita kukkia, sekä sen keskellä oli upea vesisäiliö, jossa uiskenteli n.k."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

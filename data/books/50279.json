@@ -1,0 +1,44 @@
+{
+  "gutenberg_id": 50279,
+  "title": "Johan Tobias Beckin elämäkerta",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Hyvärinen, Eero",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2015-10-22",
+  "description": "\"Johan Tobias Beckin elämäkerta\" by Eero Hyvärinen is a biographical account written in the early 20th century. The book explores the life of Johan Tobias Beck, a significant figure in the context of 19th-century theological developments and religious awakenings in Europe. It delves into his background, education, and the spiritual and intellectual influences that shaped his character and work.  The opening of the biography introduces Johan Tobias Beck, highlighting his upbringing in Balingen, Germany, where he was influenced by his pious mother and supportive educational environment. It discusses his early interest in theology and his determination to become a minister despite initial resistance from his father. Beck's formative years in Urach and his struggles with health issues during his studies at the University of Tübingen are detailed, illustrating how these experiences shaped his theological convictions and commitment to Christianity. The narrative sets the stage for his later pastoral and academic roles, emphasizing the significance of his spiritual growth and intellectual pursuits in a turbulent time for the church and society.",
+  "subjects": [
+    "Biographies",
+    "German Literature",
+    "History - European",
+    "History - Religious"
+  ],
+  "topic_subjects": [
+    "Beck, J. T. (Johann Tobias), 1804-1878"
+  ],
+  "locc": [
+    "BT"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/50279",
+  "table_of_contents": [
+    "Nuoruus ja opintoaika",
+    "Papillinen toiminta",
+    "Yliopistollinen toiminta"
+  ],
+  "introduction": null,
+  "passages": [
+    "Näin ohjautui Beck ruumiillisen vammansa kautta opiskeluaikanaan syvemmälle Raamattuun sekä panemaan kaiken turvansa Jumalan sanaan ynnä totuudeksi käsittämänsä heti toteuttamaan työssä ja elämässä. Tällä tapaa kehittyivät ja lujittuivat hänessä jo yliopistoaikana hänen jumaluusoppinsa peruspiirteet; ne syntyivät vakavasta totuuden tuntemisen kilvoituksesta rukouksen ohella ja tuskien tulessa.",
+    "Näiden käytöllisten kokemusten perusteella on Beck myöhemmin professorina antanut neuvoja oppilailleen papinviran hoitoon nähden. Ne ovat \"Pastoraalioppi Uuden Testamentin mukaan\" nimisessä kirjassa, jonka Riggenbach painatti Beckin kuoleman jälkeen.",
+    "Mergentheimissä ei kyllä tahdottu mielellään antaa kalliiksi käyneen sielunpaimenen ja opettajan muuttaa ja tehtiin vakavia ponnistuksia hänen pysyttämisekseen, niin että Beckin täytyi, ennen kuin hän voi lähettää Baseliin myöntymyksensä, vielä odottaa hänen pysyttämisekseen tehtyjen anomusten ratkaisua. Vasta toukokuun 6 päivänä lähetti hän vihdoin myöntymyksensä.",
+    "Muutamia viikkoja jälkeenpäin pitkänäperjantaina pitämänsä saarnan alussa kuulemme hänen lausuvan: \"Kuolemahetki, kuolinvuode on pyhä kohta -- iankaikkisuus tunkeutuu kuin ukkosenjyrinä sielun ytimiin saakka.",
+    "Baur oli varsinkin kristillisen kirkon ensi vuosisatojen käsityksellään ja Uuden Testamentin kirjojen arvosteluillaan herättänyt huomiota, saaden vapaasti ajattelevien piiriltä suurta kiitosta ja uskovien piiriltä vastustusta. Beck Raamatun pohjalla olevine näkökantoineen oli huomattavassa vastakohdassa oppineissa ja ylioppilaspiireissä vallitseviin taipumuksiin.",
+    "Tässä jyrkässä erotuksessa, mikä on yhtäältä jokaisessa ihmisessä olevan syntyperäisen Jumalanhengen jäännöksen, joka kumminkaan ei enää jaksa korottaa ihmistä lihan asteen yläpuolelle, ja toisaalta uuden, ylhäältä tulevan Pyhän hengen välillä, on avain ymmärtämään kaikin puolin Beckin ominaista asemaa uskovan teologiian ja kirkon keskivälillä."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

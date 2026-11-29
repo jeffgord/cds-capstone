@@ -1,0 +1,49 @@
+{
+  "gutenberg_id": 37768,
+  "title": "Mexikon valloitus: Kappale Amerikan historiaa",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Hagman, Tyko, 1849-1914",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2011-10-16",
+  "description": "\"Mexikon valloitus: Kappale Amerikan historiaa\" by Tyko Hagman is a historical account written in the late 19th century. The text focuses on the conquest of Mexico by Spanish explorers, including notable figures like Fernando Cortez and Montezuma, examining the clash between civilizations and the motivations behind the colonization efforts.  The opening of the book provides a rich historical context, discussing the era of exploration that began with Christopher Columbus's voyages to the New World. It highlights the allure of gold and riches that drove Spanish explorers to conquer new lands, portraying the indigenous peoples of Mexico as both sophisticated and fierce in their resistance. The narrative introduces Hernán Cortés and his initial encounters with the Aztec civilization, noting the expectations and beliefs that surrounded the conquests. The passage sets the stage for the unfolding drama of cultural collision, ambition, and the brutal consequences of imperialism, with Cortez's ambition contrasted against the Aztec's rich heritage.",
+  "subjects": [
+    "History - American",
+    "History - Early Modern (c. 1450-1750)",
+    "History - Warfare"
+  ],
+  "topic_subjects": [
+    "Mexico -- History -- Conquest, 1519-1540"
+  ],
+  "locc": [
+    "F1201"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/37768",
+  "table_of_contents": [
+    "Sivistyneet villit",
+    "Fernando Cortez",
+    "In hoc signo vinces",
+    "Xikotenkatl",
+    "Luvattu maa",
+    "Montezuma ja hänen jumalansa",
+    "Salto de Alvarado",
+    "Quatemozin ja viimeinen ponnistus",
+    "Pata kattilaa soimaa, musta kylki kummallakin"
+  ],
+  "introduction": null,
+  "passages": [
+    "Mexikossa eli Anahuakissa oli monta suurta, ja väkirikasta kaupunkia suunnattoman suurine temppelineen ja Espanjalaisten tullessa maahan oikeastaan kolme läheisesti yhdistynyttä valtiota: Tenochtitlan eli varsinainen Mexiko, Tezkuko ja Tlakopan, joista Tenochtitlan, Aztekien emävaltakunta, vaati johtajan asemaa, ylpeiden ja vallanhimoisten ruhtinaittensa kautta häiriten keskinäistä sopua.",
+    "Haastelun kestäessä oli Cortez huomannut että useat käskynhaltian palvelijoista piirtelivät jotakin pitkille vaateliuskoille, ja lähemmin katsellessa saatiin nähdä että indiaanit tuota pikaa olivat älykkääsen järjestykseen maalanneet Espanjalaisten kuvat heidän omituisissa puvuissaan sekä kuvia heidän aseistaan ja \"meritaloistaan,\" kuten indiaanit laivoja nimittivät.",
+    "Semmoinen oli se armeija, jonka kanssa vähälukuisen espanjalaisen joukon nyt oli otteleminen. Mutta: in hoc signo vinces. Espanjan soturit ja heidän yltiöpäinen päällikkönsä luottivat lujasti suojeluspyhänsä apuun ja kävivät tappeluun varmalla voiton toivolla.",
+    "Cortezia, joka oli astunut hevosen seljästä ja etevimpäin upseeriensa ja kauniin Marinan saattamana käynyt keisarille vastaan, tervehti tämä ruhtinaallisella pään-liikkeellä ja toivotti hänelle hyvät tulijaiset.",
+    "Mutta -- huolimatta suuttuneen Huitzilopochtlin verenhimosta -- Montezuma ei uskaltanut mihinkään väkivaltaiseen tekoon. Oma suu likempänä kuin kontin suu ja sotajumalankin suu. Hän koki jos suinkin päästä kuokkavieraistaan hyvällä.",
+    "Aukko oli niin suuri, että urhokas Diaz, joka hyvin huomasi paikan, sanoo moista hyppäystä mahdottomaksi kellen tahansa toiselle. Se painui syvälle sikäläisten aikalaisten mieleen, ja muisto espanjalaisen ritarin rohkeasta keikkauksesta elää vielä tänä päivänäkin Mexikon kaupungissa, jossa paikkaa, missä se tapahtui, mainitaan nimellä Salto de Alvarado (Alvaradon hyppäys)."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,56 @@
+{
+  "gutenberg_id": 30423,
+  "title": "L'Internet et les langues",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lebert, Marie",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2009-11-08",
+  "description": "\"L'Internet et les langues\" by Marie Lebert is a scholarly publication written around the turn of the 21st century. This work explores the complex relationship between the Internet and multilingualism, emphasizing the ongoing predominance of the English language while advocating for greater representation of minority languages online. The book discusses key themes such as the evolution of language communities on the Internet, technologies for translation, and the importance of accessibility in linguistic diversity.  At the start of the book, the author introduces the concept that while the Internet connects people globally, language barriers persist, often leaving unilingual users at a disadvantage. Highlighting research and discussions from various experts, Lebert examines the early moments of a predominantly English web and the efforts being made to ensure the presence of other languages. The introduction sets the stage for a detailed investigation into the necessity of improving translation technologies and fostering multilingual communities online, framing the Internet as a vital avenue for promoting linguistic equality and cultural exchange.",
+  "subjects": [
+    "FR Langues",
+    "FR Sciences et Techniques",
+    "Language & Communication"
+  ],
+  "topic_subjects": [
+    "World Wide Web"
+  ],
+  "locc": [
+    "TK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/30423",
+  "table_of_contents": [
+    "Introduction",
+    "Des \"communautés de langues\" en ligne",
+    "Vers un web multilingue",
+    "L'anglais reste prédominant",
+    "Le français sur l'internet",
+    "Encodage: de l'ASCII a l'Unicode",
+    "Premiers projets multilingues",
+    "Dictionnaires de langues en ligne",
+    "Apprendre les langues en ligne",
+    "Les langues minoritaires",
+    "Encyclopédies multilingues",
+    "Localisation et internationalisation",
+    "Traduction assistée par ordinateur",
+    "Traduction automatique",
+    "Chronologie",
+    "Sites web"
+  ],
+  "introduction": "On dit souvent que l'internet abolit le temps, les distances et les frontières, mais qu'en est-il des langues? En 2000, le web est multilingue, mais la barrière de la langue est loin d'avoir disparu. Si toutes les langues sont désormais représentées sur le web, on oublie trop souvent que de nombreux usagers sont unilingues, et que même les polyglottes ne peuvent connaître toutes les langues. Il importe aussi d'avoir à l'esprit l'ensemble des langues, et pas seulement les langues dominantes. Il reste à créer des passerelles entre les communautés linguistiques pour favoriser la circulation des écrits dans d'autres langues, notamment en améliorant la qualité des logiciels de traduction.\n\n\"Comme l’internet n’a pas de frontières nationales, les internautes s’organisent selon d’autres critères propres au médium. En termes de multilinguisme, vous avez des communautés virtuelles, par exemple ce que j’appelle les 'nations des langues', tous ces internautes qu’on peut regrouper selon leur langue maternelle quel que soit leur lieu géographique. Ainsi la nation de la langue espagnole inclut non seulement les internautes d’Espagne et d’Amérique latine, mais aussi tous les hispanophones vivant aux Etats-Unis, ou encore ceux qui parlent espagnol au Maroc.\" (Randy Hobler, consultant en marketing internet de produits et services de traduction, septembre 1998)\n\n\"Dans un rapport de l'UNESCO du début des années 1950, l'enseignement dispensé dans sa langue maternelle était considéré comme un droit fondamental de l'enfant. La possibilité de naviguer sur l'internet dans sa langue maternelle pourrait bien être son équivalent à l'Âge de l'Information. Si l'internet doit vraiment devenir le réseau mondial qu'on nous promet, tous les usagers devraient y avoir accès sans problème de langue. Considérer l'internet comme la chasse gardée de ceux qui, par accident historique, nécessité pratique ou privilège politique, connaissent l'anglais, est injuste à l'égard de ceux qui ne connaissent pas cette langue.\" (Brian King, directeur du WorldWide Language Institute, septembre 1998)",
+  "passages": [
+    "Henk ajoute en août 1999: \"A mon avis, il existe deux types de recherches sur le web. La première est la recherche globale dans le domaine des affaires et de l’information. Pour cela, la langue est d’abord l’anglais, avec des versions locales si nécessaire. La seconde, ce sont les informations locales de tous ordres dans les endroits les plus reculés.",
+    "L'ASCII permet uniquement la lecture de l’anglais et du latin. Il ne permet pas de prendre en compte les lettres accentuées présentes dans bon nombre de langues européennes, et à plus forte raison les langues non alphabétiques (chinois, japonais, coréen, etc.).",
+    "3. <L'innovation technologique>. L'innovation la plus récente est l'Unicode. Bien qu'il soit encore en train d'évoluer et qu'il ait tout juste été incorporé dans les derniers logiciels, ce nouveau système d'encodage traduit chaque caractère en 16 octets.",
+    "Les dictionnaires anciens trouvent une nouvelle vie sur le web, par exemple sur le site de l'Institut national de la langue française (INaLF), qui offre des ressources terminologiques sur le discours littéraire des 14e au 20e siècles (contenu, sémantique, thématique), la langue courante (langue écrite, langue parlée, argot), et le discours scientifique et technique.",
+    "WebEncyclo, publié par les éditions Atlas, est la première grande encyclopédie francophone en accès libre. La recherche est possible par mots-clés, thèmes, médias (à savoir les cartes, liens internet, photos ou illustrations) et idées. Un appel à contribution incite les spécialistes d’un sujet donné à envoyer des articles, qui sont regroupés dans la section WebEncyclo contributif.",
+    "Dans \"Web embraces language translation\" (Le web adopte la traduction des langues), un article de ZDNN (ZDNetwork News) paru le 21 juillet 1998, Martha Stone explique: \"Parmi les nouveaux produits d'un secteur de traduction représentant 10 milliards de dollars US, on trouve les traducteurs instantanés de sites web, groupes de discussion, courriels et intranets d'entreprise."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

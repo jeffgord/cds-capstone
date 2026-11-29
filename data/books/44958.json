@@ -1,0 +1,55 @@
+{
+  "gutenberg_id": 44958,
+  "title": "Les quatre livres de philosophie morale et politique de la Chine",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Confucius, 552 BCE-480 BCE",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Mencius, 373? BCE-290? BCE",
+      "role": "Author",
+      "order": 2
+    },
+    {
+      "name": "Pauthier, G. (Guillaume), 1801-1873",
+      "role": "Translator",
+      "order": 3
+    }
+  ],
+  "language": "fr",
+  "issued": "2014-02-18",
+  "description": "\"Les quatre livres de philosophie morale et politique de la Chine\" by Confucius et al. is a collection of philosophical texts written in the early 6th century BC. This foundational work encompasses the teachings of Confucius and his disciples, reflecting on morality, governance, and the nature of human relationships. The volume aims to enlighten readers on the principles underlying ethical conduct and societal harmony, asserting the importance of virtue and self-cultivation in leadership.  The opening of this work presents an in-depth introduction to the philosophical significance of Confucius, emphasizing the enduring impact of his teachings on Chinese civilization. It explores the historical context in which Confucius operated, highlighting his efforts to restore moral order during a time of societal decay. The introduction lays the groundwork for understanding the key themes that will be addressed, such as the interrelation of personal integrity, governmental responsibility, and the moral duty towards others. It portrays Confucius as not only a moral philosopher but also as a pivotal figure whose insights were designed to elevate both individuals and society as a whole.",
+  "subjects": [
+    "FR Philosophie, Religion et Morale",
+    "History - Ancient",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "China -- Politics and government",
+    "Confucian ethics"
+  ],
+  "locc": [
+    "BJ"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/44958",
+  "table_of_contents": [
+    "Ta-hio, ou la Grande Étude",
+    "Tchoung-young, ou l'Invariabilité dans le milieu",
+    "Lun-yu, ou les Entretiens philosophiques",
+    "Meng-tseu"
+  ],
+  "introduction": "«Toute grande puissance qui apparaît sur la terre y laisse des traces plus ou moins durables de son passage: des pyramides, des arcs de triomphe, des colonnes, des temples, des cathédrales, en portent témoignage à la postérité. Mais les monuments les plus durables, ceux qui exercent la plus puissante influence sur les destinées des nations, ce sont les grandes œuvres de l'intelligence humaine que les siècles produisent de loin en loin, et qui, météores extraordinaires, apparaissent comme des révélations à des points déterminés du temps et de l'espace, pour guider les nations dans les voies providentielles que le genre humain doit parcourir[1].»\n\nDans un moment où l'Orient semble se réveiller de son sommeil séculaire au bruit que font les puissances européennes qui convoitent déjà ses dépouilles, il n'est peut-être pas inutile de faire connaître les œuvres du plus grand philosophe moraliste de cette merveilleuse contrée, dont les souvenirs touchent au berceau du monde, comme elle touche au berceau du soleil. C'est le meilleur moyen de parvenir à l'intelligence de l'un des phénomènes les plus extraordinaires que présente l'histoire du genre humain.",
+  "passages": [
+    "Voilà le onzième chapitre. Les citations des paroles de KHOUNG-TSEU par Tseu-sse, faites dans l'intention d'éclaircir le sens du premier chapitre, s'arrêtent ici. Or le grand but de cette partie du livre est de montrer que la prudence éclairée, l'humanité ou la bienveillance universelle pour les hommes, la force d'âme, ces trois vertus universelles et capitales, sont la porte par où l'on entre",
+    "KHOUNG-TSEU s'étant éloigné, [le juge] salua Ou-ma-ki, et, le faisant entrer, il lui dit: J'ai entendu dire que l'homme supérieur ne donnait pas son assentiment aux fautes des autres; cependant un homme supérieur y a donné son assentiment. Le prince s'est marié avec une femme de la famille Ou, du même nom que le sien, et il l'a appelée Ou-meng-tseu.",
+    "20. Jou-pei[43] désirait voir KHOUNG-TSEU. KHOUNG-TSEU s'excusa sur son indisposition; mais aussitôt que le porteur du message fut sorti de la porte, le Philosophe prit sa guitare, et se mit à chanter, dans le dessein de se faire entendre.\n\n21. Tsaï-ngo demanda si, au lieu de trois années de deuil après la mort des parents, une révolution de douze lunes [ou une année] ne suffirait pas.",
+    "Si le prince hait le déshonneur, il ne peut rien faire de mieux que d'honorer la vertu et d'élever aux dignités les hommes distingués par leur savoir et leur mérite. Si les sages occupent les premiers emplois publics; si les hommes de mérite sont placés dans des commandements qui leur conviennent, et que le royaume jouisse des loisirs de la paix[24], c'est le temps de reviser et de mettre dans un",
+    "10. MENG-TSEU dit: Il n'est pas possible de tenir des discours raisonnables avec ceux qui se livrent, dans leurs paroles, à toute la fougue de leurs passions; il n'est pas possible d'agir en commun dans des affaires qui demandent l'application la plus soutenue, avec des hommes sans énergie qui s'abandonnent eux-mêmes.",
+    "Maintenant vous dites: La nature de l'homme est bonne. S'il en est ainsi, ceux [qui ont exprimé précédemment une opinion contraire] sont-ils donc dans l'erreur?"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

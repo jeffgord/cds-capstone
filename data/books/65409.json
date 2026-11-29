@@ -1,0 +1,54 @@
+{
+  "gutenberg_id": 65409,
+  "title": "Itämerenmaakuntien venäläistyttämisyritys vuosina 1886-1906",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Maanpakolainen",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2021-05-22",
+  "description": "\"Itämerenmaakuntien venäläistyttämisyritys vuosina 1886-1906\" by Maanpakolainen is a historical account written in the early 20th century. The book explores the efforts of Russianization in the Baltic provinces during the late 19th and early 20th centuries, detailing the socio-political dynamics and the impact of these governmental policies on the local populations, specifically the Estonians and Latvians.   At the start of the work, the author discusses the historical context of the Baltic region, emphasizing the prolonged influence of German barons and the complexities of local identities amidst various waves of colonization and oppression. The narrative introduces the Russian government's push for promoting the Russian language and culture as an official policy, leading to a significant shift in the educational and administrative landscape. Through a mix of historical events and contemporary anecdotes, the opening establishes the groundwork for understanding the challenges faced by the local populations, illustrating the deep-rooted tensions between cultural preservation and the imposed changes through the lens of education and governance.",
+  "subjects": [
+    "History - European",
+    "History - Modern (1750+)",
+    "History - Royalty"
+  ],
+  "topic_subjects": [
+    "Self-determination, National -- Baltic States",
+    "Baltic States -- Foreign relations -- Russia",
+    "Russia -- Foreign relations -- Baltic States"
+  ],
+  "locc": [
+    "DK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/65409",
+  "table_of_contents": [
+    "Alkusana",
+    "Venäläistyttämisen mahdollisuudet",
+    "Venäläistyttäminen rautateillä, postitoimistoissa y.m",
+    "Koulut",
+    "Venäjänkielinen opetus",
+    "Kirkko",
+    "Kunnallishallitus",
+    "Tuomioistuimet",
+    "Venäläiset siirtolaiset",
+    "Venäläistyttämis-sanomalehdet",
+    "Venäläisiä mahtimiehiä",
+    "Venäläistyttämisen tulos"
+  ],
+  "introduction": null,
+  "passages": [
+    "Tartun yliopisto muutettiin vähitellen venäjänkieliseksi, mutta keskikouluissa, s.o. gymnasioissa ja realikouluissa muutos tapahtui kerrallaan, sillä niihin oli opettajia Venäjältä kyllä saatavina.",
+    "Poskan kirjan jälkeen otettiin käytäntöön Volperin kirja. Se on kuvilla varustettu hyvä lukukirja venäläisille lapsille, mutta venäjän kielen oppikirjana ei sillä ole paljon arvoa. Kaikki, mitä nähdään lukuisissa kuvissa, on samalla myös kirjaimilla sanottu, mutta ei erikseen joka kuvan alla, vaan sekaisin.",
+    "Kovana loukkauskivenä pastoreille olivat \"mallikoulut\" ja oikeauskoisiin kirkkokouluihin yhdistetyt kunnankoulut. Niissä aina laskettiin julkisesti Lutherin opista pilaa ja soitettiin uskontotunnilla uruilla \"kamarinskia\", mutta pastorin vaikutus ei ulottunut näihin kouluihin; niiden opettajat olivat tirehtörin ja kuratorin virkoihinsa vahvistamia.",
+    "Olihan vielä muitakin kääntämiskeinoja. Jos joku luterilainen tahtoi panna poikansa sotaväkeen torvensoittajaoppilaaksi, niin hänelle vastattiin, ettei ole vapaata sijaa. Mutta kun pyydettiin venäläistä pappia välittäjäksi, niin heti löytyi sija, kun poika vain ensiksi oli voideltu oikeauskoiseksi. Samoin tapahtui muissakin kruunun ammattikouluissa.",
+    "Enemmän voittoa kuin kirjakaupasta oli komissareilla rautakaappien myönnistä. He antoivat käskyn, että joka kunnan täytyi ostaa rautainen kassakaappi kassaryöstöjen ehkäisemiseksi. Osto tapahtui komissarin välityksellä, sillä kuntain toimimiehet muka eivät itse löytäneet sopivia.",
+    "Kun komitea jo oli humalassa ja aikoi palata kaupunkiin, niin yksi sen jäsenistä muistutti tovereitaan, että olisi kuitenkin ollut tarpeellista käydä myös \"venäläisten\" kylässä, sillä \"Novoje Vremja\" halusi kuvaa \"venäläisten\" asunnosta kuvalehteensä. Mutta kirjuri selitti, ettei herrojen tarvitse itseänsä vaivata pohjattomalla kyläntiellä, sillä senkaltaisia rakennuksia on lähempänäkin."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,76 @@
+{
+  "gutenberg_id": 35919,
+  "title": "Les cahiers du Capitaine Coignet (1799-1815)",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Coignet, Jean-Roch, 1776-1860",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Larchey, Lorédan, 1831-1902",
+      "role": "Editor",
+      "order": 2
+    }
+  ],
+  "language": "fr",
+  "issued": "2011-04-20",
+  "description": "\"Les cahiers du Capitaine Coignet\" by Jean-Roch Coignet is a collection of memoirs written in the late 19th century. The work provides a detailed and personal account of a soldier's experiences during the Napoleonic Wars, showcasing the life and character of Coignet, a representation of the men who fought for the Empire. The narrative captures the hardships, battles, and camaraderie of soldiers, presenting a vivid depiction of military life from a unique firsthand perspective.  The opening of the memoir introduces readers to Coignet's childhood, marked by hardship and a struggle for survival due to an abusive stepmother. He recounts leaving home with his brother and taking on various labor-intensive jobs, demonstrating resilience from an early age. His life as a shepherd and later experiences working with horses set the stage for a transformation that would eventually lead to his enlistment in Napoleon's army. Through Coignet's humble beginnings, readers gain insight into the circumstances that shaped him, foreshadowing how these formative experiences would influence his future as a soldier.",
+  "subjects": [
+    "FR Guerres",
+    "Biographies",
+    "French Literature",
+    "History - European",
+    "History - Warfare"
+  ],
+  "topic_subjects": [
+    "France -- History -- Consulate and First Empire, 1799-1815"
+  ],
+  "locc": [
+    "DC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/35919",
+  "table_of_contents": [
+    "Premier cahier: Mon enfance.--Je suis tour à tour berger; charretier;",
+    "garçon d'écurie; homme de confiance chez M. Potier, marchand de chevaux",
+    "Deuxième cahier: Ma vie militaire.--On m'incorpore dans le bataillon",
+    "de Seine-et-Marne.--Le 18 brumaire.--Départ pour l'Italie.--Passage du",
+    "Saint-Bernard.--Combat de Montebello",
+    "Troisième cahier: Bataille de Marengo.--Dans les États de Venise.--En",
+    "Espagne.--Je suis sapeur.--En garnison au Mans.--J'arrive à Paris dans",
+    "la garde",
+    "Quatrième cahier: Je suis décoré.--Empoisonné par un agent",
+    "royaliste.--En congé au pays.--Le camp de Boulogne.--Première campagne",
+    "d'Autriche.--Austerlitz",
+    "Cinquième cahier: Campagne de Prusse: Iéna.--À Berlin.--En",
+    "Pologne.--Eylau.--Entrevue de Tilsitt.--Je suis caporal.--Guerre",
+    "d'Espagne.--À Madrid.--Deuxième campagne d'Autriche.--Je suis",
+    "sergent.--Essling et Wagram",
+    "Sixième cahier: Rentrée en France.--Une bonne fortune.--Fêtes du",
+    "mariage impérial.--On me nomme instructeur; chef d'ordinaire;",
+    "vaguemestre",
+    "Septième cahier: Campagne de Russie.--Je passe lieutenant à",
+    "l'état-major général.--À Moscou.--La retraite.--Rentrée à Kœnigsberg",
+    "Huitième cahier: Campagne d'Allemagne.--Je suis promu",
+    "capitaine-vaguemestre du quartier général.--Batailles de Dresde et",
+    "Leipzig.--Hanau.--L'invasion.--Visite à Coulommiers (Additions)",
+    "Neuvième cahier: En demi-solde à Auxerre.--Les Cent",
+    "jours.--Waterloo.--Rentrée à Auxerre.--Mon mariage.--Liquidation de ma",
+    "retraite.--La garde nationale me prend pour porte-drapeau.--Le duc",
+    "d'Orléans rétablit ma nomination d'officier de la Légion",
+    "d'honneur.--Pourquoi j'écris mes mémoires",
+    "Additions, et pièces justificatives"
+  ],
+  "introduction": null,
+  "passages": [
+    "Je monte le premier; personne n'eut le temps de me voir monter. Ce cheval veut faire quelques écarts; je lui allonge deux coups de cravache sous le poitrail, et lui fais faire une pirouette sous lui, et le rends docile. Je le mène au trot, je reviens au galop; je recommence au pas, c'est la marche essentielle pour la cavalerie...",
+    "La quête fut de neuf cents francs pour les pauvres; tout le régiment était à la messe. On fit porter un brancard chargé de pain bénit chez le colonel, et là on fit des parts, avec une branche de laurier sur chaque part et une lettre d'invitation. Deux sapeurs portaient la grande bannette pleine de pain bénit, et je fus nommé pour accompagner les deux sapeurs qui portaient la bannette.",
+    "Arrivé, je trouve le colonel qui m'attendait: «Voilà du sel et une grande marmite.--Nous sommes sauvés, dit-il.--Mais, colonel, c'est le cochon de la maison de l'Empereur, et on lui a pris son pot-au-feu.--Ça n'est pas possible.--C'est la vérité.»",
+    "Je me rendis à cette invitation, je trouvai là des militaires de distinction, des bourgeois et des dames de haut parage[53]. J'étais gêné avec mes supérieurs, tous décorés, et de si belles dames, avec des plumes! Que j'étais petit dans ce beau talon en attendant le dîner! Mon capitaine vint à mon secours, me présenta à son épouse, à ces dames et à ses amies.",
+    "Arrivé près de Sa Majesté: «Je t'ai désigné pour aller rejoindre Murat; tu prendras vingt gendarmes, et en arrivant au Kremlin, tu visiteras les caveaux; tu poseras les gendarmes aux issues du palais. Monthyon, donne-lui ton interprète, et mes dépêches pour Murat. Demain matin, tu partiras.»",
+    "Je pars sur-le-champ pour Paris, et vais trouver le prince Cambacérès, pour lui conter que, durant que j'étais sous les drapeaux, l'on m'avait dépouillé d'un peu de bien provenant de ma mère et que ce procès durait depuis dix-sept ans: «Je ne suis plus ministre de la justice, dit-il, mais je vais vous donner une lettre pour celui qui me remplace."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

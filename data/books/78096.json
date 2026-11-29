@@ -1,0 +1,61 @@
+{
+  "gutenberg_id": 78096,
+  "title": "Hajamuistelmia pakolaiselämästä",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Sirén, Aatto, 1873-1955",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2026-03-02",
+  "description": "\"Hajamuistelmia pakolaiselämästä\" by Aatto Sirén is a collection of memoiristic sketches written in the early 20th century. It portrays a Finnish socialist refugee’s life in revolutionary Russia after the Finnish Civil War, blending personal observations, political reflection, travel notes, and community portraits from places like Petrograd and the Bui settlement.\n\nThe opening of the volume sets its scope and tone: brief, immediate vignettes rather than systematic history, focused on first-hand impressions amid chaos. Sirén recalls the tense nights in the Finnish Parliament just before the outbreak of civil war, his surprise at how swiftly events escalated, and his skepticism about the feasibility of workers’ power in Finland, framed through Marxist reasoning and a debate with a comrade about whether the catastrophe could have been avoided. He then narrates a fraught attempt to return home through rail lines cut by German forces, a roundabout trek via small stations and villages, and the eventual move through Viipuri to Petrograd. The narrative widens to contrast the lost pomp of Tsarist palaces and preserves with their Soviet-era transformation into museums and people’s parks. It follows refugees east to Bui, depicting a Finnish colony riddled with seedy opportunists, frictions over rations and communal rules, but also competent health care and even the solace of a grand sauna. Early chapters close with life at the community’s factory, the author’s many roles from medic to administrator, and a reflective digression on ancient Finno-Ugric settlements around the Kostroma region, tying present exile to deep-time migrations.",
+  "subjects": [],
+  "topic_subjects": [
+    "Finland -- History -- Civil War, 1918 -- Refugees"
+  ],
+  "locc": [
+    "DK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/78096",
+  "table_of_contents": [
+    "Olisiko katastrofia voinut välttää",
+    "Matkalla Itään",
+    "Kadonnut loisto",
+    "Buihin",
+    "Suomalainen siirtola Buissa",
+    "Tehtaalla",
+    "Välskäri ja viisi muuta virkaa",
+    "Muinaissuomalaisten asuma-alueilla",
+    "Tuokiokuvia Moskovan matkalta",
+    "Keskikesän Moskova",
+    "Sunnuntaimietteitä",
+    "Keski-Venäläiseen talonpoikaiselämään tutustumassa",
+    "Keski-Venäjän geologiaa ja luontoa",
+    "Venäläistä ruokahalua",
+    "Keski-Venäläistä kansanelämää",
+    "Ukonilma",
+    "Talvi Keski-Venäjällä",
+    "Keskivenäläisten \"Pyhä Ibis\"",
+    "Pietarin Sveitsistä",
+    "Kevätaamu Pohjois-Inkerissä",
+    "Vaikutelmia Inkeristä",
+    "Opettajana Inkerissä",
+    "Asumusoloista Pohjois-Inkerissä",
+    "Surman mailta",
+    "Vastakohtien maa"
+  ],
+  "introduction": null,
+  "passages": [
+    "Käden käänteessä oli hävinnyt tuo satumainen loisto. Neuvosto-Venäjä oli tullut keisari-Venäjän tilalle. Monumentit seisoivat kyllä paikoillaan, palatsit niinikään posliinihuoneineen ja peilisaleineen, loistelivat vielä kullat ja hopeat palatsien ja kirkkojen sisällä ja päällä.",
+    "Ensinnäkin toimin tehtaan virallisena välskärinä, saaden kaupungin sairaskassan puolesta erikoispalkan. Kirjoitin reseptiä Buin apteekkiin lääkkeistä mitä ei ollut omassa varastossa. Koetin toteuttaa sitä kultaista sääntöä, että helpompaa on tautia estää kuin parantaa ja onnistuinkin siinä niin, että mitään tarttuvia kulkutauteja ei tehtaalla ollut, vaikka pilkkukuume ympäryskylissä kaatoi väkeä.",
+    "Kuuluuhan asiaan, että tämmöisellä miljoonakaupungilla (Moskovan asukasluku oli tällöin puolen kolmatta miljoonaa) on tivolinsa = kansanpuistonsa. Se sijaitsee kaupungin pohjoisella tai pohjoiskoillisella laitamalla. Puiston leveys on 3 km, pituus vähän enemmän. Kävelen siinä sangen lämpöisenä yhä hämärtyvänä yönä. Lämpö mikä päivällä oli 35° varjossa, on nyt vielä puolenyön korvilla 20° C.",
+    "Eläinmaailma ei paljoakaan eroa suomalaisesta. Susia ja karhuja on viljemmältä kuin Suomessa. Teeriä ja metsoja Kostroman läänissä näkee tuskin laisinkaan, samoin pikkulinnuista metsät ovat vallan tyhjiä, ja sen johdosta kolkon hiljaisia ja elottomia. Variksia ja naakkoja, etenkin edellisiä sitä vastoin on asutuilla seuduilla sitä enemmän, sekä harmaita että mustia variksia.",
+    "Mutta kun pakkanen kohoaa 25—30, jopa 35° C ja sen lisäksi vielä puhaltaa sangen navakka tuuli Venäjän suunnattomilla lakeuksilla, on tunnelma jo vallan toisenlainen kuin Suomessa yhtä kovilla pakkasilla, sillä tavallisimmin on siellä tyven kovina pakkaspäivinä. Huomaamatta on nenänipukka ja poskipää jäässä ihan tuokiossa.",
+    "Emo = äiti, Äijä = isoisä, Ämmä = isoäiti, Äijä = paljon, Kätkye = kehto, Läsivä = sairas, Silta = lattia, Makua = väkirehua, Laadia = puhua, Akkomoinen = vieras, Raataa = tehdä työtä, Surma = kuolema, Tunti = kello."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

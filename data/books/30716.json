@@ -1,0 +1,52 @@
+{
+  "gutenberg_id": 30716,
+  "title": "El Internet y los idiomas [alrededor del año 2000]",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lebert, Marie",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2009-12-20",
+  "description": "\"El Internet y los idiomas [alrededor del año 2000]\" by Marie Lebert is a scholarly publication written in the early 21st century. The book explores the impact of the internet on languages and the challenges posed by language barriers in a digital world. It addresses the need for multilingual communication and highlights the shift from English dominance to a more diverse linguistic presence on the web.  The opening of the book introduces the reader to the concept of the internet as a space that transcends geographical boundaries yet is still hindered by language barriers. Lebert discusses the online presence of languages in the year 2000, emphasizing that half of internet users are not English speakers, and the necessity of bridging communication gaps through improved translation tools. The initial section establishes a foundation for understanding the evolution towards a multilingual web and highlights the ongoing challenges faced by minority languages, setting the stage for deeper exploration throughout the text.",
+  "subjects": [
+    "Language & Communication"
+  ],
+  "topic_subjects": [
+    "World Wide Web"
+  ],
+  "locc": [
+    "TK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/30716",
+  "table_of_contents": [
+    "Introducción",
+    "\"Naciones de los idiomas\" en línea",
+    "Hacia una web multilingüe",
+    "El inglés todavía preponderante",
+    "Codificación: del ASCII al Unicode",
+    "Primeros proyectos multilingües",
+    "Diccionarios de traducción en línea",
+    "Aprender los idiomas en la web",
+    "Los idiomas minoritarios",
+    "Localización e internacionalización",
+    "Traducción asistida por computador",
+    "Traducción automática",
+    "Cronología",
+    "Sitios web"
+  ],
+  "introduction": "Se dice a menudo que el internet elimina la barrera del tiempo, de las distancias y de las fronteras, pero ¿qué hacer con la barrera de los idiomas?\n\nEn 2000, la web es multilingüe, y la mitad de los usuarios del internet no es de habla inglesa, pero la barrera del idioma está lejos de haber desaparecido. Si bien todos los idiomas están presentes en la web, olvidamos a veces que muchos usuarios son monolingües o bilingües, y que incluso los políglotos no pueden conocer todos los idiomas. También es importante tener en cuenta cada lengua, y no sólo las lenguas dominantes. Quedan por construir puentes entre comunidades lingüísticas para favorecer el flujo de textos en otros idiomas, contando entre otras cosas con programas de traducción de mejor calidad.\n\n\"Como el internet no tiene fronteras nacionales, los usuarios se organizan según otros criterios propios de este medio de comunicación. En términos de plurilingüismo, existen comunidades virtuales, por ejemplo lo que suelo llamar las 'Naciones de los idiomas', es decir todos los usuarios que comparten la misma lengua materna, cualquiera que sea su entorno geográfico. Así pues, la nación de habla hispana no abarca sólo a los usuarios de España y de Latinoamérica, sino también a todos los hispanohablantes que viven en los Estados Unidos y en otros lugares, en Marruecos por ejemplo.\" (Randy Hobler, consultor en marketing internet de productos y servicios de traducción, septiembre de 1998)\n\n\"En un informe de la UNESCO a principios de los años 1950, la educación en lengua materna era considerada como un derecho fundamental para todos los niños en el mundo. En la Era de la Información, esto equivaldría a la oportunidad para ellos de navegar en la web en su lengua materna. Si el internet quiere convertirse realmente en la Red Global que se promueve, todos los usuarios deberían tener acceso a él sin el problema del idioma. Considerar el internet como exclusivo de la gente que, por accidente histórico, necesidad práctica o privilegio político, habla inglés, resulta injusto para la gente que no habla este idioma.\" (Brian King, director del Worldwide Language Institute, septiembre de 1998)",
+  "passages": [
+    "Brian King, director del Worldwide Language Institute (WWLI), escribe en septiembre de 1998: \"Así como los usuarios que no son de habla inglesa pueden ahora tener acceso a la tecnología en su propio idioma, el impacto del comercio electrónico puede ser una fuerza importante para convertir el multilingüismo en una vía natural hacia el ciberespacio.",
+    "Pierre Magnenat, responsable del servicio \"gestión y previsión\" del centro de informática en la Universidad de Lausana (Suiza), escribe en octubre de 2000: \"La única solución que veo sería un esfuerzo mundial importante para desarrollar traductores automáticos. Creo que ningún incentivo o cuota bastaría para impedir la dominación total del inglés.",
+    "Mi actividad en línea consiste en favorecer el acceso a datos lingüísticos para más gente a través de dos proyectos en la web. Aunque yo no sea polígloto, ni siquiera bilingüe, estoy consciente de que muy pocas áreas tienen una importancia comparable al área de las lenguas y del plurilingüismo.",
+    "Como profesor de lengua, creo que la web tiene una plétora de nuevos recursos disponibles en el idioma estudiado, nuevas herramientas de aprendizaje (ejercicios interactivos Java y Shockwave) y de test, que están disponibles para los estudiantes cuando tienen tiempo o les apetece hacerlos, 24 horas al día y 7 días a la semana.",
+    "En 1998, esta obra de referencia tiene tres versiones - una versión en la web (gratis), una versión CD-ROM (de pago) y una versión impresa (de pago) - con 6.800 idiomas catalogados según varios criterios (nombre del idioma, familia lingüística, país donde se habla el idioma, código oficial de tres letras, etc.), con un buscador único.",
+    "Aquarius es el primer directorio en línea no comercial de traductores e intérpretes, creado en Amsterdam (Países Bajos) por la empresa Vorontsoff, Wesseling & Partners. En noviembre de 1998, Aquarius cuenta con 6.100 traductores e intérpretes, 800 empresas de traducción, 91 áreas de especialización y 369 combinaciones lingüísticas."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

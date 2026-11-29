@@ -1,0 +1,47 @@
+{
+  "gutenberg_id": 77203,
+  "title": "Meister Eckart",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Martensen, H. (Hans), 1808-1884",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2025-11-09",
+  "description": "\"Meister Eckart\" by H. Martensen is a theological study written in the mid-19th century. It examines medieval German Christian mysticism as a form of speculative theology, centering on Meister Eckhart while also engaging Tauler, Suso, and the anonymous author of the Theologia Deutsch. The work probes mysticism’s concepts of divine essence, union with God, and the tension between faith and reason, situating them amid late medieval ecclesiastical turmoil and later Romantic and philosophical revivals.\n\nThe opening of this study moves from editorial notes and a table of contents into a preface explaining the author’s aim to introduce German mysticism to a wider readership and to treat it philosophically rather than romantically. The introduction defines mysticism as a rigorous speculative theology, highlights the 14th–15th century German current as a first flowering of German philosophy, and selects Eckhart as its keystone, while critiquing Romantic portrayals (notably Görres) and invoking Hegel and Schelling. It sketches the medieval backdrop (papal controversies, eschatological debates on the beatific vision, and sects like the Brethren of the Free Spirit), defends Eckhart against charges of antinomianism, and describes his surviving sermons and their paradoxical, aphoristic style. A substantial extract of Eckhart’s preaching follows, presenting core themes—detachment, eternity as the timeless Now, seeking God for God alone, the birth of the Son in the soul, the “spark” beyond images, the Godhead beyond “God,” and metaphors of eye, mirror, and union—before the first analytic chapter frames mysticism through akosmism and the via negationis, treating “Wesen,” “Freiheit,” and the “reine Nichts” as keys to understanding its path to union and blessedness.",
+  "subjects": [],
+  "topic_subjects": [
+    "Eckhart, Meister, -1327",
+    "Mysticism -- Germany"
+  ],
+  "locc": [
+    "BV"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/77203",
+  "table_of_contents": [
+    "Einleitung",
+    "Meister Eckart's Predigt",
+    "Das mystische Bewußtseyn, dargestellt nach Meister Eckart,",
+    "+Dr.+ Tauler, Suso und dem Verfasser der »deutschen Theologie«",
+    "Das Mysterium",
+    "Die Offenbarung",
+    "Das höchste Gut und die Tugend",
+    "Andeutung des Verhältnisses der Mystik zur Theosophie Jacob",
+    "Böhme's",
+    "Anhang"
+  ],
+  "introduction": "Das anziehende Studium der deutschen Mystik veranlaßte den Verfasser vorliegender kleinen Schrift schon früher zu einer in dänischer Sprache geschriebenen Abhandlung über diesen Gegenstand. Er wünschte die Aufmerksamkeit seiner Landsleute, denen die deutsche Philosophie und Theologie der Gegenwart nicht fremd ist, auf jene denkwürdigen Anfänge des religiös-speculativen Geistes hinzuleiten. Sowohl äußere Anregung, wie die Hoffnung auch deutschen Lesern vielleicht einiges nicht Unwillkommene mittheilen zu können, hat den gegenwärtigen Versuch hervorgerufen. Der deutschen Litteratur dankbar zurückgebend, was er von ihr empfangen, wünscht der Verfasser, daß die hier dargelegte Auffassung der Mystik der Theilnahme der Sachverständigen nicht unwürdig gefunden werden möge. Wegen Incorrectheiten der Sprache und Mangelhaftigkeit des Ausdrucks bittet der Fremde um wohlwollende Nachsicht.",
+  "passages": [
+    "Niemand ist gut, denn allein Gott. Was ist gut? Was sich gemeinet. Den heißen wir einen guten Menschen, der gemein und nützlich ist. Gott ist das Allergemeinest, er gibt sich allen Dingen. Kein Ding gibt sich selbst. Die Sonne gibt nur ihren Schein, aber bleibt selbst stehen. Gott aber gibt sich selbst in allen seinen Gaben.",
+    "Die in endlichen Relationen denkende Theologie fragt nur nach der Beziehung Gottes zur Welt, und namentlich, was er sey in praktischer Beziehung für das menschliche Ich; sie kennt nur den Widerschein des göttlichen Wesens in der Welt, aber nicht dieses selbst; sie weiß nur von einer göttlichen Offenbarung und Weltregierung, die nicht Gott selbst, sondern nur die Creatur zum Ziel hat.",
+    "Wenn so eine nähere Betrachtung der christlichen Mystik zeigt, daß sich hier eine doppelte Anschauung des Endlichen hervorthut, und daß die Widersprüche oft unvermittelt sich zur Seite stehen, so ist dieses theils eine nothwendige Folge des Begriffes der Mystik, theils der eigenthümlichen Natur des Mittelalters.",
+    "Wir gehen jetzt weiter in der Betrachtung des Offenbarungsbewußtseyns der Mystiker und ihrer geistreichen Anticipationen der neueren theologischen Speculation. Betrachten wir näher die Auffassung des christlichen Dogma's, so finden wir eine höhere Stufe des theologischen Erkennens durch die Mystik eingeleitet.",
+    "So hat sich ein Gegensatz ausgebildet von einer esoterischen und exoterischen Betrachtung Christi, und die theologische Antinomie von Empirie und Idee, von dem historischen und dem idealen Christus, die sich so scharf ausspricht in unseren Tagen, regte sich schon in jener Zeit.",
+    "Der Zustand, in welchem der Mensch in der einen Tugend lebt, kann, wie von selbst erhellt, nur erreicht werden durch Abgeschiedenheit theils von der Natur als Schranke der Freiheit überhaupt, theils vom wirklichen und thätigen Leben, wo die vielen Tugenden heimisch sind und das Wesen der Tugend im Bilde hervortritt."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

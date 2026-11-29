@@ -1,0 +1,41 @@
+{
+  "gutenberg_id": 25238,
+  "title": "A batalha de Toro",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Barata, António Francisco, 1836-1910",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "pt",
+  "issued": "2008-04-29",
+  "description": "\"A Batalha de Toro\" by António Francisco Barata is a historical account written in the late 19th century. The book examines the Battle of Toro, a significant conflict that took place in 1476 between Portuguese and Castilian forces. Barata aims to analyze the historical context and implications of this battle in relation to the earlier Battle of Aljubarrota, debating its portrayal and the validity of it being viewed as a “retaliation” for Aljubarrota.  In the book, Barata delves into the circumstances surrounding both battles, presenting a detailed comparison of the forces involved and their outcomes. He argues that the Battle of Toro should not be considered a true reckoning for Aljubarrota due to differences in military structure and context. The narrative is embedded with various quotations from historical sources, both Portuguese and Castilian, to support his critical viewpoint. Barata concludes that while the battle had its significance, it did not result in a decisive victory in the way that some may claim, thus illustrating the complexities of historical interpretations of warfare.",
+  "subjects": [
+    "PT História",
+    "History - European",
+    "History - Medieval/Middle Ages",
+    "History - Warfare"
+  ],
+  "topic_subjects": [
+    "Portugal -- History -- Alfonso V, 1438-1481",
+    "Toro, Battle of, 1476"
+  ],
+  "locc": [
+    "DP"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/25238",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "[A] Vão aqui estas palavras, irresistiveis como o digo, e tanto como a força da verdade, á revellia do sr. Antonio Francisco Barata, e bem receio que ellas molestem sua conhecida modestia. Se assim fôr, releve-m'as elle com sua usual benevolencia.",
+    "O rei de Portugal batalhou a pé, como qualquer cavalleiro; os castelhanos traziam cavallaria, que os portuguezes não tinham; traziam a rudimentar artilheria, os trons; logo: tinham por si o numero, tres vezes maior, artilheria e cavallaria.",
+    "Em Zamora ficou senhor do campo em que se collocára depois da lucta com os seus vencedores, o Principe de Portugal, D. João.\n\nMas, não basta esta synthese de leitura feita, que tem ares dogmaticos: preciso é o mostrar como tanto portuguezes, como castelhanos, como francezes, como allemães criticaram o combate de Toro. Começarei pelos de casa, como é natural:",
+    "Não quiz ficar nos reinos ocioso O mancebo Joanne; e logo ordena De ir ajudar ao pae ambicioso, Que então lhe foi ajuda não pequena. Sahio-se emfim do trance perigoso Com fronte não turvada, mas serena, Desbaratado o pae sanguinolento; Mas ficou duvidoso o vencimento;",
+    "--\"Ferdinand défit l'aile droite des ennemis, commandée par Alphonse; mais le Prince de Portugal eut la même avantage sur le Castillan...\"[11]\n\n--\"Pudiera esta victoria costar muy caro, si el Principe de Portugal, que tuvo siempre su esquadron en ordenança, y estava muy cerca de las riberas del rio, acometiera a los nuestros, que andavan van desordenados, y esparzidos...\"[12]",
+    "--\"Ferdinand défit l'aile droite des ennemis commandée par Alfonse, mais le Prince de Portugal eut le même avantage sur le Castillan...\"[20]\n\n--\"A la fin, le prince resta seul sur le champ de bataille en vainqueur aprés la défaite du corps principal. Jusqu'au moment de cette défaite, João avait poursuivi les six divisions battues par lui...\"[21]"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,55 @@
+{
+  "gutenberg_id": 52901,
+  "title": "Metsät ja yhtiöt",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Kajander, Kalle, 1862-1928",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2016-08-26",
+  "description": "\"Metsät ja yhtiöt\" by Kalle Kajander is an insightful treatise on forestry and economic practices, written in the early 20th century. The work explores the detrimental effects of corporate practices on Finnish forests and rural lands, highlighting issues such as deforestation, land grabs by timber companies, and the broader implications for society and agriculture.   The opening of the text introduces the author's reflections following a journey through Finland's interior where he witnesses the harsh realities of forest exploitation and the subsequent impacts on local communities and landowners. Kajander starkly contrasts romanticized notions of nature with the unsettling truth of ecological devastation. He establishes the theme of an ongoing \"war\" against nature, led by powerful timber companies, and hints at the social consequences as rural populations lose their connection to and control over their land. This dichotomy sets the stage for an exploration of the intricate relationship between natural resources and economic exploitation, culminating in a call for greater awareness and responsibility regarding forest stewardship.",
+  "subjects": [
+    "History - Modern (1750+)",
+    "Environmental Issues",
+    "Economics"
+  ],
+  "topic_subjects": [
+    "Forests and forestry -- Finland",
+    "Farms -- Finland",
+    "Land tenure -- Finland"
+  ],
+  "locc": [
+    "SD"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/52901",
+  "table_of_contents": [
+    "Lukijalle",
+    "Matkalle lähteissä",
+    "Muutamia mietelmiä metsästä",
+    "Esimerkkejä metsäkaupoista ja metsähuijauksesta sekä",
+    "mitä metsistämme yleensä on saatu",
+    "Saha- ja tehdasyhdistysten maa-anastuksista",
+    "Mitä syitä on etupäässä huomattavana maatilojen joutumiseen",
+    "yhtiöitten käsiin",
+    "Yhtä ja toista keinoista, joita on käytetty metsien ja",
+    "erittäinkin maatilojen ostossa",
+    "Yleisiä seurauksia itsenäisten maanviljelijäin vähenemisestä",
+    "Kaipaavatko edellä kerrotut seikat korjausta ja mitä",
+    "niitten suhteen olisi tehtävä?"
+  ],
+  "introduction": null,
+  "passages": [
+    "Muuten ovat sahalaisten laskut metsiä ostaissaan tuiki omituisia (ei tietysti heidän todelliset laskunsa, vaan ne, joita he talonpojille selittelevät ja joiden mukaan he sanovat ostavansa metsiä). Niiden perustalla menevät pienemmät, esim. 7 tuumaiset puut myyjältä johdonmukaisesti ihan ilmaiseen.",
+    "Mutta paljon on siellä päin sentään vielä nuorempaa rekryyttijoukkoa jälellä, jos kohta sitäkin jo kaatuu niinkuin heinää, sillä koko Viitasaaren ja Saarijärven vesistöjen varsilla tuntuu metsänkasvu olevan yleensä harvinaisen hyvä, siellä ovat Suomen valtion metsistä parhaat, joskaan ei laajimmat, ja siellä ovat myös sahalaisten omista metsistä satoisimmat -- eivätkä kaikki yksityisetkään ole",
+    "Kuuluisa \"Korpi-Jaakko\" antoi jo ammoin aikoja sitten hyvää esimerkkiä Pielisjärven seutulaisille soitten ja alavien maitten viljelyksessä, mutta näyttää siltä kuin hänen pontevasta alotteestaan olisi jäänyt kaikkein vähimmin jälkiä juuri sinne, missä hän etupäässä vaikutti.",
+    "Paljon voisi kertoa tällaisia loistavia kauppoja, vaan kun ne eivät suorastaan kuulu kertomusteni alaan, heitän ne syrjään. Summa on se, että tuhannet tilalliset ovat epäsuotuisissa krediitti-oloissa lisänneet velkakuormaansa, ja kun moni heistä ei ole keksinyt muuta pelastuksen keinoa, on hän myydä läimäyttänyt koko talonsa sahayhtiöille, joiden asiamiehet kuljeksivat paikasta toiseen",
+    "Summa on se, että asiat tuskin enää ovat korjattavissa, \"sillä me olemme auttamattomissa ja tilamme on toivoton\", sanoi eräs Rautavaaran kunnallisissa asioissa toimiva henkilö. \"Kaikki itsenäisyys on mennyt, varallisuus on mennyt\", lisäsi hän, \"vapaat tilat vähenevät päivä päivältä, osa niistä on jäänyt autioksi ja toisia rappeutuu ja autioituu yhä.",
+    "Ajatelkaamme, että olisi joku niin sitkeä arentimies, että jaksaisi sinnes asua sahalaisen tilaa, kunnes olisi kaikki lehtomaat kaskennut kertaalleen ja jaksanut jokaista kaskeaan pitää kahdeksan vuotta aidassa omia elukoitaan vastaan."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

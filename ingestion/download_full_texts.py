@@ -41,9 +41,19 @@ LATER_VOLUME = re.compile(
 
 
 def download(url):
+    """Fetch `url`, retrying twice (after 10s, then 60s) on server and network errors. A 404 is raised
+    right away: it means the file doesn't exist, which callers handle."""
     req = urllib.request.Request(url, headers={"User-Agent": "gutenberg-ingest"})
-    with urllib.request.urlopen(req, timeout=120) as resp:
-        data = resp.read()
+    for wait in (10, 60, None):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                data = resp.read()
+            break
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if wait is None or getattr(e, "code", None) == 404:
+                raise
+            tqdm.write(f"[Retrying in {wait}s] {url}: {e}")
+            time.sleep(wait)
     time.sleep(0.5)  # be polite to the server
     return data
 

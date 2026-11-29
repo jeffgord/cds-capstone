@@ -1,0 +1,67 @@
+{
+  "gutenberg_id": 44402,
+  "title": "Les illusions musicales et la vérité sur l'expression",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Weber, Johannès, 1818-1902",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2013-12-10",
+  "description": "\"Les illusions musicales et la vérité sur l'expression\" by Johannès Weber is a musical treatise likely written in the early 20th century. The work explores the nature of music, questioning conventional understanding and emphasizing its deeper emotional and communicative power. Weber critiques various musical philosophies and misconceptions about music’s role and impact, aiming to elevate the discourse around musical expression.  The opening of the book introduces a preface that highlights the necessity for a revised edition due to high demand, indicating a history of prior success. Weber mentions the limitations of music education in France and the broader implications for musical art, emphasizing that music should not be viewed merely as a conventional art form but rather as a profound means of expression. He references notable figures such as Berlioz, challenging their assumptions about who truly understands music and laying the groundwork for a deeper analysis of musical interpretation and its subjective nature. Ultimately, the beginning sets the stage for an in-depth exploration of the relationship between music, emotion, and cultural education.",
+  "subjects": [
+    "FR Musique",
+    "Music"
+  ],
+  "topic_subjects": [
+    "Music -- Philosophy and aesthetics"
+  ],
+  "locc": [
+    "ML"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/44402",
+  "table_of_contents": [
+    "PRÉFACE v",
+    "PREMIÈRE PARTIE",
+    "La musique n'est pas un art conventionnel",
+    "Erreurs causées par l'ignorance, l'habitude",
+    "ou la prévention",
+    "DEUXIÈME PARTIE",
+    "La musique imitative",
+    "La musique descriptive",
+    "La couleur locale",
+    "La folie, l'extase, le mysticisme et la satire",
+    "en musique",
+    "Les caractères des gammes et des modes",
+    "La musique religieuse",
+    "La musique des vers",
+    "1º Des limites de la poésie",
+    "2º Éléments sonores: Voyelles et consonnes",
+    "3º L'Harmonie imitative",
+    "4º Allitérations et Assonances",
+    "5º La Rime",
+    "6º Le Rythme",
+    "7º Principes fondamentaux de l'harmonie des vers",
+    "TROISIÈME PARTIE",
+    "Le rôle caractéristique de la musique dans les",
+    "beaux-arts",
+    "1º L'unité tonale",
+    "2º Les aveugles, juges des couleurs",
+    "3º L'expression musicale",
+    "Imprimerie alsacienne anciennement G. Fischbach, Strasbourg.--4381"
+  ],
+  "introduction": "L'ouverture de la Grotte de Fingal de Mendelssohn appartient au genre descriptif; mais, par la faute du sujet, on ne saurait dire exactement ce que l'auteur a voulu peindre; l'œuvre étant d'ailleurs attrayante et bien faite, les intentions descriptives sont indifférentes aux auditeurs. Elles sont bien claires dans les ouvertures de la Belle Mélusine et du Calme de la mer; cependant Mendelssohn ne s'éloigne guère de la construction régulière d'une œuvre musicale, et l'on ne peut dire que dans ces ouvertures il y ait un grand abus du genre descriptif. D'ailleurs, on ne saurait tracer une limite rigoureuse entre la musique purement expressive et la musique expressive et descriptive à la fois. Les ouvertures de Ruy-Blas et d'Athalie rentrent, à certains égards, dans le domaine de la musique descriptive; mais elles ont une trop grande valeur musicale pour que ce léger défaut leur porte préjudice.\n\nL'ouverture de Struensée de Meyerbeer est de celles dont Weber a fourni le type, mais l'ouverture du Pardon de Ploërmel est une pure aberration descriptive, où l'auteur a voulu raconter ce qui s'est passé un an avant l'action de la pièce. Encore ce récit n'occupe-t-il que la seconde partie du morceau, qu'on pourrait appeler une ouverture à tiroirs. Si l'auditeur ne sait pas d'avance de quoi il s'agit, il trouvera nécessairement énigmatique l'amalgame formé d'une prière à la madone, d'une marche religieuse et d'un banal fracas d'orage.",
+  "passages": [
+    "Ces méprises se commettent d'autant plus facilement que beaucoup de gens ont l'habitude de ne s'occuper au théâtre que de la musique. Ne comprenant pas souvent les paroles chantées, ils prennent le parti de n'en tenir à peu près aucun compte; les compositeurs prennent la même voie et la trouvent fort commode. Il y a même des personnes qui en font autant pour la pièce d'un opéra.",
+    "Ce qui impressionne l'auditeur beaucoup plus que tous les effets plus ou moins imitatifs, c'est le caractère grandiose et imposant de l'œuvre. Si Beethoven avait voulu peindre quelque immense catastrophe qui remplit les hommes de terreur, d'épouvante, de consternation, il n'aurait pas employé d'autres moyens que ceux par lesquels il a représenté un phénomène de météorologie.",
+    "Dans tout ce passage, la couleur locale n'apparaît que par les emprunts faits au «style musical propre aux différents peuples»; c'est en effet le seul moyen spécieux par lequel on a pu prétendre faire de la couleur locale; nous allons voir ce qu'il vaut.",
+    "Une dernière absurdité que je ne saurais passer sous silence, quoiqu'elle paraisse aujourd'hui avoir perdu tout crédit, ce sont les caractères attribués aux différentes gammes. Les Grecs déjà avaient une théorie de ce genre; mais leurs savants ont dit bien d'autres erreurs; laissons donc les Grecs. J. J.",
+    "Il y a six consonnes muettes, dont trois dites fortes: p, t, k, auxquelles correspondent trois douces: b, d, gu. Aux six consonnes muettes correspondent six sifflantes, à savoir, trois fortes: f, s, ch, et trois douces: v, z, j.",
+    "Il se servait d'un harmonium pour le culte religieux; il a noté près de cinquante airs du pays, dont il n'a pu publier qu'une partie dans ses ouvrages, mais dont j'ai la collection."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

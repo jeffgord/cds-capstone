@@ -1,0 +1,55 @@
+{
+  "gutenberg_id": 70990,
+  "title": "Richard Wagner",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Nurmi, Bruno, 1891-1940",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2023-06-16",
+  "description": "\"Richard Wagner\" by Bruno Nurmi is a biographical account written in the early 20th century. The book delves into the life and works of renowned composer Richard Wagner, detailing his contributions to music and the opera scene, as well as the controversies surrounding his innovative approaches and compositions.   The opening portion of the work introduces readers to Wagner's early life, beginning with his birth in Leipzig in 1813 and detailing his upbringing after the death of his father. It highlights his early interest in theater and music, noting influential figures in his life, such as his stepfather and later mentors, who helped shape his musical career. The narrative emphasizes Wagner's struggles, including financial hardships and his quest for artistic recognition. As he develops his craft, Wagner's strong inspiration from composers like Beethoven and Weber is revealed, setting the stage for his later ambitious works that aimed to redefine opera.",
+  "subjects": [
+    "Biographies",
+    "Music"
+  ],
+  "topic_subjects": [
+    "Wagner, Richard, 1813-1883",
+    "Wagner, Richard, 1813-1883. Operas"
+  ],
+  "locc": [
+    "ML"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/70990",
+  "table_of_contents": [
+    "Alkulause",
+    "Richard Wagnerin elämä",
+    "Richard Wagnerin oopperat",
+    "Lentävä hollantilainen",
+    "Tannhäuser",
+    "Lohengrin",
+    "Tristan ja Isolde",
+    "Nibelungin sormus",
+    "Esinäytös: \"Reininaarre\"",
+    "ilta: \"Valkyria\"",
+    "ilta: \"Siegfried\"",
+    "ilta: \"Jumalten tuho\"",
+    "Parsifal",
+    "Liite",
+    "Luettelo Wagnerin sävellyksistä"
+  ],
+  "introduction": "Helmikuun 13 p:nä 1883 kiiti kautta koko sivistyneen maailman tieto, että suuri sävelseppo ja runoilija, saksalaisen musiikkidraaman varsinainen luoja Richard Wagner oli kuollut Venetsiassa sydänhalvaukseen. Suuren omintakeisen hengen, musiikkineron, saksalaisista saksalaisimman, pitkä ja ahkera elämäntyö oli päättynyt.\n\nTuskinpa on musiikinhistoriassa nimeä, josta on niin ankarasti kahakoitu kuin Richard Wagnerista. Hänen uudistuksistaan ja sävellystyyleistään on käyty riitaa pitkät ajat, ja niinkuin kaikilla suurilla neroilla, jotka keksivät uutta ja luovat, on hänenkin elämäntyöllään ollut sekä ihailijoita että vastustajia. Yhä vielä pitänevät paikkansa sanat, että Wagnerin merkitys on vasta tulevaisuudessa tarkoin hahmoteltavissa. Mutta nykyaikakin saattaa sentään oivaltaa, mikä on Wagnerin merkitys musiikissa yleensä ja Saksan musiikissa erikoisesti. Yleismaailmalliseen musiikkikirjallisuuteen on Richard Wagner tuonut arvokkaita lisiä, Saksan musiikille hänen antamansa lahjat ovat kerrassaan korvaamattomat.\n\nAllekirjoittaneen mielessä on jo kauan — vuodesta 1916 lähtien — kytenyt ajatus kansantajuisen Wagner-elämäkerran kirjoittamisesta, sitäkin suuremmalla syyllä, kun kielellämme ei ennestään ole olemassa tällaista elämäkertaa. Yleissivistyksellisessä suhteessa kuuluu Richard Wagner näet niihin merkkimiehiin, jotka ovat antaneet paljon koko maailmalle ja joitten elämäntyöhön tutustuminen on omiaan kasvattamaan, rohkaisemaan ja nostattamaan mieltä.\n\nVajavainen saattaa tämä kuvaus olla monessa suhteessa, sen olen heti valmis myöntämään. Toivon sen kuitenkin täyttävän aukon elämäkertakirjallisuudessamme ja siksi olen uskaltanut työhön ryhtyä. — Teos jakaantuu kahteen osaan, joista ensimmäinen kertoilee säveltäjän elämänvaiheita, toinen taas selvittelee oopperoin juonta ja vaiheita. Tällaisesta aineenjärjestelystä voidaan ehkä olla eri mieltä. Allekirjoittanut on kuitenkin katsonut tarpeelliseksi tehdä yhtenäisessä esityksessä selkoa Wagnerin luomista teoksista, tämän kirjan tarkoitus kun on olla myös oppaana niille, joilla on tilaisuus näyttämöltä nähdä ja kuulla Wagnerm taidetta. Kun jo edeltäkäsin on voinut tutustua jonkin musiikkidraaman sisältöön, voi siitä eheämmin ja kokonaisemmin nauttia. Wagnerin tuotannon musiikillisen arvioinnin jätän toisten, pätevämpien, tehtäväksi.",
+  "passages": [
+    "Huhtik. 7 p:nä 1842 Wagner, ollen silloin 29 vuoden ikäinen, jättää Pariisin selkänsä taakse. Ja kun hän pääsee rajan yli takaisin Saksaan, huudahtaa hän:",
+    "Rahapula ei hänen viereltään kaikonnut. Tosin oli \"Tannhäuser\" ja \"Lohengrin\" esitetty monessa teatterissa, mutta niistä suoritetut korvaukset olivat jääneet perin vähäisiksi. Tulot olivat siis pienet ja velkataakka alkoi yhä raskaampana painaa. Tähän aikaan Lisztille lähetetyistä kirjeistä huokuu syvä katkeruus kohtalon kovuudesta ja ne sisältävät monen monta avunpyyntöä.",
+    "Mutta taasen tuli esteitä. V. 1870 — samana vuonna siis, jona avioliitto Cosima von Bülowin kanssa solmittiin — puhkesi sota Saksan ja Ranskan välillä. Wagner seurasi suurella mielenkiinnolla sotatapahtumien kulkua, ja Saksan aseiden voitot paisuttivat hänen rintaansa. Kun sota sitten v.",
+    "/* Hermann, Thüringenin maakreivi basso. Tannhäuser tenori. Wolfram von Eschenbach barytoni. Walther von der Vogelweide tenori. Biterolf basso. Heinrich der Scheiber tenori. Reinmar von Zweter basso. Ritareja ja laulajia tenori, basso. Elisabeth, maakreivin veljentytär soprano. Venus soprano. Nuori paimen soprano.",
+    "Wagnerin \"Tristan ja Isolde\"-draamassa on niukasti toimintaa. Sen henkilöitten sisäinen elämä ja kehitys on sitä rikkaampi — musiikin päätehtävänä on kuvailla rakastavien sisäistä sielunelämää. Näin musiikki muodostuu draamalliseksi välikappaleeksi sanan puhtaimmassa merkityksessä.",
+    "Kun sumu on hälvennyt, on edessämme aamuhämärän verhoama avonainen vuoristomaisema. Etäällä näkyy päivän kirkastuessa vuorenhuipulla Walhalla, Wotan-jumalan linna. Riemukkain sanoin tervehtii Wotan ikiajat kestävää linnaansa, mutta riemuun vuodattaa katkeria pisaroita hänen puolisonsa Fricka."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,56 @@
+{
+  "gutenberg_id": 77703,
+  "title": "Recuerdos de un anciano",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Alcalá Galiano, Antonio, 1789-1865",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2026-01-16",
+  "description": "\"Recuerdos de un anciano\" by Antonio Alcalá Galiano is a historical memoir written in the mid-19th century. It offers firsthand recollections of early 19th‑century Spain—its society, politics, and wars—with special focus on Cádiz, the Battle of Trafalgar, and Madrid under Carlos IV. The narrator blends vivid city portraits and political insight with personal experience and loss.\n\nThe opening of the memoir begins with an editor’s note explaining that these articles were first printed in the magazine La América and are now collected to preserve an eyewitness record of Spain’s turbulent first third of the century, with the promise of fuller posthumous memoirs. It then paints Cádiz at the century’s start: newly prosperous after the Peace of Amiens, immaculate and lively, elegant in dress and manners yet thin in intellectual life; a feeble local press is offset by a youthful literary academy (1805–1808) that includes José Joaquín de Mora. The author sketches local politics and two contrasting governors—Morla, stern and capricious but efficient in epidemics, and Solano, gallant, theatrical, fond of public festivities and civic improvements—before noting Cádiz’s later decline after the Independence War and the loss of America. Next come the Trafalgar pages: the British fleet off Cádiz, the combined fleet under Villeneuve, the narrator’s father urging the fleet not to sail, the sudden departure observed from Chiclana, the signal of “combat in sight,” a ship’s explosion at dusk, and the devastating storm that followed. Cádiz rallies to care for the wounded under Solano’s direction; Gravina is gravely hurt, Valdés is saved in extremis, and harrowing individual wounds and rescues abound, while captured ships are wrecked, retaken, or brought into port (notably the Santa Ana with Álava). The narrator finally learns of his father’s death, and reflects on poems, sermons, and the navy’s later decline and partial revival. The section closes by launching a new sketch: Madrid under Carlos IV—ugly, dirty, and poorly built by comparison, with modest interiors, uneven wealth, many carriages, and two shabby theaters—framing the social texture the memoir will keep exploring.",
+  "subjects": [],
+  "topic_subjects": [
+    "Spain -- History -- Napoleonic Conquest, 1808-1813",
+    "Spain -- History -- Charles IV, 1788-1808",
+    "Spain -- History -- Ferdinand VII, 1813-1833"
+  ],
+  "locc": [
+    "DP"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/77703",
+  "table_of_contents": [
+    "Caps. Págs",
+    "Cádiz en los primeros años del siglo presente",
+    "Cádiz en los días del combate de Trafalgar",
+    "Madrid en los días del reinado de Carlos IV",
+    "Madrid de 1806 a 1807",
+    "Madrid desde fines de mayo hasta fines de agosto de 1808",
+    "Madrid y alguna provincia a fines de 1808 y en 1809",
+    "Un tumulto en una ciudad de provincia en 1809",
+    "Cómo se pasaba bien el tiempo en una ciudad sitiada",
+    "Cómo cae un mal gobierno",
+    "El 10 de marzo en Cádiz",
+    "Las sociedades patrióticas de 1820 a 1823",
+    "Sociedades secretas de España desde 1820 a 1823",
+    "Deposición del rey por las Cortes en Sevilla el 11 de",
+    "junio de 1823",
+    "Dos viajes que no se parecen el uno al otro",
+    "Recuerdos de una emigración",
+    "La emigración constitucional en la frontera y en campaña"
+  ],
+  "introduction": null,
+  "passages": [
+    "Los que vivíamos en Madrid, supusimos el levantamiento antes que sucediese; sucedido, le creímos superior en fuerza a la que tenía; apenas creímos sus ridiculeces, perdonamos sus excesos, nos figuramos triunfos y negamos reveses. No impedía el terror que siguió al Dos de Mayo que se mostrase la opinión con poco rebozo.",
+    "Aunque llegó a ser modesto o enfadoso pasar tanto tiempo sobre las armas, pues cada seis días había que entrar de guardia, y en hacerla en los puntos fuera de puertas se consumía buena parte de dos; con todo, lo divertido, pues lo era hasta cierto punto, de la ocupación, hacía la molestia llevadera.",
+    "El 22 de julio, día en que cumplía los treinta años de mi edad, y catorce días después de la catástrofe del Palmar, salí de Cádiz. Nadie me había molestado, y ningún peligro corría; otros en igual caso que yo vivían tranquilos, y así fue que tomé el pasaporte correspondiente como secretario de la legación en el Brasil, que iba a servir su empleo.",
+    "Hubo de andar ligero nuestro enviado, porque no mucho después de su salida oímos ruido en la calle, y asomándonos con precaución por detrás de la vidriera, vimos hasta veinte hombres de tropa formados enfrente del lugar de nuestro refugio.",
+    "Allanándose Cádiz a entrar en la senda legal, inmediatamente le siguió Sevilla, dándose el parabién quienes dirigían los negocios en esta última ciudad de verse fuera de una situación de angustia y peligro. Allí no había que temer alboroto de la plebe, siendo la de Sevilla, con raras excepciones, indiferente en punto a los promovedores de la resistencia, cuando no contraria.",
+    "[94] Un caso singular ocurrió en 1826 que explica la condición de Chapalangarra, y alguna de las causas del odio que este cobró a Mina. Salió a luz en un periódico inglés un artículo en que era acusado Chapalangarra, respecto al tiempo en que gobernaba a Alicante con poder absoluto, de actos, no solo de cruel y feroz tiranía, sino de rapiña."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

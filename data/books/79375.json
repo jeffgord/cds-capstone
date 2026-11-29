@@ -1,0 +1,65 @@
+{
+  "gutenberg_id": 79375,
+  "title": "Guide de l'aviateur",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Garros, Roland, 1888-1918",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Leblanc, Alfred, 1869-1921",
+      "role": "Author of introduction, etc.",
+      "order": 2
+    },
+    {
+      "name": "Mortane, Jacques, 1883-1939",
+      "role": "Contributor",
+      "order": 3
+    }
+  ],
+  "language": "fr",
+  "issued": "2026-08-16",
+  "description": "",
+  "subjects": [],
+  "topic_subjects": [
+    "Aeronautics",
+    "Airplanes -- Piloting",
+    "Garros, Roland, 1888-1918"
+  ],
+  "locc": [
+    "TL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/79375",
+  "table_of_contents": [
+    "PRÉFACE",
+    "BIOGRAPHIE DE ROLAND GARROS",
+    "AVANT-PROPOS",
+    "Qu'est-ce qu'un aéroplane?",
+    "Comment vole-t-on?",
+    "Ce qu'il faut connaître du moteur",
+    "Comment on apprend à voler",
+    "Conseils pour les vols d'aérodrome",
+    "et à travers la campagne",
+    "Les écoles de pilotage. Ce qu'elles devraient",
+    "être",
+    "Education technique et morale des",
+    "aviateurs",
+    "Gages et conditions de sécurité",
+    "La psychologie de l'aviateur",
+    "CONCLUSION",
+    "Saint-Amand (Cher).--Imprimerie BUSSIÈRE"
+  ],
+  "introduction": "Sans aucun doute, le peuple français est celui qui a su s'intéresser le premier à l'aviation et qui a compris tous les avantages qu'on pouvait en tirer. Il faut, d'ailleurs, avouer que nous sommes ainsi faits. Dès que nous avons saisi l'attrait d'une invention, nous nous y consacrons complètement, la perfectionnons sans cesse, la modifions par de successives améliorations, jusqu'au jour où nous l'avons amenée au degré suprême de la perfection relative. C'est un sentiment inhérent à notre race.\n\nAlors seulement, l'étranger qui nous a bien laissé dépenser notre génie, notre argent, qui a tressailli une seconde en songeant à nos morts, l'étranger, dis-je, intervient! Il se saisit de l'œuvre accomplie par nous, l'emporte chez lui et en fait un bien national. C'est ce qui s'est passé pour l'automobile. C'est ce qui se passera pour l'aviation si nous n'y prenons pas garde. Tous les pays voisins regardent avec convoitise nos évolutions, observent avec une attention soutenue le fruit de notre travail, s'imprègnent le plus possible de nos efforts et de nos résultats pour fabriquer à leur tour des appareils dont la seule originalité consiste dans le nom qu'ils leur donnent. Manière facile et simple de créer une industrie bien personnelle! A l'heure actuelle, c'est ce qui arrive dans des états peu lointains. C'est ce que rêvent de faire des nations peu éloignées!\n\nNous sommes des rêveurs, des inventeurs, des fignoleurs, si je puis dire, mais nous n'avons pas le moindre sens du pratique. Tant que le Français conservera ses qualités qui font de lui le peuple le plus fin et le plus spirituel du monde, il ne perdra pas ses défauts qui lui permettent de travailler toujours pour... le roi de Prusse et de sortir les marrons du feu pour les faire croquer par autrui. Ce penchant nuisible est le revers de la médaille. Il est inutile de se lamenter plus longtemps, rien ne serait changé.\n\nTout au moins, pouvons-nous conserver l'orgueil d'être à la tête du mouvement, de toutes les inventions intéressantes, et avoir la conviction que, sans nous, elles resteraient de longues années à l'état embryonnaire et stagneraient dans les méandres de l'impuissance, au lieu de prouver soudain leur grandeur à la foule stupéfaite.",
+  "passages": [
+    "Garros achetait ensuite l'engin qui avait servi à Santos-Dumont pour ses prouesses et faisait du cross-country, autant qu'on pouvait en faire avec des moteurs qui s'arrêtaient au bout de dix minutes. Et c'est ainsi qu'au-dessus du château de Versailles, une panne survenait. Grâce à son adresse, le pilote s'en tirait sans mal.",
+    "La malchance de Garros commence à devenir proverbiale. Mais ce n'est rien encore. Une douloureuse maladie, qui aurait arrêté tout autre que l'héroïque pilote, le handicape depuis quelques semaines. Il n'a pas le temps de se soigner et le Circuit Européen approche. Garros est engagé, il partira.",
+    "3º La commande Deperdussin. Le gouvernail de direction est commandé par une barre aux pieds comme sur le Blériot. Le levier est remplacé par un volant qu'on pousse pour descendre, qu'on tire pour monter, qu'on tourne à droite pour s'incliner à droite et à gauche pour s'incliner à gauche.",
+    "1º Une partie théorique traitant des principes scientifiques du vol mécanique, de l'évolution des appareils depuis les premières conceptions, de la description des principaux types actuels, etc.",
+    "Un appareil qui «s'engage» peut voler longtemps sans accident, si l'angle fatal laisse assez de marge pour les descentes ordinaires; mais, un jour, on atteint volontairement ou forcément cet angle et c'est la catastrophe.",
+    "Quand un appareil casse à l'atterrissage, il faut l'alléger jusqu'à ce qu'il atterrisse bien et non l'alourdir jusqu'à ce qu'il ne casse plus.\n\nVoyez les fines pattes des oiseaux qui savent voler et les gros membres des oiseaux de basse-cour. Quels sont ceux qui cassent?"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

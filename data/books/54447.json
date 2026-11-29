@@ -1,0 +1,53 @@
+{
+  "gutenberg_id": 54447,
+  "title": "Vankilasta ja Siperiasta",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Relander, O. (Oskar), 1863-1930",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2017-03-28",
+  "description": "\"Vankilasta ja Siperiasta\" by O. Relander is a personal account, likely written in the early 20th century. The narrative offers a subjective reflection on the author's experiences and observations during his imprisonment and subsequent journey through Russia and Siberia. The book's focus seems to be on the psychological and physical challenges faced by the author, as well as the circumstances surrounding his arrest and confinement.  The opening of the book describes the author's sudden arrest in Viipuri in late November 1916, detailing the emotions and somber realities of being imprisoned. He recalls moments leading up to his capture, including reflecting on the oppressive conditions in which he lived and considering what to say at a school closing ceremony. Upon arrest, he is taken, without explanation or interrogation, to various jails, confronting the stark and isolating environment of confinement. The writing emphasizes his internal struggles, the camaraderie of fellow prisoners, and the monotonous routines that mark his days, establishing a poignant setting for his reflections on freedom, isolation, and the human spirit in the face of adversity.",
+  "subjects": [
+    "Biographies",
+    "History - Modern (1750+)"
+  ],
+  "topic_subjects": [
+    "Prisons -- Russia (Federation) -- Siberia"
+  ],
+  "locc": [
+    "DK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/54447",
+  "table_of_contents": [
+    "Alkulause",
+    "Viipurin lääninvankilassa",
+    "Pietarin Peresilnaja-vankilassa",
+    "Rautatiematka halki Venäjän",
+    "Siperian arolla",
+    "Irkutsk",
+    "Tchita",
+    "Siperian ilmasto ja luonto",
+    "Siperian asutus",
+    "Karkoitetut",
+    "Sotavangit",
+    "Siperian edistysmahdollisuudet",
+    "Kun vallankumous tuli Tchitahan",
+    "Kotimatka"
+  ],
+  "introduction": "Teokseni ei yritäkään antaa mitään objektiivisia tietoja, se on vain subjektiivinen esitys siitä mitä olen kokenut ja nähnyt ja ensi kädessä muilta kuullut. Kaksi ensimäistä lukua on kirjoitettu Irkutskissa, seuraavat kaksi Tchitassa, muut Suomessa matkalla tekemieni päiväkirjamuistiinpanojen mukaan.\n\nYöllä marraskuun 26 päivää vastaan 1916 satuin virumaan valveilla vuoteellani ja mietiskelin, mitä minun oli puhuttava lukukauden lopettajaistilaisuudessa syyslukukauden päättyessä. Minä arvelin ottaa aiheeksi kuinka ne raskaat olot, joissa elimme, jotka painoivat meidän maatamme ja koko maailmaa, kävisivät keveämmiksi ja selviäisivätkin, jos ihmisillä olisi hyvää tahtoa.\n\nAamulla soi telefooni, kysytään olenko kotona. Ennenkuin olin ehtinyt tulla telefooniin, oli kysyjä poistunut. Sentraalissa muistivat kumminkin, mistä oli soitettu -- poliisikamarista. Kysyjät olivat sieltäkin jo poistuneet, oli ollut komisarjuksia ja konstaappeleja. Tarkemmin arvailematta laittauduin valmiiksi. Kohta soikin ovikello. Sisään tulee komisarjus von Gross kahden siviilipukuisen miehen saattamana ja ilmoittaa, että hän kuvernöörin käskystä on tullut vangitsemaan minut, ja että minun on otettava vaatteita ja rahaa mukaan, sillä mahdollisesti on edessä pitempikin matka Venäjälle.\n\nSen enempiä tutkimuksia, kuulusteluja, kyselyjä, selityksiä tai syytöksiä ei pidetty eikä tehty nyt, ei aikaisemmin eikä myöhemminkään. Neljä kuukautta aikaisemmin oli kyllä santarmieversti Petin tehnyt minulle yhden ainoan kysymyksen, joka koski minua itseäni: Olinko muka erottaessani seminaarista erään oppilaan sanonut, että jos Suomi joutuisi Saksan alle, sillä olisi paljon parempi olla kuin Venäjän alla. Siihen minä vastasin, että enhän minä ole niin äärettömän typerä, että minä sellaisessa tilaisuudessa menisin sellaista sanomaan. Petinkin yhtyi siihen ja merkitsi, että ei ole sanonut. Siinä oli kaikki. Vaimolleni oli kuvernööri Pfaler myöhemmin sanonut, että minä olin \"regeringsfientlig\" -- hallitukselle vihamielinen. Arvattavasti syitä oli useitakin, mutta ovatko ne minulle viaksi luettavat, sen arvostelkoot muut.",
+  "passages": [
+    "Tämän yhteydessä mainittakoon eräs seikka. Venäjällä on vankikopin nurkassa jumalankuva, meillä Suomessa vankilan pöydällä muutamia uskonnollisia kirjoja. Katolisissa maissahan kukin toimittaa jumalanpalveluksensa itse. Meillä me menemme kirkkoon kuulemaan ja saamaan. Voi kummallakin olla puolensa. Mutta tässä erikoisessa tapauksessa on minusta meidän menettelytapamme paljon parempi.",
+    "Niin oli se jakso elämätäni loppuun eletty. Muuta en voi sanoa, kuin että oli pidetty niin hyvin kuin tällaisessa laitoksessa sääntöjä noudattamalla voidaan pitää. Kaikki olivat myös olleet ystävällisiä ja hienotunteisia.",
+    "Kuvernöörin virasto on pyöreistä hirsistä tehdyssä puutalossa, joka varustuksiltaan tuntui sangen vaatimattomalta. Ei meillä mikään virasto tyytyisi sellaiseen. Poliisikamari oli tietysti vielä paljon vaatimattomammassa. Ainoastaan pankit ja etenkin valtionpankki oli kokonaan uudenaikaisessa, tilavassa, mukavassa, niin sisältä kuin ulkoa ajanmukaisessa rakennuksessa.",
+    "Poliisi kantelikin, mutta skouti-oikeus julisti aivan Salomonin tuomion, johon kaikki olivat tyytyväisiä. Valja tuomittiin puolen tunnin arestiin, siksi että hän oli sanonut na tshortu.",
+    "Burjaatit käyttävät alhaalta laajaa tummansinistä turkkia. Ryntäillä on mustasta sametista suuren seitsikon muotoinen vaatekaistale. Päässä on suippo karvalakki, jonka korvalliskaistaleet ovat käännetyt ulospäin. Lakin suipossa käressä on tupsu tai helyjä. Näin jollakulla siinä pyöreän palikan, noin 18 cm pitkän ja 4 cm paksun. Jollakulla oli siinä jykevä metalliristi.",
+    "Pakolaiset. Vielä mainittakoon erityinen luokka Siperian sodanaikaisia asukkaita. Ne olivat pakolaiset. Niitä tuli tulvimalla, kokonaisia junia. Jokaisessa kaupungissa niitä oli monia tuhansia, kymmeniä tuhansia, täytyi perustaa erityisiä komiteoja heistä huolehtimaan, ja parasta, mitä komitea voi tehdä oli saada heidät matkustamaan eteenpäin. Ne olivat suuri maanvaiva ja vitsaus."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,38 @@
+{
+  "gutenberg_id": 63664,
+  "title": "Estudo de Guitarra",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Leite, Antônio da Silva, 1759-1833",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "pt",
+  "issued": "2020-11-07",
+  "description": "\"Estudo de Guitarra\" by Antônio da Silva Leite is an instructional music book written in the late 18th century. The work is designed to provide readers with an accessible method for learning to play the guitar, structured around foundational music theory and practical techniques. The book covers the essential rules of music and guitar playing while also offering a collection of practical pieces for beginners.  The opening of the text introduces the author’s intention to simplify the learning process for guitar students by compiling important musical rules and accompanying pieces in one volume. It outlines the structure of the book, which is divided into two parts—one focusing on music fundamentals and the other specifics related to guitar performance. The prologue expresses a desire to promote the art of music and enhance cultural life, highlighting the author's commitment to serving fellow musicians by making this knowledge readily accessible. The detailed explanations begin with basic music theory, including notes, musical notation, and how to read and write music effectively.",
+  "subjects": [
+    "Music",
+    "How To ..."
+  ],
+  "topic_subjects": [
+    "Guitar -- Instruction and study"
+  ],
+  "locc": [
+    "MT"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/63664",
+  "table_of_contents": [],
+  "introduction": "Amigo Leitor, por vêr o quanto me há sido custoso, na multidaõ dos Discipulos, que hei tido de Guitarra, o estar para cada hum delles escrevendo, naõ só as necessarias Regras do mesmo Instrumento, como depois destas varios Minuetes, Marchas, Allegros, e Contradanças, etc. he, naõ só por esta razaõ, como por evitar trabalho, e perda de tempo, que me propuz a dar ao Prélo esta pequena Obra, na qual recopilei tudo o que julguei necessario para huma primaria instrucçaõ: e porque naõ sendo estas Regras arbitrarias, as vejo viciadas por muitos Tocadores; e porque tambem muitos dos mesmos Minuetes, Marchas, etc. que transcrevo nesta mesma Obra, os vejo irregularmente escriptos, principalmente nas segundas Guitarras, que sendo compostas por sugeitos curiosos, que nada sabem de Contraponto, estaõ a cada passo commettendo erros os mais notaveis; por tanto, tomando este pequeno trabalho, cuidei em pôr tudo com aquella ordem, e clareza, que julguei mais confórme á razaõ: se te quizeres instruir, pódes usar sem escrupulo della, e se te notarem de algum defeito recebido pela mesma instrucçaõ, dize ao tal contendente, que existo no Porto, de donde poderei com promptidaõ satisfazer ás suas objecçoens.\n\nDivide-se esta em Theoretica, e Pratica. A Musica Theoretica, he a que comprehende os preceitos, e dá a razaõ: e a Pratica, he a que se faz executando os mesmos preceitos, ou tocando, ou cantando.\n\nOrdena-se a Musica por sette differentes letras, a que a Arte dá o nome de Signos, que saõ: A, B, C, D, E, F, G. Estes devem tambem saber-se ás avessas, dizendo por este modo: G, F, E, D, C, B, A.\n\nAs primeiras bases, sobre que a Musica se sustenta, saõ as Linhas, e os Espaços. Linhas, saõ huns riscos, que atravessaõ o papel da parte esquerda para a direita. Espaços, saõ os claros, que ficaõ de permeio entre as mesmas Linhas. Há na Musica Linhas, e Espaços naturaes, e accidentaes. As Linhas naturaes saõ cinco, e os Espaços quatro: e as accidentaes, pódem suppôr-se pela parte superior até quatro, e pela inferior até duas, com os seus respectivos espaços, como mostro no seguinte\n\nO Primeiro signal que se costuma assignar nas Linhas, he a Clave, a qual serve para fitar os signos nas Linhas, e Espaços. Há na Musica tres Claves, a saber: Clave de F., Clave de C., e Clave de G. A Clave de F. assigna-se na quarta linha; a de C., póde-se assignar na 1.ᵃ, 3.ᵃ ou 4.ᵃ; e a de G., que he a Clave propria da Guitarra, assigna-se na 2.ᵃ. As suas fórmas se mostraõ no seguinte",
+  "passages": [
+    "Os Tempos medem-se com o Compaço, o qual he hum movimento recto, que se faz, quando se canta, com a maõ, e quando se toca, com o pé. O Compaço do tempo Quaternario faz-se de quatro partes, dando duas pancadas no chaõ, e outras duas no ár: o Compaço do tempo Ternario, faz-se de tres partes, dando duas pancadas no chaõ, e huma no ár; e o Compaço do tempo Binario, faz-se de duas partes, dando huma",
+    "Crescendo,[5] ou Esforçando, que em breve se costuma pôr cresc.sf., he para se estender, e esforçar o som do forte para o brando, ou pelo contrario, do brando para o forte.",
+    "Quando salta de outra qualquer Nota, accompanha-se com 3.ᵃ, 5.ᵃ, e 8.ᵃ; e se numera como a primeira Nota do Tom.\n\n[4] A Nona, a Decima, e a Undecima, que saõ o duplo da Segunda, Terceira, e Quarta Nota do Tom; por estas se poderá vêr, o que pódem vir a ser.\n\n[5] Toda a Nota, que naõ tiver sobre si estes Numeros [4/2] ou [6/4], levaõ sempre Terceira, ainda que naõ venha expressa.",
+    "Todas estas Regras, e o mais que nesta Primeira Parte deixo referido, he o que essencialmente pertence ao Mechanismo da Musica: vamos agora vêr, e especular o que pertence ao da Guitarra, na Segunda Parte, que se segue.",
+    "[3] Quando se puzer alguma Corda nova, logo que esta chegue ao som, ou ponto necessario, corra-se humas poucas de vezes com o segundo dedo da maõ esquerda (que he o maior) por todos os meios pontos, que vaõ da parte das cravelhas para o cavallete, e tambem pelo contrario, que ella estenderá, e ficará firme no som que se requer; e no acto da affinaçaõ, a cara deve estar algum tanto separada, para",
+    "[2] Querendo-se, além destes, formar mais Tons sem a Pestana postiça, só com o dedo index atravessado no meio da 2.ᵃ, e 3.ᵃ Divisaõ, acima do sitio em que se formou o Tom de F, que he, segundo a ordem das Divisoens de todo o braço da Guitarra, no meio da 6.ᵃ, ou 7.ᵃ Divisaõ, formará o Tom de G, com 3.ᵃ Maior: mais acima em outra tanta distancia, que he, segundo a mesma ordem da Guitarra, no meio"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

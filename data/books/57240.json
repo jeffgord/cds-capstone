@@ -1,0 +1,55 @@
+{
+  "gutenberg_id": 57240,
+  "title": "Relativitätstheorie und Erkenntnis Apriori",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Reichenbach, Hans, 1891-1953",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2018-05-31",
+  "description": "\"Relativitätstheorie und Erkenntnis Apriori\" by Hans Reichenbach is a philosophical treatise written in the early 20th century. The work examines the implications of Einstein's theory of relativity on traditional philosophical concepts of knowledge and understanding. Reichenbach specifically seeks to address the conflicts that arise between the principles of relativity and Kant's philosophy regarding aprioristic knowledge, thus exploring a fundamental reconceptualization of how we acquire knowledge about the physical world.  The opening of the text introduces the foundational premise that Einstein's relativity challenges the philosophical tenets historically held in modern thought. The author highlights that relativity undermines established notions of time and space, conflicting with earlier philosophical frameworks, particularly that of Kant, which posited a fixed geometric understanding of reality. Reichenbach sets out to investigate these philosophical contradictions and proposes a methodical analysis to reassess Kant's criteria for knowledge, aiming to establish whether Einstein’s theories necessitate revisions to our understanding of a priori knowledge in light of empirical observations. This approach positions the discussion of relativity not merely as a scientific endeavor but as a critical philosophical reevaluation.",
+  "subjects": [
+    "Science - Physics",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Relativity (Physics)",
+    "Einstein, Albert, 1879-1955"
+  ],
+  "locc": [
+    "QC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/57240",
+  "table_of_contents": [
+    "Einleitung",
+    "Die von der speziellen Relativitätstheorie behaupteten",
+    "Widersprüche",
+    "Die von der allgemeinen Relativitätstheorie behaupteten",
+    "Widersprüche",
+    "Erkenntnis als Zuordnung",
+    "Zwei Bedeutungen des Apriori und die implizite",
+    "Voraussetzung Kants",
+    "Widerlegung der Kantischen Voraussetzung durch die",
+    "Relativitätstheorie",
+    "Beantwortung der kritischen Frage durch die",
+    "wissenschaftsanalytische Methode",
+    "Der Erkenntnisbegriff der Relativitätstheorie als",
+    "Beispiel der Entwicklung des Gegenstandsbegriffes",
+    "Literarische Anmerkungen"
+  ],
+  "introduction": null,
+  "passages": [
+    "Bemerkt sei noch, daß in den Annahmen der speziellen Relativitätstheorie ein Widerspruch zum ~Kausalprinzip~ nicht enthalten ist. Im Gegenteil gewinnt hier die Kausalität eine Auszeichnung: solche Zeitfolgen, die als kausale Folgen anzusehen sind, sind nicht umkehrbar.",
+    "Man kann die Sonderstellung der gemischt quadratischen Form für das Linienelement auch folgendermaßen darstellen. Die die Metrik bestimmenden zehn Funktionen g{μν} sind nicht absolut festgelegt, sondern hängen von der Koordinatenwahl ab. Allerdings sind sie nicht unabhängig voneinander, und wenn vier von ihnen vorgegeben sind, sind die Koordinaten und auch die anderen sechs Funktionen bestimmt.",
+    "Aber wie ist es möglich, solche Zuordnung durchgängig zu erreichen? Indem man diese Frage aufwirft, stellt man sich auf den Boden der kritischen Philosophie; denn sie bedeutet nichts anderes als die ~Kant~ische Frage: Wie ist Erkenntnis der Natur möglich? Es wird unsere Aufgabe sein, die Antwort, die ~Kant~ auf diese Frage gab, mit den Resultaten der Relativitätstheorie zu vergleichen, und zu",
+    "Wir haben die Prinzipien, deren Unvereinbarkeit mit der Erfahrung durch die spezielle Relativitätstheorie behauptet wird, auf S. 15 zusammengestellt. Wir haben dort auch bereits ausgeführt, in welchem Sinne die Unvereinbarkeit zu verstehen ist. Hält man an der absoluten Zeit fest, so muß man bei der Extrapolation des Erfahrungsmaterials von dem normalen Verfahren abweichen.",
+    "Der ~Begriff des Apriori~ erfährt durch unsere Überlegungen eine tiefgehende Wandlung. Seine eine Bedeutung, daß der apriorische Satz unabhängig von jeder Erfahrung ewig gelten soll, können wir nach der Ablehnung der ~Kant~ischen Vernunftanalyse nicht mehr aufrecht erhalten. Um so wichtiger wird dafür seine andere Bedeutung: daß die aprioren Prinzipien die Erfahrungswelt erst konstituieren.",
+    "Das Verfahren, durch Transformationsformeln den objektiven Sinn einer physikalischen Aussage von der subjektiven Form der Beschreibung zu eliminieren, ist, indem es indirekt diese subjektive Form charakterisiert, an Stelle der ~Kant~ischen Analyse der Vernunft getreten."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

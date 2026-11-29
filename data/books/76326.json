@@ -1,0 +1,58 @@
+{
+  "gutenberg_id": 76326,
+  "title": "Onkikalastuksen opas",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Soini, Lauri, 1875-1919",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2025-06-16",
+  "description": "\"Onkikalastuksen opas\" by Lauri Soini is a practical guidebook on angling written in the early 20th century. It offers hands-on instruction for recreational freshwater fishing in Finnish waters, covering gear, bait, techniques, seasons, and species-specific tactics, from simple float-fishing to live-bait, longlines, winter methods, lures, and river fishing.  The opening of the guide explains why anglers succeed or fail, stressing careful tackle, natural presentation, and stealth. It then details equipment (rods, lines, floats, hooks, landing net), how to choose and rig them, and how to find and keep good bait—especially worms—and even store them over winter. Next come clear rules for timing (best months and hours), weather and wind, choosing productive spots (weed edges, structure, shade, inlets), and quiet conduct at the water. Species notes follow with concise tips for perch, pike, ide, bream, char, eel, rudd, tench, bleak, and roach, including bait choices and hook sizes. The text then introduces live-bait use and rigging, longlines (vela/selkärihma), setlines with floats or bank stakes (polokoukut), and ice fishing with setlines and jigs (pirkka/torkko). It closes this opening stretch with lure and trolling methods—trolling rods, spoon lures, feathered “flies,” artificial minnows—and begins a section on rapids fishing with natural baits and small lures, again emphasizing quiet, precise presentation.",
+  "subjects": [
+    "How To ...",
+    "Sports/Hobbies"
+  ],
+  "topic_subjects": [
+    "Fishing"
+  ],
+  "locc": [
+    "SH"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/76326",
+  "table_of_contents": [
+    "Onkikalastuksesta yleensä",
+    "Tavallinen onkikalastus",
+    "Onkivehkeet",
+    "Onkimadöt ja syötit",
+    "Onkiaika ja sää",
+    "Onkipaikka",
+    "Menettely ongella",
+    "Kalat",
+    "Täkykalastus",
+    "Vela eli selkärihma",
+    "Polokoukut",
+    "Talvikalastus",
+    "Uistinkalastus",
+    "Torkkovapa",
+    "Lusikkauistin",
+    "Perhosonget eli -uistimet",
+    "Keinotekoiset täkykalat",
+    "Uistaminen",
+    "Koskikalastus"
+  ],
+  "introduction": null,
+  "passages": [
+    "Vielä käytetään syötteinä eri kaloille puutoukkia, perhosentoukkia, muurahaisen munia, koppakuoriaisia, taikina- ja leipäpaloja, liotettuja ja keitettyjä herneitä, pieniä sammakoita y.m., mutta niistä mainittakoon lähemmin myöhempään; samoin puhutaan myöhemmin täkykaloista.",
+    "On katsottava, että ongessa on aina elävä mato, sillä kuolleesta ja varsinkaan kalojen pureksimasta eivät kalat enää niin välitä. Heti saatua kalan on aina paras muuttaa uusi mato vaikka entinen näyttäisikin vielä kelvolliselta, samoin hukkaan tärpätessä on katsottava, onko mato vioittunut tai onki jäänyt kärestä tai muualta paljaaksi.",
+    "Särkikin, suurempi, kelpaa syötäväksi, vaikka se on ylen ruotuinen. Niitä kyllä aina saa muita kaloja onkiessaan, mutta pienistä särensinteistä ei juuri ole muuksi kuin täkykalaksi.",
+    "Niin, kuten sanottu, täkykaloilla voi onkiakin, mutta tuotteliainta on täkyjen käyttö n.k. koukkukalastukseen, jota harjotetaan eri tavoin eri vuodenaikojen ja eri kalalajien mukaan.",
+    "Vela lasketaan tavallisesti iltaisin kuuden jälkeen ja koetaan s.o. katsotaan samoihin aikoihin tai hieman myöhempään seuraavana aamuna. Kokeneet kalastajat sanovat, ettei, paitsi lahnasiimaa, ole viisasta kokea koukkujaan liian varhain aamulla, sillä useimmat kalat ovat aamuvarhaiseen parhaalla ottotuulella.",
+    "tarvitaan hyvä, tukeva, renkailla ja kelalla varustettu n.k. torkkovapa. Sellaisen voi tehdä itsekin ja kelan tai rullan sijaan käyttää vavan tyvipuolessa myös kahta tappia, joiden ympärille siima kierretään. Mutta ostetut, taidokkaasti tehdyt vavat ovat tietysti mukavammat."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

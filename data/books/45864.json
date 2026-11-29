@@ -1,0 +1,54 @@
+{
+  "gutenberg_id": 45864,
+  "title": "La vie en France au moyen âge d'après quelques moralistes du temps",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Langlois, Charles Victor, 1863-1929",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2014-06-02",
+  "description": "\"La vie en France au moyen âge d'après quelques moralistes du temps\" by Ch.-V. Langlois is a historical account written in the early 20th century. The work examines the moralists of the medieval period in France, particularly focusing on literature written in the vernacular from the 12th to the 14th centuries. It aims to shed light on the societal, moral, and intellectual conditions of the time through the lens of these moralistic writings, arguing against the notion that they are dull or unworthy of study.  At the start of the text, the author discusses the motivation behind this new work, which complements his prior publication on French society as depicted in adventure novels. He addresses the importance of utilizing literary sources in historical analysis, arguing that they provide critical insights into the lives and thoughts of people from the past. The opening also highlights the distinction between original moralistic works and those that merely reiterate existing ideas, setting the stage for an analysis of selected texts and their authors that will follow in the book. Langlois indicates that he will present the perspectives of various moralists, illustrating the range of thought and style present in medieval French literature.",
+  "subjects": [
+    "FR Peuples et Sociétés",
+    "French Literature",
+    "History - European",
+    "History - Medieval/Middle Ages"
+  ],
+  "topic_subjects": [
+    "French literature -- To 1500 -- History and criticism",
+    "France -- Social life and customs -- To 1328"
+  ],
+  "locc": [
+    "DC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/45864",
+  "table_of_contents": [
+    "INTRODUCTION I",
+    "LE LIVRE DES MANIÈRES",
+    "LA BIBLE GUIOT",
+    "LA BIBLE AU SEIGNEUR DE BERZÉ",
+    "LE BESANT DE DIEU",
+    "CARITÉ, MISERERE",
+    "ROBERT DE BLOIS",
+    "LES QUATRE AGES DE L’HOMME",
+    "LES LAMENTATIONS DE MAHIEU",
+    "FAUVEL",
+    "GILLES LI MUISIS",
+    "INDEX DES NOMS PROPRES"
+  ],
+  "introduction": "Le présent ouvrage fait pendant à celui que j’ai publié en 1904: La Société française au moyen âge d’après dix romans d’aventure.\n\nJ’ai été amené à le composer au cours de mes études sur la littérature latine du moyen âge. Il est impossible d’étudier les moralistes du moyen âge qui ont écrit en latin sans s’occuper de ceux qui ont écrit en langue vulgaire. Ayant donc lu ou relu, à cette occasion, les écrits, en langue vulgaire de France, du XIIe, du XIIIe et du XIVe siècle, qui ont trait à des questions de morale, il m’a semblé naturel d’y puiser les éléments d’un livre du même genre que celui que, en des circonstances analogues, j’avais tiré des romans d’aventure.\n\nPlusieurs raisons m’ont décidé à prendre ce parti. D’abord, des raisons personnelles, accidentelles: parce que j’avais eu un vif plaisir à écrire le volume paru en 1904; parce que ce volume avait reçu l’accueil que j’aurais pu souhaiter, tant des hommes compétents que du public en général. Mais j’ai eu aussi des motifs plus sérieux.",
+  "passages": [
+    "Les malades et les infirmes, hospitalisés par les Convers de Saint-Antoine, lui répugnent profondément; il se moque d’eux, d’un ton brutal, en homme qui se porte bien:\n\nQui croit que la sont les vertuz 2012 Molt est malement deceüz; Ainz sont la ou li cors seinz est...",
+    "Tout aloit a nostre plesir. 449 Et je vi sovent avenir Que li uns des nos enchauçoit[233] Cent des lor, qui pris en avoit. Et, se il fuïst pour les cent, Il en fust blasmés durement[234].",
+    "Miserere mei, Deus! L’auteur s’est trop longtemps tu et abstenu de blâmer les maux qu’il a vus. Il va rompre le pain de sa parole à ceux qui en ont besoin. Il sait fort bien que, comme les malades préfèrent au pain les pommes sures, les fous n’aiment rien moins que l’on les «castoie». Lorsqu’ils voient qu’on s’apprête à les prêcher, ils filent, pour aller avec leurs pareils.",
+    "Les jours de fête, qu’elles ne soient ni trop «acointables» (familières), ni «vilainement gourdes» (empruntées). Encore vaudrait-il mieux qu’elles fussent un peu dédaigneuses que trop faciles à l’égard de ceux et de celles qui les entourent pour les servir. Privez sires fait fole mainie. «Moult afiert a fame qu’ele parole po,[556] car en trop parler dit on sovent folie».",
+    "Ne vous priseront une prune 1758 Se vous ne leur donnés souvent; C’est l’usage de leur couvent. Dons veult avoir la messagiere, La maistresse et la chamberiere Et la matrone et la compaigne...[638]",
+    "Les religieux qui ne mendient pas, mais qui ont rentes et seigneuries, noirs et blancs, devraient être morts au siècle;\n\nMort sont a Dieu et vif au monde (Fol. 9) Et mourir font religion. Che sont cil qui au siecle vivent; Tous jours y sont, tous i arrivent. Rien ne heent tant com le cloistre.... Il ont religious habit, Mes poi est de bien qui habit Aujourdui sous froc ne sous gonne[733]..."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

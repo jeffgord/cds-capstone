@@ -1,0 +1,43 @@
+{
+  "gutenberg_id": 61700,
+  "title": "El Tratado de París",
+  "subtitle": "Conferencias pronunciadas en el círculo de la Unión mercantil en los días 22, 24 y 27 de febrero de 1904",
+  "contributors": [
+    {
+      "name": "Montero Ríos, Eugenio, 1832-1914",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2020-03-29",
+  "description": "\"El Tratado de París\" by Eugenio Montero Ríos is a historical account composed of conferences held in 1904. The text provides a retrospective analysis of Spain’s colonial situation, particularly focusing on the loss of its American colonies, including the disastrous outcomes of the Spanish-American War and the dynamics that led to the signing of the Treaty of Paris. This examination delves into the political and social underpinnings of Spain's colonial policies and their ramifications in the Americas.  The opening of the work presents Montero Ríos addressing an audience, expressing his gratitude for their hospitality, and clarifying his intent as more of a historian than a political defender of colonial policies. He reflects on Spain's colonial history, detailing the evolution of its governance over its colonies while acknowledging the general public sentiment that attributes the responsibility for the loss of these territories to contemporary politicians. Montero Ríos emphasizes the historical context of unrest in colonies like Cuba, committing to exploring the full scope of events leading to the Treaty of Paris in subsequent discussions. His approach suggests a nuanced examination that aims to highlight not only the political failures but also the broader historical trends that dictated Spain's colonial fate.",
+  "subjects": [
+    "History - American",
+    "History - European",
+    "History - Modern (1750+)"
+  ],
+  "topic_subjects": [
+    "Treaty of Peace between the United States and Spain (1898 December 10)"
+  ],
+  "locc": [
+    "E660"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/61700",
+  "table_of_contents": [
+    "Conferencia I",
+    "Conferencia II",
+    "Conferencia III"
+  ],
+  "introduction": null,
+  "passages": [
+    "El Visitador Areche escribía á D. Fernando Mangino en 17 de Diciembre de 1777: «¡Ay, amado amigo! Qué cerca está de perderse todo aquí, no corrigiéndose estos execrables abusos, pues cuentan ya demasiados años, y están muy cerca de su trágico fin, si no se toma con preferencia su remedio».",
+    "Respecto al archipiélago filipino, más que esperanzas, envolvía gravísimos temores para España el Protocolo de Washington. Dentro de su cláusula tercera cabía la pérdida de la soberanía y aun algo peor: la pérdida de su dignidad y de su honor, que no quedaría á salvo, si los Estados Unidos, al amparo de aquel texto, se empeñaban en adquirir el derecho de una intervención permanente en el gobierno",
+    "»Quedan, por lo tanto, exceptuados de esta renuncia y transferencia, todos los bienes inmuebles radicantes en la isla de Cuba que correspondan en el orden civil al Estado, en concepto de su propiedad patrimonial, así como todos los derechos y bienes de cualquiera clase que sean, que, hasta la ratificación del presente Tratado, hayan venido pacíficamente poseyendo, en concepto de dueños, las",
+    "«Y á este propósito, deseo recordar las declaraciones en que los Comisarios americanos en nuestras conferencias han repetido, que no aceptarían artículo alguno que estipulase, que los Estados Unidos habían de tomar á su cargo las denominadas deudas coloniales de España.",
+    "»La Comisión americana se vió obligada á rechazar los artículos presentados por los Comisarios españoles, con relación á los contratos celebrados para las obras y servicios públicos. Tomó este acuerdo porque la naturaleza, la extensión y las obligaciones de estos contratos, son desconocidos de los Comisarios americanos, y de nuevo rechaza todo propósito de su Gobierno, de desconocer las",
+    "El último caso es el Tratado de París. En todos los demás fué unánime la condición; para conservar la nacionalidad, el ciudadano de la nación vencida ¡ah! tenía que abandonar el territorio cedido."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,52 @@
+{
+  "gutenberg_id": 65154,
+  "title": "Ranskan vallankumouksen sivistyselämästä",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Söderhjelm, Alma, 1870-1949",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Kallio, O. A. (Oskar Albin), 1874-1940",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2021-04-24",
+  "description": "\"Ranskan vallankumouksen sivistyselämästä\" by Alma Söderhjelm is a historical account written in the early 20th century. The book examines the social and cultural aspects of the French Revolution, particularly focusing on the roles of salons and clubs as venues for political discussions and philosophical influences during this tumultuous period. It delves into how these social gatherings facilitated the exchange of revolutionary ideas and fueled the shift from aristocratic society to democratic principles.  The opening portion of the work introduces the significance of salons in the 18th century as safe havens for Enlightenment philosophy, where women and intellectuals discussed ideas that contributed to the revolutionary spirit. Notable figures, such as M:me Condorcet and M:me Beauharnais, are mentioned as influential hostesses who transformed these spaces from mere social gatherings into important platforms for political discourse. The text presents a juxtaposition between the old aristocratic salons and the emergence of politically charged discussions that would characterize the Revolution, marking a profound shift in societal values and leading to the rise of radical reform ideas as the revolution unfolded.",
+  "subjects": [
+    "History - European",
+    "History - Modern (1750+)"
+  ],
+  "topic_subjects": [
+    "France -- History -- Revolution, 1789-1799",
+    "Paris (France) -- Social life and customs"
+  ],
+  "locc": [
+    "DC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/65154",
+  "table_of_contents": [
+    "Salongit",
+    "Klubit",
+    "Sanomalehdistö",
+    "Teatteri",
+    "Maalaustaide",
+    "Kirkko",
+    "Konventin reformit"
+  ],
+  "introduction": null,
+  "passages": [
+    "Ludvig XVI:nnen aikana oli klubilaitos Englannista tuotu Ranskaan. Mutta sen sijaan kun englantilaisilla klubeilla melkeinpä kaikilla oli seurallinen luonne, olivat ranskalaiset klubit alusta pitäen kokonaan valtiollisia. Monta niitä ei ollut olemassakaan ennen vallankumousta, ja niistä taas ei ollut monta, jotka jollakin tavoin olivat merkittäviä.",
+    "Täällä olivat myös useimmat kahvilat. Suuri joukko niistä oli ainoastaan salaisia pelihuoneita, mutta oli toisia, jotka omistivat kaiken harrastuksensa politiikalle. Niiden joukossa olivat tunnetuimmat Café Caveau, yksi vallankumouksellisia pesiä, Café Valois, feuillanttien kokouspaikka, Café Corazza, jossa jakobiiniklubia valmisteltiin ja jatkettiin ja jossa monet suurista vallankumouspäivistä",
+    "Pariisin kommuuni voi kyllä tehdä lopun rojalistisesta sanomalehdistöstä, mutta se ei voinut lopettaa yhteiskunnassa vallitsevaa hajaannusta. Sinä ajanjaksona, joka ulottuu 10 p:stä elok. 1792 girondistien kukistumiseen saakka, mikä voidaan laskea maaliskuusta 1793, vaikkapa se lopullisesti tapahtui vasta yli kaksi kuukautta myöhemmin, taisteltiin girondistisen sanomalehdistön, Brissotin ja",
+    "Layan L'ami des lois oli viimeinen yritys vastustaa näyttämöltä kommuunin, menestysvaliokunnan ja Robespierren hirmuvaltaa. Syksystä 1793 aina Thermidor-katastrofiin saakka heinäkuuhun 1794 ovat kaikki teatterit orjallisia; muutamia niistä ylläpitää vallankumouksellinen hallitus, joka itse valitsee näyteltävät kappaleet, mutta toisetkin ovat sen alttiita palvelijoita ja alistuvat mihin",
+    "Kun tahdotaan väittää että vallankumous muka oli hävittänyt taiteenharrastuksen ja vaikuttanut siihen vain vahingollisesti, on sellainen selvä erehdys. Päinvastoin tehtiin vallankumouksen aikana melkoisesti työtä taiteen ja sen etujen edistämiseksi.",
+    "Paljoa laajempi merkitys oli eräällä toisella konventin toimenpiteellä, mikä samalla olikin kaikkein vastakirkollisin ja vastakatolisin. Se oli revolutsionisen ajanlaskun, tasavaltaisen kalenterin, käytäntöön ottaminen lokakuussa 1793. Uudella ajanlaskulla ei ollut mitään yhteistä vanhan kanssa."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

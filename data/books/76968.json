@@ -1,0 +1,57 @@
+{
+  "gutenberg_id": 76968,
+  "title": "Straußenpolitik",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Zell, Th. (Theodor), 1862-1924",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2025-10-03",
+  "description": "\"Straußenpolitik :  Neue Tierfabeln\" by Th. Zell is a collection of popular zoological essays written in the early 20th century. The work challenges common “animal fables” and anthropomorphic assumptions, replacing them with evidence-based explanations from natural history and field observation. It examines the adaptive logic behind animal form and behavior, from hippos and giraffes to predators, domesticates, and birds, arguing that utility, ecology, and risk—not human-like motives—drive what animals do. The tone is skeptical yet accessible, appealing to readers who enjoy myth-busting about the natural world.  The opening of the book sets the program: a brief foreword promises a continuation of earlier myth critiques, then the author refutes “improvers” who claim nature botched the hippo and giraffe, showing why bulk, long legs, and browsing diets are advantageous and why zoo feeding misleads. He distinguishes shame from guilt, arguing animals likely lack shame but may show guilt or awareness, illustrated with dogs, goats, and an ape understanding consequences, while reinterpreting feline “embarrassment” as hunting limits or habit. He explains predators’ caution toward humans as rational risk-avoidance given our unpredictable weapons, not awe of upright posture, and notes how hunger or infirmity yields man-eaters. He disputes that only herd animals can be domesticated, contrasting tameable solitary species (lynx, cheetah) with dangerous or impractical herd species, and stresses danger, temperament, and human utility as the real factors. He recasts equine “nervousness” as justified vigilance of fleeing herbivores shaped by predation, illustrated by zebras, deer startling at sudden events, and the contrasting boldness of defensive bovines. Finally, he questions claims that animals “admire themselves” in mirrors, using a titmouse at a mirror to argue recognition is misread, before the discussion cuts off.",
+  "subjects": [
+    "Essays, Letters & Speeches",
+    "German Literature",
+    "Science - Biology",
+    "Nature/Gardening/Animals"
+  ],
+  "topic_subjects": [
+    "Psychology, Comparative",
+    "Animal behavior"
+  ],
+  "locc": [
+    "QL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/76968",
+  "table_of_contents": [
+    "Vorwort VII",
+    "Tiergestaltenverbesserer",
+    "Schämen sich manche Tiere?",
+    "Der Respekt der Raubtiere vor den Menschen",
+    "Können nur Herdentiere zu Haustieren gemacht werden?",
+    "Die angebliche Nervosität der Tiere",
+    "Gibt es Tiere, die sich spiegeln?",
+    "Tiere als Heuchler",
+    "Verstellungskünste bei Vogeleltern",
+    "Straußenpolitik",
+    "Wittern die Geier Tierleichen?",
+    "Die Schnepfe als angeblicher Mediziner",
+    "Sichtotstellen als Rettungsmittel",
+    "Das Wiedererkennungsvermögen bei Menschen u. bei Tieren",
+    "Anhang"
+  ],
+  "introduction": "Zu den vor zwei Jahren erschienenen Tierfabeln soll das vorliegende Buch eine Fortsetzung bilden. Was ich dort im Vorwort sagte, gilt auch hier: es sind nämlich nicht nur wirkliche Fabeln behandelt worden, sondern auch solche Fälle, deren Unwahrheit noch nicht völlig ausgemacht ist.\n\nObwohl jeder, der sich eingehend mit dem beschäftigt, was die uns umgebende Natur an Tieren und Pflanzen geschaffen hat, m. E. beinahe täglich einen neuen Grund zu größerer Bewunderung findet, so fehlt es nicht an Leuten, die einen ganz entgegengesetzten Standpunkt einnehmen. Fast mit einer gewissen Geringschätzung sprechen sie von den geschaffenen Gebilden, die deutlich durchblicken läßt, sie selber hätten die Sache viel zweckmäßiger gestaltet. Namentlich zwei Tiere sind wegen ihrer angeblichen Unzweckmäßigkeit kritisiert worden, das Nilpferd und die Giraffe. Da ich nirgends gelesen habe, daß diesen tadelnden Urteilen widersprochen wäre, so sei es in nachstehendem gestattet, den Beweis zu liefern, daß die Sache sich denn doch nicht so einfach verhält, wie die gelehrten Herren Kritiker vermeinen.\n\nÜber das Nilpferd schreibt ein berühmter Philosophieprofessor (~Lotze~, im Mikrokosmus, 2. Aufl. Bd. 2 S. 77): Wir bewundern die entsetzliche Stärke des Nilpferdes, aber in der Tat ist dies mehr eine zerstörende als eine arbeitende, und wir würden in Verlegenheit geraten, wenn wir entsprechend große Vorteile nachweisen sollten, die dieses schwierig verwendbare Kapital dem Tiere selbst in seinen natürlichen Lebensverhältnissen verschaffte.",
+  "passages": [
+    "Die Geschichte ist vollständig wahr und liefert ein bemerkenswertes Beispiel für die Fähigkeit des Affen, Wirkung und Ursache zu verbinden.\n\nMuß man somit bezweifeln, daß die Tiere ein Schamgefühl besitzen, so kann man ihnen doch nicht gut das Schuldbewußtsein absprechen.",
+    "Bei dem Hasten und Jagen, das der heutige Kampf ums Dasein mit sich bringt, ist es kein Wunder, daß ein großer Teil der Bevölkerung nervös ist. Weil die geistige Arbeit naturgemäß das Gehirn am meisten anstrengt, und in der Großstadt der Wettbewerb sich am fühlbarsten geltend macht, so ist die Nervosität des großstädtischen Kopfarbeiters beinahe typisch geworden.",
+    "»Bewegte man während dieser Vorgänge den Spiegel langsam gegen den Käfig, so daß das Spiegelbild sich zu nähern schien, so verwandelte sich die Stimmung unseres Tieres sofort, und mit dem Ausdruck größter Besorgnis begab er sich schleunigst auf die Flucht, sowie aber der Spiegel wieder zur Ruhe gekommen war, beeilte sich der Affe, mit seinem Gegenüber aufs neue anzubinden.",
+    "Selbst die so plumpe Eule ist Verstellungen nicht abgeneigt, wie ~Brehm~ betont. Sie blinzelt nur, um den Menschen zu täuschen. Denn sie möchte ihren Platz aus Furcht vor dem Gezeter kleiner Vögel nicht gleich aufgeben. Andere gebrauchen die List, daß sie ihre Gestalt derartig verschieben, daß sie einem alten, mit Moos und Flechten übersponnenen Astknorren auf das genaueste gleichen.",
+    "»Was ist die Ursache der Geierversammlungen?« fragt ~Georg Byam~, der diese Vögel in Mittelamerika jahrelang sehr genau kennen gelernt hat. »Liegt diese Ursache im Gesicht oder im Geruch? Viele achtbare Urteile haben sich allerdings für den Geruch entschieden, aber ich möchte dieser Meinung nicht ganz beistimmen und bin vielmehr der festen Überzeugung, daß das Urteil zugunsten des Gesichts",
+    "Dr. ~Heinroth~, der einer unserer vortrefflichsten Tierkenner ist, erklärte, daß er hier vor einem Rätsel stände, für das ihm jedes Verständnis fehlte. Kein Mensch sei imstande, unter zwanzig Entenmüttern eine bestimmte herauszufinden. Wohl bemerkt, handelt es sich hier um Wildenten, die im Gegensatz zu unseren zahmen Enten alle ganz gleich aussehen."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

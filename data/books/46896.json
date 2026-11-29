@@ -1,0 +1,40 @@
+{
+  "gutenberg_id": 46896,
+  "title": "Beitrag zur Beurteilung der Lehren Machs",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Musil, Robert, 1880-1942",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2014-09-18",
+  "description": "\"Beitrag zur Beurteilung der Lehren Machs: Inaugural-Dissertation zur Erlangung der Doktorwürde\" by Robert Musil is a scientific publication written in the early 20th century. This work serves as a dissertation aimed at obtaining a doctorate, focusing on the philosophical and methodological contributions of the physicist Ernst Mach. It likely discusses the implications of Mach's ideas on the nature of scientific inquiry, emphasizing the relationship between physical science and philosophical thought.  The opening of this dissertation introduces the task of reevaluating the role of natural science in addressing epistemological and metaphysical questions. Musil highlights a paradigm shift from philosophical speculation to a reliance on empirical findings in natural sciences. He presents a critique of traditional notions of causality and substance, advancing Mach's view that scientific laws are merely functional relationships rather than explanations of phenomena. This section sets the stage for a thorough analysis of Mach's theories and their relevance to contemporary philosophical discussions.",
+  "subjects": [
+    "Science - Physics",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Knowledge, Theory of",
+    "Science -- Philosophy",
+    "Mach, Ernst, 1838-1916"
+  ],
+  "locc": [
+    "Q"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/46896",
+  "table_of_contents": [],
+  "introduction": "Das Wort des Naturforschers wiegt schwer, wo immer heute erkenntnistheoretische oder metaphysische Fragen von einer exakten Philosophie geprüft werden. Die Zeiten sind vorbei, wo das Bild der Welt in Urzeugung dem Haupte des Philosophen entsprang. Die Philosophie sucht heute ihr Verhältnis zu der in so weitem Bereiche aufgedeckten Gesetzlichkeit der Natur, ihre Stellungnahme zu dem alten Suchen nach einer richtigen Fassung des Substanzbegriffes und des Begriffs der Kausalität, zu den Beziehungen zwischen Psychischem und Physischem usw. mit Berücksichtigung aller Mittel und Ergebnisse der exakten Forschung neu zu gestalten.\n\nMan kann daraus ermessen, was es bedeutet, wenn nun gerade ein Naturforscher mit der Behauptung auftritt, daß in diesem Streben nach philosophischer Orientierung -- (wenigstens in der Gestalt, die es meistens annimmt) -- trotz seines Anschlusses an die Naturwissenschaft fast ebenso viele Verkehrtheiten wie philosophische Fragestellungen liegen, und dies ungefähr durch folgende Thesen erhärtet, die eine Wand zwischen der Naturwissenschaft aufzurichten streben, welche die Philosophen meist ihren Untersuchungen zugrunde legen, und der Naturwissenschaft, die wirklich existiert.\n\n1. Alle Naturwissenschaft beschreibt bloß das Geschehene, statt es zu erklären. Zumal sind Naturgesetze nichts weiter als tabellarische Beschreibungen der Tatsachen bezw. mathematische Symbole, die solchen Tabellen äquivalent sind, und naturwissenschaftliche Theorien nichts als Zusammenhänge, in die wir solche Tabellen untereinander setzen; unter dem Gesichtspunkt der Erklärung nichts als umfassendere Unverständlichkeiten anstelle speziellerer. Weder das einzelne Gesetz noch die Theorie sagt mehr als auch die Kenntnis der zugrundeliegenden Erfahrungen für sich schon sagen würde.",
+  "passages": [
+    "Für diese skeptische Interpretation ist nun in erster Linie der Umstand anzuführen, daß Mach von einem Buche H. Kleinpeters, »Die Erkenntnistheorie der Naturforschung der Gegenwart«, sagt, daß dieses eine Darstellung sei, der er in allem Wesentlichen zustimmen könne[38], wobei dieses Buch in seinen allgemein erkenntnistheoretischen Darlegungen voll von Gedankengängen ist, wie wir sie zuletzt",
+    "Eine solche lediglich begriffliche Fassung der Tatsachen, die nichts Unwesentliches mehr enthält, nennt Mach eine direkte Beschreibung.[82] Hat man einmal den zu ihr strebenden Zug der Entwicklung erfaßt, so empfiehlt es sich überhaupt, sobald man der heuristischen Dienste der Hypothese entbehren kann, stets die indirekte Beschreibung durch eine direkte zu ersetzen.[83] »Wenn der Geometer die",
+    "Die Angriffe des vorigen Abschnitts richteten sich gegen bestimmte theoretische Gebilde, der, den wir jetzt darzustellen beginnen, ist geeignet, diese Ziele des wissenschaftlichen Denkens insgesamt in der Wurzel zu entwerten.",
+    "Oder sollte der Hinweis auf den allgemeinen Zusammenhang sie retten? Alle Zustände hängen voneinander ab, haben wir gehört. Ohnedies setzen die Begriffe die Gleichungen, die Gleichungen aber die Begriffe voraus.",
+    "3. Es könnte der Sinn auch dahin zielen, daß die Naturvorgänge, genau betrachtet, gesetzlos und regellos seien und nur bis zu einem gewissen (für praktische Bedürfnisse eben hinreichenden) Grade den Anschein des Gegenteils haben.",
+    "Es fragt sich nun, ob der phänomenale Dualismus wirklich, wie Mach meint, dem positiv Gegebenen nur so äußerlich angeheftet sei, oder ob er nicht doch notwendig darin liegt? Eines ist sicher, ist eine Erfahrungstatsache: die Elemente A B .., von denen Mach spricht, sind immer an das Vorhandensein von K L M gebunden, denn wo es beispielsweise keine Netzhaut gibt, dort gibt es auch keine Farbe,"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

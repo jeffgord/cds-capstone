@@ -1,0 +1,42 @@
+{
+  "gutenberg_id": 31634,
+  "title": "Le Projet Gutenberg (1971-2009)",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lebert, Marie",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2010-03-13",
+  "description": "\"Le Projet Gutenberg (1971-2009)\" by Marie Lebert is a historical account written in the early 21st century. This book chronicles the evolution of the Project Gutenberg, which began as a vision to create electronic versions of literary works for global dissemination. It compares the modern digital initiative to Gutenberg's revolutionary invention of the printing press in the 15th century, highlighting the impact of technology on the accessibility of knowledge.  The book delves into the inception of the Project Gutenberg, initiated by Michael Hart in 1971 with the digitization of public domain texts. It describes the growth and challenges faced by the project over the decades, including technological advancements, legal battles related to copyright, and expanding volunteer efforts for digitization. By 2009, the Project had exponentially increased its collection from a few texts to over 25,000 ebooks, demonstrating a commitment to making literature universally accessible. Lebert emphasizes the significance of this initiative in promoting free access to literature and its influence on the development of digital libraries, while also grappling with the complexities of copyright in a rapidly changing digital landscape.",
+  "subjects": [
+    "FR Services publics",
+    "FR Livres, Collections et Bibliophilie",
+    "History - Other",
+    "History - Modern (1750+)",
+    "Politics",
+    "Journalism/Media/Writing"
+  ],
+  "topic_subjects": [
+    "Project Gutenberg"
+  ],
+  "locc": [
+    "Z"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/31634",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "En août 1989, le Projet Gutenberg met en ligne son dixième texte, \"The King James Bible\", publiée pour la première fois en 1611 et dont la version la plus connue date de 1769. L'ensemble des fichiers de l'Ancien Testament et du Nouveau Testament représente 5 Mo (méga- octets).",
+    "Mis en ligne en octobre 2001, le 4.000e texte est \"The French Immortals Series\" (La série des Immortels français), dans sa traduction anglaise. Publié à Paris en 1905 par la Maison Mazarin, ce livre rassemble plusieurs fictions d’écrivains couronnés par l’Académie française, comme Emile Souvestre, Pierre Loti, Hector Malot, Charles de Bernard, Alphonse Daudet, etc.",
+    "Parallèlement, le Project Gutenberg Consortia Center (PGCC), qui avait été lancé en 1997 pour rassembler des collections de livres numériques déjà existantes et provenant de sources extérieures, est officiellement affilié au Projet Gutenberg en 2003.",
+    "Chose inquiétante à l’heure d’une société dite de l’information, le domaine public se réduit comme peau de chagrin. A une époque qui n'est pas si lointaine, 50% des oeuvres appartenaient au domaine public, et pouvaient donc être librement utilisées par tous. D'ici 2100, 99% des oeuvres seraient régies par le droit d’auteur, avec un maigre 1% laissé au domaine public.",
+    "(e) 1998 est la date d’un durcissement supplémentaire du copyright suite au développement rapide des technologies numériques et aux centaines de milliers d'oeuvres désormais disponibles sur CD et DVD et sur le web, gratuitement ou à un prix très bas.",
+    "Les résultats du Projet Gutenberg ne se mesurent pas seulement à des chiffres, qui restent assez modestes par rapport au nombre de livres imprimés appartenant au domaine public. Les résultats se mesurent également à l’influence du projet, qui est considérable."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

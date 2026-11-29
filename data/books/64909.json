@@ -1,0 +1,43 @@
+{
+  "gutenberg_id": 64909,
+  "title": "Les caravanes d'un chirurgien d'ambulances pendant le siége de Paris et sous la commune",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Joulin, Désiré Joseph, 1821-1874",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2021-03-23",
+  "description": "\"Les caravanes d'un chirurgien d'ambulances pendant le siège de Paris et sous la Commune\" by Dr. Joulins is a historical account written in the late 19th century. The narrative offers a firsthand look into the trials and tribulations faced by medical personnel, particularly surgeons, during the Siege of Paris and the subsequent political turmoil of the Commune. The book is centered on the experiences of a surgeon who recounts the challenges of providing emergency medical care amidst chaotic battlefield conditions, highlighting both the heroism and the bureaucracies that impinge on their efforts.  The opening of this account sets the scene in the midst of the military upheaval of the Paris siege, emphasizing the challenges faced by the medical corps as they organized emergency services to care for wounded soldiers. The author describes the chaotic environment where every individual took it upon themselves to contribute to the medical efforts in the absence of structured support, including humorous yet poignant interactions with his co-workers, the state of the injured, and the frustrations with bureaucratic incompetence. As the surgeon navigates the logistics of ambulance organization, he insists on maintaining independence in his operations, illustrating both the unpredictability of war and the deeply human impulse to provide care in desperate situations.",
+  "subjects": [
+    "History - European",
+    "History - Modern (1750+)",
+    "Health & Medicine"
+  ],
+  "topic_subjects": [
+    "Medicine, Military -- France",
+    "Paris (France) -- History -- Commune, 1871",
+    "Paris (France) -- History -- Siege, 1870-1871",
+    "Franco-Prussian War, 1870-1871 -- Personal narratives",
+    "Ambulance service -- France"
+  ],
+  "locc": [
+    "RD"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/64909",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Il commit, sans pudeur, cette incongruité à Avron, malgré les regards sévères de l'assistance, et sans se laisser toucher par l'exemple de son petit camarade qui enlevait avec vigueur l'autre voiture sur le plateau.",
+    "L'intendance, qui laissait nos soldats valides crever de faim et de misère, alors qu'ils avaient encore assez de voix pour faire retentir leur colère, osait prendre la responsabilité de nourrir de malheureux blessés qui ne pouvaient faire entendre leurs souffrances.",
+    "Ce que fit de très-bonne grâce le général; il me remit une carte spéciale qui me permettait de sortir de Paris ou d'y rentrer le jour et la nuit avec mes équipages, quand l'atmosphère avait ses nuages de poudre et ses orages de ferraille.",
+    "Je fis ma seconde excursion le jour de l'affaire, et je ne fus pas long à compléter mon chargement. Enfin mon troisième voyage eut lieu le lendemain de la bataille; j'allais chercher un regain de blessés que je savais être à la ferme de la Fouilleuse.",
+    "Les ambulances ont eu des morts, il est vrai, mais proportionnellement en fort petit nombre; en général d'humbles brancardiers, de dignes frères des écoles. On aurait dit que les projectiles allaient frapper les plus modestes pour que leurs victimes fussent plus vite oubliées.",
+    "Les Versaillais ne faisaient, bien entendu, aucun mal aux ambulanciers qui arrivaient au milieu d'eux, mais ils les utilisaient pour emmener leurs blessés.\n\nOn ne manqua pas de clabauder encore ce jour-là que les troupes de Versailles tiraient sur les ambulances; c'était bien sans le savoir, et la Commune pouvait revendiquer au moins la moitié des projectiles."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

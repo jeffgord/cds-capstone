@@ -1,0 +1,42 @@
+{
+  "gutenberg_id": 34633,
+  "title": "L'A. B. C. de l'aviation: Biplans et monoplans",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Gastine, Louis, 1858-1935",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2010-12-14",
+  "description": "\"L'A. B. C. de l'aviation: Biplans et monoplans\" by Louis Gastine is a scientific publication written in the early 20th century. The book explores the principles and technologies behind aviation, focusing specifically on different aircraft types such as biplanes and monoplanes, and providing readers with insights into early aviation developments.   The opening of the work establishes the context of human attempts to conquer flight, beginning with ballooning and evolving into the development of dirigibles and heavier-than-air craft. Gastine discusses the challenges faced in aerial locomotion, including limitations of altitude and atmospheric density, while introducing key concepts like buoyancy and air resistance. He emphasizes the importance of understanding the terminology associated with aviation, as well as the physics behind it, to clarify the journey of humanity toward successful flight. The early chapters set the stage for deeper explorations into the mechanics of flight and the historical figures instrumental in the field.",
+  "subjects": [
+    "Technology",
+    "FR Sciences et Techniques",
+    "History - European",
+    "History - Modern (1750+)",
+    "Science - Physics",
+    "Engineering & Technology"
+  ],
+  "topic_subjects": [
+    "Airplanes"
+  ],
+  "locc": [
+    "TL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/34633",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "En courant sur la pente de cette colline, il gagnait une vitesse déterminée qui lui permettait, lorsqu'elle devenait suffisante, d'être soulevé et de parcourir dans l'air une distance courte au début mais bientôt plus étendue.",
+    "BIPLAN WRIGHT.--gp, gouvernail de profondeur avant; P S, plans sustentateurs; pg, partie gauchissable des plans sustentateurs; H, hélices; G, gouvernail de direction latérale double.]",
+    "Se trouvant, plus tard, par rapport au vent V dans la position de la 4e image, c'est-à-dire sa marche étant orientée vers D^1, la déviation que lui fera subir le vent V le portera dans la direction indiquée par la flèche D^3, et le terrain fuira sous lui dans le sens de la flèche F^3,--de sa gauche à sa droite,--avec une vitesse de moins de 30 kilom.",
+    "Peu après, en mars, Hubert Latham succédait à Welferinger dans la conduite de ce monoplan et, promptement, réalisait des prouesses tout à fait sensationnelles.\n\nDès le mois de mai, il enlevait une série de passagers qui furent successivement MM. Demanest, Prunard, Labouchère, E. Bunau-Varilla, J. Gobron (Mourmelon).",
+    "Farman prend un passager (M. Archdeacon) et l'enlève pendant un parcours de 1.241 mètres, à Gand (Belgique), le jour même où Delagrange fait près de 13 kilomètres à Issy. Ensuite, cessant de raser le sol, il monte à 12 m. de hauteur, plus du tiers de l'altitude atteinte par les frères Wright l'année précédente (30 mètres).",
+    "Le MONOPLAN RÉGUILLARD est d'une construction particulière. Le dessous de ses plans et le gouvernail en bois plaqué sont gauchissables par la flexibilité du bois. Envergure, 10 mètres; largeur, 7 mètres; superficie, 20 mètres. Moteur Gnome de 50 HP. Poids, 400 kilogs."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

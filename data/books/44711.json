@@ -1,0 +1,61 @@
+{
+  "gutenberg_id": 44711,
+  "title": "Kertomuksia Suomen historiasta II",
+  "subtitle": "Kustaa Vaasa",
+  "contributors": [
+    {
+      "name": "Krohn, Julius, 1835-1888",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2014-01-19",
+  "description": "\"Kertomuksia Suomen historiasta II\" by Julius Krohn is a historical account written in the early 20th century. The book details the governance of Kustaa Vaasa and significant events during his reign, such as the Reformation in Finland, the rise of Protestantism, and the socio-political impacts on Finnish society. It aims to provide insights into the formative years that shaped modern Finnish identity and establishing Lutheranism as the dominant faith.  The beginning of this work introduces Pietari Särkilahti, a Finnish priest returning home after studying in Wittenberg, during a pivotal moment when the influence of the Catholic Church was under threat. His attempts to spread Lutheran ideas in an environment lacking strong episcopal authority serve as a catalyst for the Reformation's spread in Finland. The narrative progresses to discuss Kustaa Vaasa's political maneuverings and the implications of the Vesteroos decision, highlighting the king's strategic challenges in implementing reforms while navigating opposition from both the clergy and nobility. This sets the stage for understanding the complexities of Finnish history during the Reformation and the crucial role Kustaa Vaasa played in stabilizing his kingdom amidst growing religious and political shifts.",
+  "subjects": [
+    "History - European",
+    "History - Early Modern (c. 1450-1750)",
+    "History - Religious"
+  ],
+  "topic_subjects": [
+    "Finland -- History"
+  ],
+  "locc": [
+    "DK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/44711",
+  "table_of_contents": [
+    "Kustaa Vaasan hallitus",
+    "Pietari Särkilahti",
+    "Vesteroosin valtiopäiväpäätös",
+    "Vesteroosin päätöksen toimeenpano Suomessa",
+    "Katolisten kirkonmenojen poistaminen Suomesta",
+    "Suomalaisen kirjallisuuden alku",
+    "Uskonpuhdistuksen vaikutus",
+    "Kreivisota",
+    "Talonpoikaismetelit Ruotsissa Kustaa Vaasan aikana",
+    "Veljekset Eerikki ja Iivari Fleming",
+    "Kauppa ja elatuskeinot Kustaa Vaasan aikoina",
+    "Maanviljelys ja talonpoikainen kansa Kustaa Vaasan aikana",
+    "Suomen sydänmaiden asutus",
+    "Ruotsin ja Venäjän väli Kustaa Vaasan hallituksen alkupuolella",
+    "Venäläisten ensimäiset retket Suomeen",
+    "Jaakko Baggen retki Pähkinälinnaa vastaan",
+    "Venäläisten toinen käynti Viipurin edustalla",
+    "Rauhansovinto",
+    "Vähäisen tavoista uskonpuhdistuksen aikakaudella",
+    "Yleinen katsaus Kustaa Vaasan hallitukseen",
+    "Viiteselitykset"
+  ],
+  "introduction": null,
+  "passages": [
+    "Niin perinpohjainen oli kirkon omaisuuden ryöstö, että meille tuskin on säilynyt mitään kirkkojemme koristuksista katolis-ajalta. Kalliit astiat sulatettiin melkein kaikki ja lyötiin rahaksi. Messupukujen kulta- ja hopeakoristeet lienevät saaneen saman kohtalon. Itse rakennuksistakin, niinkuin olemme luostarien kohtalosta nähneet, moni purettiin.",
+    "Suurimpia syitä Suomen kansalle kiittää Luojaa armollisesta johdatuksesta on se, että me jo näin aikaiseen saimme omistaa itsellemme kristinuskon puhtaimman muodon. Ainoastaan niiden kansojen parissa, jotka luopuivat vanhasta, ihmislisäyksillä saastutetusta uskonnosta, on näet sivistys ja valistus voinut tulla koko kansan, niin alhaisten kuin ylhäistenkin omaksi.",
+    "Tämä tapaus herätti luultavasti Kustaan mielessä epäluuloa ja pelkoa Suomen talonpoikia kohtaan. Niinpä hän kerran kirjoitti ankarat varoitukset nuoremmalle pojallensa Juhanalle, joka myöhemmin asettui Suomeen asumaan.",
+    "Silloinkin, kun kuninkaan käskyt ja neuvot eivät suorastaan estäneet porvareita heidän mielitoimistaan, ne monasti tuntuivat rasittavilta. Sillä Kustaa Vaasa kohteli alamaisiaan aivan niinkuin isä pieniä, ymmärtämättömiä lapsiaan. Hän ei arvellut heidän osaavan tehdä yhtään mitään omin päin. Sentähden hän katsoi velvollisuudekseen neuvoa heitä kaikissa heidän asioissaan.",
+    "Vaikka nuo takasalot olivat laajoja, niin eivätpä ne kuitenkaan antaneet sovun sijaa ihmisten liialliselle ahneudelle. Vanhastaan oli riitaa Hämeen ja Satakunnan asukkailla savolaisten kanssa, jotka kävivät oman maakuntansa rajojen ulkopuolella naapuriensakin pyyntikankailla. Samallaisia riitoja oli myös Pohjan-Kyrön hämäläisten ja rantamaan ruotsalaisten välillä.",
+    "Nämät yllytykset ja vakuutukset tekivät lopun kuninkaan epäilyksestä. Viipurissa oleva sotavoima sai käskyn marssia Inkerinmaalle. Ylipäälliköksi asetettiin ruotsalainen Jaakko Bagge; hänen johdollansa komensivat suomalaiset Henrik Horn, Niilo Boije ja Klaus Horn kukin osastoansa."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

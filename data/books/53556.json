@@ -1,0 +1,57 @@
+{
+  "gutenberg_id": 53556,
+  "title": "Kuolema",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Maeterlinck, Maurice, 1862-1949",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Palola, Eino, 1885-1951",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2016-11-19",
+  "description": "\"Kuolema\" by Maurice Maeterlinck is a philosophical treatise written in the late 19th century. The work explores the profound and often misunderstood relationship humans have with death, intertwining reflections on existence, consciousness, and the nature of mortality. It aims to illuminate the often fearful perception of death, advocating for a more accepting and profound understanding of its role in life.  The opening of the text delves into the essence of death and its significance in human life, suggesting that rather than fearing death, one should learn from it to enrich understanding of living. Maeterlinck discusses the false relationships and misconceptions surrounding death, arguing that our fears stem from ignorance and avoidance. As he grapples with complex philosophical questions, he invites readers to confront their views on mortality and encourages a mindset that embraces the inevitability of death with curiosity rather than dread.",
+  "subjects": [
+    "Philosophy & Ethics",
+    "Nobel Prizes in Literature"
+  ],
+  "topic_subjects": [
+    "Death"
+  ],
+  "locc": [
+    "BD"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/53556",
+  "table_of_contents": [
+    "Maurice Maeterlinck",
+    "Väärä suhteemme kuolemaan",
+    "Tuhoutuminen",
+    "Tietoisuuden jälkielämä",
+    "Teosofinen otaksuma",
+    "Uusspiritistinen otaksuma. Henki-ilmestykset",
+    "Yhteys vainajien kanssa",
+    "Risti-ilmoitukset",
+    "Jälleensyntyminen",
+    "Tietoisuuden kohtalo",
+    "Äänettömyyden kaksi muotoa",
+    "Kohtalomme näissä äärettömyyksissä",
+    "Päätelmiä"
+  ],
+  "introduction": null,
+  "passages": [
+    "Uskontojen ulkopuolella on neljä välittömästi mahdollista ratkaisua: täydellinen tuhoutuminen, jälki-elämä nykyisine tietoisuuksinemme, jälkielämä minkäänlaisetta tietoisuudetta ja lopuksi jälkielämä yleisessä tietoisuudessa tai toisella tapaa tietoisena kuin mitä meille on tässä maailmassa suotu.",
+    "He ovat oikeassa, ja tältä kannalta heidän haudantakainen oikeutensa on paljon korkeampi kuin kristittyjen raakalaistaivaan tai hirmuisen helvetin, missä ikuisesti palkitaan tai rangaistaan useimmiten lapsellisia, auttamattomia tai satunnaisia vikoja ja hyveitä. Mutta se on kuitenkin, toistan sen, vain tunteellinen todiste, jolla todisteiden asteikossa on sangen alhainen paikka.",
+    "Niinkuin Myers oli hänkin luvannut palata kuolemansa jälkeen, ja luonteeltaan leikillisenä hän oli monta kertaa vakuuttanut rouva Piperille, että kun hän vuorostaan kohtaisi hänet, saisivat istunnot paljoa ratkaisevamman käänteen \"ja että siinä tulisi tiukat paikat\", koska hänellä oli enemmän kokemusta kuin muilla hengillä.",
+    "Tuntuu kuitenkin siltä, että vuodet, olkootpa ne menneitä tai tulevia, leviäisivät ajasta ja ruumiista vapautuneen olennon silmien edessä samalla tasolla. Voi siis sanoa, että todisteen kekseliäisyys kääntyy sitä itseään vastaan.",
+    "Tämä kaikki ei merkitse sitä, etteivät suggestio-ilmiötkin olisi täynnä arvoituksia, mutta se on toinen kysymys. Tällä hetkellä toteamme vain, että ongelma on melkein ratkaisematon ja tarkistus mahdoton.",
+    "Se on synkin ajatus, johon ihminen voi päästä. En luule, että siihen on tähän mennessä kylliksi syvennytty. Jos se todella olisi kumoamaton -- ja voidaanpa väittää, että se on -- jos siinä todella piilisi suuren arvoituksen äärimmäinen sana, olisi melkein mahdotonta elää sen varjossa."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

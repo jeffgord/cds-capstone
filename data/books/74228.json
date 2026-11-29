@@ -1,0 +1,44 @@
+{
+  "gutenberg_id": 74228,
+  "title": "Panthéon égyptien",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Champollion, Jean-François, 1790-1832",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Dubois, Léon Jean Joseph, 1780-1846",
+      "role": "Illustrator",
+      "order": 2
+    }
+  ],
+  "language": "fr",
+  "issued": "2024-08-11",
+  "description": "\"Panthéon égyptien : Collection des personnages mythologiques de l'ancienne Égypte\" is a scientific publication likely written in the early 19th century. The work appears to explore the rich tapestry of ancient Egyptian mythology, providing detailed descriptions of various deities and mythological figures, drawing on historical texts and monuments. The emphasis seems to be on cataloging and explaining the pantheon, supported by illustrations and hieroglyphic translations.  The opening of this work sets the stage by introducing the manuscript's incomplete state due to the author's premature death. It mentions the initial design for a larger collection, detailing various figures and their corresponding explanations. The text delves into the attributes and significance of several gods, such as Amon, highlighting their roles in Egyptian cosmology and worship, often accompanied by illustrations to aid in the understanding of these complex mythological entities. Overall, the opening offers a glimpse into the depth of ancient Egyptian religious beliefs and sets up a thorough exploration of the pantheon.",
+  "subjects": [
+    "Mythology, Legends & Folklore",
+    "History - Ancient"
+  ],
+  "topic_subjects": [
+    "Mythology, Egyptian",
+    "Gods, Egyptian"
+  ],
+  "locc": [
+    "BL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/74228",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "LE personnage symbolique, occupant la partie inférieure de la planche nº 5, est fort rarement reproduit sur les monuments Égyptiens de toutes les époques. Il est tiré, ainsi que sa légende, et les diverses couleurs qui couvrent les membres variés dont il se compose, d'un fragment de manuscrit sur toile appartenant à M. Dubois.",
+    "HÉRODOTE et plusieurs autres écrivains grecs conviennent qu'une partie de leur religion nationale leur est venue, soit directement, soit indirectement, des Égyptiens; à défaut même de cet aveu positif, il serait impossible, à mesure qu'on acquerra quelque document nouveau sur l'ancien culte de l'Égypte, de ne point reconnaître les nombreux emprunts que les instituteurs du culte des Grecs firent à",
+    "[195] Une momie de Cynocéphale, appartenant à feu Belzoni, et deux autres, faisant partie de la collection Drovetti, prouvent ce que nous avançons ici.",
+    "Nous ne savons encore comment caractériser l'espèce d'ornement attaché au collier que la déesse tient de sa main droite et semble montrer au Pharaon: un ornement semblable est fixé au cou du dieu Lune[256].",
+    "En étudiant avec soin les légendes hiéroglyphiques tracées à côté de ces images, j'ai reconnu qu'elles se rapportaient, sans aucun doute, à deux personnages mythiques bien distincts, puisque on lit dans les unes les titres: Grande Mère GÉNÉRATRICE DU SOLEIL[321], ou bien MÈRE DU SOLEIL[322]; et dans les autres, ceux de Grande Déesse Mère, FILLE DU SOLEIL.",
+    "La seconde forme divine du soleil, Atmou, en sa qualité de recteur des régions inférieures, était supposé exercer une influence directe sur la terre et ses habitants. Les rois lui payaient en particulier un tribut constant d'adorations et d'hommages, et les grands monuments témoignent de ces actes de piété des Pharaons par les titres mêmes que prennent ces princes dans les inscriptions qui les"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

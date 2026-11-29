@@ -1,0 +1,53 @@
+{
+  "gutenberg_id": 55640,
+  "title": "Atlas de poche des mammifères de la France, de la Suisse romane et de la Belgique",
+  "subtitle": "avec leur description, moeurs et organisation",
+  "contributors": [
+    {
+      "name": "Martin, René, 1846-1925",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2017-09-27",
+  "description": "\"Atlas de poche des mammifères de la France, de la Suisse romane et de la Belgique\" by René Martin is a scientific publication written in the early 20th century. This comprehensive atlas serves as a detailed guide to the mammals found in France, Switzerland, and Belgium, aiming to facilitate the identification and understanding of these species. It combines descriptive text with illustrations, providing insights into the behavior, organization, and ecological significance of various mammals.  The opening of this work introduces the reader to the diversity of mammalian life within the mentioned regions, highlighting both well-known and lesser-known species. Martin emphasizes the importance of recognizing these animals not only for their aesthetic appeal but also for their roles in agriculture and local ecosystems. He outlines the book's structure, detailing the two main parts: the first provides illustrations and descriptions of the key species, while the second offers a broader study on their biology and classification. The text assures readers that they will gain a deeper appreciation and knowledge of the mammals around them through this accessible atlas.",
+  "subjects": [
+    "FR Sciences et Techniques",
+    "Science - Biology",
+    "Nature/Gardening/Animals",
+    "Environmental Issues"
+  ],
+  "topic_subjects": [
+    "Mammals -- France",
+    "Mammals -- Switzerland",
+    "Mammals -- Belgium"
+  ],
+  "locc": [
+    "QL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/55640",
+  "table_of_contents": [
+    "PRÉFACE V",
+    "FAUNE DES MAMMIFÈRES PAR PROVINCES OU DÉPARTEMENTS VII",
+    "Notices explicatives des planches 1 à 48",
+    "Notions générales. Classification",
+    "Clé pour la détermination des ordres de Mammifères",
+    "Animaux domestiques",
+    "Table alphabétique",
+    "Table générale",
+    "Paris.--Imp. J. Mersch, 4 bis, avenue de Châtillon",
+    "Paris.--Chromotypographie Draeger"
+  ],
+  "introduction": "Les mammifères qui habitent la France, la Belgique et la Suisse sont, ou bien connus de tout le monde parce qu’on a souvent l’occasion de les rencontrer, comme par exemple le lièvre, le lapin, la souris; ou facilement reconnaissables quand on les aperçoit, comme l’écureuil, le hérisson, la taupe; d’autres sont exposés, vivants ou empaillés, dans les muséums et les jardins zoologiques, comme le sanglier, le cerf, le renard, et ceux qui ne les ont pas vus à l’état sauvage savent distinguer immédiatement ces formes caractéristiques. Mais il y en a beaucoup que le public connaît mal, soit parce qu’ils sont rares, comme le desman, le mouflon, le bouquetin, soit parce qu’il les confond plus ou moins entre eux et avec les espèces connues, comme les musaraignes, les loirs, les campagnols qui, à première vue, semblent voisins des rats. Il y a enfin tout le groupe des chauves-souris, si différentes les unes des autres et pourtant si difficiles à distinguer sans étude ou au moins sans guide. Nous espérons que, à l’aide du petit ouvrage que nous offrons au public, il sera aisé à nos lecteurs de reconnaître de suite tous les animaux qu’ils pourront avoir sous les yeux et qu’ils éprouveront le plaisir qu’on ressent quand on arrive, après un examen de quelques minutes, à donner son nom exact à la bête qu’on a devant soi.\n\nN’est-il pas véritablement utile de bien connaître la faune des pays que nous habitons, d’autant mieux que plusieurs des mammifères de France sont des gibiers servis journellement sur nos tables, que beaucoup de petits rongeurs sont des fléaux pour l’agriculture et que d’autres donnent des fourrures servant à nos vêtements.\n\nDans la première sont figurées et décrites nos principales espèces indigènes. Presque toutes les planches et couleurs ont été dessinées sur l’animal vivant, les autres, en très petit nombre, ont été faites sur des spécimens choisis au Muséum parmi les plus beaux et les mieux montés. En regard de chaque figure se trouve une description de l’espèce, de ses mœurs et de ses habitudes, ainsi que les documents indiquant son utilité ou les dégâts quelle peut causer à l’homme.",
+  "passages": [
+    "Durant tout l’automne, il récolte des provisions de glands, faînes, châtaignes, noix et noisettes, qu’il place ordinairement dans une cavité d’arbre, sous des racines ou sous de grosses pierres. Pendant l’hiver, il se cache dans son nid, souvent avec quatre ou cinq autres qui se serrent les uns contre les autres pour se réchauffer, car ils ne s’engourdissent pas.",
+    "Le Chat sauvage s’accouple quelquefois avec les chats domestiques qui ont repris dans les bois la vie errante, mais ces derniers, qui savent moins bien se défendre, périssent toujours rapidement de male mort. Toutefois, on trouve de loin en loin des chats qui sont évidemment des métis.",
+    "Vivant solitaires, ou par hardes de cinq à huit, les Cerfs et Biches sortent des bois à la nuit noire dans les champs de céréales, les pâturages et les taillis, et rentrent au fourré aux premières heures du jour, ou bien, à certaines saisons, font leur nuit dans les jeunes taillis.",
+    "Deux incisives à la mâchoire supérieure, quatre à la mâchoire inférieure. Oreilles non réunies, sans oreillons, mais très échancrées sur leur bord externe. Ailes courtes et larges. Pieds grands, minces, libres. En tout 32 dents.",
+    "4. Sommet de la tête très bombé, très élevé au-dessus du museau. Incisives supérieures séparées entre elles et séparées des canines. =Schreibersi=\n\n4. Sommet de la tête plat, peu élevé au-dessus du museau. Incisives supérieures accolées deux par deux de chaque côté à la canine correspondante. 5",
+    "Fourrure composée de poils longs et fins, de couleur brune un peu violacée, sous un pelage de poils très fins et très serrés.\n\nTête assez courte, oreilles petites et arrondies, yeux moyens; queue courte ou assez courte; corps très allongé; membres courts, marche presque digitigrade. 34 dents."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

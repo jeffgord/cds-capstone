@@ -1,0 +1,59 @@
+{
+  "gutenberg_id": 75091,
+  "title": "Tapojen historiaa",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Westermarck, Edward, 1862-1939",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Lehtonen, Joel, 1881-1934",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2025-01-12",
+  "description": "\"Tapojen historiaa: Kuusi akadeemista esitelmää\" by Edvard Westermarck is a collection of academic lectures written in the early 20th century. The work explores the history and significance of social customs across various cultural contexts, particularly focusing on the roles of men and women, family dynamics, and broader societal norms. Through this examination, Westermarck seeks to illuminate the roots of human behavior and civilization.  The opening of this work introduces the author's intention to delve into significant aspects of social customs, specifically the status of women in early cultures. Westermarck outlines his method of inquiry, emphasizing the importance of understanding customs as both habitual actions and codes of conduct that shape societal expectations. He discusses the complexities inherent in the roles assigned to men and women, touching on various forms of familial relationships, societal obligations, and their influences. This portion sets the stage for a detailed exploration of how customs are not only remnants of primitive societies but also continue to affect social interactions and values in contemporary cultures.",
+  "subjects": [
+    "History - Other",
+    "Gender & Sexuality Studies",
+    "Sociology"
+  ],
+  "topic_subjects": [
+    "Ethics",
+    "Anthropology",
+    "Ethics -- History"
+  ],
+  "locc": [
+    "BJ"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/75091",
+  "table_of_contents": [
+    "Ensimäinen esitelmä: Johdanto",
+    "Johdanto. — Naisen asema kulttuurin ala-asteilla",
+    "Toinen esitelmä:",
+    "Vanhemmat ja lapset",
+    "Kolmas esitelmä:",
+    "Velvollisuudet lähimäistä kohtaan",
+    "Neljiä esitelmä:",
+    "Muukalaisen asema",
+    "Viides esitelmä:",
+    "Elävien ja kuolleiden suhde",
+    "Kuudes esitelmä:",
+    "Uskonto ja magia"
+  ],
+  "introduction": null,
+  "passages": [
+    "Kokonaispäätelmänä voimme sanoa, että naisen asema alemmilla kultuuriasteilla on huomattavasti erilainen eri kansain keskuudessa. Eräillä kansoilla se on kieltämättä sangen surkuteltava, toisten keskuudessa taas oivallinenkin. Ja yleensä on se paljon parempi kuin tavallisesti on otaksuttu.",
+    "Mutta isällä ei ole perhettään kohtaan ainoastaan velvollisuuksia, vaan myöskin oikeuksia, joista äiti on usein osallisena huomattavassa määrin. Monesti näyttää siltakin, kuin isän oikeudet olisivat ristiriidassa hänen velvollisuuksiensa kanssa. Useiden kansain tapa sallii isän tappaa vastasyntyneen lapsensa, ja joskus se suorastaan velvoittaakin isän tekemään niin.",
+    "Jos vertailemalla tarkastelee, miten eri kansat käsittävät velvollisuuden puhua totta, niin näkee selvästi, kuinka väärä se käsitys on, että ihmissuku olisi muka joka suhteessa moraalisesti sikäli parantunut, mikäli se on edistynyt intellektuaalisessa kultuurissa. Moraalin historia ei ole ollut ainaista edistyskulkua niitä siveellisiä ihanteita kohti, jotka me tunnustamme korkeimmiksi.",
+    "Toisin on muukalaisen laita. Hänen asemaansa ei yhteiskunnan laajennusprosessi ensin laisinkaan koske. Kun tavan määräykset alkavat koskea yhä suurempaa ja suurempaa yksilöjoukkoa, ja kun yhteiskunta samalla kasvaa taajuudessa, jäävät sen ulkopuolella olevat yhtä oikeudettomiksi kuin ennenkin.",
+    "Tapaamme siis vielä meidänkin päivinämme sekä kansallisuusteoriassa että kansainvälisissä suhteissa sellaisten tunteiden ja mielikuvien jäännöksiä, jotka olivat vallalla silloin, kun kultuuri oli vielä kapaloissaan. Ilokseen ajattelee, että ne ovat menneiden aikain omaisuutta, eivätkä tulevaisuuden. Niissä ei ole ikuisuuden leimaa.",
+    "Tässä yhteydessä kannattaa myöskin mainita se yleinen tapa, ettei vainajan nimeä mielellään lausuta. Syytä tähän on etsitty käsityksestä, että kuollut tulee paikalle, jos kuulee mainittavan nimensä; mutta toisena syynä on epäilemättäkin kalmantartunnan pelko tai ainakin kauhea ja kolkko idea-assosiatsioni, joka meilläkin saa monet haluttomiksi lausumaan kuolleen sukulaisen nimeä."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,41 @@
+{
+  "gutenberg_id": 55356,
+  "title": "Bolshevismi ja olot Venäjällä",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Rauhala, K. N. (Kalle Nikodemus), 1887-1937",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2017-08-14",
+  "description": "\"Bolshevismi ja olot Venäjällä\" by K. N. Rauhala is a historical account written in the early 20th century. This work discusses the conditions in Russia during and following the Bolshevik Revolution, attempting to provide an in-depth analysis of both the political landscape and the social repercussions of the new regime. The author seems to focus on the various sources of information regarding the state of affairs in Bolshevik Russia, aiming to separate factual information from propaganda and sensationalism.  The opening of the text establishes the context of the author’s discourse as a response to the general confusion surrounding the Russian Revolution and its aftermath. Rauhala reflects on the discrepancies in reports about the conditions in Russia, citing numerous instances where misinformation has prevailed over the truth. He expresses a clear intent to sift through the available data, utilizing both Bolshevik and anti-Bolshevik sources, to form a coherent perspective that would equip readers with reliable insights about the developing situation in Russia. Rauhala's initial remarks lay a foundation for a comprehensive exploration of the socio-political theories of communism as practiced by the Bolsheviks, as well as their practical implications.",
+  "subjects": [
+    "History - European",
+    "History - Modern (1750+)"
+  ],
+  "topic_subjects": [
+    "Communism -- Soviet Union",
+    "Soviet Union -- Social conditions",
+    "Soviet Union -- History"
+  ],
+  "locc": [
+    "DK",
+    "HX"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/55356",
+  "table_of_contents": [],
+  "introduction": "Venäjän vallankumouksesta ja olojen kehityksestä Venäjällä on nyt jo tavallaan tullut yleismaailmallinen kysymys, joka liikuttaa ei ainoastaan politikkojen, vaan suorastaan kansojen mieliä Amerikaa ja Japania myöten. Mikä olisi sen vuoksi luonnollisempaa, kuin että me, jotka elämme suorastaan tämän vallankumouksen niin sanoakseni \"tuulen suussa\", aivan tämän \"suuren arvoituksen\", niinkuin Venäjän oloja on nimitetty, äärellä -- että me olisimme koettaneet hankkia mahdollisimman tarkat ja luotettavat tiedot oloista ja asiain kehityksestä Venäjällä. Tähän ei mielestäni käske pelkkä teoreettinen totuuden rakkaus, vaan suorastaan oma etu. Sillä sanottakoon mitä tahansa: politiikassakin on sellainen toiminta vankinta, joka nojaa täsmällisiin tietoihin, tarkkaan harkintaan ja voimakkaaseen tahtoon. Olkoon teon takana kuinka voimakas viha, rakkaus, innostus tai halveksunta tahansa, on se aina hiedalle rakennettu, ellei sitä samalla ohjaa tieto ja kylmä harkinta, ennakkoluuloton harkinta.",
+  "passages": [
+    "Vapaa kansanvaltio, josta sosialistitkin ovat joskus puhuneet, on, lausuu Lenin, järjettömyyttä. Sillä silloin kun on valtio, ei ole vapautta ja kun vapaus saapuu, kuolee valtio. Nykyinen demokraattinenkin valtio on porvarillista demokratiaa, joka ei laajentamallakaan muutu proletariaatin demokratiaksi.",
+    "Olen tässä kuvaillut vain venäläisen kommunismin ohjelmaa. Aikaisemmin mainitsemani Eduard Palyin hahmoittelema ohjelma on luonteeltaan hiukan toinen ja tärkeissä kohdissa venäläisestä eroava. En puutu siihen lähemmin.",
+    "Tätä hajaantumista, nurkkakuntaisuutta ja penseyttä edistämään saapuivat vielä holshevikijohtajat ulkomailta. Huhtikuussa sivuuttivat Lenin, Sinovjev, Radek y.m. Tukholman matkalla Venäjälle. Fredrik Ström kertoo, että kun hän meni, matkustajain levätessä Tukholmassa muutaman tunnin, Leninin luo, tapasi hän hänet Pohjois-Europan karttaa tutkimassa.",
+    "Suunnattomia ryöstöjä tehtiin elokuussa Moskovassa ainakin 5 kpl. Työttömyysavustuskassa, 400,000 ruplaa, ryöstettiin 15. elokuuta Moskovan vilkasliikkeisimmällä paikalla. Osuuskuntien keskuskassasta ryöstettiin 5 milj. ruplaa. Kurskin aseman kassa, 1 1/2 milj. ruplaa, ryöstettiin kadulla, kun sitä kuljetettiin pääkassaan. Itse sotakomissariaatista ryöstettiin yöllä 19. elok. vasten kassa.",
+    "2. Rappio ei ole ainoastaan väärän järjestömuodon, väärän hallinnon, ei ainoastaan henkilökunnan alenneen työtehon syy, vaan se on myöskin hallinnon vaihtelevaisuuden syy.",
+    "\"Me bolshevikit olimme maan sosialisoimislakia vastaan, mutta me kirjoitimme sen alle kuitenkin, koska me emme tahtoneet asettua vastustamaan talonpoikaisväestön enemmistön tahtoa. Enemmistön tahto on meille aina velvoittava, ja tämän tahdon vastustaminen olisi -- vallankumouksen pettämistä. Me emme tahtoneet tarjota talonpojille sille vierasta ajatusta maan tasaisen jaon merkityksettömyydestä."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

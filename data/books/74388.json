@@ -1,0 +1,43 @@
+{
+  "gutenberg_id": 74388,
+  "title": "Juutalaiset ja me",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Tallqvist, Knut Leonard, 1865-1949",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2024-09-07",
+  "description": "\"Juutalaiset ja me\" by Knut Leonard Tallqvist is a scholarly publication written in the early 20th century. This work addresses the legal status and societal position of Jewish communities, particularly focusing on the challenges and prejudices they face in Finland. It explores the origins and implications of antisemitism, as well as aspects of Jewish religion and ethics, with a clear intent to improve understanding and treatment of Jewish people.  The opening of the work sets a serious tone, presenting a discussion on the contemporary relevance of Jewish legal rights in society. Tallqvist reflects on the need for reform regarding the treatment of Jews and highlights the various attitudes towards their community, establishing a historical context for antisemitism that traces its roots back to religious intolerance and economic envy. He introduces key themes such as the role of the Talmud in shaping Jewish ethics and identity, and critiques the misconceptions surrounding Jewish beliefs, suggesting that understanding these aspects is vital in addressing the biases faced by Jews in Finland and beyond.",
+  "subjects": [
+    "History - Other",
+    "Religion/Spirituality",
+    "Sociology"
+  ],
+  "topic_subjects": [
+    "Jews",
+    "Judaism -- Introductions"
+  ],
+  "locc": [
+    "BM"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/74388",
+  "table_of_contents": [
+    "Talmud ja juutalaisuuden siveysoppi",
+    "Antisemitismi"
+  ],
+  "introduction": null,
+  "passages": [
+    "Sulkuna juutalaisten kehitykselle vaikutti sekin seikka, että laajoissa juutalaispiireissä menetettiin historiallinen käsitys Talmudista oikeuslähteenä. Tosin eivät sen opit ole saaneet tuota virallista pyhitystä, joka liittyy kristinopin dogmeihin, — ehkä vain siksi, että juutalaisuudelta puuttui ja yhä puuttuu julkinen, yhtenäinen johto.",
+    "Surullisempaa on se, että juutalaiset meidänkin päivinämme ovat pitäneet sopivana levittää mitä halpamaisimpia kristillisvihamielisiä kirjoituksia painoistaan ja että kristinuskoa solvataan mitä häikäilemättömimmin eräissä juutalaisissa sanomalehdissä. Tuollaisen voi ainakin osittain selittää antisemiittien hälyytyshuutojen kaiuksi.",
+    "Yhdessä lähimäisenrakkauden kanssa on myös hyväntekeväisyys, yksi juutalaisuuden kauneimpia puolia. Siihen kehotetaan kaikkialla Vanhassa Testamentissa ja sillä tarkoitetaan Talmudissa (Sota 14 a) opin alkua ja loppua. Se hyväntekeväisyys, joka oli ensimäisten kristittyjen paratta tunnusmerkkejä, oli epäilemättä perintöä juutalaisuudelta.",
+    "Ylipäänsä näyttää siltä, kuin juutalaisvihamielinen liike olisi kehittynyt ja kasvanut käsikädessä katolisen kristinuskon levenemisen kanssa. Siksi selitetäänkin usein keskiajan juutalaisvainot kirkon suvaitsemattomuudesta lähteneiksi. Vaikka tämä selitystapa onkin oikeutetumpi kuin rotueroavaisuuteen perustuva teoria, olisi kuitenkin väärin laskea syy yksinomaan kristittyjen niskoille.",
+    "Tärkeämpää on se, että juutalaisia nykyään tuskin voidaan pitää seemiläisten tyypillisimpinä edustajina; onpa nykyisen katsantokannan mukaan juutalaisten seemiläisyys hyvinkin epäilyn alaista.",
+    "Joissakin Jesajan kirjassa olevissa eskatologisissa runoelmissa on kansallinen ylpeys lentokykyisin ja kiitää eteenpäin naiivin mielikuvituksen siivillä, viehättäen lapsellisella koomillisuudellaan. Siinä kerrotaan, kuinka pakanat aikojen täyttyessä voittokulussa kantavat hajaantuneet Israelin lapset Sijjoniin hartioillaan tai vievät heidät vaunuilla, hevosilla, paareilla, muuleilla ja kameleilla"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

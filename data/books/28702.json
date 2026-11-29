@@ -1,0 +1,54 @@
+{
+  "gutenberg_id": 28702,
+  "title": "Avicenne",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Carra de Vaux, Bernard, 1867-1953",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2009-05-06",
+  "description": "\"Avicenne\" by Bernard Carra de Vaux is a historical account written in the early 20th century. The work explores the philosophical movement in the Islamic orient during the era of Avicenne, also known as Ibn Sina, highlighting his contributions and the context of thought surrounding him. The text delves into the intricacies of philosophy, theology, and metaphysics as they were understood and developed in the Islamic world.  The opening of \"Avicenne\" introduces the reader to its foundational premise, emphasizing that the book is not solely focused on Avicenne's philosophical system, but rather on the broader philosophical movement that evolved in the East between the advent of the Hegira and Avicenne's death. The author outlines the key scientific disciplines that will be addressed in the text—specifically logic, physics, psychology, and metaphysics—and stresses the need for readers to approach the subject matter without bias, allowing ideas to unfold naturally. The introduction also sets the stage for a discussion on the dogmatic themes present in the Quran, and the philosophical responses that arose from these teachings, marking the beginning of a detailed examination of Avicenne's impact on Muslim philosophy.",
+  "subjects": [
+    "FR Philosophie, Religion et Morale",
+    "Biographies",
+    "History - Religious",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Avicenna, 980-1037",
+    "Philosophy, Arab"
+  ],
+  "locc": [
+    "B"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/28702",
+  "table_of_contents": [
+    "La théodicée du Coran",
+    "Les Motazélites",
+    "Les Traducteurs",
+    "Les Philosophes et les Encyclopédistes",
+    "Avicenne.--Sa vie et sa bibliographie",
+    "La logique d'Avicenne",
+    "La physique d'Avicenne",
+    "La psychologie d'Avicenne",
+    "La métaphysique d'Avicenne",
+    "La mystique d'Avicenne",
+    "Concordance des dates musulmanes et chrétiennes de l'hégire à la mort",
+    "d'Avicenne"
+  ],
+  "introduction": "Ce volume n'est pas consacré au seul système d'Avicenne, mais à la description de toute une partie du mouvement philosophique qui s'est produit en Orient entre l'hégire et la mort d'Avicenne, mouvement où le système de ce philosophe apparaît comme un point culminant. A côté des sectes et des écoles dont il est question dans ce livre, s'en trouvent d'autres qui en sont restées exclues: les écoles théologiques; les sectes politiques et mystiques. La théologie n'y est présente qu'au début comme point de départ, et, dans le courant de l'exposition, sous forme de métaphysique. De la politique, il est traité sommairement dans les passages où est dessiné le cadre historique dans lequel se sont mus nos héros; il est aussi parlé un peu, en divers endroits, de la politique comme d'une science distincte faisant partie de la philosophie, selon la tradition grecque. Quant à la mystique, souvent nos auteurs nous conduiront jusqu'à son seuil; mais nous refuserons de nous y engager, et quoique forcés d'en dire quelques mots pour achever la métaphysique, nous ne l'étudierons pas comme système indépendant.\n\nLes sciences dont nous aurons spécialement à nous occuper sont: d'abord la logique qui, délaissée aujourd'hui, tint une grande place dans la philosophie de ce temps; puis, étroitement liées ensemble, la physique, la psychologie et la métaphysique. Les trois chapitres que nous consacrerons à ces dernières sciences, précédés d'une introduction logique, suivis d'un complément mystique, représenteront l'essentiel du système auquel a abouti le mouvement de pensée qui fait l'objet de ce livre.\n\nNous demandons au lecteur qu'il veuille bien aborder cet ouvrage sans parti pris; il sera bon qu'il se laisse conduire par nous comme nous nous sommes nous-mêmes laissé conduire par nos auteurs. Dans un domaine scientifique encore aussi peu connu du public que la philosophie arabe, les divisions du sujet et les problèmes qu'il comporte ne doivent pas être posés à priori; il faut plutôt attendre qu'ils se dessinent d'eux-mêmes, au fur et à mesure des progrès de l'étude.",
+  "passages": [
+    "Cette école, dite école des Perses, se laissa ensuite envahir par le Nestorianisme, et l'empereur Zénon la ferma en 489. Les maîtres et les disciples restés attachés à l'hérésie de Nestorius s'exilèrent; ils se réunirent sur d'autres points, notamment à Nisibe en territoire persan[21].--A Djondisâbour, dans la province perse de Khouzistan, le roi Khosroës Anochirwan fonda, vers l'an 530 du",
+    "[Note 78: Édition citée ci-dessus, faisant partie des Beiträge zur Geschichte der philosophie der mittelalters, publiés par Cl. Baeumker et G. F. von Hertling, Band II, Heft V, Münster, 1897.]",
+    "Nous connaissons la vie d'Avicenne par une source excellente, qui a peu d'analogues dans la littérature arabe. C'est une biographie que le philosophe lui-même rédigea et qui fut recueillie et achevée par son disciple el-Djouzdjâni. Ibn abi Oseïbia nous a conservé ce précieux document[102]; nous ne pouvons mieux faire que de le reproduire en majeure partie.",
+    "Nous avons vu dans la définition même de la logique que la science était faite de représentation et de persuasion. Avicenne, qui ne fut pas moins pénétrant psychologue que délié logicien, a montré dans sa logique que ces deux éléments sont intimement unis, et qu'ils se mêlent dans une étroite collaboration à tous les degrés du travail de l'esprit.",
+    "La formative est suivie par une faculté qui ressemble à un embryon d'intelligence, bien qu'il ne faille pas oublier qu'elle n'est, comme tout ce groupe de puissances, qu'une faculté animale. On appelle cette puissance la cogitative (el-mofakkirah) et aussi l'imaginative (el-motakhayilah) et encore la collective (el-mokallidah).",
+    "Avicenne, dans ce passage, a surtout identifié l'intelligence et la cause; en un autre endroit, il identifie surtout l'être et l'intelligence."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

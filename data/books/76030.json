@@ -1,0 +1,68 @@
+{
+  "gutenberg_id": 76030,
+  "title": "Minha formação",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Nabuco, Joaquim, 1849-1910",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "pt",
+  "issued": "2025-05-06",
+  "description": "\"Minha formação\" by Joaquim Nabuco is an autobiographical memoir written in the late 19th century. The work focuses on the intellectual, political, and moral development of the author, a prominent Brazilian thinker, diplomat, and abolitionist. Through personal reminiscences, Nabuco explores the formation of his liberal ideals, his relationship with Brazilian and European culture, and the major influences and events that shaped his worldview. The book offers readers insight into both the individual experience of self-formation and broader reflections on Brazilian society, politics, and identity during a transformative era.  The opening of \"Minha formação\" introduces Nabuco's motivations for uniting his memoirs, composed over several years with evolving perspectives, and addresses his children as dedicatees. In the preface, he anticipates mixed responses to his work—acknowledging personal contradictions and shifts—but stresses the sincerity of his account. The narrative then moves into childhood and early academic experiences, recounting the influence of his father’s liberalism, encounters with political and literary figures, and the formative impact of key texts—especially Bagehot’s writings on constitutional monarchy. Nabuco describes his oscillations between liberal, republican, and monarchist sympathies, connecting his personal growth to the broader political shifts in Brazil and Europe. Throughout, he reflects on his intellectual curiosity, cosmopolitan interests, and eventual gravitation toward causes like abolition, demonstrating how these experiences and influences laid the groundwork for his later public life.",
+  "subjects": [
+    "Biographies"
+  ],
+  "topic_subjects": [
+    "Nabuco, Joaquim, 1849-1910",
+    "Statesmen -- Brazil -- Biography",
+    "Brazil -- Politics and government -- 1822-1889"
+  ],
+  "locc": [
+    "F2501"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/76030",
+  "table_of_contents": [
+    "Prefacio VII",
+    "Collegio e Academia",
+    "Bagehot",
+    "1873. Na Reforma",
+    "Attracção do Mundo",
+    "Primeira viagem á Europa",
+    "A França de 1873-74",
+    "Ernest Renan",
+    "A crise poetica",
+    "Addido de Legação",
+    "Londres",
+    "32, Grosvenor Gardens",
+    "Influencia ingleza",
+    "O espirito inglez",
+    "Nova-York (1876-77)",
+    "O meu diario de 1877",
+    "Traços Americanos",
+    "Influencia dos Estados-Unidos",
+    "Meu Pae",
+    "Eleição de deputado",
+    "Massangana",
+    "A abolição",
+    "Caracter do movimento.--A parte da dynastia",
+    "Passagem pela politica",
+    "No Vaticano",
+    "O barão de Tautphœus",
+    "Os ultimos dez annos",
+    "Paris.--GARNIER IRMÃOS, 6, rue des Saints-Pères. 429.5 1900"
+  ],
+  "introduction": "A maior parte de Minha Formação appareceu primeiro no Commercio de S. Paulo, em 1895; depois foi recolhida pela Revista Brazileira, cujo agasalho nunca me faltou... Os capitulos que hoje accrescem são tomados a um manuscripto mais antigo. Só a conclusão é nova. Na revisão, entretanto, dos diversos artigos foram feitas emendas e variantes. A data do livro para a leitura deve assim ser 1893-99, havendo nelle idéas, modos de vêr, estados de espirito, de cada um d’esses annos. Tudo o que se diz sobre os Estados-Unidos e a Inglaterra foi escripto antes das guerras de Cuba e do Transvaal, que marcam uma nova éra para os dois paizes. Algumas das allusões a amigos, como a Taunay e a Rebouças, hoje fallecidos, foram feitas quando elles ainda viviam. Foi para mim uma simples distracção reunir agora estas paginas: seria, porém, mais do que isso uniformal-as e querer eliminar o que não corresponde inteiramente ás modificações que soffri desde que ellas primeiro foram escriptas.\n\nAgora que ellas estão deante de mim em fórma de livro, e que as releio, pergunto a mim mesmo qual será a impressão d’ellas... Está ahi muito da minha vida... Será uma impressão de volubilidade, de fluctuação, de dilettantismo, seguida de desalento, que ellas communicarão? Ou antes de consagração, por um voto perpetuo, a uma tarefa capaz de saciar a sêde de trabalho, de esforço e de dedicação da mocidade, e sómente realisada a tarefa da vida, saciada aquella sêde,--ainda mais, transformada por um terremoto a face da epocha, creado um novo meio social, em que se tornam necessarias outras qualidades de acção, outras faculdades de calculo para luctas de diverso caracter,--a renuncia á politica, depois de dez annos de retrahimento forçado, e deante de uma seducção intellectual mais forte, de uma perspectiva final do mundo mais bella e mais radiante?... Sed magis gratiarum actio...",
+  "passages": [
+    "Nós, brasileiros, o mesmo póde-se dizer dos outros povos americanos, pertencemos á America pelo sedimento novo, fluctuante, do nosso espirito, e á Europa, por suas camadas estratificadas. Desde que temos a menor cultura, começa o predominio destas sobre aquelle.",
+    "Esse processo de idealisação, pelo qual a fórma monarchica se incorporou á minha consciencia esthetica, se associou á minha idéa de arte, é o principal trabalho politico que se opera em mim desde o anno de 1873 até o anno de 1879, em que tomei assento na Camara. Nesse intervallo, eu tinha voltado á Europa e vivido um anno nos Estados-Unidos.",
+    "Em relação á monarchia do Brazil aquelle toque do espirito inglez bastou para traçar-me uma linha de que eu não poderia afastar-me, mesmo querendo. Era um ponto de honra intellectual, um caso de consciencia patriotico definitivamente resolvido em meu espirito, aos vinte e tres annos.",
+    "Não havia perigo de que eu adquirisse essa idiosyncrasia americana: era evidente para mim que ella era o resultado das condições em que o paiz crescêra e que, si a independencia tivesse sido feita com um principe inglez, como a nossa foi feita com o herdeiro do throno, os Estados-Unidos, em um seculo de progresso e de adeantamento, teriam desenvolvido para com a sua casa reinante o mesmo",
+    "A noite da morte de minha madrinha é a cortina preta que separa do resto de minha vida a scena de minha infancia. Eu não imaginava nada, dormia no meu quarto com a minha velha ama, quando ladainhas entrecortadas de soluços me accordaram e me communicaram o terror de toda a casa.",
+    "«De todos os dons postos aos pés de Leão XIII o tributo do Brasil sob a fórma d’esses libertos christãos, que tomam de longe parte em sua glorificação universal, é talvez a unica offerta que terá feito derramar ao Santo Padre lagrimas de reconhecimento."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

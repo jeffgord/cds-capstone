@@ -1,0 +1,41 @@
+{
+  "gutenberg_id": 11899,
+  "title": "Meetkundig Schoolboek",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Sluijters, Hendrik, 1807-1859",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "nl",
+  "issued": "2004-04-01",
+  "description": "\"Meetkundig Schoolboek\" by Hendrik Sluijters is a mathematical textbook likely written in the mid-19th century. The book serves as a practical guide to geometry, aiming to provide students, particularly those in rural and less privileged educational settings, with foundational knowledge and exercises in geometric principles.  The opening of the book sets the stage for its educational purpose, introducing the author’s intentions and acknowledging the positive reception of its prior editions. Sluijters emphasizes the need for clean, clear explanations free of typographical errors and mentions the incorporation of user feedback to enhance the text's utility. He outlines the structure of the book, which includes sections on plane geometry and solid geometry, covering essential topics such as properties of lines, angles, shapes, and practical applications for land measurement—all designed to facilitate the study and practical use of geometry in the students' lives.",
+  "subjects": [
+    "Mathematics",
+    "How To ...",
+    "Teaching & Education"
+  ],
+  "topic_subjects": [
+    "Geometry"
+  ],
+  "locc": [
+    "QA"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/11899",
+  "table_of_contents": [
+    "VERKLARING VAN EENIGE TEEKENS. TAFELS VAN MATEN"
+  ],
+  "introduction": null,
+  "passages": [
+    "19. Een landman heeft een stuk bouwland en een stuk weiland van gelijke grootte; het bouwland, dat de gedaante heeft van een langwerpig vierkant, is 18 roeden lang en 8 roeden breed; hoe lang zijn de zijden van het weiland, als hetzelve de gedaante heeft van een kwadraat?\n\n21. Iemand koopt een stuk land, hetwelk 2 roeden lang en 5 ellen breed is, voor 20 gulden: wat kost naar dien prijs één bunder?",
+    "2. Iemand koopt een stuk land, in de gedaante als figuur 10, en wil hiervan de grootte weten. Men bevindt bij meting DB = 6 roeden, CE = 1 roeden 6 ellen en AF = 3 roeden 8 ellen; bereken hieruit de grootte.",
+    "§ 3. Twee driehoeken zijn gelijkvormig, wanneer de hoeken van den eenen driehoek, elk in het bijzonder, gelijk zijn aan de hoeken des anderen driehoeks, alsmede, dat de zijden, welke in de beide driehoeken over gelijke hoeken slaan, met elkander evenredig zijn.",
+    "§ 9. De zijde van eenen gelijkzijdigen driehoek, in eenen cirkel beschreven, is gelijk aan den wortel uit het verschil van het vierkant der middellijn en dat van den straal des omgeschreven cirkels.\n\n§ 10. Van eenen driehoek, in eenen cirkel beschreven, is het product der diagonalen gelijk aan de som der twee producten van de twee tegen elkander overstaande zijden.",
+    "20. Een steenhouwer heeft een blok wit marmer, houdende 27 kubieke palmen 648 kubieke duimen; de lengte staat tot de breedte als 2 : 1; hoe lang en breed is dan deze blok, als de breedte gelijk aan de dikte is?",
+    "14. De inhoud van eenen kegel is 9 kub. ellen 420 kub. palmen en deszelfs loodregte hoogte 9 ellen; men vraagt naar de middellijn van het grondvlak.\n\n16. Van eenen afgeknotten kegel is de middellijn van het bovenvlak 6 ellen, die van het grondvlak 8 ellen en de perpendiculaire hoogte 10 ellen; hoe veel is deszelfs inhoud?"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

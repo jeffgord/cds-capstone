@@ -1,0 +1,38 @@
+{
+  "gutenberg_id": 31633,
+  "title": "El Proyecto Gutenberg (1971-2009)",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lebert, Marie",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2010-03-13",
+  "description": "\"El Proyecto Gutenberg (1971-2009)\" by Marie Lebert is a historical account detailing the origins and development of the influential Project Gutenberg, which aims to digitize literary works and disseminate them freely over the internet. Written in the early 21st century, the book explores a significant technological advancement—the creation of the first digital library, which originated with Michael Hart's vision in 1971. It likely focuses on topics related to digital literature, public domain rights, and the evolution of eBooks.  The narrative chronicles the inception of Project Gutenberg, starting with Hart's groundbreaking digitization of \"The United States Declaration of Independence.\" It illustrates the project's evolution over nearly four decades, detailing milestones such as the transition from ASCII text to a more comprehensive array of digital formats, the rapid growth of available titles, and the decentralized collaboration of volunteers for proofreading and digitalization. The book also addresses challenges, such as copyright issues affecting public domain works, and highlights the project's vision to make literature accessible to everyone, thereby democratizing knowledge and fostering a culture of free information sharing.",
+  "subjects": [
+    "History - Modern (1750+)",
+    "Engineering & Technology"
+  ],
+  "topic_subjects": [
+    "Project Gutenberg"
+  ],
+  "locc": [
+    "Z"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/31633",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "En agosto de 1989, el Proyecto Gutenberg pone en línea su décimo texto, \"The King James Bible\", publicada por primera vez en 1611 y cuya versión más conocida es la de 1769. El conjunto de los archivos del Antiguo Testamento y del Nuevo Testamento representa 5 M (megabytes).",
+    "Puesto en línea en octubre de 2001, el 4.000° texto es \"The French Immortals Series\" (Obras de los Inmortales franceses), en versión inglesa. Publicado en 1905 por la Maison Mazarin (París), este libro reúne varias ficciones de escritores laureados por la Academia de la lengua francesa (Académie française), como Emile Souvestre, Pierre Loti, Hector Malot, Charles de Bernard, Alphonse Daudet y",
+    "Lanzado en agosto de 2001, el Proyecto Gutenberg of Australia celebra sus 500 libros en julio de 2005. En la misma fecha, el Proyecto Gutenberg Canadá aún está en gestación, así como un Proyecto Gutenberg en Portugal y uno en las Filipinas.",
+    "Ahora que estamos en una \"sociedad de la información\", parece preocupante que el dominio público se esté encogiéndose como piel de zapa. No hace tanto tiempo, el 50% de las obras pertenecía al dominio público, y por lo tanto podían ser utilizadas libremente por todos. De aquí a 2100, 99% de las obras estarían sujetas a derechos de autor, con un escaso 1% preservado para el dominio público.",
+    "(c) En 1909 es cuando tiene lugar un segundo fortalecimiento del copyright para compensar la reedición de las colecciones del dominio público en las nuevas prensas eléctricas. El 1909 Copyright Act duplica el periodo de copyright, que se extiende a 28 años, o sea en total un plazo de 56 años.",
+    "Sin embargo los resultados del Proyecto Gutenberg no se miden sólo en cifras. Los resultados se miden también por la influencia que ha tenido el proyecto, pues ésta ha sido enorme. El Proyecto Gutenberg – primera página web de información en el internet y primera biblioteca digital – , inspiró entre tanto a muchas otras bibliotecas digitales, por ejemplo el Projekt Runeberg para la literatura"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

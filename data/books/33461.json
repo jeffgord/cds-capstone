@@ -1,0 +1,38 @@
+{
+  "gutenberg_id": 33461,
+  "title": "Booknología: El libro digital (1971-2010)",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lebert, Marie",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2010-08-18",
+  "description": "\"Booknología: El libro digital (1971-2010)\" by Marie Lebert is a historical account written in the early 21st century. This work chronicles the evolution of digital books over nearly four decades, detailing the innovations and milestones that have shaped the digital publishing landscape. It covers the inception of digital texts, self-publishing, and the rise of electronic reading devices, highlighting the impact of technology on literature and access to knowledge.  The opening of the book outlines the origins of digital literature, beginning with the establishment of the Project Gutenberg in 1971, which aimed to distribute literary works electronically. It discusses key developments like the introduction of the Internet, advancements in coding systems like ASCII and Unicode, and the evolution of eBook formats. Lebert emphasizes the significance of initiatives like the advent of the World Wide Web, the development of digital libraries, and the rise of online bookstores, setting the stage for a deeper exploration of how these changes have transformed reading and publishing in contemporary society.",
+  "subjects": [
+    "History - Modern (1750+)",
+    "Journalism/Media/Writing"
+  ],
+  "topic_subjects": [
+    "Electronic books"
+  ],
+  "locc": [
+    "Z"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/33461",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "La National Academy Press (NAP, que se convertira en la National Academies Press) es un editor universitario que publica unos 200 libros al año, esencialmente libros científicos y técnicos, y manuales de medicina.",
+    "En abril de 1997, los investigadores del Media Lab del MIT (Massachusetts Institute of Technology - Instituto de Tecnología de Massachusetts) creen la compañía E Ink para desarrollar una tecnología de tinta electrónica.",
+    "Robert Beard, profesor de lengua, crea en 1995 A Web of Online Dictionaries, un repertorio de diccionarios en línea. Escribe en septiembre de 1998: \"La web será una enciclopedia del mundo, hecha por el mundo y para el mundo.",
+    "Numilog abre su librería digital en octubre de 2000 para convertirse pocos años más tarde en la librería digital francófona más amplia de la red. La actividad de la sociedad, fundada en abril de 2000 - seis meses antes del estreno de la librería -, en realidad es una actividad triple: librería digital, estudio de fabricación y difusor.",
+    "Primera tableta de lectura europea, el Cybook (21 x 16 cm, 1 kilo) es concebido por Cytale -- una sociedad francesa fundada por Olivier Pujol - y comercializado a partir de enero de 2001. Su memoria - 32 M de memoria SDRAM (Synchronous Dynamic Random Access Memory) y 16 M de memoria flash - permite almacenar 15.000 páginas de texto, o sea 30 libros de 500 páginas.",
+    "Facebook es una red social fundada en febrero de 2004 por Mark Zuckerberg y sus compañeros estudiantes. Diseñado originalmente para los estudiantes de la Universidad de Harvard, se abre luego a los estudiantes de todas las universidades estadounidenses, antes de abrirse al mundo entero en septiembre de 2006, para conectar a la gente con su familia, amigos y colegas, así como con desconocidos."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

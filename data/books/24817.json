@@ -1,0 +1,41 @@
+{
+  "gutenberg_id": 24817,
+  "title": "Über die Geometrie der alten Aegypter.",
+  "subtitle": "Vortrag, gehalten in der feierlichen Sitzung der Kaiserlichen Akademie der Wissenschaften am 29. Mai 1884.",
+  "contributors": [
+    {
+      "name": "Weyr, Emil, 1848-1894",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2008-03-13",
+  "description": "\"Über die Geometrie der alten Aegypter\" by Emil Weyr is a scholarly publication that was presented in the late 19th century. This work explores the geometrical knowledge and methodologies of ancient Egyptian civilization, highlighting their contributions to the development of geometry as a science. The book is aimed at readers interested in the history of mathematics and the intellectual achievements of ancient cultures.  In this publication, Emil Weyr delves into the origins and progress of geometrical understanding in ancient Egypt, arguing that it was not solely the birthplace of mathematics, but rather that various cultures developed geometrical concepts out of practical necessities. The author examines historical accounts from Greek philosophers, such as Herodotus and Plato, detailing how the Greeks acquired their geometrical knowledge from Egyptian priests. Furthermore, Weyr analyzes ancient texts and artifacts, including the Rhind Papyrus, to substantiate claims of advanced understanding in land measurement, geometry construction, and practical applications. The work concludes with an assertion about the sophistication of Egyptian geometry, revealing a cultural legacy that significantly influenced subsequent mathematical thought.",
+  "subjects": [
+    "Mathematics",
+    "DE Sachbuch",
+    "History - Ancient"
+  ],
+  "topic_subjects": [
+    "Geometry -- History",
+    "Egypt -- History -- To 332 B.C."
+  ],
+  "locc": [
+    "CB",
+    "QA"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/24817",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Die, *Herodot*, dem Vater der Geschichtsschreibung folgenden Berichterstatter hielten sich nun, vielleicht erklärlicherweise, vorzüglich an den einen, die Nilüberschwemmungen betreffenden Theil obiger Nachricht, und wurde, gewiss Unberechtigtermassen der Nil als der unmittelbare Anstoss für alle geometrischen Arbeiten der Aegypter hingestellt.",
+    "Der Milesier *Thales*, welcher erst in vorgerücktem Alter, und nachdem er als Handelsmann früher gewiss schon mehrmals Aegypten besucht gehabt, sich daselbst behufs seiner Studien zu längerem Aufenthalt niederlies, ist merkwürdiger Weise in dem Berichte des Diodor nicht angeführt, und könnte man wohl aus diesem Umstande umsomehr einen gewissen Grad von Unglaublichkeit ableiten, als darin",
+    "In einer unvollendet gebliebenen Kammer des Grabes *Seti I.*, des Vater *Ramses II.* aus der neunzehnten Dynastie (das sogenannte Grab *Belzoni*)(25) finden wir die Wände behufs Anbringung von Reliefarbeiten mit einem Netze gleich grosser Quadrate bedeckt, und es kann keinem Zweifel unterliegen, dass wir es hier mit der Anwendung eines Verkleinerungs- beziehungsweise Vergrösserungsmaassstabes zu",
+    "Es erscheint so vollkommen sichergestellt, dass unser Papyrus aus dem achtzehnten Jahrhundert v. Chr. G. stammt. Die Eingangsworte des Papyrus, welche lauten: »Vorschrift zu gelangen zur Kenntniss aller dunklen Dinge, aller Geheimnisse, welche enthalten sind in den Gegenständen«, sowie die Anordnung des Stoffes in Arithmetik, Planimetrie und Stereometrie, an welche sich ein, verschiedene",
+    "Aus dem geometrischen Theile heben wir zunächst, der Anordnung des Papyrus nicht folgend, die Flächenberechnungen von Feldern hervor. Die vorkommenden Beispiele beziehen sich auf quadratische, rechteckige, kreisrunde und trapezförmige Felder, deren Flächeninhalte aus ihren Längenmaassen bestimmt werden.",
+    "Wenn wir nun einerseits behaupten, dass die alten Aegypter nicht nur die Fläche des Kreises, des Quadrates, des Rechteckes, des rechtwinkligen sowie des schiefen Dreieckes, und unter Zuhilfenahme der Zerlegungen auch die Flächen beliebiger Polygone theoretisch genau zu bestimmen im Stande waren, mit Ausnahme der auch für uns eine solche bildenden Kreisfläche, so muss doch anderseits zugestanden"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

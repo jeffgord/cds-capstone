@@ -1,0 +1,50 @@
+{
+  "gutenberg_id": 73143,
+  "title": "Die Cigarette",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Dirk, Stephan",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2024-03-11",
+  "description": "\"Die Cigarette: Ein Vademecum für Raucher\" by Stephan Dirk is a scientific publication written in the early 20th century. The work serves as a comprehensive guide for smokers, discussing topics such as the significance of cigarettes, the nuances of different types of tobacco, and the cultural implications surrounding smoking.   At the start of the publication, the author addresses the surprising general ignorance about the cigarette among smokers, despite its widespread use and importance. He contrasts this with the knowledgeable appreciation many have for other indulgent substances like wine. The text details the complexities of cigarette production, including the distinct qualities of Orient tobacco and its mixtures, ultimately advocating for an appreciation of smoking culture and a better understanding of cigarette quality and consumption practices.",
+  "subjects": [
+    "How To ...",
+    "Drugs/Alcohol/Pharmacology"
+  ],
+  "topic_subjects": [
+    "Tobacco use",
+    "Smoking",
+    "Cigarette smokers",
+    "Nicotine addiction"
+  ],
+  "locc": [
+    "HV"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/73143",
+  "table_of_contents": [
+    "Die Bedeutung der Cigarette für die Allgemeinheit",
+    "Unterlagen zur Beurteilung einer Cigarette",
+    "Das Mischungsproblem",
+    "Die Fabrikation der Cigarette",
+    "Die wichtigsten Arten des Orienttabaks",
+    "Über die Genußwirkung des Tabaks",
+    "Eine Psychologie der Raucher",
+    "Über die Kultur des Cigarettengenusses"
+  ],
+  "introduction": null,
+  "passages": [
+    "Aber selbst für Exzesse krankhaft übersteigerter Genußtriebe ist der Tabak im allgemeinen viel zu harmlos; man vergleiche nur die manchmal verheerenden Wirkungen von Alkohol, Opiaten usw. gegenüber der großen Seltenheit von gesundheitlichen Schädigungen durch übertriebenen Tabakgenuß.",
+    "Die einzige Anforderung, die man bei Voraussetzung unterschiedlichster Arten an eine Cigarette immer stellen muß, ist die jeweilig ihrer Art entsprechende wirkliche Reinheit und Qualität. Wenn jemand an den Genuß reiner Orientcigaretten gewöhnt ist, wird er stets sofort auch den minimalsten Prozentsatz der Verwendung unedlerer Tabake feststellen können.",
+    "Die zweite Gruppe bilden die Baschibagli, die sich durch größere Blätter und etwas stärkere Rippen von den vorhergehenden unterscheiden. Zu diesen beiden Hauptgruppen treten noch einzelne Zwischenstufen, die sich vermutlich aus der Verbindung beider Arten ergeben haben.",
+    "Der feinste Smyrna-Tabak wächst in den Bezirken Ayassoluk, Ghiourkoi und Tshangli. Diese Tabake werden nicht als Basma manipuliert, sondern als Caloups, d. h. die Blätter werden an Fäden aufgereiht, während die in den Bezirken Ligda, Odemich wachsenden Tabake hauptsächlich als Basma verarbeitet werden, was man hier Pastals nennt.",
+    "Zu den oben genannten mehr unmittelbaren Genußarten kommen noch einige andere hinzu, die wir zwar als mittelbare Genußarten bezeichnen können, die aber keineswegs unwesentlicher sind. Der Tabak würde für den Menschen bedeutungslos sein, wenn er ausschließlich geschmackliche Reize durch die genannten Sinnesorgane auslösen würde.",
+    "Es ist gesagt worden, daß durch eine Auswahl der Tabake nach verschiedenen Geschmacksakkorden die jeweilig beabsichtigte Wirkung des Rauchgenusses bestimmt werden kann. Außer einer solchen Anpassung an die jeweilig durch Augenblicksstimmungen bedingten Geschmacksforderungen wird jedoch vor allem die Anpassung an die jeweils individuellen Eigenarten des Rauchers vorauszusetzen sein."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

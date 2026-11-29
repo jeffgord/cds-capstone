@@ -1,0 +1,39 @@
+{
+  "gutenberg_id": 76134,
+  "title": "Raudun taistelu",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Eronen, Simo, 1881-1936",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2025-05-21",
+  "description": "\"Raudun taistelu\" by Simo Eronen is a historical account written in the early 20th century. It chronicles the Battle of Rautu on the Karelian front of the Finnish Civil War from the White side, combining lecture-based narrative with battlefield maps to trace operations, logistics, and leadership under severe constraints.  The opening of the book explains that the work grew from public lectures and introduces two detailed maps, then sketches the dire strategic situation in Karelia: ill-equipped White forces, scant ammunition, improvised artillery repaired in Sortavala, and the need to hold the Vuoksi line despite weak reserves. After an alert from the border at Raasuli and a brave but outnumbered stand, the defenders fall back to Rautu station, lose it to a much larger, well-armed enemy, and watch as the station is rapidly fortified with brick-lined trenches, machine-gun nests, and strongpoints. The respite lets the Whites form a semicircular screen around the station through Mäkrä, Leinikkälä, the parish village, and Orjansaari, enabling repeated flanking thrusts—often led by Veikko Läheniemi—that blunt major assaults toward the church and Leinikkälä despite constant artillery fire and few machine guns. Reinforcements arrive only in dribs and drabs, including a single refurbished gun that boosts morale and helps stall an attack, while nearby the Valkjärvi sector briefly buckles before being shored up. Command passes from Kehvola to Ekman as the text emphasizes the enemy’s advantages from Petrograd’s proximity—fresh troops, ample munitions, tighter leadership—and the Whites’ exhaustion, poor clothing, and lack of rest. Yet a fierce resolve, fueled by the memory of Russian incursions and the defense of home soil, sustains the line as the narrative approaches the arrival of Elfvengren and a promised reorganization.",
+  "subjects": [
+    "History - European",
+    "History - Modern (1750+)",
+    "History - Warfare"
+  ],
+  "topic_subjects": [
+    "Finland -- History -- Revolution, 1917-1918"
+  ],
+  "locc": [
+    "DL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/76134",
+  "table_of_contents": [],
+  "introduction": "Joku aika sitten pidin Viipurin suojeluskunnan klubilla esitelmäsarjan Raudun taisteluista. Kun nämä esitelmäni saivat harvinaisen lämpimän vastaanoton, innostutti se minut tarttumaan kynään ja hiukan vielä täydentelemään esitelmäselostustani. Sillä tavoin on tämä kirja syntynyt. Koko joukon vaikeuksia on tuottanut yhtenäisen selostuksen laatimiselle se seikka, että taisteluraportit Raudun tapahtumista ovat yleensä hyvin puutteelliset. Raudussa ei näet jäänyt paljon aikaa raporttien laatimiseen, aika meni tyyten tarkoin tappelemiseen. Pääpiirteissään lienee kuitenkin laatimani yleiskuvaus oikea.\n\nTeokseen liitetyt kartat ovat piiripäällikkö, kapteeni Karimon laatimat, ja lausun tästä avustuksesta hänelle lämpimät kiitokseni. Karttojen käytöstä huomautettakoon seuraavaa: »Kartta I» antaa yleiskuvan koko taistelualueesta sekä meikäläisten suuren hyökkäyksen alussa suoritetusta kiertoliikkeestä. »Kartta H» taas esittää Raudun aseman lähimpine ympäristöineen sekä taistelun loppuvaiheiden aikana sen ympärille kierretyn saartorenkaan, meikäläisten tykistön sijoituksen ja vihollisen läpimurron sille itselleen tuhoisine seurauksineen.\n\nSe tilanne ei ollut suinkaan mikään kehuttava. Sotatoimet, jotka Pietisen tehtaalla Viipurissa sattuneiden, tapausten jouduttamina alkoivat Karjalassa viikkoa aikaisemmin kuin Pohjanmaalla, yllättivät Karjalan suojeluskunnat jotenkin valmistumattomina. Ei ollut juuri nimeksikään sotilaskiväärejä, vielä vähemmän ampumatarpeita. Tämän vuoksi lieneekin Pohjanmaalle muodostetussa suuressa päämajassa aluksi vakavasti epäilty, kyetäänkö n.s. Vuoksen linjaa ensinkään puolustamaan vai eikö olisi viisaampaa vetäytyä kauemmaksi pohjoiseen.",
+  "passages": [
+    "Mutta edellä lueteltujen, valmiina tarjolla olevien etujen ja luonnon suoman puolustuskelpoisuuden lisäksi oli Raudun asemalla vihollisen käytettävinä vielä tavaton määrä muita apuneuvoja. Vapaussodan alkaessa olivat näet rakennustyöt asemalla parhaillaan meneillä, ja niiden suoritusta varten oli siellä monenlaatuisia työpajoja täydellisine teknillisine kalustoineen.",
+    "Sinne oli ryssien onnistunut saada jalansija. Taistelun aikana olivat he näet saaneet miehitetyksi muutamia Haapakylän taloja. Näiden ullakoille hinasivat he oitis konekiväärejä ja alkoivat pyyhkiä niillä laajalle joka suunnalle.",
+    "Eipä ollut näin ollen kumma, jos mieliala alkoi vähitellen mennä lamaan, jos joukkojen taistelukunto alkoi vähitellen murtua ja epätoivo saada vallan. Vielä pidettiin kyllä hammasta purren yhtenään päälle tunkeva, monin kerroin ylivoimainen ja hyvin varustettu vihollinen aisoissa, mutta ei ollut ensinkään varmoja takeita, miten kauan sitä enää olisi jaksettu pitää.",
+    "Ennen vihollisen hyökkäyksen alkamista kävi Pietarista käsin Raudussa suuria herroja tilanteeseen perehtymässä. Niinpä kävi siellä Pietarin piirin ja rintaman ylipäällikkö Jeremejev esikuntineen sekä samoin bolshevikien yleisesikunnan päällikkö, kenraali Patapov.",
+    "Mutta päällikön sorruttua alkoivat meikäläisten rivit horjua ja vetäytyä taaksepäin. Vihollinen oli ollut jo aika kireällä, meikäläisten ketju jo paikotellen noin 50 metrin päässä vihollisen asemista ja radasta, ja vaikka se vielä puolustautui epätoivon vimmalla, olisi taistelu lopultakin saattanut ratketa meidän eduksemme.",
+    "Vielä ratkaisevammin muutti kuitenkin tilanteen meikäläisten eduksi Sortavalassa muodostetun ja harjoitetun, majuri Oeschin johtaman VIII:nnen jääkäripataljoonan saapuminen Rautuun. Alkuaan kyllä lienee ajateltu, ettei Itä-Suomessa muodostettuja jääkärijoukkoja tuotaisi rintamalle, ennenkuin yleinen hyökkäys Viipuria vastaan voitaisiin alottaa."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

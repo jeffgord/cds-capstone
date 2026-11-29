@@ -1,0 +1,56 @@
+{
+  "gutenberg_id": 31559,
+  "title": "Dictionnaire historique universel",
+  "subtitle": "contenant les Chronologies de tous les Peuples depuis l'antiquité la plus reculée jusqu'à nos jours",
+  "contributors": [
+    {
+      "name": "Arnault, Robert",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2010-03-08",
+  "description": "\"Dictionnaire historique universel\" by Robert Arnault is a historical reference work written in the early 19th century. This comprehensive resource aims to compile and present systematic chronologies of various peoples and events, covering ancient to modern times, notable figures in the arts and sciences, as well as discoveries and important institutions, particularly focusing on France.   The opening of the text introduces the purpose and structure of this dictionary, emphasizing the importance of chronology as a foundational element in studying history. Arnault argues against the common anachronisms committed by those unfamiliar with historical timelines and highlights the need for a concise yet comprehensive historical reference. He explains that this work is designed to avoid excessive details found in larger historical tomes, allowing readers to easily find and understand significant chronological events and influential figures. With organized sections spanning different geographical areas and epochs, the book caters to a wide audience interested in both history and chronology.",
+  "subjects": [
+    "FR Histoire",
+    "History - Other",
+    "Encyclopedias/Dictionaries/Reference"
+  ],
+  "topic_subjects": [
+    "History -- Dictionaries"
+  ],
+  "locc": [
+    "D"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/31559",
+  "table_of_contents": [
+    "EUROPE",
+    "ASIE",
+    "AFRIQUE",
+    "AMÉRIQUE",
+    "Hémisphère nord",
+    "Hémisphère sud",
+    "OCÉANIE",
+    "CHRONOLOGIE de l'Ancien-Testament",
+    "Patriarches.--Juges.--Rois.--Prophètes.--Pontifes",
+    "CHRONOLOGIE des Papes, des Antipapes, des Conciles, des",
+    "Schismes, des Hérésies, etc",
+    "CHRONOLOGIE des Hommes célèbres de tous les siècles, dans",
+    "les arts et dans les sciences",
+    "CHRONOLOGIE des Découvertes et Inventions, depuis les temps",
+    "les plus reculés, et des Institutions françaises les plus",
+    "importantes"
+  ],
+  "introduction": "L'histoire occupe de nos jours un rang fort élevé parmi les connaissances humaines; elle devient l'objet d'une multitude d'ouvrages qui en attesteraient assez l'importance, s'il n'était point honteux aujourd'hui d'ignorer les élémens d'une science aussi généralement répandue; et ces élémens sont la chronologie. Quoi de plus ridicule, en effet, que ces anachronismes sans nombre, que commettent à chaque instant les personnes peu instruites dans l'histoire chronologique, en transposant les faits par l'ignorance des dates.\n\nL'utilité de l'histoire est incontestable, et l'on convient généralement que la chronologie doit servir d'introduction à l'étude qu'on doit en faire, car autrement l'esprit s'égarerait dans la multiplicité des faits. Les époques de cette science sont comme des points d'appui sur lesquels la mémoire se repose, ou comme autant de points de réunion autour desquels les autres faits viennent se ranger dans l'esprit. Par là, on parvient sans travail à embrasser à la fois une foule d'événemens, de même qu'on saisirait d'un coup d'oeil toutes les parties d'un vaste tableau.\n\nDivers savans se sont exercés avec succès sur la chronologie; mais les livres des uns sont hérissés d'épines, et ceux des autres sont diffus et surchargés de colonnes embarrassantes, ou trop volumineux. On est effrayé lorsqu'il faut lire, pour s'instruire des élémens d'une science, plusieurs gros volumes en petit caractère, qui demandent une attention suivie, et qu'il faut avoir médités pour trouver tout de suite ce que l'on cherche.",
+  "passages": [
+    "1204. Conquête de Constantinople par les Croisés français et vénitiens. L'empire est divisé et forme l'empire latin ou français, dont le siége est à Constantinople, et l'empire grec, dont le siége est transporté à Nicée. La principauté de Trébizonde et l'Archipel passent sous la domination de l'état de Venise.",
+    "---- Les Francs, divisés en différens peuples, se réunissent pour ne former qu'une nation, sous un même chef; ils nomment roi THÉODOMIR, fils de Ricimer, consul romain. Ce roi est peu connu. Il est tué vers l'an 420, avec sa mère Aschila.",
+    "1814. LOUIS XVIII, petit fils de Louis XV, fait son entrée à Paris. Paix générale. Charte constitutionnelle. La France restitue les pays conquis.--Congrès de Vienne.\n\n1815. RETOUR DE NAPOLÉON. Cinquième coalition de l'Europe contre la France. Batailles de Fleurus, Ligny, Waterloo. Les alliés envahissent de nouveau la France. Seconde abdication de Napoléon, qui est rélégué dans l'île Sainte-Hélène.",
+    "809. de J.-C. Fondation de Venise par des barbares qui s'étaient emparés du pays, vers la fin du cinquième siècle, et en avaient forcé les habitans à se réfugier dans les îles voisines. Vers la fin de ce siècle, le Doge, ou président de la république, prend un pouvoir presque absolu.",
+    "Le dieu Baal ou Bélus, dont le culte était très-répandu en Orient, mais surtout chez les Assyriens, paraît être le même que Jupiter. L'idole du soleil sous le nom d'Aglibolus, qui est le même que Beelphegor, était très-honorée chez ces peuples, et le culte de la déesse syrienne, appelée aussi Dercéto, Atergatis, Vénus, ou la mère des dieux, s'était introduit chez les Assyriens, de même que chez",
+    "L'an 1212 de J.-C., les Mogols, nation tartare, qui avaient déjà envahi le nord de la Chine, un siècle auparavant, viennent fonder un empire à côté de celui des Califes, sous le gouvernement de Témudchin ou Gengis-khan."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

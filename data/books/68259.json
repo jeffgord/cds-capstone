@@ -1,0 +1,59 @@
+{
+  "gutenberg_id": 68259,
+  "title": "Das Speicherbuch",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Rabe, Johs. E. (Johannes E.), 1838-1924",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Förster, Christian, 1825-1902",
+      "role": "Illustrator",
+      "order": 2
+    },
+    {
+      "name": "Förster, Hans, 1885-1966",
+      "role": "Illustrator",
+      "order": 3
+    },
+    {
+      "name": "Lühring, W.",
+      "role": "Illustrator",
+      "order": 4
+    },
+    {
+      "name": "Schildt, Carl, 1851-1920",
+      "role": "Illustrator",
+      "order": 5
+    }
+  ],
+  "language": "de",
+  "issued": "2022-06-07",
+  "description": "\"Das Speicherbuch\" by Johs. E. Rabe is a historical account written in the early 20th century. The work explores the evolution and significance of storage buildings (speicher) in Hamburg's trading history, shedding light on the lives of the people who operated within them. It aims to preserve memories of a time when these warehouses played a central role in the city's commerce, detailing both architectural styles and the social fabric of those who worked there.  The opening of \"Das Speicherbuch\" introduces the transformation of Hamburg's port area, particularly in light of new trade dynamics that have diminished the need for traditional warehouses. Rabe provides an overview of the original structures designed for storage, delving into their architectural characteristics and their place in the evolving urban landscape. He reflects on personal memories and anecdotes from friends, aiming to capture a vivid picture of life in these warehouses before major changes altered their existence. The text sets the stage for a detailed exploration of how these storied buildings have shaped the city and its economy over centuries.",
+  "subjects": [
+    "History - European",
+    "Architecture"
+  ],
+  "topic_subjects": [
+    "Hamburg (Germany) -- History",
+    "Hamburg (Germany) -- Commerce -- History"
+  ],
+  "locc": [
+    "DD"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/68259",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Heizvorrichtungen fehlten im Speicher, ebenso zuweilen Aborte. Wo man diese nicht entbehren wollte, fügte man sie im Erdgeschoß, nach der Fleetseite, als Ausbau an, mit einer viereckigen Holzröhre, die mehr oder weniger weit hinunter ins Fleet reichte, immerhin nicht tief genug, daß sich nicht bei niedrigem Wasserstand eine Schute noch gerade darunter schieben konnte.",
+    "Der Hausküper hörte es gern, wenn man ihn „+Koptein+“ anredete, indessen bestreiten ihm die „Quartiersleute“ das Recht auf diesen Titel: ausschließlich ihnen gebühre solcher, da sie unabhängig daständen, während der Hausküper nur ein auf Kündigung Angestellter sei.",
+    "Nach beendeter Arbeit wurde der Dreger bis an den +Utlegger+ aufgewunden, eine am Giebel angebrachte Vorrichtung mit einer Rolle aus Pockholz oder Eisen, später aus Gelbmetall, die +Schiev+, über die der Dreger lief. Geschützt war der Utlegger durch den +Winn’kasten+, auch +Galgen+ genannt, einen unten offenen Holzkasten.",
+    "Ich sagte vorhin, es sei zu bedauern, daß keiner aus der Mitte der Quartiersleute über seinen Stand geschrieben habe. Einer allerdings hat eine Ausnahme gemacht, Herr J. D. J. Pingel senior, der im Jahre 1880 ein hübsches Folioblatt „Hamburger Quartiersleute“ herausgab, das offenbar als Wandschmuck gedacht ist.",
+    "Die frühere Tracht der Quartiersleute, schwarze Jacke mit Silberknöpfen, Zylinder und Schurzfell, ist längst abgekommen, ebenso wie die Barttracht, die Kinn und Oberlippe frei ließ, „+de Köhm- un Beerglitsch+“. Dagegen haben sie die alte Gewohnheit durchweg noch beibehalten, daß nur einer der Teilhaber mit Namen angeführt und für die übrigen die Bezeichnung „und Konsorten“ zugefügt wird.",
+    "In neuerer Zeit haben einzelne Ewerführerbaase angefangen, neben dem Schutenbetrieb auch Fuhrwerk zu halten. Früher löschten und luden sämtliche Schiffe im Elbstrom, es war also keine Möglichkeit, die Waren anders als zu Wasser zu befördern."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

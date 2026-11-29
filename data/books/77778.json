@@ -1,0 +1,83 @@
+{
+  "gutenberg_id": 77778,
+  "title": "Kansojen historia 4",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Grimberg, Carl Gustaf, 1875-1941",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Pakarinen, Weikko, 1884-1930",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2026-01-25",
+  "description": "\"Kansojen historia 4\" by Carl Gustaf Grimberg is a historical account written in the early 20th century. The volume traces Rome’s path from the crisis of the late Republic to the height of the Empire, blending political history with vivid portraits of authors, thinkers, and rulers. Expect a broad survey from the Gracchi through Caesar and Augustus to the Antonines, alongside chapters on Latin literature and the first Christians.\n\nThe opening of the work first sketches the birth of Roman literature: Livius Andronicus brings Greek models to Rome; Naevius and Ennius shape a native epic voice; Plautus and Terence adapt Attic comedy for Roman audiences with contrasting styles—Plautus boisterous and popular, Terence polished and psychological; and Lucilius founds the distinctly Roman genre of satire. It then pivots to the “revolutionary age,” explaining how the Punic and eastern wars, slave influx, latifundia, and cheap Sicilian grain ruined Italy’s smallholders, while electoral bribery and a closed senatorial oligarchy hollowed the republic. Against this backdrop, Tiberius Gracchus advances an agrarian law to restore citizen-farmers, forces aside a vetoing colleague, and is killed in the first major burst of political bloodshed. Scipio Aemilianus’s suspicious death follows, stalling reform. Gaius Gracchus returns with a wider program—cheap grain distributions, revived land allocations, colonies, road-building, and a bold bid to extend citizenship to Italy’s allies—before being crushed after street clashes under Consul Opimius, who oversees a harsh purge. The opening thus sets the literary foundations and the social-political fracture that drives Rome’s descent into recurring internal conflict.",
+  "subjects": [],
+  "topic_subjects": [
+    "World history"
+  ],
+  "locc": [
+    "D"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/77778",
+  "table_of_contents": [
+    "Vanhin roomalainen kirjallisuus",
+    "Roomalaisen kirjallisuuden alku",
+    "Vallankumousaika",
+    "Gracchus veljekset",
+    "Marius ja Sulla",
+    "Crassus ja Pompeius",
+    "Cicero ja Catilinan salaliitto",
+    "Pompeius ja Cæsar",
+    "Cæsar Galliassa",
+    "Toinen kansalaissota",
+    "Cæsarin yksinvalta",
+    "Idus Martiæ",
+    "Toinen triumviraatti",
+    "Vallankumousajan ajattelijat ja runoilijat",
+    "Lucretius",
+    "Catullus",
+    "Triumvirit voittavat Cæsarin viimeiset viholliset",
+    "Triumviraatin purkautuminen",
+    "Rooman cæsareita ja heidän aikalaisiaan",
+    "Augustus",
+    "Latinalaisen runouden kulta-aika",
+    "Horatius",
+    "Propertius",
+    "Tibullus",
+    "Ovidius",
+    "Tiberius",
+    "Caligula",
+    "Claudius",
+    "Seneca",
+    "Nero",
+    "Romaani ja satiiri hopea-ajalla",
+    "Ensimmäiset kristityt",
+    "Flavius-sukuiset keisarit",
+    "Flavius Vespasianus",
+    "Titus",
+    "Domitianus",
+    "Pompejissa ja Herculaneumissa",
+    "Keisarikunnan suuruusaika",
+    "Nerva ja Trajanus",
+    "Hadrianus",
+    "Antonius Pius ja Marcus Aurelius",
+    "Lukianos, antiikin viimeinen suuri kirjailija"
+  ],
+  "introduction": null,
+  "passages": [
+    "On kahdenlaatuista kunnianhimoa: sellaista, joka tavoittelee valtaa suorittaakseen jonkin suurtyön, ja sellaista, joka haluaa valtaa vain vallan itsensä vuoksi. Gracchusten ja Cæsarin kunnianhimo oli edellistä, Mariuksen ja Pompeiuksen jälkimmäistä laatua.",
+    "Neljässäkymmenessä päivässä Cæsar oli epäsuotuisista maastosuhteista huolimatta melkein tappioitta murtanut valiojoukkoisen armeijan vastustusvoiman, armeijan, joka oli kaksi kertaa niin suuri kuin hänen omansa ja jota johtivat kokeneet päälliköt. Se oli melkein vertaistaan vailla oleva strateginen mestarisuoritus. Vain vaivoin Cæsarin oli onnistunut hillitä joukkojensa taisteluhalua.",
+    "Lucretius on, paitsi Cæsaria, ainoa kirjailija, jonka maailmankaupunki Rooma on itse synnyttänyt. Kaikki muut kirjallisuuden suurmiehet ovat tulleet Roomaan maaseudulta taikka provinsseista, jotka, kuten henkevä ranskalainen esseisti Martha sanoo, »toivat maailman hallitsijattarelle neronsa, kuten he sinne lähettivät kultansa».",
+    "Alfons Dopsch, Wirtschaftliche und soziale Grundlagen der europäischen Kulturentwicklung von Cæsar bis auf Karl den Grossen: 2 osaa (Laajoin kirjallisuusviittein).",
+    "Aivan toisenlaisen kuvan saa Tiberiuksesta, kun Tacituksen historiasta erottelee kaikki hänen väitteensä, että Tiberius ajatteli ja tahtoi niin tai näin, ja pitää yksinomaan kiinni siitä, mitä sama kirjailija kertoo hänen tosiaankin tehneen. Tacituksella on nimittäin piintynyt halu selostaa kaikki Tiberiuksen teot pahimmin puolin ja nähdä hänen parhaimmissakin teoissaan vain teeskentelyä.",
+    "Mutta tapojen kuvaajille on kaikkina aikoina ollut tapana tuomita omaa aikaansa sen pahan eikä sen hyvän perusteella, jota se kantaa helmassaan. »Yksi ainoa häväistysjuttu, josta kauan puhutaan, hävittää helposti satojen kunniallisten arkipäiväisten perheiden jättämän vaikutelman, joista ei huomata olevan aiheita mainita, juuri siksi, että ne eivät herätä huomiota», Boissier sanoo."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

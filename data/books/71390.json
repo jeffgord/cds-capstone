@@ -1,0 +1,51 @@
+{
+  "gutenberg_id": 71390,
+  "title": "La rovina della civiltà antica",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Ferrero, Guglielmo, 1871-1942",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Ferrero, Leo, 1903-1933",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "it",
+  "issued": "2023-08-11",
+  "description": "\"La rovina della civiltà antica\" by Guglielmo Ferrero is a historical account written in the early 20th century. The work delves into the decline of ancient civilization, examining significant episodes and systemic failures that contributed to its downfall. Ferrero reflects on both the historical context and the implications of this decline for contemporary society, suggesting that lessons learned from the past are still relevant in identifying threats to modern civilization.  The opening of this account establishes Ferrero's intent to explore the causes behind the decline of ancient civilizations, particularly focusing on the Roman Empire's transformation from a powerful society to one riddled with internal strife and external invasions. He begins by contradicting the notion that the decline was gradual, positing instead that it culminated dramatically after a brief period of robust cultural and political existence. Through insights into the structure of imperial authority, Ferrero critiques the political chaos following the assassination of Emperor Alexander Severus and discusses how disintegrating aristocracy, the erosion of civic virtue, and the rise of competing powers weakened the Empire’s foundation, ultimately contributing to its disintegration.",
+  "subjects": [
+    "History - Ancient"
+  ],
+  "topic_subjects": [
+    "Rome -- Civilization",
+    "Rome -- History -- Empire, 30 B.C.-476 A.D.",
+    "Church history -- Primitive and early church, ca. 30-600"
+  ],
+  "locc": [
+    "DG"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/71390",
+  "table_of_contents": [
+    "Prefazione",
+    "Le cause profonde",
+    "La crisi del terzo secolo",
+    "Diocleziano e la riforma dell’Impero",
+    "Costantino e il trionfo del Cristianesimo",
+    "Dal terzo al ventesimo secolo"
+  ],
+  "introduction": "I cinque capitoli di questo libro furono scritti in francese per la «Revue des deux mondes», e pubblicati in altrettante puntate della famosa rivista. Il fastidio di tradurmi da me, e la ripugnanza di farmi tradurre da un estraneo nella mia propria lingua, hanno ritardato sin’ora questa pubblicazione, per quanto da me desiderata. Trovato finalmente un traduttore, che non era l’autore e che non era neppure un estraneo, sono lieto di offrire questo piccolo libro al pubblico italiano.\n\nQuesto piccolo libro racconta in succinto e indaga uno degli episodi più grandiosamente tragici della nostra storia della nostra civiltà. Sebbene l’Europa sia oggi molto più ricca colta, potente, che 17 secoli fa, credo non sia del tutto inutile, in questi tempi difficili, ritornare per un momento a questa grande esperienza del passato. Essa può mostrarci alcuni pericoli, che minacciano la nostra civiltà, come già distrussero la civiltà antica. Con questo spirito il libro è stato scritto, e con questo spirito spero che sarà letto.",
+  "passages": [
+    "Questa causa prima è un grande disordine politico: proprio quel disordine politico, che fu generato dalle guerre civili seguite alla morte di Alessandro Severo e che continuò per mezzo secolo. Ma quale fu a sua volta la causa di questo disordine politico? L’annientamento assoluto dell’autorità del Senato, che tanti storici considerano come ingombro inutile nella struttura dell’Impero.",
+    "Aureliano fu il primo che cercò di fermare la decomposizione dell’impero e il suo rimbarbarimento, con un vasto piano coerente di riforme e di guerre. Vinse e distrusse a Pavia e a Fano l’invasione germanica, liberandone l’Italia; ridusse di nuovo sotto il dominio romano, l’Oriente, una parte del quale si era staccata dopo la morte di Odenath, formando un impero di Siria sotto lo scettro della",
+    "Ma non sarebbe stato così utile conferire al potere supremo una più grande autorità e un prestigio divino, se la pluralità delle persone, che dovevano adoperarlo, ne fosse stata un indebolimento. Benchè diviso tra quattro sovrani il potere supremo, secondo Diocleziano, doveva restare una monarchia, ossia un’unità.",
+    "Diocleziano aveva cercato di restaurare l’autorità su tre principii: la divisione dell’Impero, la divinità degli imperatori, la scelta per cooptazione. Il suo sistema era dunque più complicato e raffinato che il sistema della monarchia asiatica, fondata sui principii dinastici dell’eredità e, in certa misura, dell’unità, perchè era una contaminazione di orientalismo e di romanesimo.",
+    "Senza dubbio Costantino ha dovuto ricorrere all’organizzazione coercitiva dei trasporti marittimi per conto dello Stato, perchè i trasporti liberi gli sarebbero costati somme enormi. Per giungere sino alla causa profonda di questa crisi, resterebbe dunque da spiegare perchè i prezzi avessero tanto aumento da disorganizzare tutta l’Amministrazione.",
+    "In fondo a questa immensa crisi storica, troviamo dunque la lotta di due principii politici opposti, che invece di conciliarsi, come si vorrebbe, finiscono per distruggersi. Una forte conferma di questa visione storica è appunto data dalla diversa sorte dell’Impero d’Oriente e dell’Impero d’Occidente. La rovina dell’Impero Romano è in verità la rovina dell’Occidente."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

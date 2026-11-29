@@ -1,0 +1,41 @@
+{
+  "gutenberg_id": 7818,
+  "title": "Niels Henrik Abel",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Mittag-Leffler, Magnus Gustaf, 1846-1927",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2005-04-01",
+  "description": "\"Niels Henrik Abel\" by Magnus Gustaf Mittag-Leffler is a historical account that reflects on the life and scientific contributions of the renowned Norwegian mathematician, written during the early 20th century. The book delves into Abel's seminal work in the field of mathematics, particularly focusing on his development of the theory of elliptic functions and his influence on subsequent mathematical thought.  At the start of this biographical work, the reader is introduced to Niels Henrik Abel's background, highlighting his birth into a family with a strong intellectual tradition, despite the challenges posed by poverty and his family's struggles with alcoholism. The narrative outlines Abel's early education, emphasizing the pivotal role of his mentor, Berndt Michael Holmboe, who recognized Abel's mathematical genius while grappling with the circumstances of his life. The opening chapters set the stage for a deeper exploration of Abel's groundbreaking mathematical ideas, his unfortunate early death, and his lasting legacy in the world of mathematics.",
+  "subjects": [
+    "FR Biographie, Mémoires, Journal intime, Correspondance",
+    "Biographies",
+    "Mathematics"
+  ],
+  "topic_subjects": [
+    "Abel, Niels Henrik, 1802-1829",
+    "Mathematicians -- Biography"
+  ],
+  "locc": [
+    "AS",
+    "QA"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/7818",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "En juin 1822 Abel passa l'\" examen philosophicum \". En 1823 il se presente pour la premiere fois comme ecrivain, et le \" Magasin des sciences naturelles \" a la gloire d'avoir publie le premier travail du \" Studiosus N. H. Abel \". Il est precede d'une note de Hansteen, qui s'excuse de publier des mathematiques dans un recueil de sciences naturelles. L'annee 1823 renferme trois memoires differents.",
+    "Il existe un seul portrait original d'Abel certain. C'est un dessin a l'encre de Chine et au crayon, fait a Paris en 1826 par l'ami d'Abel, le peintre norvegien Goerbitz [Note: L'original est la propriete de Mme Thekla Lange, niece d'Abel.",
+    "Le coeur tendre d'Abel ne semble pas, malgre les fiancailles avec Kristine Kemp, avoir ete insensible au charme de Charite, \" la charmante, la toute bonne Charite \", dit-il dans une autre lettre.",
+    "Moeller rentrera bientot au pays, il est fatigue de voyager, et je ne peux pas dire autrement: je commence a sentir fortement la nostalgie. D'autant plus que Paris ne sera certainement pas le sejour le plus agreable: il y est si difficile d'y faire serieusement connaissance avec les gens. Ce n'est pas comme en Allemagne.",
+    "Deja depuis longtemps j'avais l'idee, en me consacrant tout a fait a l'etude des mathematiques, de me rendre digne un jour d'etre nomme professeur a l'Universite. J'ose peut-etre me flatter, maintenant que j'ai termine mon voyage a l'etranger, d'avoir acquis des connaissances qui peuvent etre considerees comme suffisantes a cet effet, et que, par consequent, lorsque les circonstances le",
+    "Il y a encore chez lui un defaut, que l'on trouve chez beaucoup d'hommes tres intelligents, notamment parmi ceux de race semitique, ils ne possedent pas une imagination suffisante (je devrais plutot dire intuition), et il est certain qu'un mathematicien qui n'est pas quelque peu poete, ne sera jamais un mathematicien complet."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,42 @@
+{
+  "gutenberg_id": 28863,
+  "title": "Der Dichter und das Phantasieren",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Freud, Sigmund, 1856-1939",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2009-05-18",
+  "description": "\"Der Dichter und das Phantasieren\" by Sigmund Freud is an essay published in 1908, based on a talk given in 1907. Freud explores where writers find their material, drawing connections between childhood play, adult daydreaming, and creative art. He argues that artists transform private fantasies into public works through aesthetic technique, allowing forbidden unconscious material to emerge in acceptable forms. The essay examines how creative writers channel their inner worlds into shareable cultural artifacts.",
+  "subjects": [
+    "DE Sachbuch",
+    "Essays, Letters & Speeches",
+    "German Literature",
+    "Psychiatry/Psychology"
+  ],
+  "topic_subjects": [
+    "Fantasy literature",
+    "Psychoanalysis",
+    "Creative ability"
+  ],
+  "locc": [
+    "BF"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/28863",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Verweilen wir einer anderen Beziehung wegen noch einen Augenblick bei dem Gegensatz von Wirklichkeit und Spiel! Wenn das Kind herangewachsen ist und aufgehört hat zu spielen, wenn es sich durch Jahrzehnte seelisch bemüht hat, die Wirklichkeiten des Lebens mit dem erforderlichen Ernst zu erfassen, so kann es eines Tages in eine seelische Disposition geraten, welche den Gegensatz zwischen Spiel und",
+    "Das Spielen des Kindes wurde von Wünschen dirigiert, eigentlich von dem einen Wunsche, der das Kind erziehen hilft, vom Wunsche: groß und erwachsen zu sein. Es spielt immer »groß sein«, imitiert im Spiel, was ihm vom Leben der Großen bekannt geworden ist. Es hat nun keinen Grund, diesen Wunsch zu verbergen.",
+    "Die Produkte dieser phantasierenden Tätigkeit, der einzelnen Phantasien, Luftschlösser oder Tagträume dürfen wir uns nicht als starr und unveränderlich vorstellen. Sie schmiegen sich vielmehr den wechselnden Lebenseindrücken an, verändern sich mit jeder Schwankung der Lebenslage, empfangen von jedem wirksamen, neuen Eindruck eine sogenannte »Zeitmarke«.",
+    "Nicht übergehen kann ich aber die Beziehung der Phantasien zum Traum. Auch unsere nächtlichen Träume sind nichts anderes als solche Phantasien, wie wir durch die Deutung der Träume evident machen können.[1] Die Sprache hat in ihrer unübertrefflichen Weisheit die Frage nach dem Wesen der Träume längst entschieden, indem sie die luftigen Schöpfungen Phantasierender auch »Tagträume« nennen ließ.",
+    "Noch andere typische Züge dieser egozentrischen Erzählungen deuten auf die gleiche Verwandtschaft hin. Wenn sich stets alle Frauen des Romans in den Helden verlieben, so ist das kaum als Wirklichkeitsschilderung aufzufassen, aber leicht als notwendiger Bestand des Tagtraums zu verstehen.",
+    "Erschrecken Sie nicht über die Kompliziertheit dieser Formel; ich vermute, daß sie sich in Wirklichkeit als ein zu dürftiges Schema erweisen wird, aber eine erste Annäherung an den realen Sachverhalt könnte doch in ihr enthalten sein, und nach einigen Versuchen, die ich unternommen habe, sollte ich meinen, daß eine solche Betrachtungsweise dichterischer Produktionen nicht unfruchtbar ausfallen"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

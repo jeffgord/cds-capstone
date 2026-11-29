@@ -1,0 +1,71 @@
+{
+  "gutenberg_id": 44067,
+  "title": "La Vettura Automobile: sue parti - suo funzionamento",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "De Maria, Alamanno",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "it",
+  "issued": "2013-10-29",
+  "description": "\"La Vettura Automobile: sue parti - suo funzionamento\" by Alamanno De Maria is a scientific publication written in the early 20th century. The work serves as an informative manual aimed at readers interested in acquiring a clear and concise understanding of the various components and functionalities of automobiles. It delves into the evolution and mechanics of automobile engineering, with an emphasis on practicality over excessive detail.  The opening portion of the text introduces the reader to the history and development of the automotive industry, highlighting significant milestones and technological advancements, such as the transition from steam-powered vehicles to those utilizing internal combustion engines. De Maria discusses the challenges faced during these developments, including the need for lightweight materials and reliable mechanics, which contributed to the modernization of automobile design. The text also touches on the application of automotive technology in military contexts, suggesting the increasing significance of automobiles in various sectors and hinting at potential future trends in automotive engineering.",
+  "subjects": [
+    "IT Tecnologia",
+    "Engineering & Technology"
+  ],
+  "topic_subjects": [
+    "Automobiles"
+  ],
+  "locc": [
+    "TL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/44067",
+  "table_of_contents": [
+    "PREMESSA",
+    "Automobilismo militare",
+    "PARTE PRIMA",
+    "Generalità. — Scelta di un corpo produttore di",
+    "energia",
+    "Carburazione. — Varie specie di carburatori",
+    "Motore",
+    "Considerazioni sull'accensione",
+    "Raffreddamento",
+    "Motori policilindrici",
+    "Regolazione",
+    "Condizioni di funzionamento di un motore d'automobile",
+    "a quattro tempi",
+    "PARTE SECONDA",
+    "Trasmissione del movimento",
+    "Innesto",
+    "Meccanismo per il cambiamento di velocità e per",
+    "la marcia indietro",
+    "Differenziale",
+    "Trasmissione flessibile",
+    "Altre parti della vettura automobile",
+    "Varie specie di châssis",
+    "Châssis “Itala„",
+    "PARTE TERZA",
+    "Automobili a vapore",
+    "Automobili elettrici e misti",
+    "PARTE QUARTA",
+    "Carrozzeria",
+    "Motori leggeri per areonautica",
+    "Carri automobili",
+    "Vetture da corsa",
+    "L'industria automobilistica e il nostro paese"
+  ],
+  "introduction": "L'industria degli automobili ha preso un enorme sviluppo in tutti i paesi, nè ancora si può dire che essa abbia raggiunto il vertice della parabola.\n\nFino al 1895 l'automobilismo si era mantenuto in un cerchio molto ristretto; fu solamente dopo la corsa Parigi-Bordeaux andata e ritorno (1200 Km.), compiuta dal Levassor conducente una vettura Panhard-Levassor a due posti, in 48 ore e 48 minuti, che l'automobilismo cominciò a svilupparsi con attività febbrile ovunque.\n\nIngenti capitali furono da quell'epoca impiegati nella costruzione degli automobili, a cui si dedicarono con uno spirito di ricerca ammirabile numerosi e valenti ingegneri non che abilissimi costruttori.\n\nVerso la fine del secolo XVIII egli infatti, per ordine del ministro della guerra francese, costruì un carro a tre ruote per trasporto di artiglierie; la ruota anteriore era nello stesso tempo direttrice e motrice; era munita di caldaia e motore a vapore. Avvenimenti politici impedirono a questa vettura di perfezionarsi ad onta che anche Bonaparte se ne fosse interessato.\n\nNel 1803 Trevitick costruì una vettura a vapore che percorse nella Contea di Galles 150 Km. e che portava la prima trasmissione di forza mediante ingranaggi.\n\nTrevitick abbandonò lo studio della locomozione su strade ordinarie per dedicarsi a quella su rotaia e fu bene per il mondo, che vide in meno di 25 anni, mercè lo studio di benemeriti costruttori seguaci del Trevitick, fra i quali primeggia lo Stephenson, la prima ferrovia in servizio del pubblico.\n\nLo studio della locomozione su strada ordinaria, condusse in Inghilterra alla costruzione di locomotive stradali destinate alla trazione a velocità ridotta di carichi rilevanti, mentre nella Francia condusse alle vetture leggere pel trasporto delle persone a grande velocità.\n\nHancock aveva stabilito infatti nel 1833 servizi regolari con vetture aventi una caldaia a tubi d'acqua ad alta pressione a tirante forzato con ventilatore, una motrice a due cilindri verticali che comandava l'asse posteriore mediante catena di Galle. Le ruote posteriori motrici avevano una disposizione che permetteva ad una di esse di ruotare di 100 gradi rispetto all'altra, angolo sufficiente per le voltate ordinarie.\n\nSebbene il servizio in queste vetture procedesse regolarmente, tuttavia la rottura di un asse, per la quale si ebbe qualche ferito, dette luogo a leggi talmente restrittive per parte del governo inglese che la trazione a vapore per trasporto di persone venne completamente abbandonata in Inghilterra.",
+  "passages": [
+    "Nel carburatore Krebs è affidata ad una valvola a stantuffo speciale, il cui sollevamento dipende appunto dalla depressione del carburatore, ossia dalla velocità del motore.\n\nEsso è caratterizzato dal fatto che il gambo della valvola per l'aria addizionale portante una specie di stantuffo K, è unito alle pareti mediante una lamina elastica ubbidiente alla depressione.",
+    "La lama di ferro dolce trovandosi sempre attirata per una stessa forza magnetizzante, ne risulta che avanti di avere raggiunto l'induzione massima, la lama funziona una prima volta provocando una scintilla. Il circuito si ristabilisce istantaneamente; l'indotto si trova ancora nella fase favorevole, quindi una nuova induzione e seconda scintilla, poi una terza, ecc.",
+    "Prima di por termine a questo argomento ricorderemo ancora il sistema di regolazione della Fiat rappresentato nelle fig. 59 e 59 bis.\n\nIl carburatore ha una valvola a cannocchiale sulla quale agisce, mediante un conveniente sistema di leve, il regolatore a forza centrifuga.",
+    "Quando il moto di una vettura automobile è rettilineo, le ruote motrici compiono nello stesso tempo un numero eguale di giri; ma quando la vettura debba percorrere una curva, siccome la carreggiata della ruota esterna diventa maggiore in sviluppo della carreggiata della ruota interna, ne viene che quella dovrà dare un maggior numero di giri di questa.",
+    "Un dispositivo semplice che non esisteva negli anni scorsi, costituito da un pomo di pressione a molla, serve per arrestare il motore, stabilendo un corto circuito e togliendo la corrente ai cilindri.\n\nDel carburatore e del suo funzionamento automatico abbiamo già parlato in altra parte, come pure del modo di variare la velocità da 300 a 1300 giri al minuto.",
+    "Vettura mista Krieger. — In questa vettura i motori sono sospesi alla sala posteriore: essi ingranano con due rocchetti direttamente con una corona dentata fissa al mozzo. Il gruppo elettrogeno è formato da un motore ad essenza, o ad alcool, verticale a 4 cilindri ben equilibrati; valvole comandate, accensione con magnete. Esso dà una potenza di 20 HP con 1200 giri."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

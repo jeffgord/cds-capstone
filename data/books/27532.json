@@ -1,0 +1,60 @@
+{
+  "gutenberg_id": 27532,
+  "title": "Betrachtungen über die Grundlagen der Philosophie",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Descartes, René, 1596-1650",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Fischer, Ludwig",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "de",
+  "issued": "2008-12-14",
+  "description": "\"Betrachtungen über die Grundlagen der Philosophie\" by René Descartes is a philosophical treatise written in the 17th century. The work explores foundational questions about existence, knowledge, and the nature of reality, focusing on the role of doubt and reason in achieving certainty. It lays the groundwork for modern philosophy and seeks to establish a systematic approach to understanding the world.  The opening portion of the text introduces Descartes' method of radical doubt, where he questions everything he previously believed to be true, particularly the reliability of the senses. He contemplates the existence of a deceptive demon that could manipulate his perceptions, ultimately leading him to conclude that the only indubitable truth is his own existence—encapsulated in the famous phrase \"Cogito, ergo sum\" (\"I think, therefore I am\"). This section sets the stage for his exploration of the nature of the mind, the relationship between the mind and body, and the existence of God, establishing the philosophical framework that the rest of the treatise will build upon.",
+  "subjects": [
+    "DE Sachbuch",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Philosophy"
+  ],
+  "locc": [
+    "B"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/27532",
+  "table_of_contents": [
+    "Zur Einleitung",
+    "Übersicht der sechs Betrachtungen",
+    "Erste Betrachtung",
+    "Woran man zweifeln kann",
+    "Zweite Betrachtung",
+    "Das Wesen des menschlichen Geistes; es ist uns bekannter",
+    "als der Körper",
+    "Dritte Betrachtung",
+    "Das Dasein Gottes",
+    "Vierte Betrachtung",
+    "Wahrheit und Irrtum",
+    "Fünfte Betrachtung",
+    "Das Wesen der Materie und nochmals die Existenz Gottes",
+    "Sechste Betrachtung",
+    "Das Dasein der Körper und der Wesensunterschied zwischen",
+    "Leib und Seele"
+  ],
+  "introduction": null,
+  "passages": [
+    "Weiter aber habe ich diesen Punkt nicht in dieser Schrift behandelt, denn einesteils genügt das, um zu zeigen, daß aus der Auflösung des Körpers noch nicht der Untergang des Geistes folge, und daß somit die Sterblichen sich Hoffnung auf ein anderes Leben machen dürfen; andernteils aber hängen die Prämissen, aus denen die Unsterblichkeit der Seele selbst gefolgert werden kann, von der Darstellung",
+    "Zuerst nun bemerkte ich, daß ich ein Gesicht, ferner Hände, Arme und diese ganze Gliedermaschine habe, wie man sie auch an einem Leichnam wahrnimmt; ich nannte sie „Leib“. Dann merkte ich, daß ich mich nähre, gehe, fühle und denke, und ich schrieb diese Thätigkeiten der „Seele“ zu.",
+    "Ich habe versucht, von diesem System einen Überblick zu geben in der Schrift: „Grundriß der Philosophie als Bestimmungslehre“ (Wiesbaden 1890).",
+    "Vielleicht aber bin ich mehr als ich selbst meine; vielleicht sind alle jene Vollkommenheiten, die ich Gott zuschreibe, gewissermaßen potential in =mir=, wenn sie sich auch noch nicht äußern und zur Wirklichkeit gelangen? -- Ich bemerke ja, wie meine Erkenntnis sich allmählich erweitert, und ich sehe nicht ein, warum sie sich so nicht mehr und mehr bis ins Unendliche erweitern sollte, und warum",
+    "Ohne Zweifel =konnte= doch Gott mich so schaffen, daß ich nie irrte; ohne Zweifel auch =will= er stets nur das =Beste=. Ist es nun besser ich irre, oder ich irre nicht?",
+    "So ist also ein großer Unterschied zwischen solchen falschen Voraussetzungen und meinen wahren, angeborenen Vorstellungen, worunter die erste und hauptsächlichste die Vorstellung =Gottes= ist."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

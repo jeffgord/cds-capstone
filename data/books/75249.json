@@ -1,0 +1,43 @@
+{
+  "gutenberg_id": 75249,
+  "title": "Uskonto ja tiede",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Høffding, Harald, 1843-1931",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Södermann, Anto, 1880-1916",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2025-01-30",
+  "description": "\"Uskonto ja tiede\" by Harald Høffding is a philosophical treatise addressing the tensions between religion and science, likely written in the early 20th century. The work explores how the division of labor in society has influenced individual identity and intellectual pursuits, leading to a disconnect between religious beliefs and scientific inquiry. The author examines the historical context of religion as a unified worldview and delves into the ongoing challenges that arise as spiritual needs evolve and separate from scientific understanding.  At the start of the treatise, Høffding introduces the critical state of civilization brought about by the division of labor, asserting that it leads individuals to produce only fragments of their potential. He argues that both religion and science, once harmonious, now stand in opposition due to divergent methods of inquiry and understanding. The opening portion sets the stage for diverse discussions about how spiritual and historical aspects of human existence must adapt to coexist with evolving scientific principles, addressing the fundamental questions that arise as societies seek deeper truths beyond traditional religious frameworks.",
+  "subjects": [
+    "Philosophy & Ethics",
+    "Religion/Spirituality"
+  ],
+  "topic_subjects": [
+    "Religion and science"
+  ],
+  "locc": [
+    "BL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/75249",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Vain ani harvoin näkyy uskonnollinen taju elävästi syventyvän niihin kysymyksiin, joita täten viriää ja joilla on merkityksensä raamatun kertomusten historialliselle käsitykselle ja uskonnollisen maailmankatsannon luonteen määräämiselle.",
+    "2. Maailmankuvan laajennusta paikallisessa ja ajallisessa suhteessa seurasi sillä merkillisellä ajanjaksolla, jolloin uudenaikainen tiede syntyi, myöskin syykäsitteen tarkemman määrittelyn vaatimus ja samalla uusi tiedoitsemisen eli tiedonpyrinnön ihanne verrattuna siihen, joka oli vallinnut vanhalla- ja keskiajalla.",
+    "Se ura, jolle kokemustiede on joutunut, ei siis ole satunnainen. Olemisto itse on pakottanut ihmisajatusta kokemustieteellistä menetelmää noudattamaan, sillä vain siten saadaan se kysymyksistä välittämään ja niihin vastaamaan.",
+    "Animistinen luonnonselitys ja eritoten ihmeiden usko johtuvat osaksi luontaisesta tarpeesta ymmärtää ja selittää, tarpeesta, jota varemmilla kehitysasteilla muut ajatuskeinot eivät voineet tyydyttää. Mutta pääasiana oli kumminkin ja siksi yhä enemmän on käynyt se, että sellainen luonnonselitys teki helpoksi käsittää olemiston ja asioiden kulun sen määräämäksi, mikä ihmishengestä oli korkein hyvä.",
+    "Tarve löytää yhtenäisyyttä ja ilo sellaisen löytämisestä perustuu, niinkuin jo olemme havainneet, syvälle itse persoonallisuuden luontoon. Sanomme ihmistä persoonallisuudeksi syystä, että hänen pyrintöjensä, hänen mielialojensa ja mielikuviensa kesken ilmenee yhtenäisyyttä, ja kuta pontevampi, omituisempi ja enemmän oma hankkima tuo yhtenäisyys on, sitä suuremmassa määrässä omistamme hänelle",
+    "Tässä katsantotavassa ei ole mitään rauhatonta eli tantaluksenomaista. On nyt kerran niin, ettei sisä- eikä ulkomaailmassa ole ehdotonta lepoa. Rientomme huippukohdilla on omassa itsessämme ja ulkopuolellamme toteutuvan elämän ihailu luonnollisesti puhkeeva esille ja pukeutuva suurimpiin kuviin, mitä ajatuksellamme ja kuvittelukyvyllämme on käytettävinään."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

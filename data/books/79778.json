@@ -1,0 +1,68 @@
+{
+  "gutenberg_id": 79778,
+  "title": "Radiotechnik",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Günther, Hanns, 1886-1969",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2026-10-13",
+  "description": "",
+  "subjects": [],
+  "topic_subjects": [
+    "Radio",
+    "Telegraph, Wireless",
+    "Electric waves"
+  ],
+  "locc": [
+    "TK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/79778",
+  "table_of_contents": [
+    "Der Kabelraub und das Reichsfunknetz",
+    "Weltfunknetzpläne",
+    "Nauen",
+    "Die Kostenfrage",
+    "Maxwell und die elektromagnetische Lichttheorie",
+    "Hertz und die elektrischen Wellen",
+    "Marconi und das Knallfunkensystem",
+    "Die Fünf in der Kiste auf Lavernock Point: Der erste",
+    "praktische Versuch",
+    "England erstrebt ein Weltmonopol",
+    "Deutschland nimmt den Kampf auf",
+    "Eiffelturm stört",
+    "Braun, Wien und „Telefunken“",
+    "Poulsen und die Wellentelephonie",
+    "Die Hochfrequenzmaschine",
+    "Elektronenröhre und Rahmenantenne",
+    "Vielfachtelegraphie und Sendestadt",
+    "Funkpressedienst",
+    "Zeitsignale",
+    "Radiotechnik und Landesvermessung",
+    "Schiffahrt und Wellentelegraphie",
+    "Seewetterdienst -- Der drahtlose Kompaß",
+    "Lotsendienst durch elektrische Wellen",
+    "Luftfahrt und Wellentelegraphie",
+    "Eisenbahndienst, Kraftwagen und Wellentelegraphie",
+    "Sieben Gespräche über einen Draht",
+    "Ins Innere der Erde",
+    "Fernlenkung",
+    "Wenn unsere Kohlen einst erschöpft sind",
+    "Elektrokultur"
+  ],
+  "introduction": null,
+  "passages": [
+    "Während die Welle über die Oberfläche sich fortpflanzt, schwingen die einzelnen Wasserteilchen auf und ab. Die Anzahl dieser Schwingungen in der Sekunde ist für verschiedenen lange Wellen verschieden. z. B.",
+    "Auf die Dauer waren diese Praktiken indessen nicht durchführbar, denn die Überlegenheit der deutschen Apparate machte sich allmählich geltend, und schließlich war die Marconi-Gesellschaft gezwungen, mit der ~AEG~ Frieden zu schließen, wenn sie nicht technisch zu weit zurückbleiben wollte.",
+    "Ein zweiter Weg zur Erzeugung ungedämpfter Schwingungen war schon 1889, also knapp nachdem Hertz seine grundlegenden Untersuchungen beendet hatte, von Nicolaus +Tesla+, dem durch das Teslalicht bekannten amerikanischen Erfinder, angegeben worden, allerdings nicht im Hinblick auf die Wellentelegraphie, sondern aus anderen Gründen.",
+    "Die erste derartige Vermessung hat Professor Albrecht ausgeführt (Bestimmung der Längendifferenz Potsdam-Brocken im Jahr 1906). Das war indessen nur ein Versuch. Die erste praktische Anwendung fand das Verfahren 1912-1913 gelegentlich der Langone-Pama-Expedition für die Grenzregulierung zwischen Kamerun und Französisch-Äquatorial-Afrika; die Zeitzeichen wurden von der damaligen deutschen",
+    "Bei den Flugzeugen waren die zu überwindenden Schwierigkeiten noch größer. Man hielt den Einbau einer Bordstation fast für gefährlicher als das Fliegen selbst, stellte man doch derart eingerichtete Flugzeuge eine Zeitlang auf eine Stufe mit den elektrischen Hinrichtungsstühlen.",
+    "So ziemlich jeder Kulturmensch hat in den letzten Jahren des öfteren leise oder laut geflucht, weil er auf eine Fernsprechverbindung nach außerhalb oft stundenlang warten mußte. Und noch mehr Leute haben sich über die entsetzliche Verspätung aller Telegramme erregt, kamen doch gleichzeitig aufgegebene Briefe oft früher in die Hände des Empfängers."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

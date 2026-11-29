@@ -1,0 +1,49 @@
+{
+  "gutenberg_id": 61623,
+  "title": "Elämänpuu: Uskontotieteellisiä tutkielmia",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Harva, Uno, 1882-1949",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2020-03-15",
+  "description": "\"Elämänpuu: Uskontotieteellisiä tutkielmia\" by Uno Harva is a scientific publication written in the early 20th century. The work explores the themes of mythology and cosmology, particularly focusing on the ancient belief systems of various cultures and their interpretations of significant symbols such as the tree of life, the world axis, and creation myths. Through its examination of these subjects, the book seeks to uncover the cultural underpinnings of human spirituality and thought.  At the start of the work, the author introduces the premise of sacred trees and the concept of a central cosmic axis in relation to ancient civilizations. The text discusses how different peoples perceive their world, particularly how a central point of focus, such as a tree or mountain, represents a connection between the earth and the heavens. It sets the stage for a deeper exploration of how these ancient beliefs shaped the understanding of existence across various cultures, particularly those in Asia and their associations with spiritual structures like the tree of life. Harva reflects on historical views of celestial bodies' movements and their influence on terrestrial beliefs, alluding to the central role such concepts played in shaping cultural identities and religious practices.",
+  "subjects": [
+    "Mythology, Legends & Folklore",
+    "Archaeology & Anthropology",
+    "Religion/Spirituality"
+  ],
+  "topic_subjects": [
+    "Tree of life"
+  ],
+  "locc": [
+    "BL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/61623",
+  "table_of_contents": [
+    "Alkulause",
+    "Johdanto",
+    "Maailmanpatsas",
+    "Babelin torni",
+    "Elämänpuu",
+    "Paratiisin virrat",
+    "Äitijumalatar",
+    "Elämänlanka",
+    "Kohtalo"
+  ],
+  "introduction": "Olen tähän asti julkaisemissani uskontotieteellisissä tutkimuksissa liikkunut etupäässä aloilla, jotka koskevat suomalais-ugrilaisia kansoja. V. 1917 tekemäni matka pohjois-Siperiaan ulotutti työmaani turkinsukuistenkin kansojen keskuuteen, joiden henkistä kulttuuria eräs piakkoin ilmestyvä esitykseni kuvailee. Mutta täällä \"itäisillä mailla\" aukeni eteeni paljoa suurempikin maailma, joka ei ole voinut olla luokseen houkuttelematta. Osoituksena siitä ovat seuraavat tutkielmat.\n\nSamalla kun olen tämän teoksen kirjoittanut suurta yleisöä varten, olen pitänyt tarpeellisena liittää esityksen loppuun myös tutkijain kaipaamia lähdeviittauksia. [Ei mukana tässä laitoksessa.]\n\nKun Kopernikus 1543 julkaisi teoksensa, jossa hän rohkeni esittää ajatuksen, ettei maa ole maailman keskus, vaan että se muiden pallonkaltaisten kiertotähtien tavalla kulkee renkaanmuotoista rataa auringon ympäri, kohtasi häntä ankara paheksumisen myrsky. Ei ainoastaan katolinen kirkko tuominnut tätä \"mahdotonta, väärää ja harhaanviepää\" oppia, vaan Lutherkin piti sen keksijää \"narrina, joka tahtoi kääntää ylösalaisin koko astronomisen tieteen\". Ajan ankarat arvostelut johtuivat pääasiallisesti siitä, että tämä kumouksellinen keksintö soti raamatun kirjoissa vallitsevaa käsitystä vastaan, mutta se oli samalla ristiriidassa kaiken sen kanssa, mikä ammoisista ajoista asti on ollut ihmisen maailmankatsomukselle ominaista.\n\nKaikista ennakkoluuloista ja niihin liittyvistä tunteista huolimatta pääsi Kopernikuksen keksintö pian oikeuksiinsa. Tiedon maailmassa tapahtui suuri, säälimätön vallankumous, joka oli aukova uudet urat tuleville tutkijoille. Tuo vanhan ajan katsantokanta osoittautui perustuvan vain pettävään harhanäkyyn ja oli sellaisena täydellisesti hyljättävä. Näin sai sortua ikiajoiksi se maailmankaikkeuden komea rakennelma, jota oli luotu vuosituhansien kuluessa ja jonka kehittämiseen muinaisajan sivistyskansat olivat uhranneet kaikki älylliset lahjansa. Voimme verrata tätä taivaan korkeuksiin ylettyvää, taitehikkaasti kehitettyä haaverakennusta itämaisen tarun Babelin torniin, joka nyt yhdellä iskulla oli syösty raunioiksi. Mutta harhapäätelmiinkin perustuen on tähän menneen ajan maailmankuvaan sisältynyt ihmiskunnan ihmeellisimpiä uskomuksia ja unelmia, joiden ei soisi koskaan tykkänään joutuvan unhoon.",
+  "passages": [
+    "Kun siis taivas tämän käsityskannan mukaan on teltanpeitteen kaltainen suojus, joka suuren paalun tai pylvään varaan pingoitettuna leviää yli maan, on ymmärrettävää, että tähdet tuolloin ovat olleet ainoastaan jonkinlaisia reikiä tuossa peitteessä. Pahin reikä on ollut seulasten muodostama aukko, josta maan päälle on uskottu virtaavan tuulta ja kylmää.",
+    "Mongolien, burjattien ja kalmukkien tarustossa on maailmanvuoren nimenä Sumbur, Sumur eli Sumer, jossa nimityksessä helposti tuntee intialaisten keskusvuoren, Sumerun nimen ja johon liittyvät uskomukset ovat valmiina Intiasta lähteneen sivistysvirtauksen mukana kulkeutuneet keski-Aasian kansoille.",
+    "Missä ja milloin tämä jakuttilaisten tarujen elämänpuunkuvitelma onkin muinaisuuden hämärässä syntynyt, tapaamme sen sukulaisia jo ammoin silloisilla sivistyskansoilla Intiassa, etu-Aasian eri kansoilla ja vieläpä Egyptissäkin. Kuten tunnettu, kuvastuu muinaisten seemiläisten vastaava uskomus raamatunkin kirjoista.",
+    "Hindulaisten kuvittelun mukaan, jota heidän kuvansakin esittävät, pyörii paalumaiseksi ajateltu maailman keskusvuori \"maitomeressä\" ikäänkuin jonkinlainen kirnunmäntä. Vuoren ympäri on kierretty kosmillinen käärme, jonka pääpuolessa ovat eläinpäiset demonit ja pyrstössä jumalat. Kun kumpikin puoli vuorotellen kiskoo käärmettä, on vuori pakoitettu olemaan alituisessa liikkeessä.",
+    "Tuo \"kultakirjainen seitsenoksa\", johon jumalattaremme merkitsee ihmisen elämänvaiheet jo hänen syntyessään, tarkoittaa epäilemättä itse seitsenoksaista elämänpuuta, jonka juurella sekä iranilaisten äitijumalatar että jakuttienkin y.m. vastaava haltiatar oleksii.",
+    "Tätä ihmisen syntymähetkellä syttyvää tähteä, jonka kirkkaus riippuu syntyvän henkilön elämän merkityksestä, kuten itämainen taru Betlehemin tähdestä osoittaa, kuvitellaan tavallisesti myös jonkinlaiseksi ihmisen suojelushaltiaksi. Kunkin yksilön \"onni\" oli se hyvä tai huono, on hänen tähdestään riippuva."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

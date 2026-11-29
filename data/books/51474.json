@@ -1,0 +1,39 @@
+{
+  "gutenberg_id": 51474,
+  "title": "Der Tabak: Studien über seine Kultur und Biologie",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Koning, C. J. (Cornelis Johan), 1863-",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2016-03-16",
+  "description": "\"Der Tabak: Studien über seine Kultur und Biologie\" by C. J. Koning is a scientific publication written in the late 19th century. The work delves into the biology and cultivation of tobacco, offering insights into its history, chemical properties, and agricultural practices. This comprehensive study highlights both the scientific and practical aspects of tobacco, particularly emphasizing fermentation processes and the role of microorganisms in tobacco cultivation.  At the start of this scholarly text, the author expresses gratitude to his mentor, Professor Forster, for introducing him to the specific study of tobacco fermentation and its implications in agriculture. Koning outlines the historical significance of tobacco, referencing its introduction to Europe by Columbus and its subsequent cultivation. The opening portion also discusses experiments conducted on tobacco fermentation, the anatomy of the tobacco plant, and the impact of environmental factors on its growth and quality. Through meticulous observation and research, the author sets the stage for a detailed exploration of the various aspects affecting tobacco production, from cultivation challenges to the underlying biological processes influencing its traits.",
+  "subjects": [
+    "Science - Biology",
+    "Science - Earth/Agricultural/Farming",
+    "Drugs/Alcohol/Pharmacology"
+  ],
+  "topic_subjects": [
+    "Tobacco"
+  ],
+  "locc": [
+    "SB"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/51474",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Die Funktionen, welche die Organe der Pflanze ausüben, sind genau bekannt; man kennt die Rolle vom Xylem, Phloëm, Parenchym, Collenchym, Sclerenchym und von sovielen andern. Weniger bekannt ist die Weise, in welcher die Pflanze die organischen Stoffe aufbaut, Stoffe, welche so zusammengesetzt sind, dass man noch nicht den mindesten Begriff hat von ihrer Konstitution oder ihrem chemischen Bau.",
+    "Fast nie fehlte der B. mycoides und der B. subtilis; beide sind streng aërobe Bakterien. Ersterer bildet NH{3} aus Eiweiss, doch lebt nur in O-haltigen Räumen, der zweite könnte gleichfalls bei der Gährung die Rolle spielen, dass er daran mitarbeitet dem Haufen die nötige Temperatur zu geben. Der B.",
+    "Eine Düngung im Frühjahr sogar mit 1000 kg. kohlensaurem Kali per ha, was man früher nicht zu thun wagte, hat keine schädlichen Folgen gehabt.",
+    "Vergleichende Versuche mit den Agarreinkulturen, angestellt bei erhöhter Temperatur, zeigen, dass der Bacillus Tabaci Hollandicus I bei niedriger Temperatur sich schneller vermehrt als der Diplococcus, der bei 24° (?) C. sein Optimum erreicht. Hieraus lässt sich folgern, dass die Gährung unseres Tabaks verschiedene Phasen durchläuft.",
+    "Im Vorstehenden habe ich beschrieben, wie Mikroorganismen während ihrer Lebensfunktionen das Blatt angreifen, Ammoniak entwickeln, Glukose, Nitrate und Asparagin zersetzen, um schließlich aus dem Tabake ein Produkt zu bilden, wie es der Handel wünscht.",
+    "Der Inhalt der frischen Bläschen ist äusserst virulent, während das Blutserum erkrankter Tiere bis zu 14 cm³, drei Kälbern subcutan eingespritzt, das Krankheitsbild nicht hervorrief. Drei Kälber, die 12, 17, und 22 Tage nach der ersten Einspritzung mit sehr wirksamem Material eingespritzt waren, erkrankten mit typischer Temperaturerhöhung, ohne dass sich Bläschen an Maul oder Klauen zeigten."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

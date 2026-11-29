@@ -1,0 +1,80 @@
+{
+  "gutenberg_id": 26101,
+  "title": "Comment on construit une maison",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Viollet-le-Duc, Eugène-Emmanuel, 1814-1879",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2008-07-21",
+  "description": "\"Comment on construit une maison\" by Eugène-Emmanuel Viollet-le-Duc is a practical guide to architecture and building construction, written in the late 19th century. The work illustrates the process involved in planning and constructing a house through the eyes of a young protagonist, M. Paul, who aspires to design a home for his sister. The book combines technical insights with the narrative of M. Paul's journey from inspiration to execution, detailing various aspects of architecture, material choices, and renovations.  At the start of the book, we are introduced to M. Paul, a 16-year-old boy spending his summer vacation at his father's estate. Initially enchanted by the idyllic countryside, he quickly becomes bored when he finds all his plans for the summer unfulfilled. He learns about his father's intention to build a house for his sister Marie, and the idea ignites his passion for architecture. With the encouragement of his family, he begins to develop his project, drafting plans and seeking the advice of his architect cousin while gaining practical knowledge of construction techniques. As he grapples with the technicalities and creative aspects of his endeavor, he reflects on the emotional significance of the family home and its connection to their heritage.",
+  "subjects": [
+    "FR Sciences et Techniques",
+    "Architecture",
+    "How To ..."
+  ],
+  "topic_subjects": [
+    "Architecture, Domestic",
+    "Dwellings"
+  ],
+  "locc": [
+    "TH"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/26101",
+  "table_of_contents": [
+    "M. Paul a une idée",
+    "II. Avec un peu d’aide l’idée de M. Paul se développe",
+    "III. L’arbre de la science",
+    "IV. Des idées de M. Paul en matière d’art, et comment elles furent",
+    "modifiées",
+    "V. M. Paul suit un cours de construction pratique",
+    "Première leçon",
+    "Deuxième leçon",
+    "VI. Comme quoi M. Paul est induit à établir certaines différences",
+    "entre la morale et la construction",
+    "Troisième leçon",
+    "VII. Plantation de la maison et opérations sur le terrain",
+    "VIII. M. Paul réfléchit",
+    "IX. M. Paul, inspecteur des travaux",
+    "X. M. Paul commence à comprendre",
+    "XI. La construction en élévation",
+    "XII. De quelques observations adressées au grand cousin par M",
+    "Paul et des réponses qui y furent faites",
+    "XIII. La visite au chantier",
+    "XIV. M. Paul éprouve le besoin de se perfectionner dans l’art du",
+    "dessin",
+    "XV. L’étude des escaliers",
+    "XVI. Le critique",
+    "XVII. M. Paul demande ce que c’est que l’architecture",
+    "XVIII. Études théoriques",
+    "XIX. Suite des études théoriques",
+    "XX. Lacune",
+    "XXI. Reprise des travaux.--la charpente",
+    "XXII. La fumisterie",
+    "XXIII. Cantine",
+    "XXIV. La menuiserie",
+    "XXV. Des nouvelles connaissances acquises par M. Paul pendant son",
+    "voyage",
+    "XXVI. La couverture et la plomberie",
+    "XXVII. L’ordre dans l’achèvement des travaux",
+    "XXVIII. L’inauguration de la maison",
+    "Définition de quelques termes techniques employés dans ce volume",
+    "Notes",
+    "[dessin]"
+  ],
+  "introduction": null,
+  "passages": [
+    "«Étudions cela ensemble. Lorsque l’on compose un plan par-terre ou horizontal, indépendamment des distributions, la chose dont il faut se préoccuper, c’est de savoir comment on couvrira les bâtiments. Car ce qui importe le plus dans une construction, c’est le moyen de la couvrir, puisque toute construction destinée à un usage intérieur est un abri.",
+    "«On faisait autrefois les planchers en plaçant des solives reposant sur des poutres et les murs. Ces solives et ces poutres restaient apparentes, ainsi que vous pouvez le voir encore dans la cuisine et la grande salle du rez-de-chaussée qui sert de dépôt. L’air circulait donc autour de ces bois et ceux-ci pouvaient durer des siècles.",
+    "Il n’était pas bien certain que Paul saisît parfaitement cette explication répétée plusieurs fois, et il ne la comprit parfaitement que quand il vit le père Branchu maçonner les soupiraux et que ceux-ci apparurent décintrés (fig. 27).",
+    "--Mais ce n’est pas une œuvre d’art que je prétends laisser à ma fille; c’est une bonne maison, commode et solide.",
+    "--C’est, en effet, dit M. de Gandelau, une étrange manie chez certaines gens qui font bâtir, de prétendre imposer les fantaisies les plus burlesques à leurs architectes; et cela ne date pas d’aujourd’hui, puisque Philibert Delorme s’en plaignait déjà de son temps.\n\n--Certes; je vais vous le chercher.» M. de Gandelau ne tarda guère à rentrer au salon, muni du vénérable in-folio.",
+    "«Dans le dernier siècle, on a fait beaucoup de portes à grands cadres, c’est-à-dire dont les panneaux, encadrés par des moulures, ont une largeur de 0m,40c à 0m,50c; c’était la mode. Mais on n’employait alors que des bois très secs, coupés et débités depuis un grand nombre d’années, et ces panneaux, faits de deux planches assemblées ou simplement jointives, ne subissaient pas de retraits."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

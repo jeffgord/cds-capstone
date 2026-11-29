@@ -1,0 +1,60 @@
+{
+  "gutenberg_id": 70941,
+  "title": "Meren kirja",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Joutsen, O. A. (Otto Aleksanteri), 1878-1936",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2023-06-08",
+  "description": "\"Meren kirja: Mainetekoja ja suuria saavutuksia ulapoilla ja rantamilla\" by O. A. Joutsenen is a historical account written in the early 20th century. The book explores the theme of maritime history, detailing significant achievements and contributions related to seafaring and navigation from ancient times through various historical epochs.   The opening of the work introduces the reader to the allure of exploration and the inherent human desire to seek out distant lands and experiences. It presents a brief overview of shipbuilding and the evolution of maritime life, beginning with the earliest watercrafts used by primitive cultures. The text further elaborates on the progress made in navigation techniques and the social structure of seafaring communities, emphasizing the enduring spirit of adventure and the many challenges faced by sailors throughout history. The philosophical musings presented in the beginning highlight humanity’s unyielding quest for exploration and the benefits it has brought to civilization.",
+  "subjects": [
+    "History - Other"
+  ],
+  "topic_subjects": [
+    "Naval history",
+    "Ships -- History",
+    "Sailors -- History",
+    "Seafaring life -- History"
+  ],
+  "locc": [
+    "V"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/70941",
+  "table_of_contents": [
+    "Etsijän tarina",
+    "Vähän purjehtimistietoa. — Merimiehet ja merimieselämä",
+    "Vanhan ajan purjehtijat",
+    "Viikinkien retkeilyt",
+    "Keskiajan merikaupungit",
+    "Suuret löytöretket",
+    "\"Voittamaton Armada\"",
+    "Pohjolan suurin merisankari",
+    "Kauppalaivojen kulta-aika",
+    "Trafalgarin taistelu",
+    "Tuulesta höyryyn ja puusta rautaan",
+    "Panssarilaivan tulikaste",
+    "Merten valtiaat",
+    "Atlantin vinttikoirat",
+    "Tuli on irti!",
+    "Ihmelaivan perikato",
+    "Merirosvous ja kaapparitoimi",
+    "Nykypäivien meritaistelut",
+    "Napojen tarina"
+  ],
+  "introduction": null,
+  "passages": [
+    "Sama ilmiö uudistui valtioelämässäkin. Vanhastaan olivat pohjolan maat jaetut monien keskenänsä kinastelevien pikkukuningasten ja näistä varsin höllästi riippuvain sukupäälliköiden, jaarlien, kesken. Mutta ensimmäisen vuosituhannen lopulla kohosi niissä jokaisessa eräitä toisia voimakkaampia valtiaita, jotka kukistivat kilpailijainsa ynnä jaarlien mahdin ja yhdistivät koko maan valtikkansa alle.",
+    "\"Vihdoin viimein antoi Jumala, kaikkien hyväili tekojen palkitsija, heille voittorikkaan päivän korvaukseksi Hänen palveluksessaan kärsityistä vaaroista, antoi kunniaa heidän vaivoistaan ja palkintoa heidän kulungeistaan, sillä miehiä, vaimoja ja lapsia saatiin sinä päivänä vangiksi 165 kappaletta.\"",
+    "Joulukuun myrskyissä v. 1717 purjehti hän Laurvigin satamasta Norjasta pienellä aluksella, joka sisälsi koko hänen maallisen omaisuutensa: kalliita kankaita, kulta- ja hopeaesineitä, arvokkaita aseita y.m. sotasaalista.",
+    "Päästyään selväksi edellisestä kulki Victory eteenpäin pitkin vihollisrintamaa ja iski kiinni Redoutable'en, joka antoi sille lämpimän kokokyljen tervehdyksen. Mutta sitten sulki ranskalainen sukkelaan alemman kannen tykkireikänsä, peljäten vihollisen hyökkäystä niiden kautta, eikä ampunut ainuttakaan laukausta isoilla tykeillä koko kahakan aikana.",
+    "Taistelulaivat, jotka vastaavat entisten aikojen linjalaivoja. Niiden rakenteessa on pyrkimyksenä yhdistää panssarin suurin mahdollinen vahvuus ja kaikkein järein asestus. Ne edustavat sotalaivastossa vahvanyrkkistä voimaa, joka iskee vastustajaa kauvimpaa, useimmin ja tuntuvammin.",
+    "Itse asiassa oli vain olevinaan hauska sattumus, että oltiin törmätty jäävuoreen; ja moinen kummitus oli harvinainen näky useimmille matkustajista, jotka tulivat ajatelleeksi enemmän sitä kuin laivan kohtaloa."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

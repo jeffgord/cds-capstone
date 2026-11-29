@@ -1,0 +1,100 @@
+{
+  "gutenberg_id": 59064,
+  "title": "Socrate",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Labriola, Antonio, 1843-1904",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Croce, Benedetto, 1866-1952",
+      "role": "Editor",
+      "order": 2
+    }
+  ],
+  "language": "it",
+  "issued": "2019-03-15",
+  "description": "\"Socrate\" by Antonio Labriola is a scholarly monograph written in the late 19th century. The book provides a comprehensive examination of Socratic philosophy, specifically analyzing Socrates' teachings as interpreted through the lenses of Xenophon, Plato, and Aristotle. It seeks to understand Socrates not just as a philosopher but as a significant figure in the historical and cultural context of ancient Athens, especially considering his trial and execution.  The opening of this work introduces the author’s motivations behind writing the monograph, namely to explore the doctrine of Socrates as understood via his contemporaries. Labriola reflects on the historical background of Socrates, including the political and social turmoil in Athens during his life, which culminated in his unjust condemnation. The text describes how Socrates, despite being portrayed as a subversive element by the democratic society that executed him, remained committed to his principles and beliefs, viewing his philosophical inquiries as a divine mission. Through detailed references to historical events, Labriola sets an academic tone and context for a detailed exploration of Socratic thought, emphasizing the interplay between Socratic philosophy and Athenian democracy.",
+  "subjects": [
+    "IT Filosofia",
+    "History - Ancient",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Socrates, 470 BC-399 BC"
+  ],
+  "locc": [
+    "B"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/59064",
+  "table_of_contents": [
+    "Avvertenza dell'editore V",
+    "Avvertenza dell'autore VII",
+    "La personalità storica di Socrate",
+    "Socrate e gli Ateniesi pag. 3-18. — II",
+    "Educazione e sviluppo della coscienza di",
+    "Socrate pag. 18-36. — III. Carattere di Socrate",
+    "pag. 37-39. — Osservazioni su le fonti pag. 40-42",
+    "Orizzonte della coscienza socratica",
+    "Posizione di Socrate nella storia della",
+    "religione greca pag. 47-62. — II. Elementi della",
+    "coscienza di Socrate pag. 62-68",
+    "Del valore filosofico di Socrate",
+    "Formalismo logico pag. 77-82. — II",
+    "Determinazione del valore del formalismo logico",
+    "pag. 83-88. — Osservazioni — 1) Limitazione del",
+    "sapere umano pag. 88-90. — 2) Socrate e i Sofisti",
+    "pag. 91-98. — 3) Pretesa soggettività di",
+    "Socrate pag. 98-102. — 4) Preteso misticismo",
+    "di Socrate pag. 103-104",
+    "Del metodo di Socrate",
+    "Presupposti storici e psicologici",
+    "pag. 111-115. — II. Motivo e sviluppo del metodo",
+    "socratico pag. 115-127. — Osservazioni. — 1)",
+    "Imprecisione formale del metodo socratico",
+    "pag. 127-133. — 2) Della differenza fra",
+    "rappresentazione e concetto, e del principio",
+    "d'identità pag. 133-135",
+    "Dell'etica socratica in generale, e del",
+    "concetto del bene",
+    "Osservazioni pag. 153-156",
+    "Conoscere e volere",
+    "Equazione fra volere e sapere (γνῶθι",
+    "σαυτόν) pag. 163-171. — II. Fondamento della",
+    "pedagogia socratica pag. 171-176",
+    "Le forme concrete della vita etica",
+    "È Socrate un riformatore? pag. 179-189. — I",
+    "L'individuo e le sue relazioni domestiche pag",
+    "198. — II. L'individuo e lo Stato",
+    "pag. 198-206",
+    "Delle virtù",
+    "Generalità pag. 209-215. — I. Il concetto",
+    "delle virtù nell'orizzonte socratico p",
+    "217. — II. Identificazione della virtù e del",
+    "sapere pag. 217-223. — III. Ignoranza degli",
+    "elementi naturali pag. 223-226",
+    "Di nuovo del bene, della felicità",
+    "e del sapere",
+    "Del bene pag. 230-239. — II. Della felicità",
+    "pag. 239-242. — III. Del sapere pag. 242-246",
+    "Della Divinità e dell'anima umana",
+    "nell'orizzonte socratico",
+    "Il Concetto della Divinità pag",
+    "263. — II. Il concetto dell'anima",
+    "pag. 263-267",
+    "Riepilogo e conclusione"
+  ],
+  "introduction": "Questa monografia su Socrate è (come l'autore stesso dice nell'avvertenza da lui premessa alla stampa) una memoria, presentata al concorso bandito nel 1869 dalla R. Accademia di scienze morali e politiche di Napoli e premiata nel 1870. Fu inserita, l'anno dopo, nel volume VI degli Atti di quell'Accademia, col titolo: La dottrina di Socrate secondo Senofonte, Platone ed Aristotele.\n\nNel ristamparla, io adempio un desiderio, che più volte il Labriola ebbe a manifestarmi negli ultimi anni di sua vita.",
+  "passages": [
+    "Le pagine tutte di Senofonte e Platone sono una perpetua testimonianza dei sentimenti di riverenza e di ammirazione, che Socrate era capace di suscitare nell'animo di quanti l'avessero avvicinato; e l'interna vitalità, ond'era animato ogni suo atto ed ogni sua parola, è improntata in esse come in indelebile monumento.",
+    "La maniera corretta e cosciente del ragionare è nella nostra coltura filosofica cosa troppo ovvia, e la nostra educazione ci fornisce ben presto dello schema logico della definizione, della pruova ecc., in guisa, che possiamo al tempo stesso indurre, dedurre, ed argomentare perfettamente, ed aver coscienza della forma logica per sè stessa, e studiarla nei suoi caratteri e nel suo valore: ma tutto",
+    "Lo spirito ha bisogno di una certa energia per liberarsi da quella illusione di apparente uniformità; e d'una anco maggiore, per determinarsi, mediante una interrogazione sospensiva, alla ricerca del valore costante, che è espresso nel predicato etico.",
+    "L'elemento costitutivo dell'etica socratica abbiamo visto esser riposto nella certezza logica, ottenuta mediante la definizione. La forma più elementare della ricerca, l'interrogazione sospensiva τὶ ἐστι, va a conchiudersi nella determinazione intrinseca del concetto cercato; e la definizione, come adeguata espressione della consapevolezza, contiene in sè la norma sicura d'ogni pratica attività.",
+    "L'attività pedagogica di Socrate portava necessariamente con sè l'abito del convivere (la συνουσία) coi giovani, ed offriva argomento ad una ricerca su la natura dell'amore. La relazione affettiva fra persone del medesimo sesso, che è tanto estranea alla coscienza moderna, era presso i Greci ammessa e riconosciuta dall'opinione generale, e non solo celebrata nel suo lato patologico ed estetico",
+    "4) La natura affatto pratica della sfera scientifica del Socratismo non consentiva che la determinazione del concetto del bene fosse intesa nella sua assolutezza, perchè, nella deficienza dei mezzi logici che concorrono a formare e costituire il valore tipico di un concetto, il filosofo era spesso costretto a seguire l'incerta guida del linguaggio comune, ch'è poggiato su le opinioni correnti."
+  ],
+  "conclusion": "Nella personalità di Socrate due sono gli elementi più pronunziati: la rettitudine della coscienza morale, che riposava sopra convincimenti di natura affatto religiosa, e la dichiarata tendenza pedagogica. Noi abbiamo scorta l'impossibilità di rifare la genesi storica delle sue convinzioni, ed abbiamo mostrato come gli elementi, che costituiscono la sua coscienza, sono così strettamente collegati fra loro, nell'atto che egli acquista un'importanza pubblica, che non si può in alcun modo assegnarne lo sviluppo. E solo dal punto di vista della congettura abbiamo cercato di affermare, come l'attività ricercativa fosse in lui un risultato dell'esigenza pratica di una certezza morale, che la intrinseca bontà dell'animo gli facea desiderare e non trovare nelle ordinarie condizioni della vita. E di qui abbiamo visto procedere, che le virtù private e pubbliche, delle quali egli era dotato, divennero un'invincibile abitudine, ravvivata dal sereno convincimento di una perfetta conformità al precetto divino. La convinzione intima della presenza della divinità nel mondo e nella coscienza, e la persuasione che l'attività umana, corretta e guidata dalla conoscenza, deve naturalmente e necessariamente tendere al bene, esprimevano in una forma più teoretica ed universale i risultati di una scrupolosa osservazione del proprio animo, divenuta in fine una pratica costante di accorgimento e di prudenza.",
+  "index_terms": []
+}

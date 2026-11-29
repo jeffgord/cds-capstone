@@ -1,0 +1,63 @@
+{
+  "gutenberg_id": 78886,
+  "title": "Eskimoleben",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Nansen, Fridtjof, 1861-1930",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Sinding, Otto Ludvig, 1842-1909",
+      "role": "Illustrator",
+      "order": 2
+    },
+    {
+      "name": "Langfeldt, Margarethe, 1875-1922",
+      "role": "Translator",
+      "order": 3
+    }
+  ],
+  "language": "de",
+  "issued": "2026-06-17",
+  "description": "\"Eskimoleben\" by Fridtjof Nansen is an ethnographic account written in the late 19th century. It portrays the sea-centered life, material culture, social customs, beliefs, and hardships of Greenland’s Eskimos, blending first-hand observation with earlier research. The tone is admiring yet critical of the damage wrought by European contact, and it dwells on the ingenuity of tools, travel, housing, and dress as much as on the people’s character.\n\nThe opening of the work begins with a preface: the author recounts a winter among Greenlanders, admits the limits of a single season, and vows to tell uncomfortable truths—both praising their resilience and lamenting the harm of “civilization,” illustrated by a tender story of a hunter who dies of joy at sunrise. The first chapter situates Greenland in Norse history, evokes its stark beauty, and casts the Eskimo as a people of the sea; it weighs theories of origins and migration routes, recalls contact and conflict with the old Norse settlers, and notes their current distribution on both coasts. He then sketches appearance and dress—broad faces, medium stature, strong upper bodies; practical fur outfits for men and women, the baby-carrying amaut, bright beadwork, an East-coast habit of indoor near-nudity, status-coded hair knots, and hygiene customs reported by missionaries. Next comes the kayak and gear: an evolution from river canoes to decked, skin-covered boats; ingenious harpoons with detachable tips and floats, throwing boards, lances and bird darts, and the careful stowage of lines and weapons. He explains kayak construction, watertight clothing (akuilisak and tuilik), the celebrated roll taught from childhood, real risks at sea, and then counters charges of cowardice with vivid storm scenes and a pre‑dawn routine of weather-watching, coffee, and setting out.",
+  "subjects": [],
+  "topic_subjects": [
+    "Inuit -- Greenland"
+  ],
+  "locc": [
+    "E011"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/78886",
+  "table_of_contents": [
+    "Grönland und der Eskimo",
+    "Aussehen und Kleidung",
+    "Der Kajak und die Kajakgeräte",
+    "Auf dem Meere im Kajak",
+    "Winterhäuser, Zelte, Frauenboote und Reisen",
+    "Kochkunst und Leckerbissen",
+    "Charakter und soziale Verhältnisse",
+    "Stellung und Arbeit der Frau",
+    "Liebe und Ehe",
+    "Moral",
+    "Gerichtspflege, Trommeltanz und Vergnügungen",
+    "Begabung. -- Kunst. -- Musik. -- Dichtung",
+    "Erzählungen Eingeborener",
+    "Die Religion der Eskimos",
+    "Europäer und Eingeborene",
+    "Was haben wir erreicht?",
+    "Schluß"
+  ],
+  "introduction": "Den Winter über waren wir abgeschieden von aller Welt und ganz auf die Gesellschaft der Grönländer angewiesen. Ich wohnte in ihren Hütten, teilte ihre Arbeit und versuchte, so gut es ging, mich bei ihnen einzuleben und ihre Sprache zu erlernen. Doch leider ist ein Winter viel zu kurz, um dieses merkwürdige Volk, sein Gedankenleben und seine Kultur von Grund aus kennen zu lernen. Dazu gehört ein ernsteres Studium. Nichtsdestoweniger habe ich versucht, meine Eindrücke vom Leben der Eskimos in diesem Buche wiederzugeben, und mich dabei, soweit es mir möglich war, auf die Schriften älterer Grönlandsforscher gestützt. Es giebt ja auch Dinge, die dem Ankommenden mehr ins Auge fallen, als dem langjährigen Beobachter, der sie täglich vor Augen hat.\n\nSollte man mir auch nicht immer beistimmen, wenn ich mir gelegentlich eine Kritik erlaube oder die Schwäche zeige, ein untergehendes Volk zu beklagen, das, vom Giftstachel unserer Civilisation gestochen, nicht mehr zu retten ist, so tröste ich mich damit, daß dadurch die Lage der Eskimos nicht verschlimmert werden kann, und hoffe, daß man meine Bemerkungen so auffassen wird, wie sie gemeint sind. -- +Amicus Plato, amicus Socrates, magis amica veritas+ -- die Wahrheit vor allem! Und sollte ich meinen Lesern manchmal unverständlich erscheinen, so möge es mir zur Entschuldigung dienen, daß man nicht unter diesem Volke leben kann, ohne es lieb zu gewinnen. Dazu ist ~ein~ Winter lang genug.\n\nAn den langen dunklen Abenden, wenn ich in der niedrigen Stube sitzend in die Flamme der Thranlampe starrte, hatte ich viel Zeit, meinen Gedanken nachzuhängen. Da war es mir oft, als sähe ich diese Naturmenschen Schritt für Schritt auf ihren Hundeschlitten und in ihren eigentümlichen Fellbooten aus dem fernen Westen herangezogen kommen. Ich sah sie sich durchkämpfen und ihre sinnreichen Gerätschaften nach und nach vervollkommnen, sah sie sich selber zu großartiger Seetüchtigkeit ausbilden. Jahrhunderte, Jahrtausende vergingen, eine Generation nach der anderen erlag im Kampfe mit der Natur, während die Stärkeren unter ihnen Sieger blieben. Und ich konnte nicht umhin, für ein so tapferes Volk Bewunderung zu empfinden.",
+  "passages": [
+    "Der Halbpelz genügt, um das Innere des Kajaks vor kleineren Wellen zu schützen. Bei hohem Seegang aber muß man den Wasserpelz (~Tuilik~) anziehen, der beinahe ebenso wie der Halbpelz zugeschnitten ist und ebenfalls um den Kajakring schließt. Nur nach oben zu ist er länger und mit Aermeln und einer Kapuze versehen.",
+    "Sehe ich alle die Zänkereien und das widerwärtige Ausschimpfen jedes Gegners, die uns die Zeitungen der verschiedenen Parteien täglich auftischen, so muß ich oft denken, was diese Herren Politiker wohl sagen würden, wenn sie die grönländische Gesellschaft kennten! Ob sie nicht vor Scham erröten würden, wenn man sie den Leuten gegenüberstellte, die der Gottesmann Hans Egede folgendermaßen",
+    "Durchschnittlich sind die Grönländer reiner Rasse wenig fruchtbar. Zwei bis vier Kinder in jeder Ehe ist die Regel, wenn auch Beispiele von sechs bis acht, ja noch mehr, vorkommen.",
+    "Außer dieser Sagendichtung und den Erzählungen merkwürdiger Thaten hatten die Grönländer auch eine Poesie. Die Gedichte waren entweder Spottlieder, die bei den oben erwähnten Trommeltänzen gesungen wurden, oder Beschreibungen verschiedener Dinge und Begebenheiten.",
+    "Der Grönländer fürchtet sich sehr vor dem Aussprechen eines »toten« Namens. Diese Furcht geht, nach Holm, auf der Ostküste so weit, daß, wenn zwei denselben Namen führen und einer stirbt, der Ueberlebende sofort seinen Namen ändert. Falls der Tote nach einem Tiere oder Gegenstande geheißen, wird auch das Wort für diese umgeändert.",
+    "Die Tupileker erinnern so sehr an den bei uns und in Island verbreiteten Glauben an ~Gand~ und ~Sendinger~, daß es kaum einem Zweifel unterliegt, daß die Grönländer diese Idee von unseren Vorfahren in Grönland bekommen haben. In Island sind die Gand auch eine Art Kobolde, Fabelwesen, die von Zauberern ausgeschickt werden und sich in alle möglichen Gestalten verwandeln."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

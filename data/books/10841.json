@@ -1,0 +1,67 @@
+{
+  "gutenberg_id": 10841,
+  "title": "L'archéologie égyptienne",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Maspero, G. (Gaston), 1846-1916",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2004-01-01",
+  "description": "\"L'archéologie égyptienne\" by G. Maspero is an academic exploration written in the late 19th century that delves into the study of ancient Egyptian architecture, focusing particularly on civil and military structures. The book aims to shed light on the often-overlooked remnants of private homes and fortifications alongside the more celebrated temples and tombs in Egypt, thereby broadening our understanding of ancient Egyptian life and society.  The opening of the book presents a comprehensive examination of Egyptian civil and military architecture, outlining how archaeologists have historically concentrated on temples and tombs, while neglecting the domestic and military constructions. Maspero discusses the materials used in building houses, the variations in construction techniques, and the significance of fortifications in ancient Egyptian cities. He emphasizes how the unique geological conditions of Egypt influenced architectural styles and construction methods, describing the processes of building houses from clay and bricks, as well as the strategies employed in fortification constructions to protect against invasions. This detailed analysis aims to provide readers with a foundational understanding of the physical remnants of ancient Egyptian civilization, offering insights into its domestic life and military preparations.",
+  "subjects": [
+    "Egypt",
+    "Archaeology",
+    "FR Voyages et pays",
+    "FR Sciences et Techniques",
+    "History - Ancient",
+    "Architecture",
+    "Archaeology & Anthropology"
+  ],
+  "topic_subjects": [
+    "Egypt -- Antiquities",
+    "Art -- Egypt"
+  ],
+  "locc": [
+    "DT",
+    "N"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/10841",
+  "table_of_contents": [
+    "CHAPITRE PREMIER",
+    "L'ARCHITECTURE CIVILE ET MILITAIRE",
+    "Les maisons",
+    "Les forteresses",
+    "Les travaux d'utilité publique",
+    "L'ARCHITECTURE RELIGIEUSE",
+    "Matériaux et éléments de la construction",
+    "Le temple",
+    "La décoration",
+    "LES TOMBEAUX",
+    "Les mastabas",
+    "Les pyramides",
+    "Les tombes de l'Empire thébain; les hypogées",
+    "LA PEINTURE ET LA SCULPTURE",
+    "Le dessin et la composition",
+    "Les procédés techniques",
+    "Les oeuvres",
+    "LES ARTS INDUSTRIELS",
+    "La pierre, la terre et le verre",
+    "Le bois, l'ivoire, le cuir et les matières textiles",
+    "Les métaux"
+  ],
+  "introduction": null,
+  "passages": [
+    "Les supports sont de deux types différents: le pilier et la colonne. On en connaît d'un seul bloc. Les piliers du temple du Sphinx, les plus anciens qui aient été découverts jusqu'à présent, ont 5 mètres de hauteur sur 1m,40 de côté.",
+    "Et ce n'est pas tout: chaque partie du temple avait son décor accessoire et son mobilier. La face extérieure des pylônes était garnie, non seulement des mâts à banderoles dont j'ai déjà parlé, mais de statues et d'obélisques. Les statues, au nombre de quatre ou de six, étaient en calcaire, en granit ou en grès.",
+    "Ménager un serdab dans la roche vive était presque impossible, et, d'autre part, c'était exposer les statues mobiles au vol ou à la mutilation que les laisser dans une pièce accessible à tout venant. Le serdab fut transformé et se combina avec la stèle des mastabas antiques.",
+    "Les sculpteurs égyptiens n'étaient pas aussi bien équipés que les nôtres. Un des scribes agenouillés en calcaire du musée de Boulaq a été taillé au ciseau; les sillons lisses qu'avait laissés l'instrument sont visibles sur son épiderme.",
+    "J'ai dit brièvement ce que furent les arts nobles; il me reste à parler des arts industriels. Le goût du beau et l'amour du luxe avaient pénétré de bonne heure toutes les classes de la société. Vivant ou mort, l'Égyptien aimait avoir autour de lui et sur lui des bijoux et des amulettes de prix, des meubles soignés, des ustensiles élégants.",
+    "Le reste du mobilier funèbre ne donnait pas aux menuisiers moins d'ouvrage que les momies. On voulait des coffres de différente taille pour le trousseau du mort, pour ses intestins, pour ses figurines funéraires, des tables pour ses repas, des chaises, des tabourets, des lits où étendre le cadavre, des traîneaux pour l'amener au tombeau, même des chars de guerre ou de promenade."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

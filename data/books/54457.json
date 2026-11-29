@@ -1,0 +1,37 @@
+{
+  "gutenberg_id": 54457,
+  "title": "Kasvikon oppisanoja",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lönnrot, Elias, 1802-1884",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2017-03-29",
+  "description": "\"Kasvikon oppisanoja\" by Elias Lönnrot is a scientific publication written in the mid-19th century. The work primarily focuses on the detailed classification and terminology related to various plant parts in Finnish. It serves as an educational resource for understanding plant anatomy and vocabulary, underlining the importance of specific descriptors for plant morphology.  The opening of the work delves into the components of plants, elaborating on different parts such as roots, stems, leaves, and flowers. Lönnrot systematically describes the characteristics and terminology associated with these botanical components, providing extensive definitions and classifications. This section not only highlights the significant variety of plant structures but also introduces the reader to the scientific jargon that will be used throughout the publication. The meticulous attention to detail suggests a thorough and methodical approach to botany, establishing a foundational understanding for the reader.",
+  "subjects": [
+    "Science - Biology"
+  ],
+  "topic_subjects": [
+    "Plants -- Finland"
+  ],
+  "locc": [
+    "QK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/54457",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "ihkayhtenäinen (c. simplicissimus, helt och hållet enkel), jolla ei ole varsi- eikä kukkahaarukoita. yhtenäinen (c. simplex, enkel), varsi haaraton, kukat haarovia. haarova (c. ramosus, grenig), haarallinen, haarakas. monihaarainen (c. ramosissimus, mycket grenig), kun on paljo ja uudelleen haarottavia haaroja. yltävä l. läpituntuva (c. excurrens l.",
+    "Perälehti (bractea, skärmblad l. blomskärm), yhteinen nimi semmoisille lehtimäisille kasviosille, jotka ovat kukkaperällä tahi lähellä kukkaa ja muodollansa sekä värillänsä eroavat muista lehdeistä. Perälehtiä on eri nimillänsä: suojuslehti, varus, lisäverho, kotelo ja kehto.",
+    "Perälehti (bractea, skärmblad l. blomskärm), yhteinen nimi semmoisille lehtimäisille kasviosille, jotka ovat kukkaperällä tahi lähellä kukkaa ja muodollansa sekä värillänsä eroavat muista lehdeistä. Perälehtiä on eri nimillänsä: suojuslehti, varus, lisäverho, kotelo ja kehto.",
+    "Lavaa eli martoa erotetaan seuraavilla selityssanoilla: litteä (receptaculum planum, platt), onteva (concavum, hvälfd), palleroinen (globosum, klotrund), keilamainen (conicum, kägelformig), liereä (cylindricum, cylindrisk), täyteinen (solidum, tät), onsi l. tyhjäsisuinen (cavum, ihålig), pilkullinen (punctatum, punkterad), kuopurainen (scrobiculatum l.",
+    "Hedelmä (fructus, frukt), siittyneestä sikiäisestä valmistunut siemenholho, jolla on kolme eriosaa: kota, istukka ja siemenet. epähedelmä (fructus spurius, falsk l. oäkta frukt), johon on yhteen kasvettunut hedelmään kuulumatonta lisäkettä lähellisistä kukka- tahi pohjus-osista. Semmoinen epähedelmä tahi epämarja (bacca spuria, oäkta bär) on e.m. mansikka.",
+    "lisäterä (paracorolla, bikrona), melkein terän muotoinen kukkalisäke, joka taitaa olla joko yhdislehtinen (corona gamophylla) tahi erilehtinen (c. eleutherophylla l. polyphylla). Itsekutakin erinäistä lehteä sanotaan lisälehdeksi (parapetalum, bikronblad). lisälehtinen (petala coronata, försedd med bikrona l."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

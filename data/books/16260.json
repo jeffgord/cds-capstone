@@ -1,0 +1,41 @@
+{
+  "gutenberg_id": 16260,
+  "title": "Nouveau moyen de préparer la couche sensible des plaques destinées à recevoir les images photographiques",
+  "subtitle": "Lettre à M. Arago",
+  "contributors": [
+    {
+      "name": "Daguerre, Louis Jacques Mandé, 1787-1851",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2005-07-11",
+  "description": "\"Nouveau moyen de préparer la couche sensible des plaques destinées à recevoir les images photographiques\" by M. Daguerre is a scientific publication written in the mid-19th century. This work documents a technique developed for preparing photographic plates using a novel method that enhances their sensitivity to light, marking an important advancement in the early field of photography.  The book provides a detailed methodology for preparing the plates, emphasizing the use of various metals and chemical substances to create a more effective photosensitive layer. Daguerre discusses the importance of manipulating these materials to achieve better tonal reproduction and overall image quality. He outlines a two-part preparation process involving careful cooling and heating of materials, ensuring consistency in the results that can be achieved. Through meticulous experimentation, Daguerre aims to elevate the art of capturing images, demonstrating a deeper understanding of the chemical processes involved in photography during this pioneering era.",
+  "subjects": [
+    "Photography",
+    "Technology",
+    "FR Sciences et Techniques",
+    "Science - Chemistry/Biochemistry",
+    "Engineering & Technology"
+  ],
+  "topic_subjects": [
+    "Daguerreotype"
+  ],
+  "locc": [
+    "TR"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/16260",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Avec mon nouveau moyen, la couche d'iodure est toujours saturée de brome, puisqu'on peut laisser sans inconvénient la plaque exposée à la vapeur de cette substance la moitié au moins du temps nécessaire; car l'application de la couche d'or s'oppose à la formation de ce qu'on appelle le voile de brome.",
+    "Solution de cyanure de mercure.--On sature un flacon d'eau distillée de cyanure de mercure, et l'on en décante un volume quelconque, que l'on allonge d'une égale quantité d'eau distillée.",
+    "On polit la plaque avec du sublimé et du tripoli d'abord, et ensuite avec du rouge[7], jusqu'à ce qu'on arrive à un beau noir. Puis, on pose la plaque sur le plan horizontal et on y verse la solution de cyanure que l'on chauffe avec la lampe, absolument comme si l'on fixait une épreuve au chlorure d'or. Le mercure se dépose et forme une couche blanchâtre.",
+    "Alors on frotte assez fortement, et en repassant plusieurs fois aux mêmes endroits, la plaque avec du coton imprégné de cyanure. Comme cette couche sèche très-promptement, elle pourrait laisser sur la plaque des traces d'inégalité; pour éviter cela, il faut repasser le cyanure, et pendant que la plaque est encore humide, avec un tampon imbibé d'un peu d'huile on s'empresse de frotter sur toute la",
+    "On continue alors l'opération comme je viens de le dire plus haut pour la seconde préparation de la plaque neuve et à partir de l'emploi de l'alcool.\n\nD'abord, il faut frotter la plaque avec de l'alcool et du rouge pour enlever les traces de l'huile qui a servi à faire l'épreuve précédente.\n\nOn continue ensuite comme il est indiqué plus haut pour la plaque neuve, et à partir de l'emploi de l'alcool.",
+    "Pour enlever la couche sensible, il ne faut pas que la dissolution d'hyposulfite de soude soit trop forte, parce qu'alors elle voile les vigueurs. 60 grammes d'hyposulfite suffisent pour 1 litre d'eau distillée."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

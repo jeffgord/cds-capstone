@@ -1,0 +1,60 @@
+{
+  "gutenberg_id": 29803,
+  "title": "Una historia del eBook",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lebert, Marie",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2009-08-26",
+  "description": "\"Una historia del eBook\" by Marie Lebert is a historical account written in the late 2000s. The book traces the evolution of eBooks from their inception with the Gutenberg Project in 1971 to their proliferation in the modern digital world, exploring significant developments in digital literature and the rise of online platforms. It discusses key players like Amazon and Google Books, shedding light on the transformation of reading and publishing in the internet age.  At the start of the text, Lebert sets the context of how the book industry has dramatically changed over the decades due to technological advances. She introduces the Gutenberg Project as the pioneer of digital libraries, emphasizing its goal of providing free access to public domain works. The opening also highlights the transition from physical print to digital formats, illustrating how the internet has made vast amounts of literature accessible to a global audience. The stage is set for a deep dive into the significant milestones and challenges faced by the eBook industry in subsequent chapters.",
+  "subjects": [
+    "History - Modern (1750+)",
+    "Engineering & Technology"
+  ],
+  "topic_subjects": [
+    "Electronic books"
+  ],
+  "locc": [
+    "Z"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/29803",
+  "table_of_contents": [
+    "==== Introducción",
+    "El Proyecto Gutenberg es la primera biblioteca digital",
+    "La web impulsa el desarrollo del internet",
+    "La Online Books Page inventaria los ebooks gratuitos",
+    "Cada vez más textos están disponibles en la web",
+    "Amazon.com es la primera gran librería online",
+    "Algunos editores se lanzan al internet",
+    "La convergencia multimedia es objeto de un coloquio",
+    "Las bibliotecas se instalan en la web",
+    "Les bibliotecarios se convierten en cibertecarios",
+    "La información se hace multilingüe",
+    "Copyright, copyleft y Creative Commons",
+    "La web se convierte en una vasta enciclopedia",
+    "Las novedades están disponibles en versión digital",
+    "Los autores están creativos en la web",
+    "Google se interesa por el ebook",
+    "Vamos hacia una biblioteca digital planetaria",
+    "Podemos leer en varios aparatos electrónicos",
+    "Los ebooks están omnipresentes",
+    "==== Cronología",
+    "==== Agradecimientos"
+  ],
+  "introduction": "El libro impreso tiene cinco siglos y medio de edad. El libro digital casi tiene 40. Nace con el Proyecto Gutenberg, creado en julio de 1971 por Michael Hart con el fin de distribuir gratuitamente las obras del dominio público por vía electrónica. Pero habrá que esperar hasta el advenimiento de la web y del primer navegador para que el Proyecto Gutenberg encuentre su velocidad de crucero.\n\nSeñal de los tiempos que corren, en noviembre del año 2000, la British Library pone en línea la versión digital de la Biblia de Gutenberg, el primer libro impreso. Aquella Biblia – datada de 1454 o 1455 –, fue impresa por Gutenberg en 180 ejemplares en su taller de Maguncia, en Alemania. 48 ejemplares existirían aún, aunque algunos incompletos. Tres de esos ejemplares – dos completos y uno parcial – están en la British Library.\n\nMiles de obras del dominio público están en libre acceso en la web. La mayoría de los libreros y editores tienen su propia página web. Algunos de ellos nacen directamente en línea, y realizan la totalidad de sus transacciones a través de la red. Se van multiplicando los libros y las revistas que sólo están disponibles en versión digital, evitando así los gastos que implica una publicación impresa. Hoy en día uno puede leer un libro en su ordenador, su asistente personal (PDA), su teléfono, su smartphone o cualquier aparato de lectura especializado.\n\nEl internet ha llegado a ser imprescindible para documentarse, comunicar, acceder a documentos y extender los conocimientos. La web se ha convertido en una gigantesca enciclopedia, una enorme biblioteca, una inmensa librería y un medio de comunicación completo. Gracias al internet, la información ha pasado de un estado estático en los libros impresos a una gran fluidez, y ofrece la posibilidad de una actualización constante.\n\nYa no necesitamos correr desesperadamente tras la información que nos hace falta. La información que nos hace falta ya está a nuestro alcance, incluso para aquellos que estudian por correspondencia, que viven en pleno campo, que trabajan a domicilio o que están confinados a la cama.",
+  "passages": [
+    "Bruce Sterling se interesa también por los motivos que incitan a la gente a conectarse a el internet. En su opinión, uno de los motivos esenciales es la libertad. El internet es un ejemplo de \"anarquía real, moderna y funcional\". No hay ni censores oficiales (en 1998), ni jefes, ni junta de dirección ni accionistas.",
+    "A partir de 1996, la edición electrónica se labra un camino junto a la edición tradicional, gracias a las ventajas que ofrece: permite evitar existencias y reducir el coste de funcionamiento, y la difusión resulta más fácil. Algunos editores tradicionales empiezan a vender sus títulos en línea, mientras algunos editores electrónicos van comercializando las versiones digitalizadas de libros.",
+    "Digitalizar en modo imagen equivale a fotografiar el libro página a página. La versión informática no es sino un facsímil digital de la versión impresa. Como se conserva la presentación original, luego es posible \"hojear\" el texto en pantalla, página a página.",
+    "Profesor en tecnologías de la comunicación en la Webster University de Ginebra (Suiza), Henk Slettenhaar insiste también en la necesidad de que existan sitios web bilingües, en su idioma original y en inglés. \"Las comunidades locales presentes en la web deberían utilizar antes de todo su propio idioma para difundir información, escribe en diciembre de 1998.",
+    "En la era del internet, parece bastante vergonzoso que algunos editores especializados se apoderen del fruto de trabajos de investigación – trabajos originales y que requieren largos años de esfuerzo – para enriquecerse vendiéndolo a precio de oro. La actividad de los investigadores suele ser costeada con dinero público, y esto de manera substancial en Norteamérica.",
+    "Un año más tarde, en agosto de 1999, añade: \"Para mis obras multimedia – disponibles en CD-ROM – he decidido adoptar la misma fórmula con el fin de poder actualizarlas y enriquecer su contenido.\" Algunos meses más tarde, la integralidad de sus obras multimedia está en la red."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

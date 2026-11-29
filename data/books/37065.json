@@ -1,0 +1,49 @@
+{
+  "gutenberg_id": 37065,
+  "title": "Totem und Tabu",
+  "subtitle": "Einige Übereinstimmungen im Seelenleben der Wilden und der Neurotiker",
+  "contributors": [
+    {
+      "name": "Freud, Sigmund, 1856-1939",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2011-08-13",
+  "description": "\"Totem und Tabu\" by Sigmund Freud is a work published in 1913. Through four essays, Freud applies psychoanalytic methods to questions of anthropology, examining primitive societies through the lens of individual psychological development. He explores why certain cultures have intense incest taboos, what underlies the concept of taboo itself, how magical thinking emerges, and what connects totemism to social structures. Freud draws controversial parallels between \"primitive\" peoples and neurotics, proposing a provocative theory about the violent origins of human civilization.",
+  "subjects": [
+    "DE Sachbuch",
+    "Archaeology & Anthropology",
+    "Psychiatry/Psychology"
+  ],
+  "topic_subjects": [
+    "Psychoanalysis",
+    "Taboo",
+    "Neuroses",
+    "Ethnopsychology",
+    "Totemism"
+  ],
+  "locc": [
+    "BF",
+    "RC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/37065",
+  "table_of_contents": [
+    "Die Inzestscheu",
+    "Das Tabu und die Ambivalenz der Gefühlsregungen",
+    "Animismus, Magie und Allmacht der Gedanken",
+    "Die infantile Wiederkehr des Totemismus"
+  ],
+  "introduction": "Die nachstehenden vier Aufsätze, die unter dem Untertitel dieses Buches in den beiden ersten Jahrgängen der von mir herausgegebenen Zeitschrift »Imago« erschienen sind, entsprechen einem ersten Versuch von meiner Seite, Gesichtspunkte und Ergebnisse der Psychoanalyse auf ungeklärte Probleme der Völkerpsychologie anzuwenden. Sie enthalten also einen methodischen Gegensatz einerseits zu dem groß angelegten Werke von W. Wundt, welches die Annahmen und Arbeitsweisen der nicht analytischen Psychologie derselben Absicht dienstbar macht, und anderseits zu den Arbeiten der Züricher psychoanalytischen Schule, die umgekehrt Probleme der Individualpsychologie durch Heranziehung von völkerpsychologischem Material zu erledigen streben(1). Es sei gern zugestanden, daß von diesen beiden Seiten die nächste Anregung zu meinen eigenen Arbeiten ausgegangen ist.\n\n(1) Jung, Wandlungen und Symbole der Libido, Jahrb. für psychoanalytische und psychopathologische Forschungen, Bd. IV, 1912; derselbe Autor, Versuch einer Darstellung der psychoanalytischen Theorie, ibid. Bd. V. 1913.\n\nDie Mängel dieser letzteren sind mir wohlbekannt. Ich will diejenigen nicht berühren, die von dem Erstlingscharakter dieser Untersuchungen abhängen. Andere aber erfordern ein Wort der Einführung. Die vier hier vereinigten Aufsätze machen auf das Interesse eines größeren Kreises von Gebildeten Anspruch und können eigentlich doch nur von den wenigen verstanden und beurteilt werden, denen die Psychoanalyse nach ihrer Eigenart nicht mehr fremd ist. Sie wollen zwischen Ethnologen, Sprachforschern, Folkloristen usw. einerseits und Psychoanalytikern anderseits vermitteln und können doch beiden nicht geben, was ihnen abgeht: den ersteren eine genügende Einführung in die neue psychologische Technik, den letzteren eine zureichende Beherrschung des der Verarbeitung harrenden Materials. So werden sie sich wohl damit begnügen müssen, hier wie dort Aufmerksamkeit zu erregen und die Erwartung hervorzurufen, daß ein öfteres Zusammentreffen von beiden Seiten nicht ertraglos für die Forschung bleiben kann.",
+  "passages": [
+    "»Tabu« heißt aber alles, sowohl die Personen als auch die Örtlichkeiten, Gegenstände und die vorübergehenden Zustände, welche Träger oder Quelle dieser geheimnisvollen Eigenschaft sind. Tabu heißt auch das Verbot, welches sich aus dieser Eigenschaft herleitet, und Tabu heißt endlich seinem Wortsinn nach etwas, was zugleich heilig, über das Gewöhnliche erhaben wie auch gefährlich, unrein,",
+    "Eines der grellsten Beispiele von solcher Fesselung und Lähmung eines heiligen Herrschers durch das Tabu-Zeremoniell scheint in der Lebensweise des Mikado von Japan in früheren Jahrhunderten erzielt worden zu sein.",
+    "(75) Den Projektionsschöpfungen der Primitiven stehen die Personifikationen nahe, durch welche der Dichter die in ihm ringenden entgegengesetzten Triebregungen als gesonderte Individuen aus sich herausstellt.",
+    "Wenn wir die vorhin erwähnte Entwicklungsgeschichte der menschlichen Weltanschauungen annehmen, in welcher die animistische Phase von der religiösen, diese von der wissenschaftlichen abgelöst wird, wird es uns nicht schwer, die Schicksale der »Allmacht der Gedanken« durch diese Phasen zu verfolgen.",
+    "(134) »By the nature of the case, as the origin of totemism lies far beyond our powers of historical examination or of experiment, we must have recourse as regards this matter to conjecture«, A. Lang, Secret of the Totem, p. 27. -- »Nowhere do we see absolutely primitive man, and a totemic system in the making.« p. 29.",
+    "(184) Über den Ersatz der Kastration durch die auch im Ödipusmythus enthaltene Blendung vgl. die Mitteilungen von Reitler, Ferenczi, Rank und Eder in Internationale Zeitschrift für ärztliche Psychoanalyse, 1913, I, Nr. 2."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

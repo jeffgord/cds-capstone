@@ -1,0 +1,72 @@
+{
+  "gutenberg_id": 42023,
+  "title": "La web, una enciclopedia multilingüe",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lebert, Marie",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2013-02-05",
+  "description": "\"La web, una enciclopedia multilingüe\" by Marie Lebert is a reference work that discusses the evolution of the internet and its role in promoting multilingualism, written in the 21st century. This comprehensive text is structured chronologically, covering developments from the inception of the internet in the 1970s up to 2010, with a focus on linguistic diversity and access to information across languages. The book likely explores various milestones related to internet accessibility, technological advancements, and the importance of linguistic inclusivity in the digital age.  The opening of the book sets the stage by highlighting the historical context of the internet's creation, initiated in 1974, particularly focusing on the development of key protocols that laid the foundation for its functionality. It emphasizes the groundbreaking work of figures like Vinton Cerf and Tim Berners-Lee, introducing concepts such as the World Wide Web and the need for characters accommodating languages beyond English. The narrative hints at the shifting landscape of internet usage globally, noting early challenges to access and the gradual shift toward a more multilingual web, while also reflecting on the ongoing evolution of digital communication and its implications for global knowledge sharing.",
+  "subjects": [
+    "History - Modern (1750+)",
+    "Engineering & Technology",
+    "Language & Communication",
+    "Encyclopedias/Dictionaries/Reference"
+  ],
+  "topic_subjects": [
+    "World Wide Web"
+  ],
+  "locc": [
+    "TK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/42023",
+  "table_of_contents": [
+    "1974 > Los inicios del internet",
+    "1986 > Variantes del ASCII para algunos idiomas",
+    "1990 > La invención de la web",
+    "1990 > La LINGUIST List",
+    "1991 > El Unicode para codificar todos los idiomas",
+    "1994 > Travlang: lenguas para viajar",
+    "1995 > El Internet Dictionary Project",
+    "1995 > NetGlos: un glosario del internet",
+    "1995 > Varios idiomas en nuestra pantalla",
+    "1995 > Global Reach: para localizar sitios web",
+    "1996 > OneLook Dictionaries: un punto de acceso común",
+    "1997 > 82,3% de la web en inglés",
+    "1997 > Una lista de los idiomas europeos minoritarios",
+    "1997 > Una base de datos terminológica europea",
+    "1997 > Babel Fish: un software de traducción gratuito",
+    "1997 > Las herramientas de la empresa de traducción Logos",
+    "1997 > Bases de datos terminológicas especializadas",
+    "1998 > La necesidad de una «democracia lingüística»",
+    "1999 > Los diccionarios bilingües de WordReference.com",
+    "1999 > El internet, una herramienta para los traductores",
+    "1999 > La necesidad de una información bilingüe",
+    "2000 > El portal yourDictionary.com",
+    "2000 > El Proyecto Gutenberg y los idiomas",
+    "2001 > Wikipedia: una enciclopedia colectiva",
+    "2001 > El UNL: un proyecto de metalenguaje digital",
+    "2001 > Un mercado para los software de traducción",
+    "2004 > La web 2.0: comunidad e intercambio",
+    "2007 > La norma ISO 639-3 para identificar idiomas",
+    "2007 > Google Traducción",
+    "2009 > 6.909 idiomas vivos en el Ethnologue",
+    "2010 > Un atlas de la UNESCO para las lenguas en peligro"
+  ],
+  "introduction": "«La web será una enciclopedia del mundo, hecha por el mundo y para el mundo. Ya no habrá información o conocimientos útiles que no estén disponibles para la gente, de manera que se eliminará la barrera principal para la comprensión internacional e interpersonal, y para el desarrollo personal e institucional. Hará falta tener una imaginación más desbordante que la mía para predecir el efecto de este desarrollo sobre la humanidad.» (Robert Beard, creador del sitio A Web of Online Dictionaries, septiembre de 1998)\n\nEste libro contiene 31 capítulos ordenados cronológicamente que van desde 1974 hasta 2010. Muchas gracias a todas las personas que aparecen citadas aquí, por su tiempo y por su amistad. A menos que se indique lo contrario, las citas provienen de las entrevistas realizadas por la autora durante varios años y publicadas en esta misma colección.\n\n[Resumen] El internet se crea en 1974, quince años antes de la invención de la web y después de la instauración —por Vinton Cerf y Bob Kahn— del protocolo TCP/IP (Transmission Control Protocol / Internet Protocol) para el intercambio de datos. El internet pone en contacto, en primer lugar, a los organismos gubernamentales con las universidades y los centros de investigación de los Estados Unidos, antes de tener un desarrollo internacional a partir de 1983. El internet cobra un nuevo aliento, en 1990, con la invención de la web por Tim Berners-Lee y con el lanzamiento del primer navegador público, Mosaic, en 1993. Vinton Cerf funda la Internet Society (ISOC) en 1992 para promover el desarrollo del internet. En enero de 1998, en una entrevista con el diario francés «Libération», explica: «La red permite dos cosas (...): como los libros, permite acumular conocimientos, pero sobre todo presenta este conocimiento de manera de relacionarlo con otra información. Mientras que en un libro, la información se queda aislada».\n\nEl internet se crea en 1974, quince años antes de la invención de la web y después de la instauración —por Vinton Cerf y Bob Kahn— del protocolo TCP/IP (Transmission Control Protocol / Internet Protocol) para el intercambio de datos.\n\nEl internet pone en contacto, en primer lugar, a los organismos gubernamentales con las universidades y los centros de investigación de los Estados Unidos, antes de tener un desarrollo internacional a partir de 1983. Cobra un nuevo aliento, en 1990, con la invención de la web por Tim Berners-Lee y con el lanzamiento del primer navegador público, Mosaic, en 1993.",
+  "passages": [
+    "Con 60 personas registradas, la lista se traslada a la Texas A&M University (Estados Unidos) en 1991, con la Eastern Michigan University como mayor editor. En 1997, la LINGUIST List tiene su propio sitio web.",
+    "¿Cuáles son las perspectivas? «La tecnología está cambiando a un ritmo frenético. La formación durante toda la vida es una estrategia que debemos todos adoptar si queremos seguir adelante y ser competitivos. Esta tarea ya es bastante difícil en el contexto del habla inglesa.",
+    "[Resumen] Caoimhín Ó Donnaíle es profesor de informática en el Instituto Sabhal Mòr Ostaig, en la isla de Skye (Escocia). Imparte sus clases en gaélico escocés. También es el webmaster del sitio web de dicho instituto, un sitio trilingüe (en gaélico escocés, en gaélico irlandés y en inglés) que resulta ser la principal fuente de información del mundo entero sobre el gaélico escocés.",
+    "[Resumen] Brian King, director del WorldWide Language Institute (WWLI), desarrolla el concepto de «democracia lingüística» en septiembre de 1998: «En un informe de la UNESCO a principios de los 1950, la educación en lengua materna era considerada como un derecho fundamental para todos los niños del mundo.",
+    "Bakayoko Bourahima, bibliotecario en la Escuela Nacional Superior de Estadística y de Economía Aplicada (ENSEA: École Nationale Supérieure de Statistique et d’Économie Appliquée) de Abiyán (Costa de Marfil), escribe en julio de 2000: «Para nosotros, los africanos de habla francesa, la imposición del inglés en el internet representa para las masas una doble desventaja para acceder a los recursos",
+    "[Resumen] La Fundación UNDL (Universal Networking Digital Language – Lenguaje Digital Universal de Conexión) es creada en enero de 2001 en Ginebra (Suiza) para desarrollar y promover el proyecto UNL (Universal Networking Language – Lenguaje Universal de Conexión)."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

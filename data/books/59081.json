@@ -1,0 +1,44 @@
+{
+  "gutenberg_id": 59081,
+  "title": "Geschichte der Belagerung, Eroberung und Zerstörung Magdeburg's",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Guericke, Otto von, 1602-1686",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Hoffmann, Friedrich Wilhelm, 1785?-1869",
+      "role": "Editor",
+      "order": 2
+    }
+  ],
+  "language": "de",
+  "issued": "2019-03-17",
+  "description": "\"Geschichte der Belagerung, Eroberung und Zerstörung Magdeburg's\" by Otto von Guericke is a historical account written in the mid-19th century. The work provides a detailed recounting of the significant events surrounding the siege, capture, and destruction of the city of Magdeburg during the Thirty Years' War. Guericke, who served as both a councilor and mayor of the city, draws upon his firsthand experiences as an eyewitness to these tumultuous historical events.  The opening of the text outlines the severe political and military pressures faced by Magdeburg, detailing the complex relationships amongst local authorities, the imperial forces, and foreign states. Guericke describes how internal conflicts and external threats converge, leading to a atmosphere of distrust and division within the city. He highlights the formation of delegations tasked with negotiating the city's stance amidst escalating tensions and the looming threat of military confrontation, setting the stage for the dramatic events that would follow in the narrative.",
+  "subjects": [
+    "History - European",
+    "History - Early Modern (c. 1450-1750)",
+    "History - Warfare"
+  ],
+  "topic_subjects": [
+    "Magdeburg (Germany) -- History -- Siege, 1631"
+  ],
+  "locc": [
+    "DD"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/59081",
+  "table_of_contents": [],
+  "introduction": "Das hier zum Erstenmale der Oeffentlichkeit übergebene Manuscript unserer Stadtbibliothek -- eine von der Hand seines Schreibers gefertigte, aber sorgfältig von ihm selbst verbesserte Reinschrift -- bildet eigentlich den dritten Theil der von Otto +von Guericke+ hinterlassenen Geschichte der Stadt Magdeburg. Von dem Autographon des Verfassers existiren noch die ersten sechs Bogen, welche manches in der Copie Weggebliebene enthalten, das, so weit es für den Leser von Interesse, in dem gegenwärtigen Abdrucke unter dem Texte gegeben und, zum Unterschiede von den Anmerkungen, welche ich hinzugefügt, mit dem Buchstaben G bezeichnet ist.\n\nDer erste Theil des +Guericke+schen Geschichtswerkes war keine eigene Arbeit des berühmten Mannes, sondern es bildete denselben ein von ihm mit Anmerkungen und Zusätzen bereichertes Exemplar der magdeburgischen Chronik des vormaligen hiesigen Predigers Joh. Pomarius (Baumgarten).[*] Der verstorbene Superintendent Rathmann zu Pechau hat denselben noch in Händen gehabt und für seine Geschichte der Stadt Magdeburg benutzt; er ist aber seitdem spurlos verschwunden. Der zweite Theil -- den Zeitraum von 1585 bis 1630 umfassend und, ohne Zweifel, ganz aus +Guericke+’s Feder geflossen -- befand sich schon damals nicht mehr in der Stadt-Bibliothek und muß also schon früher, wo noch keine so sorgsamen Augen, als jetzt, über die der letzteren angehörigen literarischen Schätze gewacht haben, verloren gegangen sein.\n\nHinsichtlich des hier gegebenen Abdrucks der Handschrift habe ich nur zu bemerken, daß bei demselben, da er für einen größeren Leserkreis bestimmt ist, dem mit einer diplomatisch genauen Beibehaltung der alten Orthographie wenig gedient sein möchte, die jetzt übliche Wortschreibung gewählt, auch hier und da bei einem ganz außer Gebrauch gekommenen und heutigen Tages völlig unverständlichen Worte ein, denselben Begriff bezeichnendes, neues in Klammern daneben gesetzt ist. Was den Styl anbelangt, so habe ich mir keine Aenderung, keine Umschmelzung der zum Theil übermäßig langen und schleppenden Perioden erlaubt; das Werk würde, bei einer gefälligeren Einkleidung des Stoffes, ja nur noch ein dem Inhalte nach dem +Otto von Guericke+ angehörendes geblieben sein. Als völlig unnütz aber, weil sie ja doch nicht nachgeschlagen werden können, sind alle Hinweisungen auf die beiden ersten Theile des Werkes weggeblieben. Alles im Texte von zwei Gedankenstrichen Eingeschlossene gehört dem Verfasser an.",
+  "passages": [
+    "„Als um Fastnacht ~Anno~ 1630 ein neuer engerer Rath von 24 Personen zu Magdeburg angeordnet wurde, darauf im Frühling 2 vornehme Rathspersonen nach Hamburg abgeschickt, die Tractaten mit Markgraf +Christian Wilhelm+, Administratorn des Erzstiftes Magdeburg, der sich damals in ihrer königl. Maj. zu Schweden Schutz begeben hatte, und sich derzeit alda befand wegen gemeiner Stadt u. ff.“",
+    "Demnach und auf sothane erlangte Nachricht und Versicherung hat der Ambassadeur +Stalmann+ denen Rathsdeputirten entdeckt, daß der erzstiftische Hr Administrator selbst ~in loco~ und gegenwärtig wäre, auch an den Rath gnädig gesinnen ließe, daß derselbe etliche ihres Mittels gegen morgenden Sonntag früh abordnen, sintemal I. F. Gn. denen Tractaten selbsten beiwohnen wollten etc.",
+    "Unter solchen währenden Tractaten versammelte des Markgrafen Obristlieutenant +Bock+ um Mansfeld und Querfurt ziemlich viel Volkes und wohl auf ein paar Tausend zu Roß und Fuß, mit denen er den 8. Octobris vor Halle gezogen, ein Thor eröffnet, 100 Kaiserliche niedergemacht und 300 gefangen genommen. Als aber indeß das Gerücht erschallet, daß der kaiserl.",
+    "Der schwedische Hofmarschall aber, +Dietrich von Falckenberg+, vermerkend, daß die obgedachten, weit abgelegenen Schanzen und Reduiten gegen die Advenue und Ankunft eines so mächtigen Feindes, ohne Verlust des übrigen Volkes nicht möchten ersetzet und succurirt werden, als hat er, zu desto besserer Vertheidigung der Elbbrücken und (des) Passes, unterschiedliche andere Außenwerke, als 1) einen",
+    "Den 4/14 Mai ist dieser (der eben erwähnte) Trompeter wiederum zu +Tilly+ mit des Raths Antwort „daß nämlich die Gesandten zur Reise parat und fertig, und sobald Se. Excellenz die Trompeter schicke, sich auf den Weg machen wollten“ abgefertigt worden.",
+    "Ob nun wohl diejenigen 700 +Falckenbergi+schen Knechte sammt ihren drei Obristwachtmeistern +Waudrich+, +Mackensee+ und +Stauder+ -- als denen das Bollwerk und (die) ~Fausse braye~ zu besetzen zugeordnet -- und dann die Bürger, so das Rondel und den Wall bei der hohen Pforte bewachen sollen, damals nicht alle zur Stelle gewesen, denn theils in Bereitschaft auf Sct Jacobs-Kirchhof und der Orte"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

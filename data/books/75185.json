@@ -1,0 +1,70 @@
+{
+  "gutenberg_id": 75185,
+  "title": "Der Ameisenlöwe",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Doflein, Franz, 1873-1924",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2025-01-23",
+  "description": "\"Der Ameisenlöwe: eine biologische, tierpsychologische und reflexbiologische Untersuchung\" by Dr. Franz Doflein is a scientific publication written in the early 20th century. The book delves into the biology, behavior, and reflexes of the antlion, a fascinating insect known for its unique hunting techniques. The author aims to document both the existing literature on the subject and his own experimental findings to provide a comprehensive understanding of this species.  The beginning of the work introduces the antlion, emphasizing its fascinating life cycle and predatory behavior as larvae. Doflein reflects on the historical context of antlion studies, noting a lack of thorough and analytical observations despite the creature's long history of fascination among naturalists. He outlines the structure of his work, which includes detailed chapters on the morphology, behavior in various conditions, sensory organs, and reflexes of the antlion, underscoring the importance of rigorous scientific study in understanding this intriguing insect.",
+  "subjects": [
+    "Science - Biology"
+  ],
+  "topic_subjects": [
+    "Myrmeleon",
+    "Ant lions"
+  ],
+  "locc": [
+    "QL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/75185",
+  "table_of_contents": [
+    "Einleitung",
+    "+Vorkommen des Ameisenlöwen+",
+    "+Bau des Ameisenlöwen+",
+    "a) Aeußere Morphologie",
+    "b) Färbung und Zeichnung",
+    "+Das Verhalten des Ameisenlöwen in freier Natur+",
+    "+Das Verhalten des Ameisenlöwen unter experimentellen",
+    "Bedingungen+",
+    "Das Totstellen",
+    "Die Bereitschaftsstellung",
+    "Die Umdrehreaktion",
+    "Die Wanderbewegungen",
+    "Das Einbohren in den Sand",
+    "Der Bau der Sandtrichter",
+    "Der Ameisenfang",
+    "+Sinnesorgane und Sinnesreaktionen des Ameisenlöwen+",
+    "Bau und Funktion der Augen",
+    "Die Lichtsinnesreaktionen",
+    "Temperatursinn und Thermotaxis",
+    "Interferenz von Phototaxis und Thermotaxis",
+    "Der Tastsinn und seine Organe",
+    "a) Die Sinneshaare der Körperoberfläche",
+    "b) Die Erscheinungen der Tangorezeption",
+    "Thigmotaxis",
+    "Chemische Sinne",
+    "+Die wichtigsten Reflexe des Ameisenlöwen+",
+    "+Die Reizbarkeit des Ameisenlöwen+",
+    "+Abriß der Lebensgeschichte des Ameisenlöwen+",
+    "+Abschluß und Ergebnisse+",
+    "Literaturverzeichnis",
+    "Erklärung der Tafeln"
+  ],
+  "introduction": "Die vorliegende Arbeit wurde schon vor einer Reihe von Jahren begonnen. Erst während der Kriegszeit kam ich dazu, sie zum vorläufigen Abschluß zu bringen. Es war nicht immer leicht, beim Donner der Geschütze der nahen Front die Beobachtungen im Freien und im Laboratorium in Ruhe durchzuführen. Um so unvergeßlicher werden mir die Zeit dieser Arbeit und die Eindrücke bleiben, die sie brachte. Meinem Verleger bin ich sehr zu Dank verpflichtet für die Bereitwilligkeit, die Arbeit in der jetzigen Zeit herauszugeben und so liberal auszustatten.\n\nDie Durchführung der experimentellen Untersuchungen wurde mir sehr erleichtert durch neue Einrichtungen meines Instituts, welche ursprünglich zu anderen Zwecken aus einer Zuwendung der +Freiburger Wissenschaftlichen Gesellschaft+ beschafft worden waren. Ihr sei hiermit auch öffentlich gedankt.\n\nDie Ameisenlöwen, die Larven einer Gruppe der planipennen Neuropteren, haben schon seit langer Zeit die Aufmerksamkeit der Naturbeobachter auf sich gelenkt. Die alten Naturforscher haben zahlreiche Schilderungen ihrer eigenartigen Lebensweise gegeben, welche fast stets als Musterbeispiel planmäßigen, intelligenten Handelns beschrieben wurde.\n\nAmeisenlöwen im eigentlichen Sinn des Wortes sind nur die Larven gewisser Arten und Gattungen der Gruppe -- bei uns in Deutschland die Larven von Arten der Gattung Myrmeleo, während z. B. die nahe verwandten Arten der in Süddeutschland an vielen Orten vorkommenden Gattung Ascalaphus frei umherschweifend sich meist von Blattläusen ernähren, wie das ja auch viele andere Neuropterenlarven tun.\n\nDie echten Ameisenlöwen trifft man aber nur selten frei umherwandernd. In der Regel findet man sie in der Tiefe eines in feiner Erde oder Sand eingesenkten Trichters bis zu den Mandibeln eingewühlt. Die Mandibel strecken sie aus dem Sand weit klaffend hervor, bereit, jedes Insekt zwischen ihnen zu erfassen, welches den steilen Hang des Trichters mit seinem weichenden Boden herabgeglitten ist. Der Sturz der Ameisen wird häufig herbeigeführt oder befördert dadurch, daß der Ameisenlöwe Sand und Steinchen in die Höhe schleudert, welche das Opfer treffen oder es beim Herabrollen mitreißen, oft auch Partien der Trichterwand zum Herabgleiten bringen.\n\nDie herabstürzende Ameise wird sofort von den zusammenklappenden Mandibeln der räuberischen Larve erfaßt und in einer eigenartigen Weise ausgesaugt, auf die wir später noch eingehen werden.",
+  "passages": [
+    "Nimmt man einen Ameisenlöwen aus dem Sand, so ist er infolge des anhaftenden Staubes grau und unscheinbar. Benetzt man ihn jedoch mit Wasser, so tritt seine charakteristische Färbung deutlich hervor.",
+    "Bei der Schnelligkeit der Bewegung war es nicht ganz leicht, den Hebel ausfindig zu machen, welcher diese Seitwärtsbewegung verursacht. Es lag am nächsten, ihn in einer der Extremitäten des Tieres zu suchen. Um dies festzustellen, wurden folgende Experimente durchgeführt. Am 3.",
+    "Diese letzteren Beobachtungen bekräftigen meine Annahme, daß beim Trichterbau das Schleudern die Hauptsache ist und daß die Grabtätigkeit dabei keine Rolle spielt. Dafür spricht ferner, daß auch Tiere mit amputierten Beinen noch vollkommen normale Trichter bauen können.",
+    "Um also die Frage nach einer vorhandenen phobischen Lichtreaktion zu klären, mußten neue Versuche angestellt werden, welche bei der trägen Beweglichkeit, der Körpergröße der Tiere und den vielen Fehlerquellen, welche durch ihre eigenartige Reizbiologie bedingt sind, sehr schwierig durchzuführen waren.",
+    "Die Ameisenlöwen reagieren auf Berührung mit festen Gegenständen durch Bewegungen einzelner Körperteile. Je nach der Intensität des ausgeübten Druckes und je nach der gereizten Körperstelle treten verschiedene Reflexbewegungen auf.",
+    "Der Berührungsreiz einer Körperseite des Tieres führt also durch Kontraktion der Muskulatur dieser Körperseite stets eine Biegung des Körpers nach dieser Seite herbei. So sehen wir den Hinterleib bei Berührung von unten durch den Sand sich nach unten biegen und so in den Sand eindringen. Jede Berührung der Körperseiten veranlaßt deren Anschmiegung an die berührende Fläche."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

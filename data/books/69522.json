@@ -1,0 +1,57 @@
+{
+  "gutenberg_id": 69522,
+  "title": "Elektrotechnisches Experimentierbuch: Eine Anleitung zur Ausführung elektrotechnischer Experimente unter Verwendung einfachster, meist selbst herzustellender Hilfsmittel",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Schnetzler, Eberhard",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2022-12-11",
+  "description": "\"Elektrotechnisches Experimentierbuch: Eine Anleitung zur Ausführung…\" by Eberhard Schnetzler is a scientific publication written in the early 20th century. This instructional manual guides young enthusiasts through a series of practical experiments in electromagnetism, utilizing primarily easily accessible materials for DIY apparatus construction. The overarching theme suggests an educational approach to understanding electricity and the underlying principles while fostering experiment-based learning.  At the start of the book, the author emphasizes the confusion of young experimenters and proposes a structured narrative involving a young boy named Rudi who prepares for a series of experimental lectures demonstrating basic principles of electricity. Rudi's journey begins in his workshop as he engages with his siblings regarding the experiments he plans to present. The narrative structure invites readers into Rudi's world, highlighting the process of building devices such as an electrophorus and Leyden jars, while balancing practical applications with theoretical explanations of the phenomena he will demonstrate in his upcoming presentations.",
+  "subjects": [
+    "Engineering & Technology",
+    "How To ...",
+    "Teaching & Education"
+  ],
+  "topic_subjects": [
+    "Electricity -- Experiments"
+  ],
+  "locc": [
+    "QC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/69522",
+  "table_of_contents": [
+    "Vortrag. Reibungs- und Influenzelektrizität",
+    "Vortrag. Der galvanische Strom",
+    "Vortrag. Die praktische Anwendung des elektrischen",
+    "Gleichstroms",
+    "Vortrag. Induktions- und Wechselströme",
+    "Vortrag. Von der Geissler- zur Röntgenröhre",
+    "Vortrag. Elektrische Schwingungen",
+    "Anhang",
+    "Telephonanlage",
+    "Rheostate",
+    "Taschenakkumulator",
+    "Universal-Volt-Ampere-Meter",
+    "Elektroskop",
+    "Anlage für Funkentelegraphie",
+    "Kraftmaschine mit Gewicht",
+    "Alphabetisches Sachregister",
+    "Verzeichnis der Abbildungen"
+  ],
+  "introduction": "Bei der Ausarbeitung vorliegenden Buches war ich erstens bestrebt, eine klare Anleitung zur Ausführung von Experimenten zu geben; zweitens sollten die physikalischen Vorgänge soweit wissenschaftlich erklärt werden, als es dem Zwecke des für die Jugend bestimmten Buches entsprechen konnte; drittens habe ich dem Umstande Rechnung getragen, daß unsere jungen Physiker sich oft mit sehr geringen Mitteln begnügen müssen; ich habe deshalb bei jedem Kapitel eine eingehende Beschreibung der ~Selbstherstellung~ der nötigen Apparate gegeben und auch hierbei wieder keine zu großen Anforderungen an den Besitz von Werkzeugen oder gar Werkzeugmaschinen gestellt. Diese Anleitungen sind die Ergebnisse ~praktischer~ Erfahrungen; nach Möglichkeit habe ich ungeprüfte Ideen vermieden, da sie fast nie einer wirklichen Ausführung entsprechen.\n\nUm den drei Teilen: Anfertigung der Apparate, Ausführung der Experimente und theoretische Erklärung derselben durch das ganze Buch hindurch einen inneren Zusammenhang zu geben, erkläre ich in erzählender Form, wie sich ein Knabe, Rudi, Apparate herstellt für Experimentalvorträge, die er vor einem Auditorium von Verwandten hält, wie er in diesen Vorträgen die Experimente ausführt, und wie er die Vorgänge erklärt. Was sich in diese Form nicht einpassen ließ, aber dennoch nicht fehlen durfte, ist in einem Anhange nachgetragen.\n\nIch kann dem jungen Leser nichts näher ans Herz legen, als durch Abhalten kleiner Vorträge sich selbst in seiner Liebhaberwissenschaft zu prüfen; denn: docendo discimus. Ein zweiter Vorteil ist hierbei auch der Umstand, daß man gezwungen ist, auf ein bestimmtes Ziel hinzuarbeiten; das Experimentieren des jungen Physikers verliert dann den Charakter der gedankenlosen Spielerei, den es sonst so oft trägt, und macht seine Arbeit zu einer angenehmen, unterhaltenden, aber dennoch ernsten und Nutzen bringenden.\n\nDa die ersten Auflagen des Buches bei den jungen Physikern so großen Anklang gefunden haben, sah ich mich veranlaßt, das Buch einer erneuten Durchsicht zu unterziehen. Nur weniges, das sich als überflüssig zeigte, konnte gestrichen werden, dafür mußte Neues, Wichtigeres an die Stelle treten. Auch mußten manche älteren Versuchsanordnungen durch neuere ersetzt werden, entsprechend den Fortschritten der Physik und Elektrotechnik. Auch wurde der Bau einiger Apparate neu beschrieben.",
+  "passages": [
+    "Hier habe ich nun noch einen einfachen Apparat, der dazu dient, geringere Mengen von Elektrizität nachzuweisen: Er besteht aus einer Glasflasche, durch deren Kork ein Messingstäbchen geht, das hier unten zwei Plättchen aus ganz dünnem Metall trägt.",
+    "Wenn man nun den Apparat so abändert, daß man den in Abb. 63 mit d bezeichneten Eisendraht länger (etwa 20 cm) macht und ihn nicht in ein Luftthermometer einschließt, sondern die eine Lötstelle in eine Kältemischung (Salz-Eis), die andere in siedendes Wasser bringt, also die eine abkühlt und die andere erwärmt, und die Klemmen g und g₁ mit einem Galvanoskop verbindet, so zeigt dieses das",
+    "Der Kern des Ankers, der die Form eines flachen Ringes erhält, wird aus 0,5 mm starkem gut durchgeglühtem Eisendraht hergestellt, indem wir den Draht auf eine entsprechende Form aufwinden. Den Schnitt durch diese Form zeigt Abb. 109.",
+    "Solche Induktionsapparate, die mit Kondensatoren versehen sind, nennt man Funkeninduktoren, da man ziemlich starke Funken mit ihnen erzeugen kann; häufig werden sie auch mit dem Namen ihres ersten Erbauers ~Ruhmkorff~ bezeichnet.",
+    "Wir kommen nun zur Herstellung des Kolbens. Eine 2 bis 3 mm starke Messing- oder Eisenscheibe l, die gerade in das Rohr hineinpaßt, erhält in der Mitte eine Bohrung (ohne Gewinde), durch die man das mit einem Gewinde versehene Ende der Eisenstange m hindurchschieben kann. An dieser Stange ist das Messingscheibchen p angelötet, dessen Halbmesser um etwa 2 mm kleiner ist als der von l.",
+    "Darauf gab Rudi einer sich auf seine Frage hin freiwillig meldenden Dame aus dem Kreise seiner Zuhörer einen Briefkarton mit Bleistift und Umschlag und bat sie, einige Worte darauf zu schreiben und den Karton dann in den Umschlag zu stecken und diesen zuzukleben. Er begab sich gleich wieder hinter seinen Experimentiertisch."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

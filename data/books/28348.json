@@ -1,0 +1,39 @@
+{
+  "gutenberg_id": 28348,
+  "title": "Inscripções portuguezas",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Cordeiro, Luciano, 1844-1900",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "pt",
+  "issued": "2009-03-17",
+  "description": "\"Inscripções portuguezas\" by Luciano Cordeiro is a historical publication written in the late 19th century. This book serves as a collection of Portuguese inscriptions, particularly those found on monuments and tombs, offering insights into Portuguese heritage and genealogies. The work is notable for its systematic gathering of these inscriptions, aiming to preserve significant historical data that might otherwise be lost.  The content of \"Inscripções portuguezas\" consists of detailed examinations and transcriptions of various inscriptions from a range of locations across Portugal, including churches and castles. Cordeiro meticulously documents inscriptions, providing interpretations and contextual information about the individuals and historical events referenced. The book emphasizes the importance of preserving these inscriptions as crucial links to the past, highlighting their value for genealogical research and the broader understanding of Portuguese history and culture. Through this work, Cordeiro not only catalogues these inscriptions but also advocates for their significance in maintaining national memory.",
+  "subjects": [
+    "History - Other",
+    "Archaeology & Anthropology"
+  ],
+  "topic_subjects": [
+    "Architectural inscriptions -- Portugal",
+    "Sepulchral monuments -- Portugal"
+  ],
+  "locc": [
+    "CN"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/28348",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "[Figura: Leiria, Castello, sobre a porta da Torre de Menagem: em caracteres gothicos grosseiramente abertos sobre linhas ou pautado egualmente cavado, n'uma das pedras da muralha. Inferiormente e na mesma pedra, tres pequenos escudos, tendo o do centro as bandas ou barras de Aragão e os dos lados as quinas, convergentes.]",
+    "--Esta sepultura é de Isabel Vieira, mulher d(e) Af(f)o(n)so de Vivar, Caval(lei)ro, co(n)tador da casa delrei nos(s)o s(enhor), q(ue), depois de seu fal(l)ecim(en)to, foi Com(m)e(n)dador das Alencarcas. E se finou a 18 dias de fevereiro de 1492.",
+    "Uma observação ainda: A inscripção parece corrigir a versão commum adoptada por J. A. dos Santos, na bella monographia Monumento das Ordens militares, etc., em Thomar, de ter Dom Lopo cahido em poder dos castelhanos em Torres Novas, ficando inutilisado para todo o resto da campanha.",
+    "Mas é na linha 9) que as pretensões correctivas do auctor da Historia da Ordem, etc., tomam mais graves proporções. Assim: onde nitidamente se lê:--presto evm in Antiocam,--elle simula copiar:--presto fuit in Antiochie,--e logo em seguida lê:--sepe Suldani--em vez de--sepe contra Sidan,--como diz a pedra, e bem.",
+    "Goes, que gostâmos sempre de consultar n'estas historias, não parece ter encontrado nos Paes, do seu tempo, pelo menos, uma genealogia muito antiga, pois que abre o «titulo» com Payo Rodrigues que--«foi um cavalleiro muito honrado em tempo delRei Dom Affonso o quinto, e foi filho de Pedro Esteves, Alcaide Mór de Portel»--. São outros, evidentemente.",
+    "Mas esta qualidade de Procurator, referida á gerencia regional ou provincial dos diversos agrupamentos da Ordem, não era inferior, e muito menos incompativel, com a categoria de Magister, a bem dizer a de Superior de cada Casa ou Commenda, com tendencias para substituir aquella pela separação das diversas communidades nacionaes."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

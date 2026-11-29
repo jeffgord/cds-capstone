@@ -1,0 +1,41 @@
+{
+  "gutenberg_id": 72116,
+  "title": "Saksalaisten sotavankina",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Takalampi, Kaarlo, 1887-1918",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2023-11-13",
+  "description": "\"Saksalaisten sotavankina: Muistelmia ja kuvia\" by Kaarlo Takalampi is a historical account likely written in the early 20th century. The book details the experiences of soldiers captured during World War I, focusing particularly on their time aboard a ship that is intercepted by a German torpedo boat. The narrative is enriched with personal reflections and vivid descriptions of the environment and interactions among the prisoners and captors.   The opening of the memoir introduces readers to the atmosphere aboard the Finnish steamship \"Uleåborg,\" as it embarks on a journey unaware of the impending threat. Captivating imagery portrays the ship’s passengers and crew preparing for departure, alongside hints of a violent confrontation to come. As the narrative unfolds, the calm setting is shattered by the appearance of a German torpedo boat, leading to chaos as the ship’s passengers are ordered to abandon \"Uleåborg\" and transfer to the vessel. The dramatic scene sets the tone for the book, showcasing the sudden shift from normalcy to the harsh reality of captivity, while also introducing a range of characters who share this harrowing experience.",
+  "subjects": [
+    "Biographies",
+    "History - Modern (1750+)",
+    "History - Warfare"
+  ],
+  "topic_subjects": [
+    "World War, 1914-1918 -- Prisoners and prisons, German",
+    "World War, 1914-1918 -- Naval operations, German",
+    "World War, 1914-1918 -- Personal narratives, Finnish"
+  ],
+  "locc": [
+    "D501"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/72116",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Raittiissa öisessä meri-ilmassa virkistämme itseämme edelleen enemmän tai vähemmän tilaisuuteen sopivilla kokkapuheilla, joita seuraavat naurunräjähdykset. Raskas, painostava ja jännittynyt tunnelma on melkein kadonnut.",
+    "Jo päivemmällä teimme ikävän huomion. Tupakat alkavat loppua. Toisilla kyllä vielä on. Näyttää kuitenkin siltä kuin he eivät olisi niinkään kärkkäitä niitä jakamaan.\n\nKäännymme erään nuoremman upseerin puoleen tiedustellen, voisiko mahdollisesti laivalla saada vaihtaa Suomen paperirahaa. Kohteliaasti tarjoutuu hän yrittämään. Mutta palaa tyhjin toimin.",
+    "Se on sotavankeja kun jokainen on rientänyt katsomaan. Kaupungin pieni lehtipahanen on julkaissut tiedon englantilaisten tulosta ja siinä syy tähän suureen kansanpaljouteen aseman ympäristöllä. Kuten Danzigissakin, muodostavat sotamiehet vartioketjun ympärillemme.",
+    "Vielä on käytävä postissa. Kuljemme vanhimman ja mielenkiintoisimman kaupunginosan läpi. Sen kautta virtaa mitätön puro, jonka kummallakin puolella kohoavat valkeat vanhat kivirakennukset kulmauksineen ja ulokkeineen.",
+    "Vankiraukat ovat peloissaan, melkein pakenevat häntä, saadakseen olla rauhassa. He eivät uskalla oikein seisoa, eikä istua, vielä vähemmän maata. Jokapaikassa ja kaikkialla hän on. Rähäkkää kuuluu melkein joka suunnalta. Yksin me saamme olla rauhassa.",
+    "Eräänä päivänä aterioivat he leiriylänteelle nousevan kadun varrella olevassa pienessä, vanhassa ja soman näköisessä viinituvassa, jonka ulkonäöstä jo olen maininnut. Isäntä taritsee heitä oivallisella ruualla ja juomalla ja käyttää koko kohteliaisuusvarastonsa heitä tyydyttääkseen."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

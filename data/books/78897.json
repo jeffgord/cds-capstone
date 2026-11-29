@@ -1,0 +1,47 @@
+{
+  "gutenberg_id": 78897,
+  "title": "Elementos de geometria",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Clairaut, Alexis-Claude, 1713-1765",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Silva, Joaquim Carneiro da, 1727-1818",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "pt",
+  "issued": "2026-06-20",
+  "description": "\"Elementos de geometria\" by Alexis-Claude Clairaut is a mathematical textbook written in the mid-18th century. It presents elementary geometry through a practical, problem-driven method rooted in land surveying, aiming to make core concepts intuitive before formalizing them. Expect clear constructions, measurements, and proportional reasoning that build from real needs—measuring distances, areas, and angles—toward the standard toolkit of Euclidean geometry.\n\nThe opening of the treatise introduces the Portuguese translation, a dedication to the Marquis of Pombal, and an editor’s note justifying the version as a faster, clearer path to basic geometry. In the prologue, Clairaut argues against the dryness of traditional elements and proposes beginning with practical needs—measuring lengths, distances, and fields—and guiding learners by solving problems rather than presenting theorems first. The first lessons define distance via straight lines, introduce perpendiculars and rectangles (including the square), and show how to construct perpendiculars, parallels, midpoints, and rectangles/squares from given sides. It then moves to measuring areas: product of base and height for rectangles, half the product for triangles, and decomposition of irregular figures into triangles; parallelograms and regular polygons follow, with methods to draw and measure them (using apothems and circle subdivisions). Next come similarity and scaling to handle inaccessible terrain, including constructing similar triangles, dividing segments proportionally, and reducing entire plots to workable diagrams. Finally, it standardizes angle measurement in degrees with a semicircular protractor and transfer tool, proves the triangle angle-sum, reviews isosceles/equilaterals, and shows how to inscribe hexagons, dodecagons, and octagons by dividing the circle.",
+  "subjects": [],
+  "topic_subjects": [
+    "Geometry -- Early works to 1800"
+  ],
+  "locc": [
+    "QA"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/78897",
+  "table_of_contents": [
+    "PROLOGO",
+    "PARTE PRIMEIRA",
+    "PARTE SEGUNDA",
+    "PARTE TERCEIRA",
+    "PARTE QUARTA",
+    "INDICE DAS MATERIAS"
+  ],
+  "introduction": "Ainda que a Geometria seja abstracta em si mesma, devemos não obstante conceder que as difficuldades, que encontram aquelles, que a ella se principiam a applicar, provém as mais das vezes do modo, com que esta se ensina nos Elementos ordinarios. Nelles se principia sempre por hum grande numero de definições, de postulados, de axiomas, e de principios preliminares, que parece não promettem senão cousas seccas ao Leitor. As proposições, que depois se seguem, não fixando o espirito sobre objectos mais interessantes, sendo por outra parte difficeis de se conceberem, ordinariamente succede que os Principiantes se fatigam, e desanimam antes de terem alguma idéa distincta do que se lhes quer ensinar.\n\nHe verdade que por evitar esta sequidão, naturalmente unida ao estudo da Geometria, cuidáram alguns Authores em mostrar, depois de cada proposição essencial, o uso, que della se podia fazer na prática; porém com isto provam a utilidade da Geometria, sem facilitarem muito os meios de se aprender; porque vindo sempre as proposições antes do seu uso, o espirito não encontra idéas sensiveis, senão depois de ter soffrido o trabalho de passar pelas idéas abstractas.\n\nAlgumas reflexões, que fiz sobre a origem da Geometria, me deram a esperança de poder evitar estes inconvenientes, com reunir as duas ventagens de interessar, e illuminar os Principiantes. Pensei que assim esta, como todas as mais sciencias, se deviam ter formado por gráos; que verisimilmente alguma precisão tinha sido a que lhe tinha feito dar os primeiros passos, e que estes se não podiam dar fóra da capacidade dos Principiantes, pois que eram Principiantes aquelles, que os tinham dado.\n\nPrevenido desta idéa, propuz comigo de remontar ao que podia ter dado nascimento á Geometria, e cuidei em mostrar os seus principios por hum methodo bastantemente natural, para se poder suppôr ser o mesmo, de que usáram os primeiros Inventores, procurando sempre de evitar todas as falsas tentativas, que elles necessariamente fariam.",
+  "passages": [
+    "Para se ter a medida de hum polygono regular, podia-se usar do methodo, que já se deo (Artigo XIII.) para todas as figuras rectilineas; porém facilmente se vê, que o mais breve he repartir o polygono em triangulos iguaes, que tenham todos o centro C (Fig.",
+    "Succede muitas vezes na prática ser preciso medir-se a distancia que ha do lugar F, onde se está, a outro lugar, onde algum obstaculo impede que se possa ir; novo Problema; porém já a sua solução se deo anticipadamente no Artigo, que a este precede; porque se para se medir DF não houve necessidade, senão da semelhança dos triangulos d e f, e DEF, claro está que medindo-se qualquer base EF, e",
+    "Supponhamos que os dous quadrados ABCD, (Fig. 3.) CBFE, dos quaes se quer fazer hum só quadrado, sejam iguaes entre si; he facil de perceber, que tirando-se as diagonaes AC, e CF, os triangulos ABC, e CBF farão ambos o valor de hum quadrado.",
+    "Para se conhecer este triangulo AFB, se principiará notando, que neste caso particular a porção de circulo circumscrito a hum triangulo, deve ser exactamente hum semicirculo: com effeito o centro do circulo devendo estar sobre a base AB, a qual tem por supposição as duas extremidades na circumferencia, o centro M não poderá deixar de estar situado precisamente no meio de AB, de sorte que AB será",
+    "He quasi inutil o advertir, que por huma linha perpendicular a hum plano entendemos huma linha, que não pende para alguma parte sobre este plano; e da mesma sorte, que hum plano, que não pende mais para huma parte do que para a outra sobre outro plano, se diz ser perpendicular a este segundo plano; estas duas definições são analogas áquella, que démos de huma linha perpendicular a outra linha.",
+    "Teremos dous objectos no exame destes corpos, a medição das suas superficies, e a dos seus sólidos; porque sendo estas superficies ou inteiramente curvas, ou parte planas, e parte curvas, não podemos remetter-nos para a sua medição á primeira Parte, como fizemos para os corpos terminados por planos."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

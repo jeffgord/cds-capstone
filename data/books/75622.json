@@ -1,0 +1,64 @@
+{
+  "gutenberg_id": 75622,
+  "title": "Taka-Lappia",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Paulaharju, Samuli, 1875-1944",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2025-03-15",
+  "description": "\"Taka-Lappia\" by Samuli Paulaharju is a travelogue and ethnographic work written in the early 20th century. The book explores the geography, culture, and peoples of Lapland, focusing particularly on the Sami community and their connection to the land and nature. The narrative is intertwined with Paulaharju's personal travel experiences in the northern Finnish wilderness.\"  \"The beginning of \"Taka-Lappia\" recounts the author's journeys through Taka-Lappi and Inari, where he immersed himself in the landscapes and traditions of the Sami people. Paulaharju shares insights from his travels, describing the vast and varied terrain, including the mountains and lakes, while also highlighting the interactions he had with local inhabitants. His narrative touches on the oral history and cultural practices of the Sami, drawing from conversations with both young and old members of the community, thus setting the stage for a deeper exploration of their way of life in the wild and remote regions of Lapland.\"",
+  "subjects": [
+    "Travel Writing",
+    "Archaeology & Anthropology"
+  ],
+  "topic_subjects": [
+    "Lapland -- Social life and customs",
+    "Sami (European people) -- Social life and customs"
+  ],
+  "locc": [
+    "DL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/75622",
+  "table_of_contents": [
+    "Aluksi",
+    "Tunturi",
+    "Autiotupa",
+    "Järvikansaa",
+    "Tenolaisia",
+    "Tenomies kalamiehenä",
+    "Tunturien viljaa",
+    "Karjanhoitoa",
+    "Vanhaa tunturiväkeä",
+    "Tämän ajan poromiehiä",
+    "Poronhoitoa",
+    "Taivaan ja maan merkkejä",
+    "Kotaväen perukirjoista",
+    "Kaarasjoki",
+    "Lapin joulu",
+    "Lapin nainen",
+    "Lapin naisen käsitöitä",
+    "Häätapoja",
+    "Lapin lapsi",
+    "Lapin katekeetta",
+    "Pielpajärven kirkko",
+    "Utsjoen kirkko",
+    "Vanhat jumalat",
+    "Sanaselityksiä"
+  ],
+  "introduction": null,
+  "passages": [
+    "Suurta metsärosvoa, Menes-Jussaa, joka koko tunturimaailman poroja naaki, tappoi ja nylki ja söi, vanha lukkari ja Musta-Matti, Jussan käräjiltä palatessaan, alkoivat Karvaselän tunturituvalla joikastaa:",
+    "Sellainen talvi on pyytömiehelle ankara talvi, ja sitä seuraava kesä miltei vielä ankarampi. Sillä tunturien valkoinen suuri sato on monen lapinmiehen sekä talvenniesta että kesän leipä. Ruijanrannoille Alattioon, Porsangeriin, Taanaan, Nyborgiin, Reisivuonoon riekonpyytäjät ajavat saaliinsa, saaden 1:40-1:60 kruunua kappaleesta, saman kiirunasta minkä maariekostakin.",
+    "Mutta sitten Niku-Fulli tuli, ja hän oli taas Lapinmaan alkuihmisiä sekä ensimmäisiä poromiehiä. Hän otti kiinni villipeurojen vasoja ja kermakoita sekä niitä paimentaen ja hihnassa pitäen kasvatti itselleen poroelon. Aikuisista villipeuroista ei kyllä olisi saanut kesytetyksi poroa, mutta vasoista ja kermakoista sai, niinkuin Niku-Fullikin teki.",
+    "Omat lapinmestarit rakentelevat ahkioita oman seutukunnan tarpeiksi niinkuin veneitäkin, mutta utsjokelainen seppämies saa hankkia tarvepuunsa monien penikulmien päästä Tenolta tahi Inarin rajamailta.",
+    "Markkinain ohella käytiin Kaarasjoen kauniissa kirkossakin. Pieni temppeli ahtautui peskiväkeä täyteen, käytävät sekä kapea ovenpäällinen lohtakin täyttyivät, ja vielä suuren joukon piti jäädä ulkopuolelle armonhuonetta ja sanaa.",
+    "Ja läikkyvien silkkien, hohtavien solkien ja helysormusten onnellinen omistajaneito saa katsella kauniita korujaan sekä kuunnella niiden hiljaista kahinaa ja helinää. Anna Vallekin aina taloon tullessaan puukalikalla kovasti pudisteli lunta kengistään, jotta talonväkikin kuulisi, että hän tässä morsiamena helisee."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,55 @@
+{
+  "gutenberg_id": 73687,
+  "title": "Kuvauksia nykyaikaisista telotuksista",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Vladimirov, V.",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Kurki, K.",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2024-05-24",
+  "description": "\"Kuvauksia nykyaikaisista telotuksista\" by V. Vladimirov is a harrowing historical account written in the early 20th century. The text presents a chilling depiction of state-sanctioned torture and executions in Riga, detailing the brutal practices carried out by military tribunals. It explores the grim fate of innocent individuals condemned to death, often based on coerced confessions extracted through torture.  The opening portion of the book introduces the somber and horrifying reality of the judicial system in Riga, where a military tribunal oversees the execution of individuals, many of whom are innocent. Vladimirov describes the oppressive atmosphere surrounding the proceedings, emphasizing the use of torture in \"kidutuskammioita\" (torture chambers) to extract confessions. As he recounts vivid and distressing accounts of the victims, including the inhumane treatment in the interrogation process, readers are left grappling with the moral implications of such brutality, which starkly contrasts the era's claimed enlightenment. The author’s personal observations serve as a powerful eyewitness testimony to these atrocities, evoking both disgust and a profound sense of injustice.",
+  "subjects": [
+    "History - Modern (1750+)",
+    "History - Warfare",
+    "Law & Criminology"
+  ],
+  "topic_subjects": [
+    "Kaliev, Ivan Platonovich, 1877-1905 -- Trials, litigation, etc.",
+    "Balmashev, S. V. (Stepan Valerianovich), 1881-1902 -- Trials, litigation, etc.",
+    "Executions and executioners -- Russia"
+  ],
+  "locc": [
+    "DK",
+    "HV"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/73687",
+  "table_of_contents": [
+    "Riian kidutuskammio ja tuomioistuin",
+    "n rikosjuttu Riiassa",
+    "Riian rikosjuttuja",
+    "Kahdeksan henkilön rikosjuttu ja telotus Riiassa",
+    "Balmasjowin ja Kaljajewin telotus",
+    "Balmasjowin telotus",
+    "Kaljajevin telotus"
+  ],
+  "introduction": null,
+  "passages": [
+    "Silloin kapteeni huomautti heille, että, elleivät he tunnusta, hän tappaa heidät, ja käski yhden heistä, Jodnis'in astua syrjään ja miettiä hetkisen.",
+    "Tämä katsantokanta, varsinkin jos vertaa toisiinsa paikkakunnalla asuvan puolustajan ja vieraalta paikkakunnalta pääkaupungista, saapuneen asianajajan puolustusta, on siihen määrään mielenkiintoa herättävä, että tästä asiasta täytyy hiukan puhua.",
+    "Jos hän on valehdellut yhdessä asiassa niin hän valehtelee toisessakin. Mitä mittapuuta siis oikeus käytti tuomitessaan kuolemaan seitsemän ja vapauttaessaan yhdeksän syytteestä?",
+    "On olemassa vielä toinen mielenkiintoa herättävä, ministerin väliaikaisille kenraalikuvernööreille lähettämä salainen kiertokirje, joka koskee muutoksen tekemistä sotaoikeuksien käsiteltäväksi jätetyissä jutuissa annettuihin tuomioihin.",
+    "Vartiomies iski useampaan kertaan hänen päänsä lattiaan, saadakseen hänen makaamaan liikkumatta, mutta Meijer ei herennyt, vaan ponnisti kaikki voimansa päästäkseen irti nuorista. Hän tuntui mielipuolelta.",
+    "Tästä keskustelusta santarmi huomasi ettei Balmasjow itse ollut täysin vakuutettu siitä, että hänet oli tuotu tänne telotettavaksi, eikä santarmi muuten itsekään vielä varmaan tietänyt telotetaanko Balmasjow vai eikö."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

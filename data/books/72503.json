@@ -1,0 +1,55 @@
+{
+  "gutenberg_id": 72503,
+  "title": "Jalkamatkoilta",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Ramsay, Anders, 1832-1910",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Suppanen, Aatto, 1855-1898",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2023-12-25",
+  "description": "\"Jalkamatkoilta\" by Anders Ramsay is a travel narrative written in the late 19th century. The work captures the spirit of adventure and exploration through the author's walking journeys across Finland. Ramsay shares his experiences, reflections, and practical advice for those interested in embarking on similar foot journeys.  The opening of the narrative introduces the reader to Ramsay's passion for trekking, which began during his student years. He recounts his first major walking trip in Finland with fellow students, emphasizing the joy of freedom and connection with nature and local life. This initial journey was characterized by spontaneity; they wandered without strict itineraries, which allowed them to experience the rich landscapes and cultures of Finland. Ramsay's writing conveys a sense of camaraderie among travelers and the simple pleasures found on the open road, foreshadowing the deeper explorations and adventures that await in subsequent sections of the book.",
+  "subjects": [
+    "Adventure",
+    "Travel Writing"
+  ],
+  "topic_subjects": [
+    "Finland -- Description and travel",
+    "Hiking"
+  ],
+  "locc": [
+    "DK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/72503",
+  "table_of_contents": [
+    "Esipuhe",
+    "Matkalla",
+    "Jalkamatkoilta",
+    "Metsäseudussa",
+    "Uudessa seurassa",
+    "Koulukävelyllä",
+    "Ohjeita ja neuvoja",
+    "Jalkamatkoja Suomessa",
+    "Varustautuminen",
+    "Yleisiä sääntöjä"
+  ],
+  "introduction": "Jalkamatkailijan vapaa elämä on aina siitä asti, kuin nuorena ylioppilaana tein ensi matkani ympäri maan, houkutellut minua uusille retkille. Kesähuvilan rauha on joka vuosi ainakin joksikin ajaksi vaihdettu jalkamatkaan eri seuduissa. Lupa-ajan tultua olen täyttänyt reppuni ja lähtenyt matkalle, ja joka kerran olen niiltä matkoiltani saanut muistoja ja kokemuksia, jotka ovat runsaasti korvanneet kaikki vaivat. Kävelijä on vaatimattomin kaikista matkailijoista, ja sen tähden on hän kaikkialla tervetullut vieras. Etsimättä kohtaa häntä maalaiselämä kaikkine moninaisesti vaihtelevine oloinen, joten hänen matkansa saa paljon syvällisempää sisällystä, kuin paljas luonto voi antaa.\n\nNiiden joukosta, jotka varustautuvat tällaisille matkoille, etsii tämä kirjanen lukijoitansa. Minä olen siinä antanut ohjeita ja neuvoja, jotka voivat olla ensikertalaiselle jalkamatkalla hyödyksi. Näiden ohjeiden ja neuvojen jonkin verran valaisemiseksi on kirjan alussa muutamia hajanaisia kuvauksia omilta matkoiltani. Ne jutuistaan tässä ilman mitään vaatimuksia. Ehkä ne kuitenkin voivat innostuttua lukijaa noudattamaan esimerkkiä ja lähtemään retkeilylle kauniisen, avaraan maahamme.\n\nMonta vuotta on jo kulunut siitä, kuin tein ensimmäisen pitkän kävelymatkani Suomessa. Se tapahtui kesällä 1877. Olin silloin nuori ylioppilas, samoin kumppanitkin, joiden kanssa kävelyliitto oli tehty.\n\nTällaisen matkan ajatus oli herännyt meissä jo kouluaikana, mutta vasta nyt oli mielestämme tullut sopiva aika panna se toimeen. Kaikilla meillä oli jo ensimmäinen ylioppilasvuosi elettynä. Kumppanit olivat oleksineet Helsingissä, kuunnelleet luentoja yliopistossa, ottaneet osaa osakunnan elämään ja täysin tutustuneet kaikkiin akatemiallisiin oloihin. Sallimus tosin ei ollut minulle suonut samoja etuja, minä olin koko vuoden sijaisena hoitanut kolleegan virkaa maaseutu-lyseossa; mutta jos ei oteta lukuun tätä pientä kokemuksien ja kehityksen epätasaisuutta, saattoi kumppaniseuraamme katsoa ulkonaisesti hyvin yhteen sopivaksi. Sisällisen seurarauhan säilymisestä oli hyvä toivo, kun me hyvinä kumppaneina olimme yhdessä kulkeneet läpi koko koulun ihan ensi luokalta viimeiselle asti.",
+  "passages": [
+    "Seuraavana aamuna oli elämää ja liikettä rannalla; väkeä kokoutui Herran huoneesen ja lauttapaikassa, jonka vieressä meidän majatalomme oli, vallitsi vilkas liike, joukko toisensa perästä kuljetettiin kirkon puolelle; me seurasimme myöskin ihmisvirtaa yli joen. (Muhkea maantiesilta, joka nyt Jääsken kirkolla yhdistää Vuoksen molemmat rannat, ei tähän aikaan ollut vielä edes tekeilläkään.)",
+    "Oli kulunut viikkokausi ja me sill'aikaa olimme kaikessa mukavuudessa tehneet laivamatkan Savonlinnasta Leppävirroille ja edelleen Kuopioon, katselleet tätä kaupunkia, kävelleet sen ihanassa ympäristössä ja viimein jatkaneet matkaa vesitse Maaninkaan ja Tuovilanlahteen.",
+    "Me olimme kierrelleet Saarijärven seutuja, astuneet 1808 vuoden sodan aikaista Fieandtin paluutietä kappaleen matkaa Perhoon päin, todella itse kokeneet sitä Saarijärven luontoa, kuin jo lapsina olimme aavistaneet oppiessamme sanelemaan »tuolla Saarijärven salomailla...» ja olimme nyt matkalla alas Jyväskylää kohti. Me jätimme jälkeemme sisämaan autiot, jylhän kauniit metsaseudut.",
+    "Me olimme nyt ihan keskellä metsäseutua, mutta emme kuitenkaan jylhän, koskemattoman salon sydämmessä. Metsä oli asuttua. Teollisuuslaitosten, Pyhäjärven pitäjän pohjoispäässä Rautakosken ja etelässä Högforsin, läheisyys oli myöskin täällä metsässä saanut aikaan erästä teollisuutta: hiilen polttoa. Jo lähellä Paastoa tapasimme keskellä suurta metsää ensimmäisen hiilimiilun.",
+    "Maalle oli noustu, miestenhuuto pidetty, lähtömerkki annettu ja joukko — 88 miestä — läksi liikkeelle: »Kaikukohon laulu maamme» kajahuttivat laulajat; tämän kunniamarssimme sävelten tahdissa marssimme läpi rauhallisen kylän kohti uusia vaiheita. Ripeässä tahdissa siinä astuttiin, uljas rohkeus matkakumppanina.",
+    "Oikea jalkamatkailija ei ole mikään urheilija. Hän ei voi siis antautua yksipuolisten ohjeiden eikä horjumattomien päätelmäin kahleihin. Hän sen tähden ei lähdekään matkalle sillä mielellä, että hän sillä matkallaan ei koskaan käytä höyrylaivaa, rautatietä eikä edes hevostakaan."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

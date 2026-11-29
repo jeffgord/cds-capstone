@@ -1,0 +1,87 @@
+{
+  "gutenberg_id": 24208,
+  "title": "La nao Santa María: memória de la Comisión arqueológica ejecutiva, 1892",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Spain. Comisión arqueológica ejecutiva",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Fernández Duro, Cesáreo, 1830-1908",
+      "role": "Contributor",
+      "order": 2
+    },
+    {
+      "name": "Monleón y Torres, Rafael, 1835-1900",
+      "role": "Illustrator",
+      "order": 3
+    }
+  ],
+  "language": "es",
+  "issued": "2008-01-07",
+  "description": "\"La nao Santa María: memória de la Comissão arqueológica executiva, 1892\" is a historical account that chronicles the reconstruction of the famous ship from Columbus's first voyage to the Americas, written in the late 19th century. The text discusses the intricate details of the ship's design, construction, and historical significance, shedding light on the maritime technology of the time. This work aims to provide an accurate representation of the Santa María, focusing on its dimensions, construction materials, and the equipment used during the voyage.  The opening of the work introduces the purpose behind the reconstruction of the Santa María as part of the celebrations for the 400th anniversary of Columbus's voyage. It outlines the confusion surrounding the historical understanding of the ship and emphasizes the work of various scholars who aimed to clarify its design and specifications. The narrative describes the project initiated by the Spanish Ministry of Navy, which established a commission to meticulously study historical documents and other resources before constructing a new version of the Santa María in the Arsenal of Carraca. The opening sets the stage for a comprehensive exploration of the ship's architecture and the broader historical context, inviting readers to delve into the maritime heritage of Spain.",
+  "subjects": [
+    "History - European",
+    "History - Modern (1750+)",
+    "History - Warfare",
+    "Architecture",
+    "Archaeology & Anthropology"
+  ],
+  "topic_subjects": [
+    "Columbus, Christopher, 1451-1506",
+    "Santa María (Ship : Replica)",
+    "Sailing ships -- Spain",
+    "America -- Centennial celebrations, etc."
+  ],
+  "locc": [
+    "E011"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/24208",
+  "table_of_contents": [
+    "* Exposición histórica",
+    "* Interrogatorio formulado por el Excmo. Sr. D. Casimiro Bona,",
+    "Inspector general de Ingenieros de la Armada,",
+    "antes de proceder à los cálculos de la Nao «Santa María»",
+    "* Respuesta dada por los Sres. Fernández Duro y Monleón",
+    "* Cuadro de las dimensiones principales de la nao «Santa María»",
+    "* Nombre genérico de la embarcación",
+    "* Primera navegación de la nao «Santa María»",
+    "* Buques que concurrieron á la fiesta naval del 3 de agosto de",
+    "* Armamento de las carabelas de Colón",
+    "* Tripulación de la nao «Santa María» y de las carabelas «Pinta» y «Niña»",
+    "* Instrumentos de que se sirvió Colón en sus viajes",
+    "* La vida en las carabelas de Colón",
+    "* Banderas",
+    "* Cámaras y alojamientos",
+    "* Camas",
+    "* Matalotaje",
+    "* Fogón",
+    "* Beques",
+    "* Luces",
+    "* Bombas",
+    "* X Disposición del ánima",
+    "* Trajes",
+    "* Índice",
+    "COLOCACIÓN DE LAS LAMINAS",
+    "* Excmo. Sr. D. José María de Beránger,",
+    "Ministro de Marina en Agosto de 1892",
+    "* La Nao Santa María en 1892 por la aleta de babor",
+    "* La Nao Santa María en 1892 de través",
+    "* Fiesta naval celebrada fuera de la barra de Sáltes",
+    "el 3 de Agosto de 1892",
+    "* Planos"
+  ],
+  "introduction": null,
+  "passages": [
+    "Para justificación de los acuerdos y decisiones de la Junta consultiva que primeramente procuró interpretar el pensamiento del Gobierno de S. M., y de los actos de la Comisión ejecutiva que después se ha afanado por realizarlo, se hace relación siquiera concisa, de documentos que han servido de guía á los estudios hasta encontrar fundamento á las resoluciones.",
+    "34. No hay seguridad acerca del número de los tripulantes por discrepancia de los escritores de la época. Parece lo más admisible que llevaron un total de 120 las tres carabelas, de ellos 90 hombres de mar. En La Santa María irían 60 en todos; 10 empleados y 50 tripulantes. Se ha escrito que llevaban víveres para un año y parece mucho.",
+    "No es dudoso, sin embargo, por esas mismas indicaciones, qué artillería llevaban. El 7 de Octubre de 1492 anotó Colón que «la carabela Pinta tiró una lombarda por señal de tierra y levantó una bandera en el tope del mástil».",
+    "Hállanse dibujadas y descritas estas armas en los tratados de arte é indumentaria militar aludidos; hay además ejemplares en la Armería Real, y para las espingardas se cuenta con otro dato de gran interés; la sillería del coro de la Catedral de Toledo, obra ejecutada en el reinado de doña Isabel. Allí se ven esculpidos espingarderos en función.",
+    "Veamos ahora de qué medios disponían los astrólogos náuticos para diferenciarse de los judiciarios á quienes D. Antonio de Gaztañeta enderezaba la sátira del principio.",
+    "Buena es la que va, Mejor es la que viene; Una (ó las que fueren) es pasada y en dos muele: Mas molerá si Dios quisiere; Cuenta y pasa, que buen viaje faza. ¡Ah de proa! ¡Alerta; buena guardia!"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

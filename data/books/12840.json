@@ -1,0 +1,68 @@
+{
+  "gutenberg_id": 12840,
+  "title": "Logica",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Piquer, Andres, 1711-1772",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2004-07-07",
+  "description": "\"Logica\" by Andres Piquer is a scientific publication written in the late 18th century. The text serves as a comprehensive examination of logical reasoning, discussing the principles of artificial logic and its application in various fields of knowledge, primarily focusing on syllogistic reasoning. Piquer aims to clarify the distinctions between reason and logic, emphasizing the importance of understanding fundamental truths as foundational for accurate reasoning.  The opening of \"Logica\" lays the groundwork by defining the nature and purpose of artificial logic. Piquer explains how human understanding naturally reaches initial truths and the significance of logical combinations to ensure certainty in thoughts. He elaborates on how reasoning, known as syllogism, is the most reliable method for linking thoughts and deriving new conclusions. Additionally, Piquer critiques contemporary philosophers who, in his view, have deviated from true logic, asserting that genuine knowledge is built upon established principles from various sciences. This portion effectively sets the stage for a deeper exploration of logical method and philosophy, conveying a strong argument for a disciplined approach to logical inquiry.",
+  "subjects": [
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Knowledge, Theory of",
+    "Logic"
+  ],
+  "locc": [
+    "BC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/12840",
+  "table_of_contents": [
+    "De los Libros, y Capítulos de esta Lógica",
+    "INTRODUCCION",
+    "De las operaciones del alma en general",
+    "De las operaciones mentales del alma",
+    "De las ideas",
+    "de las cosas que acompañan á los actos del entendimiento",
+    "Del uso de las potencias mentales",
+    "De las nociones mentales simples",
+    "De las nociones mentales combinadas",
+    "De la afirmacion, y negacion de las proposiciones",
+    "De la Difinicion",
+    "De la Division",
+    "De las Voces",
+    "Del Raciocinio",
+    "De la Verdad",
+    "De la Demostracion",
+    "De la Opinion",
+    "De la Crítica",
+    "De los errores que ocasionan los sentidos",
+    "Continúase la explicacion de los errores de los sentidos",
+    "De los errores que ocasiona la imaginacion",
+    "Continúase la explicacion de los errores que la imaginacion",
+    "ocasiona",
+    "De los errores que ocasionan el ingenio, y memoria",
+    "De los errores que ocasiona el amor propio",
+    "De los errores del juicio",
+    "De los Sofismas",
+    "Del Método",
+    "DISCURSO. Sobre el uso de la Lógica en la Religion"
+  ],
+  "introduction": "[1] La Lógica artificial, al modo de las demas Artes, tomó su origen de la naturaleza. El entendimiento humano por su fuerza natural alcanza las primeras verdades, y para asegurarse de las demas que dependen de ellas, hace combinaciones; con las quales quanto mas se arrima á las verdades primitivas, tanto mas se asegura de la certidumbre en lo que piensa. La combinacion mas universal de pensamientos es la que hace enlazando unos con otros, por la necesaria conexîon que entre sí tienen todas las verdades. Entre los enlaces y conexîones de pensamientos el mas familiar y mas seguro es el que se executa por el raciocinio, que los Griegos llamaron Sylogismo; pues de la junta de dos pensamientos en cierta manera dispuestos resulta un tercero distinto de ellos; con el qual el entendimiento se asegura, y se confirma en lo que quiere saber. Esto con un poco de meditacion conocerá qualquiera que su propio entendimiento lo hace naturalmente, aun en las cosas que son del trato civil, y por eso á esta fuerza de la mente humana la llaman conatural. Para manifestar algunos antiguos esta fuerza natural de discurrir la extendieron á los brutos; porque si un perro que va en seguimiento de otro animal llega á tres caminos, se pára un poco, y para tomar el uno, dexando los otros dos, decian que forma este raciocinio: el animal ha ido por uno de estos tres caminos: no ha ido por este, ni por este: luego por este otro[a]. La verdad es, que son los hombres los que hacen este argumento: los perros, llevados del olfato, y de la pura impresion, que los objetos cercanos hacen en sus sentidos, son llevados sin discernimiento á preferir una cosa mas que otra, como lo hemos mostrado en nuestro Discurso del Mecanismo. Este argumento del perro se halla con mucha freqüencia en los libros modernos; pero su origen, como sucede en otras muchas cosas, es antiguo.",
+  "passages": [
+    "[1] El hombre se compone de dos partes esenciales, es á saber, Cuerpo, y Alma. El Cuerpo es substancia material y sensible, y organizada de modo que cada una de sus partes contiene un artificio maravilloso, y todas juntas conspiran á producir las acciones especiales que le pertenecen.",
+    "[25] Los Escolásticos, aunque han sido nimios en hacer divisiones, pues no dividen, sino desmenuzan las cosas, defecto de que no se ha librado Heineccio, sin embargo de perseguirlos continuamente, multiplicando sus nociones con indecible sutileza, con todo han guardado el orden lógico con mas exâctitud que los modernos; porque aquellos han tenido en mira los predicados esenciales para dividirlas;",
+    "[48] El otro modo de formarse las opiniones consiste en no atarse el entendimiento á las verdades fundamentales, sino tomar en lugar de ellas por principios lo que le sugiere su propio ingenio. Este es el origen de los sistemas, y la raíz de tantas opiniones como reynan entre los literatos. La voz sistema en su rigurosa significacion muestra un conjunto de cosas conexâs entre sí.",
+    "[16] Síguese de todo lo dicho, que los sentidos solo ofrecen falsos bienes, ó aparentes, y por consiguiente que es necedad ir los hombres dotados de razon buscando continuamente los engañosos atractivos de la concupiscencia.",
+    "[Nota a: Verè mihi hoc videor esse dicturus, ex omnibus iis, qui in harum artium studiis liberalissimis sint doctrinisque versati, minimam copiam Poetarum egregiorum extitisse. Cic. de Orat. lib. I. pag. 255.]",
+    "[Nota a: Etiam interjectione, qua & Oratores, & Historici frequenter utuntur, ut medio sermone aliquem inserant sensum, impediri solet intellectus, nisi quod interponitur breve est. Quintil. lib. 8. Instit. Orat. cap. 2.]"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,38 @@
+{
+  "gutenberg_id": 36978,
+  "title": "Le chef d'orchestre: théorie de son art",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Berlioz, Hector, 1803-1869",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2011-08-05",
+  "description": "\"Le chef d'orchestre: théorie de son art\" by Hector Berlioz is a theoretical work on conducting music, likely written in the mid-19th century. The book serves as an exploration of the art and responsibilities of a conductor, emphasizing the critical role they play in realizing a composer's vision and ensuring a cohesive performance from the orchestra.   In this text, Berlioz delves into the nuances of conducting, outlining the various gestures and techniques that a conductor must master to guide the musicians effectively. He discusses the importance of the conductor's ability to communicate and inspire the orchestra, highlighting that a conductor not only directs but also shapes the interpretation of the music. The text covers topics such as the complexity of conducting different time signatures, the necessity for precise timing, and the collaboration between the conductor and musicians, particularly in challenging passages. Berlioz’s insights serve not only as a guide for future conductors but also as a critique of the practice and execution of conducting music during his time.",
+  "subjects": [
+    "FR Musique",
+    "Music"
+  ],
+  "topic_subjects": [
+    "Conducting"
+  ],
+  "locc": [
+    "MT"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/36978",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Sans doute personne ne sera embarrassé pour distinguer un Largo d'un Presto. Si le Presto est à deux temps, un conducteur un peu sagace, à l'inspection des traits et des dessins mélodiques que le morceau contient, arrivera même à trouver le degré de vitesse que l'auteur a voulu.",
+    "La mesure à deux temps, je l'ai déjà fait comprendre, ne peut être battue autrement que nous ne l'avons vu tout à l'heure, quelle que puisse être sa rapidité. Mais si, par exception, elle est très lente, le chef d'orchestre devra la subdiviser.",
+    "Une circonstance difficile se présente quelquefois; c'est quand, dans une partition, certaines parties sont, pour obtenir un contraste, rhythmées à trois pendant que les autres parties conservent le rhythme à deux.",
+    "En pareils cas la troisième blanche n'ajoute rien à la durée de la mesure, comme quelques chefs semblent le croire. On peut si l'on veut, et si le mouvement est lent ou modéré, marquer ces passages en dessinant la mesure à trois temps, mais la durée de la mesure entière doit rester absolument la même.",
+    "Lorsque je me suis servi pour la première fois à Bruxelles du précieux instrument que j'essaie de décrire, son emploi présentait un inconvénient. Chaque fois que la touche de cuivre de mon pupitre subissait la pression de l'index de ma main gauche, elle venait frapper au dessous une autre plaque de cuivre; malgré la délicatesse de ce contact, il en résultait un petit bruit sec qui, pendant les",
+    "La forme demi-circulaire est la meilleure pour cet amphithéâtre. S'il est assez large pour contenir tout l'orchestre, la masse entière des instrumentistes sera disposée sur les gradins; les premiers violons sur le devant à droite, les seconds violons sur le devant à gauche, les altos dans le milieu entre les deux groupes de violons, les flûtes, hautbois, clarinettes, cors et bassons derrière les"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

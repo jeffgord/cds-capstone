@@ -1,0 +1,58 @@
+{
+  "gutenberg_id": 64008,
+  "title": "Histoire des ducs de Normandie, suivie de: Vie de Guillaume le Conquérant",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "William, of Jumièges",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Gulielmus, Pictaviensis, 1020?-1090?",
+      "role": "Author",
+      "order": 2
+    },
+    {
+      "name": "Guizot, François, 1787-1874",
+      "role": "Translator",
+      "order": 3
+    }
+  ],
+  "language": "fr",
+  "issued": "2020-12-10",
+  "description": "\"Histoire des ducs de Normandie, suivie de: Vie de Guillaume le Conquérant\" is a historical account, likely written in the early 19th century. This work compiles the narratives of the Dukes of Normandy, particularly focusing on the life and achievements of William the Conqueror. It explores themes of power, conquest, and the formation of modern France through the lens of these prominent figures.  At the start of the text, the author, Guillaume de Jumiège, addresses the reader in a letter dedicated to William the Conqueror, expressing his intention to chronicle the deeds of the Dukes of Normandy. He reflects on the importance of recording both virtuous actions and the legends surrounding the Normans, acknowledging the mix of fact and fable in his account. The opening chapters discuss the historical context of the decline of Frankish power, leading to the invasions by Viking leaders like Hastings, whose brutal conquests laid the groundwork for Norman rule. The writing sets a tone that intertwines religious faith, heroic deeds, and the legendary attributes of characters such as Rollon and Hastings, preparing the reader for detailed tales of valor and conquest that follow.",
+  "subjects": [
+    "History - European",
+    "History - Medieval/Middle Ages",
+    "History - Royalty"
+  ],
+  "topic_subjects": [
+    "William I, King of England, 1027 or 8-1087",
+    "Normandy (France) -- History"
+  ],
+  "locc": [
+    "DC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/64008",
+  "table_of_contents": [
+    "CONTENUES",
+    "DANS CE VOLUME",
+    "GUILLAUME DE JUMIÈGE",
+    "NOTICE sur Guillaume de Jumiège. [p. v]",
+    "LETTRE à Guillaume, roi orthodoxe des Anglais, sur les faits et",
+    "gestes des ducs des Normands. [p. 1]",
+    "HISTOIRE DES NORMANDS, par Guillaume de Jumiège. [p. 5]"
+  ],
+  "introduction": null,
+  "passages": [
+    "Comment beaucoup de comtes et de ducs des contrées étrangères, attirés vers le duc par la renommée de sa bonté et de ses vertus, visitèrent sa cour, et entre autres Hugues-le-Grand, duc des Francs, Guillaume, comte de Poitou, et Héribert du Vermandois.",
+    "Comment avec le secours du duc Richard, le roi des Francs, Robert, prit possession, malgré les Bourguignons, du duché de Bourgogne, que le duc Henri lui avait laissé eu mourant.",
+    "EN ce temps Guillaume Guerlenc, de la descendance de Richard-le-Grand, était comte de Mortain. Un jeune chevalier de sa famille, nommé Robert Bigod, se rendant auprès de lui, lui dit un jour: « Je suis accablé par la pauvreté, mon seigneur, et dans ce pays je ne puis gagner ce dont j’ai besoin pour vivre. C’est pourquoi je vais partir pour la Pouille, afin d’y vivre plus honorablement.",
+    "Comment, ce marché ayant été rompu, Henri fit Robert prisonnier à la bataille de Tinchebray, et de ce moment jusqu’à sa mort gouverna sagement le royaume d’Angleterre et le duché de Normandie.",
+    "Ensuite, avec la plus exacte fidélité, il rendit à son tour le même service au roi, qui le pria de lui prêter secours contre quelques gens très puissans, ses ennemis déclarés. Le roi Henri, irrité des paroles injurieuses de Geoffroi Martel, fit marcher une armée contre lui, assiégea avec une forte troupe et prit son château appelé Moulinières, et situé dans le pays d’Angers.",
+    "En effet, tout à coup se répandit la nouvelle certaine que le pays d’Angleterre venait de perdre le roi Edouard, et qu’Hérald était orné de sa couronne. Ce cruel Anglais n’attendit pas que le peuple décidât sur l’élection; mais le jour même où fut enseveli cet excellent roi, quand toute la nation était dans les pleurs, ce traître s’empara du trône royal, aux applaudissemens de quelques iniques"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

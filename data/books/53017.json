@@ -1,0 +1,77 @@
+{
+  "gutenberg_id": 53017,
+  "title": "Pietari Suuri: Venäjän ensimmäinen keisari",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lindeqvist, K. O.",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2016-09-09",
+  "description": "\"Pietari Suuri: Venäjän ensimmäinen keisari\" by K. O. Lindeqvist is a historical account written in the late 19th century. The book explores the life and reign of Peter the Great, highlighting his remarkable contributions to the formation of modern Russia and his efforts to westernize the nation. It delves into the sociopolitical conditions of Russia during his era, making it informative for readers interested in history, particularly Russian history.  The opening portion of the book lays the groundwork for understanding Russia's early political landscape and cultural isolation before Peter's reign. It describes the historical context leading to the rise of Peter, such as the influence of the Mongol yoke, the disunity of Russian principalities, and the cultural aversion towards the West. The growth of Peter's character is hinted at, as he faces power struggles with his half-sister Sofia and navigates the complexities of ruling a nation steeped in tradition yet on the cusp of transformation. The narrative sets the stage for understanding the challenges he faced as he endeavored to lead Russia into a new age of governance and culture.",
+  "subjects": [
+    "Biographies",
+    "Russian Literature",
+    "History - European",
+    "History - Modern (1750+)"
+  ],
+  "topic_subjects": [
+    "Peter I, Emperor of Russia, 1672-1725"
+  ],
+  "locc": [
+    "DK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/53017",
+  "table_of_contents": [
+    "Esipuhe",
+    "Silmäys Venäjän vanhimpiin valtiollisiin oloihin",
+    "Itämaalaiset olot ja tavat",
+    "Venäjän hallitsijat harrastavat länsimaiden sivistystä",
+    "Pietarin lapsuuden aika",
+    "Sofia riistää hallituksen",
+    "Sofian hallitus ja taistelu Pietarin kanssa",
+    "Pietari oppii länsimaiden oloja tuntemaan",
+    "Ulkomaan matka",
+    "Venäläisiä lähetetään ulkomaille opintomatkoille",
+    "Ensimmäiset uudistustoimet",
+    "Streltsien kapina ja niiden kukistus",
+    "Ensimmäinen sota Turkkilaisten kanssa",
+    "Sota alkaa Ruotsin kanssa. -- Kaarle XII",
+    "Narvan tappelu",
+    "Pietari valloittaa Ruotsin Itämeren maakunnat",
+    "Kaarle XII Puolassa",
+    "Kaarle XII lähtee Venäjälle",
+    "Pultavan tappelu. -- Kaarle XII:nen sotajoukko joutuu vangiksi",
+    "Pietari valloittaa Suomen",
+    "Uudenkaupungin rauha",
+    "Toinen Turkin sota",
+    "Pietarin sodat Aasian puolella",
+    "Sotalaitoksen järjestäminen ja laivaston hankkiminen",
+    "Pietarin kaupungin synty",
+    "Uusi hallintojärjestelmä",
+    "Aatelisto ja kirkko",
+    "Taloudellisia parannuspuuhia",
+    "Pietarin harrastus sivistyksen edistämiseksi",
+    "Veroitus ja verojen kokoaminen",
+    "Kansan tila",
+    "Kapinallisia puheita",
+    "Kapinoita kasakoitten maassa",
+    "Aleksei",
+    "Pietarin etevimmät apumiehet",
+    "Pietarin luonne ja kuolema"
+  ],
+  "introduction": "Tarkotukseni on kertoa pääkohdat sen merkillisen hallitsijan elämästä ja toimesta, joka on nykyisen mahtavan Venäjän varsinainen luoja. Hänen nimensä liittyy läheisesti meidänkin maan vaiheisiin, sillä Pietari suuri on Suomen ensimmäinen venäläinen hallitsija; 8 vuoden kuluessa, n.s. ison vihan aikana, oli isänmaamme hänen vallassaan. Sen vuoksi hän ansaitsee tulla tunnetuksi suomalaiselle yleisölle, jota varten seuraava kertomus on aijottu. -- Lähteinä olen etupäässä käyttänyt Alex. Brucknerin teosta \"Peter der Grosse\" sekä von der Brüggenin \"Wie Russland europäisch wurde\", mutta niiden ohessa useita muitakin teoksia.\n\nMahtavan aseman, joka Venäjän valtakunnalla nykyään on, on se verrattain myöhään saavuttanut. Vielä kaksi vuosisataa takaperin oli se sivistyneen maailman syrjässä; se oli melkein samanarvoinen kuin Kiinan tai Persian valtakunta meidän aikanamme. Euroopan valtiollisissa oloissa ei Venäjän hallitsijalla ollut mitään sanomista eikä häntä eurooppalaiseksi ruhtinaaksi luettukaan. Venäjä oli aasialainen raakalaisvaltio, sen oloista ja tavoista ei tiedetty muuta paitsi mitä joku lähettiläs, kauppamatkustaja tai seikkailija, joka siellä oli kulkenut, tiesi kertoa kotimaahansa palattuaan. Tässä asemassa oli Venäjä viime vuosisadan alkuun asti.",
+  "passages": [
+    "Streltsien joukko oli ainoa vakinainen säännöllinen sotajoukko mikä Venäjällä ennen Pietarin aikaa oli: sillä ainoastaan tarvittaissa kutsuttiin aseisiin kansallinen sotajoukko, johon kuului sekä bojaareja että talonpoikia. Iivana IV oli Streltsit asettanut ja Mikael Komanovin aikana oli hänen apumiehensä Filaret ne järjestänyt.",
+    "Harvassa oli sellaisia matkustajien joukossa, jotka osasivat tehdä havaintoja kuulemastaan ja näkemästään. Sellainen oli esim. äsken mainittu kreivi Tolstoj, joka matkusteli Puolassa, Saksassa ja Italiassa.",
+    "Niinkuin jo mainittiin, muodostui suuri liitto Kaarle XII:tta vastaan. Jokaisen näistä kolmesta naapurivalloista piti samaan aikaan alkaman sodan. Tanskan kuningas Fredrik IV:s rupesi ahdistamaan Kaarle XII:nen ystävän ja langon Holstein-Gottorpin herttuan maita. Mutta Puolan puolelta tuli ensin sanoma rauhan rikkoontumisesta.",
+    "Pultavaan hautaantui Kaarle XII:nen sotamaine ja Ruotsin suuruus. Sen armeijan kohtaloa, joka viimeiseen asti oli tätä suuruutta ylläpitänyt, tahdomme vielä vähän seurata senkin jälkeen kun se oli voittoja lakannut saamasta ja pitkällisessä vankeudessa tuomittu olemaan.",
+    "Työmiehiä laivaveistämöille ja satamatöihin saatiin siten, että maaherroja käskettiin kokoamaan alueistaan määrätty joukko talonpoikia, jotka pakotettiin työhön; niitä oli kymmeniä tuhansia yht'aikaa. Huono ruoka ja taudit surmasivat niitä äärettömän paljon; niinpä lasketaan Taganrogin satamatöissä yksin 300,000 työmiestä henkensä menettäneen.",
+    "Euroopan sivistysmaissa oli Pietari nähnyt suuria kirjastoja, kokoelmia sekä tiedettä että taidetta varten. Ja sellaisia tahtoi hän Venäjällekin. Puhumattakaan siitä, että kaikellaisia koneita hankittiin fysikaalisia ja anatoomisia kokeita varten y.m. käytännöllisimpiin tieteisiin kuuluvia, niin hankki Pietari muinaistieteellisiä esineitä."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

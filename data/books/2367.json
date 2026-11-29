@@ -1,0 +1,63 @@
+{
+  "gutenberg_id": 2367,
+  "title": "Los Bombardeos Atomicos de Hiroshima y Nagasaki",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "United States. Army. Corps of Engineers. Manhattan District",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2000-10-01",
+  "description": "",
+  "subjects": [],
+  "topic_subjects": [
+    "Atomic bomb -- Blast effect",
+    "Atomic bomb -- Physiological effect",
+    "Hiroshima-shi (Japan) -- History -- Bombardment, 1945",
+    "Nagasaki-shi (Japan) -- History -- Bombardment, 1945"
+  ],
+  "locc": [
+    "D731"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/2367",
+  "table_of_contents": [
+    "PREFACIO",
+    "INTRODUCCIÓN",
+    "EL GRUPO INVESTIGADOR DEL PROYECTO MANHATTAN",
+    "PROPAGANDA",
+    "SUMARIO DE DAÑOS Y LESIONES",
+    "CONCLUSIONES FUNDAMENTALES",
+    "LA SELECCIÓN DEL OBJETIVO",
+    "DESCRIPCIÓN DE LAS CIUDADES ANTES DE LOS BOMBARDEOS",
+    "LOS ATAQUES",
+    "COMPARACIÓN GENERAL DE HIROSHIMA Y NAGASAKI",
+    "DESCRIPCIÓN GENERAL DEL DAÑO A CAUSA DE LAS BOMBAS ATÓMICAS",
+    "LOS CALCULOS DE PRESIÓN DE CRESTA DE LA ONDA DEL ESTALLIDO",
+    "DAÑO DEL ESTALLIDO DE LARGO ALCANCE",
+    "CHOQUE DE TIERRA",
+    "ESCUDO DE LA EXPLOSIÓN",
+    "QUEMADURA DE RÁFAGA",
+    "CARACTERÍSTICAS DE HERIDOS A PERSONAS",
+    "QUEMADURAS",
+    "DAÑOS MECÁNICOS",
+    "DAÑOS DEL ESTALLIDO",
+    "DAÑOS A CAUSA DE LA RADIACIÓN",
+    "ESCUDO DE LA RADIACIÓN",
+    "EFECTOS DE LOS BOMBARDEOS ATÓMICOS SOBRE LOS HABITANTES DE LAS CIUDADES",
+    "APÉNDICE: cuenta al testigo ocular de Padre Siemes"
+  ],
+  "introduction": "Este reporte describe los efectos de las bombas atómicas que bombardearon las ciudades de Hiroshima y Nagasaki el 6 y el 9 de agosto de 1945, respectivamente. Resume toda la información que está disponible sobre daño hecho a estructuras, heridas a personal, consecuencias morales, etcétera, que puede ser dado al público sin perjudicar la seguridad de los Estados Unidos.\n\nEste reporte ha hecho referencia al Distrito de Ingenieros de Manhattan del Ejército de los Estados Unidos bajo la dirección del Mayor General Leslie R. Groves. Reconocimiento especial a ellos cuyo trabajo contribuyó grandemente a este reporte:\n\nMayores Noland Varley y Walter C. Youngs, Cuerpo de Ingenieros, Ejercito De Los Estados Unidos, por su evaluación de daño físico a estructuras,\n\nJ.O. Hirschfelder, J.L. Magee, M. Hull, y S.T. Cohen, del Laboratorio de los Alamos, por sus datos sobre explosiones nucleares,\n\nDeclaración del Presidente de los Estados Unidos: Hace dieciséis horas un avión lanzó una bomba sobre Hiroshima, Japón, y destruyó su utilidad para el enemigo. Esa bomba tuvo más poder que 20.000 toneladas de T.N.T. Tuvo más de dos mil veces el poder de la British Grand Slam, que es la bomba más grande que fue jamás usada en la historia de la guerra.\n\nEstas palabras fatales del Presidente el 6 de agosto de 1945, señaló el primer anuncio público de la realización científica la más grande en historia. La bomba atómica, que fue examinada por la primera vez en Nuevo México el 16 de julio de 1945, acaba de ser usada contra un objetivo militar.\n\nEl 10 de agosto, el día después del bombardeo de Nagasaki, el gobierno japonés pidió que Japón fuera autorizado a rendirse bajo las condiciones de la declaración Potsdam del 26 de julio que rechazó previamente.\n\nEl 11 de agosto de 1945, dos días después del bombardeo de Nagasaki, un mensaje fue despachado al general de brigada Thomas F. Farrell, de parte del Mayor Leslie R. Groves que fue su jefe de trabajo de la bomba atómica y que le representó en operaciones en el Pacifico, le indicó que organizara un Grupo Investigador Especial de la Bomba Atómica del Proyecto Manhattan.\n\nEste grupo fue para asegurar información secreta científica, técnica, y médica en el campo de la bomba atómica dentro Japón tan pronto como fue posible, después que pasaron las hostilidades. La misión tuvo que consistir con tres grupos:",
+  "passages": [
+    "B. El efecto máximo de estallido de la bomba fue calculado para extenderse sobre un área de aproximadamente 1 milla en radio; por eso, los objetivos seleccionados debían contener una área construida densamente de esta dimensión a menos.\n\nD. El primer objetivo debía estar relativamente intacto por bombardeo previo, para que el efecto de una única bomba pudiera estar determinado.",
+    "Las laderas en Nagasaki fueron abrasadas por la radiación instantánea del calor tan lejos como 8.000 pies de X; esta quemada dio la apariencia de otoño prematuro.\n\nLos techos y las cubiertas de las paredes sobre edificios con estructuras de acero fueron destruidos hasta 11.000 pies de distancia.",
+    "Unidades de bomberos y de ayuda fueron vaciadas de hombres y equipo. Casi 30 horas pasaron antes que algunas partidas de salvamento fueron observables. En Hiroshima solamente un puñado de ingenieros de incendio fueron disponibles para pelear los incendios resultantes, y ninguno de éstos fue de primera clase.",
+    "Un otro método de calcular la presión de cresta es por doblar mástiles banderas de acero o pararrayos, lejos de la explosión. Es posible calcular el marco inferior de una caja de moldear de un polo o vara en una corriente de aire de una densidad y una velocidad ciertas; por conectando este marco inferior de una caja de moldear con la fuerza del polo en cuestión, una determinación de la onda de",
+    "Las lesiones mecánicas incluyeron roturas, laceraciones, contusiones, abrasiones, y otros efectos que son esperados de techos cayendosos, paredes desmenuzadas, escombro y vidrio volando, y otros efectos indirectos del estallido. La apariencia de estos varios tipos de lesiones mecánicas no fue notable según las autoridades que la estudió.",
+    "Nosotros procedemos al frente de la casa para ver donde la bomba ha aterrizado. No hay evidencia, sin embargo, de un embudo; pero la sección sudoeste de la casa es dañada severamente. No queda ni una ventana ni una puerta. La ventolera de aire ha penetrado la casa entera del sudoeste, pero la casa ya está recta."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

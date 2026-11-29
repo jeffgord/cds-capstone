@@ -1,0 +1,41 @@
+{
+  "gutenberg_id": 68978,
+  "title": "Historia del levantamiento, guerra y revolución de España (1 de 5)",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Toreno, José María Queipo de Llano Ruiz de Saravia, Conde de, 1786-1843",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2022-09-12",
+  "description": "\"Historia del levantamiento, guerra y revolución de España\" by el Conde de Toreno is a historical account written in the early 19th century. The text explores the turbulent period in Spain during the lead-up to and the initial stages of the Peninsular War, highlighting the complex political intrigues and foreign influences that shaped this era of conflict in the nation. It delves into the actions and motivations of key figures, including Napoleon and the Spanish leadership, setting the stage for a deep examination of the revolution and its implications for Spain and its empire.  The opening of the account sets a dramatic tone, detailing the chaotic times Spain faced as tensions with France escalated and the nation grappled with internal strife. It introduces the political landscape dominated by figures like the Prince of Peace, Manuel Godoy, and emphasizes Spain's increasing vulnerability against the backdrop of Napoleon's aggressive expansion. Key events, such as diplomatic negotiations between Spain, France, and England, preparations for war, and the first French military incursions, are briefly summarized, illustrating how these elements contribute to the rising tension that eventually culminated in widespread conflict. The narrative lays the groundwork for an intricate exploration of the historical forces at play during this pivotal moment in Spanish history.",
+  "subjects": [
+    "History - European",
+    "History - Modern (1750+)",
+    "History - Warfare"
+  ],
+  "topic_subjects": [
+    "Peninsular War, 1807-1814 -- Campaigns -- Spain",
+    "Spain -- History -- Napoleonic Conquest, 1808-1813"
+  ],
+  "locc": [
+    "DC",
+    "DP"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/68978",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Los habitadores de España alejados de los negocios públicos, y gozando de aquella aparente tranquilidad propia de los gobiernos despóticos, estaban todavía ajenos de prever la avenida de males que, rebalsando en su suelo como en campo barbechado, iban a cubrirle de espantosas ruinas.",
+    "Apoyado en aquellos tumultos provocados por la imprudencia u osadía francesa, y seguro por otra parte de que Fernando había atravesado la frontera, [Marginal: Conducta altanera de Murat.] levantó Murat su imperioso y altanero tono, encareciendo agravios e importunando con sus peticiones.",
+    "Conmovido así todo el reino de Galicia se aceleró la formación y organización de su ejército. Se incorporaron los reclutas en los regimientos veteranos, y se crearon otros nuevos, entre los que merece particular distinción el batallón llamado literario, compuesto de estudiantes de la universidad de Santiago, tan bien dispuestos y animados como todos los de España en favor de la causa sagrada de",
+    "En nada se había perturbado la tranquilidad en Palma ni en las otras poblaciones. Solo el 29 para resguardar su persona se puso en el castillo de Bellver al oficial francés portador de los pliegos de Madrid.",
+    "A pesar del triunfo conseguido el general francés andaba inquieto. Sus fuerzas no eran numerosas. La insurrección de todas partes le cercaba: con instancia pedía auxilios a Madrid cuyas comunicaciones, ya antes interrumpidas, fueron al último del todo cortadas.",
+    "Pero si mi voz no alcanzase a despertar vuestros anhelos de gloria, sea la de vuestros inmediatos tutores o padres del pueblo a quienes me dirijo, la que os haga entender lo que debéis a vuestra obligación, a vuestro honor, y a la sagrada religión que profesáis. — El príncipe de la Paz."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

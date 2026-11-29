@@ -1,0 +1,75 @@
+{
+  "gutenberg_id": 59337,
+  "title": "Geschichte der Medizin. I. Band",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Neuburger, Max, 1868-1955",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2019-04-21",
+  "description": "\"Geschichte der Medizin. I. Band\" by Max Neuburger is a historical account written in the early 20th century. The work focuses on the development of medical thought and practice, examining the interplay between medicine and the broader cultural context throughout history. Aimed at students and educated laypeople, the text seeks to provide an overview of medical history from ancient times to the early modern period.  The opening of the narrative sets a foundational tone for the exploration of medical history, highlighting the interconnectedness of cultural evolution and medical advances. The author discusses the origins of medicine, beginning with primitive practices and moving towards more sophisticated healing methods used by early civilizations. Neuburger interweaves observations on the healing behaviors of animals and the instinctual actions taken by humans in distress, providing examples of early medical techniques like herbal remedies and rudimentary surgeries. This introduction lays the groundwork for a comprehensive exploration of how medical science has evolved alongside human societies.",
+  "subjects": [
+    "History - Other",
+    "Health & Medicine"
+  ],
+  "topic_subjects": [
+    "Medicine -- History"
+  ],
+  "locc": [
+    "R"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/59337",
+  "table_of_contents": [
+    "Eingangsworte",
+    "Primitive Medizin",
+    "Die Medizin des Orients",
+    "Die Medizin in Mesopotamien",
+    "Die Medizin der alten Aegypter",
+    "Die Medizin der alten Perser",
+    "Die Medizin im Alten Testament",
+    "Die Medizin der Inder",
+    "Die Medizin der Chinesen und Japaner",
+    "Anhang",
+    "Die Medizin im klassischen Altertum",
+    "Einleitung",
+    "Homerische Heilkunst und priesterliche Medizin",
+    "Die Aerzte. Asklepiaden, Gymnasten, Rhizotomen",
+    "Anfänge der medizinischen Theorie",
+    "Medizinische Schulen (Knidos, Kos, Sizilische Schule)",
+    "Die hippokratischen Schriften (Corpus Hippocraticum)",
+    "Hippokrates",
+    "Die Medizin der Hippokratiker im allgemeinen",
+    "Die einzelnen medizinischen Wissenszweige im Corpus Hippocraticum",
+    "Die Dogmatiker",
+    "Die Medizin des alexandrinischen Zeitalters",
+    "Einleitung",
+    "Herophilos, Erasistratos und ihre Anhänger",
+    "Die Schule der Empiriker. Chirurgen und Pharmakologen",
+    "Die Verpflanzung der griechischen Heilkunde nach Rom",
+    "Asklepiades",
+    "Die Methodiker",
+    "Die Medizin bei den römischen Enzyklopädisten. Celsus, Plinius",
+    "Rezeptliteratur und Heilmittellehre",
+    "Die Pneumatiker und Eklektiker",
+    "Aretaios, Rhuphos, Soranos",
+    "Anhang. Anatomie und Physiologie",
+    "Galenos",
+    "Antyllos",
+    "Register"
+  ],
+  "introduction": "Die vom Herrn Verleger freundlichst angeregte, teils im Studierzimmer, teils im Hörsaal entstandene Arbeit wendet sich an werdende und ausübende Aerzte, sowie auch an gebildete Laien, denen eine orientierende Uebersicht geboten werden soll.\n\nAus diesem Grunde richtete Verfasser das Hauptaugenmerk auf den ~Zusammenhang zwischen der allgemeinen Kultur und der Medizin und auf den Entwicklungsgang des medizinischen Denkens~; hingegen wurde das philologisch-bibliographische, literarhistorische Rüstzeug nur, wo es unumgänglich nötig erschien, berücksichtigt. Der Hauptzweck, welchen akademische Vorlesungen über dieses Fach verfolgen sollen, leuchtete dabei vor, denn nie ist außer acht zu lassen, daß Geschichte der Medizin nicht an der philosophischen, sondern an der ~medizinischen~ Fakultät gelesen wird. Mit welchem Erfolg die neueren Forschungen -- ich weise nur auf die bahnbrechenden Arbeiten des Freiherrn v. Oefele -- benützt wurden, wie die eigenen Auffassungen des Verfassers zu werten sind, mögen die Fachgenossen, unter denen ich neben anderen insbesondere den Herren Professoren Pagel und Sudhoff persönliche Anregung und Belehrung verdanke, beurteilen. Der Verfasser wäre schon mit einem Urteile zufrieden, das sich in die Worte eines mittelalterlichen Dichters zusammenfassen ließe:\n\nSeit hundert Jahren erscheint zum ersten Male wieder eine das Gesamtgebiet der Geschichte der Medizin behandelnde Schrift aus der Feder eines österreichischen Arztes. Möge sie innerhalb und außerhalb der schwarzgelben Grenzpfähle freundliche Aufnahme finden!\n\nViel Gewaltiges lebt, doch nichts Gewaltigeres als der Mensch. -- -- -- -- -- -- -- -- -- -- -- Nur dem Tod allein weiß er nicht zu entfliehen, Doch bei schwerer Krankheit ersann er Rettung.\n\nDie gesamte Kultur empfängt ihren Richtzug durch das Streben, den Mechanismus der Naturgewalten für die Zwecke der Menschheit nutzbar zu machen und die dunklen Triebe des Innenlebens auf jene veredelnden Bahnen überzuleiten, welche der Verstand anweist. ~Zweckbewußte Tätigkeit des Intellekts, welche in den Ablauf des unbewußten Naturgeschehens eindämmend, steigernd, regulierend eingreift und dem gegebenen Kräftespiel eine unerschöpfliche Differenzierung verschafft, tritt auf materiellem, wie auf ethischem Gebiete immer schärfer hervor.~",
+  "passages": [
+    "Die Bedeutung Persiens für die Weltmedizin liegt am wenigsten in seiner nationalen Heilkunst -- ägyptische, griechische und indische Aerzte liefen den einheimischen weitaus den Rang ab --, sondern eher in der Rolle, die es als Verkehrsland zwischen Ost und West (Ideenaustausch, Drogenhandel) spielte.",
+    "In Annam werden chinesische Aerzte den einheimischen vorgezogen, die medizinischen Werke sind Kompilationen aus der chinesischen Literatur; in dem Hauptwerke der siamesischen Medizin heißt es, daß die Frau fünf Blutarten besitze, von denen eine jede zu Krankheiten führen könne.",
+    "10. ~περὶ καρδίης.~ ~de corde~ = ~Das Herz.~ Wahrscheinlich unter dem Einfluß der sizilischen Schule verfaßte Schrift, enthält eine genaue Beschreibung des Herzens als Sitz der Seele.",
+    "Auch der ~Kinderheilkunde~ ist im Corpus Hippocraticum ein Plätzchen eingeräumt. Mißbildungen, kongenitale Luxationen, verschiedene Mundkrankheiten (Aphthen, Soor), Krämpfe, Ausschläge des Kopfes, Ohren- und Nasenkatarrh, Husten, Verstopfung u. a. werden beschrieben, Hydrocephalus acutus und Diphtherie wenigstens angedeutet.",
+    "Seit dem 3. Jahrhundert v. Chr. begannen, angelockt durch den wachsenden Reichtum Roms, griechische „Aerzte“ und Hebammen einzuwandern. Unter ihnen dürften anfangs gerade nicht die vornehmen Repräsentanten der hippokratischen Kunst die Mehrzahl gebildet haben, sondern eher gewinnsüchtige, von Gewissensskrupeln wenig geplagte Abenteurer, welche in der Heimat höchstens den Rang von Heilgehilfen in",
+    "Ueber alle diese Forscher erhalten wir nur Andeutungen aus den Werken jenes großen Arztes, der das Wissen und Können seiner Zeitgenossen und Vorgänger aufsog, um die Medizin auf eine dauernde Grundlage zu stellen, aus den Werken ~Galens~."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

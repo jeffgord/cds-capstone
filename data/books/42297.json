@@ -1,0 +1,54 @@
+{
+  "gutenberg_id": 42297,
+  "title": "La Cryptographie, ou, l'art d'écrire en chiffres",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Jacob, P. L., 1806-1884",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2013-03-10",
+  "description": "\"La Cryptographie, ou, l'art d'écrire en chiffres\" by P. L. Jacob is a scientific publication written in the mid-19th century. This work delves into the intricate world of cryptography, exploring both its historical origins and various methods developed over time for encoding secret messages. The book covers a wide range of cryptographic techniques used from antiquity to the modern era.  At the start of the text, the author introduces the concept of cryptography and its various applications as a means of concealing written communications from prying eyes. The opening chapter outlines historical methods utilized for secret writing, referencing ancient examples such as the clever techniques attributed to figures like Herodotus and the Lacédémonians using devices like the scytale. It sets the stage for a comprehensive exploration of cryptographic methods across different societies and epochs, establishing a foundation for further discussion on the complex art of secret writing that formed a significant part of communication in both personal and political contexts.",
+  "subjects": [
+    "FR Sciences et Techniques",
+    "History - Other",
+    "Research Methods/Statistics/Information Sys"
+  ],
+  "topic_subjects": [
+    "Cryptography",
+    "Ciphers",
+    "Signs and symbols"
+  ],
+  "locc": [
+    "Z"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/42297",
+  "table_of_contents": [
+    "CHAPITRE Ier. Définition de la Cryptographie, son origine;",
+    "notions historiques",
+    "Auteurs qui ont écrit sur la Cryptographie",
+    "Règles et procédés de Cryptographie",
+    "Des diverses sortes d'écritures et des différents",
+    "langages de convention qui se rattachent à la correspondance",
+    "occulte",
+    "Du rôle de la Cryptographie dans la littérature",
+    "Des livres à clef",
+    "Du déchiffrement",
+    "Des écritures occultes",
+    "Bibliographie"
+  ],
+  "introduction": null,
+  "passages": [
+    "Le premier livre comprend trois cent soixante-seize répétitions de l'alphabet formé de vingt-quatre lettres; à chaque lettre correspond un mot de la langue; le tout forme un total de neuf mille vingt-quatre mots.",
+    "Les vingt-quatre caractères de l'alphabet usuel lui paraissant trop simples et trop susceptibles d'être devinés, Vigenère invente des chiffres de 72, de 64, de 48 caractères; chaque lettre est représentée par deux, trois ou quatre signes imaginés à plaisir et qu'on peut varier à l'infini.",
+    "Nous allons maintenant passer en revue quelques-uns des systèmes de Cryptographie que développent les auteurs du dix-huitième siècle, systèmes dont le fond se trouve déjà chez Vigenère et chez Porta, et qui ne sont pas indignes d'attention, quoique, n'ayant guère été mis en usage, ils soient demeurés dans des livres condamnés à trouver peu de lecteurs.",
+    "Après bien des tâtonnements et des vérifications, Beguelin reconnut que le chiffre sur lequel il opérait était soumis à trois lois particulières:\n\n2º Tout caractère initial inférieur dont la valeur affirmative est au-dessous de 10 vaut, dans cette place, le double de sa valeur ordinaire.",
+    "Formés de signes aux contours bizarres et aux formes singulières, ces caractères, qui sont, en général, des transformations de l'alphabet hébreu, n'ont, d'ailleurs, on le comprend de reste, aucune authenticité.",
+    "En abrégeant les mots ou en les modifiant, il convient toutefois d'avoir soin de ne pas les dénaturer au point de laisser du doute sur leur signification; les caractères nuls, intercalés à propos et dont la non-valeur est inconnue au déchiffreur, peuvent achever de rendre tous ses efforts infructueux."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

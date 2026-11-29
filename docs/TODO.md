@@ -16,7 +16,8 @@ Open work on the search app. Reasons and history are in `decisions.md`.
 - [ ] Query language detection (default English when unsure) and a language filter in the API; fetch extra hits when filtering.
 - [ ] Language filter control and a language badge in the UI.
 - [ ] Non-English queries in `evaluation/`.
-- [ ] Rerun ingestion, commit `data/books/`, update the root README's dataset line.
+- [x] Rerun ingestion, commit `data/books/`, update the root README's dataset line.
+- [ ] Next full ingestion run: picks up the capitalized-heading fix for books other than 12863 and 69595 (the dataset was built just before it; only those two are known to change).
 
 ## Index
 

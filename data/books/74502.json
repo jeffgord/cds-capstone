@@ -1,0 +1,45 @@
+{
+  "gutenberg_id": 74502,
+  "title": "Storia delle scienze ad uso dei licei scientifici",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Barbagallo, Corrado, 1877-1952",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "it",
+  "issued": "2024-10-01",
+  "description": "\"Storia delle scienze ad uso dei licei scientifici\" by Corrado Barbagallo is an educational publication written in the early 20th century. It serves as a historical overview of scientific development for the use of scientific high schools. The book likely explores the evolution of natural sciences from ancient civilizations to modern times, emphasizing significant contributions from various cultures, including the Greek and Arabic influences on science.  The opening of the text outlines the primary focus of the work, indicating that it aims to depict the history of natural sciences rather than a general history of all forms of knowledge. Barbagallo addresses the historical and methodological aspects of science, differentiating it from mere knowledge by emphasizing systematic observation and reasoning. He begins with ancient civilizations like Egypt and Mesopotamia, detailing their advancements in fields such as astronomy and medicine, before moving on to explore the impact of Greek science and philosophy, setting the stage for a broader discussions of scientific development through history.",
+  "subjects": [],
+  "topic_subjects": [
+    "Science -- History"
+  ],
+  "locc": [
+    "Q"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/74502",
+  "table_of_contents": [
+    "PREFAZIONE Pag. V",
+    "INTRODUZIONE",
+    "La scienza nell’Oriente classico",
+    "La scienza nella Grecia classica ed ellenistica",
+    "La scienza nel periodo romano",
+    "La scienza araba e cristiana medievale",
+    "La scienza nel Rinascimento (secc. XV-XVI)",
+    "La scienza nell’evo moderno (i secc. XVII-XVIII)",
+    "La scienza nell’età contemporanea (i secc. XIX-XX)"
+  ],
+  "introduction": "Un punto del programma di filosofia dei nuovi Licei scientifici riguarda appunto la storia della scienza. A questa esigenza credo risponda non indegnamente il presente volumetto.\n\nQuale per me sia stata la difficoltà della trattazione, tutti gli insegnanti di materie filosofiche e storiche capiranno, e mi saranno (ne sono sicuro) assai grati per i resultati raggiunti. Essa consisteva nella insufficente conoscenza — per definizione! — del contenuto scientifico della materia, di cui occorreva esporre lo svolgimento secolare. Questa conoscenza ho dovuto, meglio che mi è stato possibile, conquistare ex novo. Taluno potrà forse giudicare troppo estesa la narrazione assegnata alla scienza greca. Se così egli pensasse, voglia credere che ciò è avvenuto ad intenzione. Il valore della scienza greca, nella storia del pensiero umano, è incalcolabile, come sa chi vi si accosta da vicino, e io non potrei meglio scagionarmi dall’ipotetico appunto se non adoperando le parole di uno dei massimi storici della filosofia — il Windelband —: «Se poi qui sembri assegnata all’antichità una parte considerevole dell’opera, ciò è dipeso dal convincimento che, per una comprensione storica della nostra esistenza intellettuale, l’elaborazione dei concetti, raggiunta e data dallo spirito greco, nella natura e nella vita umana, è più, importante di tutto ciò che d’allora in poi è stato pensato».\n\nCompio il mio dovere, ringraziando il professore DIONISIO GAMBIOLI, uno dei pochi studiosi italiani di storia delle scienze, dell’aiuto che mi ha pôrto nella revisione di questo lavoro.\n\nPREFAZIONE Pag. V INTRODUZIONE » 1 La scienza nell’Oriente classico » 4 La scienza nella Grecia classica ed ellenistica » 14 La scienza nel periodo romano » 51 La scienza araba e cristiana medievale » 65 La scienza nel Rinascimento (secc. XV-XVI) » 71 La scienza nell’evo moderno (i secc. XVII-XVIII) » 111 La scienza nell’età contemporanea (i secc. XIX-XX) » 149",
+  "passages": [
+    "Com’è evidente, la teoria atomica di Democrito è piena di una grande originalità. Ma, se ben si guarda, anch’essa procede per insensibile gradazione dall’altra dei quattro corpi semplici. Uno degli scienziati ionici, sostentori di quest’ultima, Anassimene, vedemmo (cfr.",
+    "Praticamente, è più raccomandabile distinguere le opere di scienza del periodo romano scritte in latino da quelle scritte in greco — la lingua, per eccellenza universale, della coltura antica —: come in realtà faremo nelle pagine seguenti.",
+    "Dell’astronomia gli Arabi ebbero bisogno, forse più che delle matematiche, perchè certe norme religiose richiedevano la conoscenza della direzione in cui si trova la Mecca; perchè i digiuni e le festività maomettane dovevano farsi in corrispondenza delle fasi lunari; perchè la mirabile trasparenza del cielo orientale invita naturalmente alle osservazioni astronomiche; infine perchè, specie le",
+    "22. =Fisica.= — Nella fisica, o, meglio, nella «scienza della materia», è, durante i secoli XV-XVI, più sensibile che altrove la lotta del pensiero del Rinascimento col pensiero medievale, duramente legato alla tradizione dell’aristotelismo.",
+    "C). Newton. — Isacco Newton (1642-1727) nacque nello stesso anno in cui moriva il Galilei, e la sua grande opera è una prosecuzione geniale di quella di Keplero e del Galilei stesso. Ma per tal via egli giungerà alla concezione più profonda e più vasta della scienza astronomica moderna: la gravitazione universale.",
+    "Ma un tratto caratteristico, sebbene errato, della scienza della natura di Linneo è il concetto della fissità delle specie, ossia il concetto che le specie sono qualitativamente distinte le une dalle altre e immutabili sin dalla origine loro."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,65 @@
+{
+  "gutenberg_id": 19013,
+  "title": "Sciências Naturaes",
+  "subtitle": "Pela Redacção da «Educação Nacional»",
+  "contributors": [
+    {
+      "name": "Anonymous",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "pt",
+  "issued": "2006-08-09",
+  "description": "\"Sciências Naturaes\" by Anonymous is a scientific publication aimed at primary education and written during the early 20th century. This book aligns with the educational programs of the time, focusing on natural sciences, covering topics such as matter, the states of matter, the properties of elements, and the structure of the human body.   The content of \"Sciências Naturaes\" is a structured introduction to fundamental scientific concepts, enabling students to grasp the basic principles of the natural world. It begins with the classification of matter into three kingdoms: animal, vegetable, and mineral, followed by an exploration of the states of matter (solid, liquid, gas) and their properties. The book transitions from physical science phenomena—like gravity, heat, and electricity—to biological concepts, including the human body’s anatomy, digestion, and the importance of clean air. It also addresses practical health advice and hygiene, emphasizing the importance of good nutrition and the impact of unhealthy habits such as alcoholism. The text is framed with questions aimed at reinforcing comprehension and engaging young learners in their scientific education.",
+  "subjects": [
+    "PT Ciência e Técnica",
+    "Science - Physics",
+    "Science - Chemistry/Biochemistry",
+    "Science - Biology",
+    "Health & Medicine",
+    "Teaching & Education"
+  ],
+  "topic_subjects": [
+    "Science -- Study and teaching"
+  ],
+  "locc": [
+    "LB",
+    "Q"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/19013",
+  "table_of_contents": [
+    "Matéria.--Corpo, etc",
+    "Divisão dos corpos em sólidos, etc",
+    "Exposição sumária dalguns efeitos que sôbre os corpos produzem,",
+    "como agentes naturais, a gravidade, etc",
+    "A queda dos corpos, etc",
+    "Combustão e chama.--Termómetros",
+    "Vapor e suas aplicações principais, etc",
+    "Corpos bons e maus condutores do calor, etc",
+    "Condensação dos vapores, etc",
+    "Aplicação da electricidade, etc",
+    "O som.--Qualidade dêle, etc",
+    "A luz.--Corpos luminosos, etc",
+    "O corpo humano.--Sua divisão em cabeça, tronco e membros, etc",
+    "Os dentes.--Sua importância na vida humana, etc",
+    "Descrição sumária.--O aparelho digestivo, etc",
+    "Condições a que deve satisfazer a bôa alimentação, etc",
+    "Importância do ar atmosférico.--Sua composição, etc",
+    "O ar constantemente renovado, como principal agente curativo de",
+    "certas doenças, etc",
+    "A respiração pela pele.--Importância do asseio do corpo e dos",
+    "vestidos, etc"
+  ],
+  "introduction": null,
+  "passages": [
+    "2.--A *Terra*, que atrai todos os corpos que nela existem, é tambêm atraída pelo *sol*, astro mais poderoso do que ela, porque os astros atraem-se uns aos outros. Assim, a *lua*, porque é 49 vezes menor que a terra, é atraída por esta.\n\n3.--*Astros* são todos os corpos que giram constantemente na abóbada celeste. A *Terra* é um astro, porque gira tambêm nessa abóbada ou firmamento.",
+    "Tem as paredes resistentes, de fôlha de ferro. Tem água até ao meio e aquecida por uma fornalha que tem debaixo e com chaminé para expelir os produtos da combustão. Junto à caldeira está um manómetro, espécie de relógio que indica a menor pressão do vapor.",
+    "15.--Deve haver o máximo cuidado com a freqùente mudança das roupas interiores e nunca vestir de dia o que se veste de noite, ou vice-versa.",
+    "4.--São *bons condutores* da electricidade: os metais, a água do mar, da chuva e das fontes, os corpos dos animais, etc.\n\n6.--A *Bússola* é tambêm uma bela aplicação da electricidade. É constituida por uma chapa de metal, com o feitio dum losango, chapa que tem o nome de agulha magnética e sôbre a qual ela gira suspensa por uma ponta aguda.",
+    "8.--Os membros inferiores constam do quadril ou bacia, constituida pelos ossos ilíacos, sacro e cóccix; da coxa, constituida pelo fémur; da perna, constituida pela tíbia e pelo peróneo, e do pé, dividido em tarso, metatarso e dedos.\n\n9.--Os ligamentos unem entre si os ossos. São cordões fibrosos. As articulações são os lugares do corpo em que os ossos teem movimento uns sôbre os outros.",
+    "3.--Para ser saúdável é preciso que o ar seja puro, isto é, muito rico de oxigénio. Portanto, quando respiramos só o ácido carbónico que de nós e doutros corpos se exala, podemos morrer, ou pelo menos, adoecer gravemente, pelo que é preciso ventilarmos bem as nossas habitações."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

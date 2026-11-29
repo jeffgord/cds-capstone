@@ -1,0 +1,43 @@
+{
+  "gutenberg_id": 67253,
+  "title": "La naissance et l'évanouissement de la matière",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Le Bon, Gustave, 1841-1931",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Bohn, Georges, 1868-1948",
+      "role": "Contributor",
+      "order": 2
+    }
+  ],
+  "language": "fr",
+  "issued": "2022-01-26",
+  "description": "\"La naissance et l'évanouissement de la matière\" by Gustave Le Bon is a scientific publication written in the early 20th century. The book explores the nature and evolution of matter, debunking the traditional belief in the eternal and indestructible nature of materials. Le Bon presents innovative ideas about the dissociation of matter and the energy contained within atoms, proposing that matter is not a static entity but a reservoir of dynamic energy.  In this work, Le Bon discusses how advancements in scientific understanding reveal that matter is composed of small, rapidly rotating particles that can dissociate and transform into different forms of energy. He introduces the concept of intra-atomic energy, suggesting that this energy is an enormous source that could potentially revolutionize our access to power. Throughout the book, Le Bon emphasizes the transient nature of matter, illustrating how it evolves and ultimately dissipates back into the ether. Drawing upon both empirical evidence and theoretical ideas, he constructs a comprehensive exploration of the lifecycle of matter, positing that its birth, evolution, and eventual demise are governed by natural laws that reflect broader cosmic cycles.",
+  "subjects": [
+    "Science - Physics"
+  ],
+  "topic_subjects": [
+    "Radioactivity",
+    "Matter -- Constitution"
+  ],
+  "locc": [
+    "BD"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/67253",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "C’est dans ces univers atomiques, dont la nature fut méconnue pendant si longtemps, qu’il faut chercher maintenant l’explication de la plupart des mystères qui nous entourent. L’atome, qui n’est pas éternel, comme l’assuraient d’antiques croyances, est bien autrement puissant que s’il était indestructible et, par conséquent, incapable de changement.",
+    "La mobilité des éléments de la matière est quelquefois un de ses caractères les plus faciles à constater, puisqu’il suffit d’approcher la main du réservoir d’un thermomètre pour voir la colonne liquide se déplacer aussitôt. Ses molécules se sont écartées sous l’influence d’une légère chaleur.",
+    "M. Berthelot s’est livré sur ce sujet à d’intéressantes recherches. Il essaya de déterminer la perte de poids que subissent des corps très odorants bien que fort peu volatils. L’odorat est d’une sensibilité infiniment supérieure à celle de la balance, puisque, pour certaines substances, telles que l’iodoforme, la présence de 1 centième de millionième de milligramme peut, suivant M.",
+    "Sous quelles formes l’énergie intra-atomique peut-elle exister dans la matière? Comment des forces si colossales peuvent-elles être concentrées dans des particules si petites?",
+    "Il ne semble pas très compréhensible, au premier abord, que les mondes qui paraissent de plus en plus stables à mesure qu’ils se refroidissent puissent devenir instables au point de se dissocier entièrement.",
+    "Le Dr Gustave Le Bon ne s’est pas contenté de reconnaître que les atomes peuvent se dissocier; il s’est demandé encore où ces atomes puisent l’immense quantité d’énergie nécessaire pour lancer dans l’espace des particules avec une vitesse presque aussi prodigieuse que celle de la lumière."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,53 @@
+{
+  "gutenberg_id": 75354,
+  "title": "Suuret haaveilijat",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Murros, Kaapo, 1875-1951",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2025-02-12",
+  "description": "\"Suuret haaveilijat: Heidän oppinsa ja kokeilunsa\" by Kaapo Murros is a historical account written in the early 20th century. The work explores the philosophies and experiments of three major thinkers of the 19th century: Saint Simon, Charles Fourier, and Robert Owen, focusing on their visions for societal reform and utopian communities. Murros aims to shed light on these oft-overlooked figures and their ideas amid the broader social and economic changes of their time.  At the start of the book, Murros discusses the importance of the ideas put forth by these thinkers, setting the context with a brief overview of 18th century philosophical movements following the French Revolution. He highlights how the revolution spurred new ways of thinking about society and economics, criticizing existing hierarchies and advocating for equality and human rights. The opening portion specifically addresses Saint Simon's vision of a society where production is organized by the government for the benefit of all, and outlines the disparities he saw in the emerging capitalist society, setting the stage for a critique of utopian ideals versus practical realities. The narrative promises to delve deeper into each thinker's contributions in subsequent chapters.",
+  "subjects": [
+    "History - Modern (1750+)",
+    "Philosophy & Ethics",
+    "Sociology"
+  ],
+  "topic_subjects": [
+    "Fourier, Charles, 1772-1837",
+    "Owen, Robert, 1771-1858",
+    "Saint-Simon, Henri, comte de, 1760-1825",
+    "Utopian socialism"
+  ],
+  "locc": [
+    "HX"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/75354",
+  "table_of_contents": [
+    "Alkulause",
+    "Yhteiskuntafilosofia viime vuosisadalla",
+    "Saint Simon",
+    "Charles Fourier",
+    "Fourierin järjestelmä käytännössä",
+    "Robert Owen",
+    "Owenin kokeilut Amerikassa",
+    "Muita kommunistisia kokeiluja",
+    "Icarialainen liike",
+    "Havaintoja ja mietelmiä"
+  ],
+  "introduction": "Se aine, jota tämä kirjanen käsittelee, on anteeksi antamattoman outoa suomalaisessa kirjallisuudessa ja suurelle osalle yleisöäkin. Suomalaisissa oppikouluissa käydään tämä tärkeä opintoala läpitse mahdollisimman hätäisesti, vain kirkkohistorian valossa, ja opetuksen päätarkoituksena on suojella niin sanoakseni kirkollistaloudellista puhdasoppisuutta nykyajan valtavaa taloudellista vallankumousaatetta vastaan. Saint Simon, Fourier ja Owen ovat sentakia monelle suomalaiselle ylioppilaallekin vain uskonnollisia kerettiläisiä, joiden nimet tulee unohtaa niin pian kuin mahdollista.\n\nOlen koettanut käsitellä mahdollisimman lyhyesti, vain yleiskuvauksen luomalla, näitä aikansa suurmiehiä, joita vapaan kilpailun tuottamassa jättiläiskehityksen huumauksessa maailma on väkisinkin koettanut unholaan painaa. Alkuperäiseen suunnitelmaan kuuluivat myös uskonnolliset yhteiskuntaparannelmat, mutta jäivät ne kuitenkin tästä pois tulevaisuudessa eri teoksena esitettäviksi.\n\nRanskan vallankumous 1789 on niitä historian tapahtumia, jotka muodostavat käännekohdan eri ajanjaksojen välillä. Se on lähtökohtana uudemman ajan kehitykselle niin historiallisessa kuin valtiollisessa suhteessa, yhteiskunnallisessa ja taloudellisessa, filosofisessa ja luonnontieteellisessä sekä uskonnollisessa suhteessa, ja siitä lähtien eri alojen kehitykset kulkevat yhä lähemmäksi toisiaan, aivan kuin vastustamaton voima niitä vetäisi johonkin nielukohtaan yhtyäkseen sopusoinnussa johonkin yhteiseen suurkäsitteeseen. Saksalaisessa filosofiassa ne jo tapaavat yhteisen kulkuväylän dialektisessa ajattelumuodossa ja soluvat sitä myöten vihdoin materialistiseen historiakäsitykseen kulkeakseen sitten käsikädessä tuloksiaan toteuttamaan käytännöllisessä yhteiskunnan uudistustyössä.",
+  "passages": [
+    "Sen tuli siis osottaa kapitalistisen tuotantojärjestelmän toimintatapa historiallisen kehityksen valossa sekä sen välttämättömyys yhtenä tämän kehityksen osana, jonka siis oli yhtä varmasti kuoleminen kuin sen kerran oli ollut pakko syntyäkin. Ja samalla oli tieteellisen sosialismin päästävä kapitalismin riistämisominaisuuden luonteen perille, josta ei vielä tunnettu muuta kuin sen vaikutus.",
+    "Sarja muodostuu eri ryhmistä, joita pitää vähintäin olla viisi, samalla tavalla kuin Ryhmä yksilöistä. Esimerkiksi Sarja, joka kasvattaa karjaa, jakaantuu niin moneen Ryhmään kuin sillä on karjalajeja, ja kukin Ryhmä jälleen jakaantuu niin moneen alaryhmään kuin sen kalalajissa on vaihtelevaisuuksia.",
+    "Elämä Falanksissa oli siellä kävijäin kertomusten mukaan erittäin hauskaa. Kun päivän työt olivat suoritetut, vietettiin iltaa lukemalla, soitolla ja tanssilla. Asukkaat olivat kaikki \"maailmallista\" väkeä, itsensä kiduttamista varten ei sitä oltu perustettu, ja kaikin neuvoin koetettiin elämä muodostaa niin onnelliseksi kuin mahdollista.",
+    "Aivan luonnollista oli ettei näitä parannuksia saatu toimeen, ennenkuin oli hankaloita vastuksia voitettu. Niistä hankalimmat olivat työväestön oma epäluulo ja eri osastonjohtajain vastustus. Kidutettu työväestö ei voinut ymmärtää että nylkeväin isäntien joukossa ainoatakaan saattoi olla sellaista joka heidän etujansa vapaaehtoisesti tahtoisi valvoa.",
+    "Aatos yhteiselannosta ja sen autuaaksi tekevästä voimasta oli viime vuosisadan alkupuolella niin syöpynyt ihmisten mieliin että käytännölliset kokeilut kommunistisen yhteiskunnan toteuttamiseksi eivät rajoittuneet vain siihen mitä \"suuret haaveilijat\" aikaan saivat.",
+    "Cabetin kuoltua hänen uskollinen joukkokuntansa joutui aivan epätoivoon; muutamat niin syvälle tähän epätoivoon vaipuivat että tekivät itsemurhan. Kun heillä ei ollut mitään toiveita uuden yhdyskunnan aikaansaamisesta, sijoittuivat he toistaiseksi St. Louisiin jossa ryhtyivät työhön. Yhteytensä he kaikesta huolimatta pitivät voimassa."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

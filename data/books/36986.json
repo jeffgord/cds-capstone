@@ -1,0 +1,85 @@
+{
+  "gutenberg_id": 36986,
+  "title": "El ebook tiene 40 años (1971-2011)",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lebert, Marie",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2011-08-06",
+  "description": "\"El ebook tiene 40 años (1971-2011)\" by Marie Lebert is a historical account written in the early 21st century. The book examines the evolution of digital books, or ebooks, and their integration into society, starting from their inception in the early 1970s to the advancements made by 2011. The primary focus is on the development of the ebook format and its significant milestones, highlighting the cultural and technological shifts that have accompanied this transformation.  The opening of the work presents the genesis of ebooks, initiating with the establishment of Project Gutenberg in 1971 by Michael Hart. This project aimed to distribute literary works electronically, creating a foundation for the future of digital reading. Lebert describes how the project was initially met with skepticism but gained traction, particularly following the invention of the web in the 1990s, which facilitated wide access to ebooks. The segment emphasizes on the underlying philosophy that drives the project: making literature universally accessible and supporting the reading culture through digital means.",
+  "subjects": [
+    "History - Modern (1750+)",
+    "Engineering & Technology"
+  ],
+  "topic_subjects": [
+    "Electronic books"
+  ],
+  "locc": [
+    "Z"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/36986",
+  "table_of_contents": [
+    "1971 > El Proyecto Gutenberg, un proyecto visionario",
+    "1974 > Los inicios del internet",
+    "1986 > Variantes del ASCII para más idiomas",
+    "1990 > La invención de la web",
+    "1991 > El Unicode, para codificar todos los idiomas",
+    "1992 > Lugares para textos electrónicos",
+    "1993 > La Online Books Page, listado de libros en línea",
+    "1993 > El formato PDF, lanzado por Adobe",
+    "1994 > El internet, una herramienta de marketing",
+    "1995 > La prensa impresa en línea",
+    "1995 > Amazon, pionero del cibercomercio",
+    "1996 > El Internet Archive, para las generaciones futuras",
+    "1996 > Hacia un saber digital",
+    "1996 > El proyecto @folio, un lector portátil de textos",
+    "1997 > La convergencia multimedia",
+    "1997 > Un portal para las bibliotecas nacionales europeas",
+    "1997 > E Ink, tecnología de tinta electrónica",
+    "1998 > Cantidad de libros digitalizados",
+    "1998 > La Encyclopédie de Diderot en línea",
+    "1998 > 00h00, una editorial en línea",
+    "1998 > Libros con una extensión en la web",
+    "1998 > Un endurecimiento del copyright",
+    "1998 > Las primeras tabletas de lectura",
+    "1999 > Del bibliotecario al cibertecario",
+    "1999 > El sitio web de la librería Ulysse",
+    "1999 > El internet como un personaje de novela",
+    "2000 > Un formato estándar para el libro digital",
+    "2000 > Cotres.net, obras de literatura digital",
+    "2000 > Experiencias de autores de best-sellers",
+    "2000 > La Biblia de Gutenberg en línea",
+    "2001 > Wikipedia, una enciclopedia colectiva",
+    "2001 > Otras tabletas de lectura",
+    "2001 > La licencia Creative Commons",
+    "2003 > Handicapzéro, el internet para todos",
+    "2003 > La Public Library of Science",
+    "2003 > El material de enseñanza del MIT",
+    "2004 > La web 2.0, comunidad y reparto",
+    "2005 > De la PDA al smartphone",
+    "2005 > Google Print y Google Libros",
+    "2005 > La Open Content Alliance, biblioteca universal",
+    "2006 > El catálogo colectivo WorldCat en la web",
+    "2007 > ¿Cuál es el futuro del ebook?",
+    "2007 > Citizendium, enciclopedia experimental",
+    "2007 > La Encyclopedia of Life, proyecto global",
+    "2010 > Del Librié al iPad",
+    "2011 > El libro digital en diez puntos"
+  ],
+  "introduction": "El ebook, también llamado libro digital, tiene ya 40 años. Tras unos comienzos humildes, ahora ya está firmemente establecido junto al libro impreso. Hoy en día se puede leer un libro en un ordenador, en una PDA, en un teléfono móvil, en un smartphone o en una tableta de lectura.\n\nMuchas gracias a Alicia Simmross para la revisión de este libro en su versión española y a Anna Álvarez por su ayuda en la traducción de varias páginas del francés al español.\n\nEn el siglo 16, Gutenberg había hecho posible, para todos, el tener libros impresos por un precio relativamente módico. En el siglo 21, el Proyecto Gutenberg va a permitir a cada persona disponer de una biblioteca digital gratuita.\n\n¿Cuáles son las raíces del proyecto? Cuando Michael Hart estudia en la Universidad de Illinois (Estados Unidos), el laboratorio informático (Materials Research Lab) de su universidad le asigna 100 millones de dólares de “tiempo de ordenador”.\n\nEl 4 de julio de 1971, día de la fiesta nacional estadounidense, Michael digita en el teclado de su ordenador \"The United States Declaration of Independence\" (Declaración de independencia de los Estados Unidos, firmada el 4 de julio de 1776), en mayúsculas, pues las letras minúsculas aún no existían. El texto electrónico representaba 5 kB (kilobytes).\n\nMichael difunde un mensaje a las cien personas que forman la red de la época para indicar dónde se almacena el texto –aún sin enlace hipertexto, pues tenemos que esperar unos veinte años más para la web– y entonces seis personas descargan este archivo.\n\nSobre la marcha, Michael decide dedicar ese crédito de tiempo de unos millones de dólares a la búsqueda de obras literarias disponibles en bibliotecas, a la digitalización de éstas y al almacenamiento de dichos textos en su versión electrónica.\n\nPoco después, Michael define así la misión del Proyecto Gutenberg: poner a disposición de todos, por vía electrónica, el mayor número posible de obras literarias.\n\nEste proyecto alcanza una difusión internacional con la invención de la web en 1990, lo que facilita el envío de los textos electrónicos y los intercambios con los voluntarios.\n\nMichael explica más tarde, en agosto de 1998: \"Nosotros consideramos el texto electrónico como un nuevo medio de comunicación, sin verdadera relación con el papel. La única semejanza es que ambos difundimos las mismas obras, pero en cuanto la gente se haya acostumbrado, no veo cómo el papel podría aún competir con el texto electrónico, sobre todo en las escuelas.\"",
+  "passages": [
+    "La E-Zine-List es creada en el verano de 1993 por John Labovitz para hacer el inventario de los e-zines que circulan por el mundo y están accesibles por FTP, gopher, el correo electrónico, la web y otros servicios. La lista es actualizada una vez al mes.",
+    "La información contenida en los libros sigue siendo la misma, mientras que el internet privilegia la información más reciente y regularmente actualizada. Eso cambia nuestra relación con respecto al saber.",
+    "En los años siguientes, Gallica convierte, sin embargo, muchos libros del modo imagen al modo texto para permitir la búsqueda textual.",
+    "Su actividad profesional ha cambiado de forma radical, así como la de muchos bibliotecarios. Según Bruno, \"los cambios afectaron a la vez nuestra relación con la información y con los usuarios. Cada vez servimos más de mediadores, y quizás somos un poco menos conservadores.",
+    "Además de sus tareas cotidianas, como prestar libros y documentos de todo tipo o mantener una colección de obras de referencia, los bibliotecarios guían a los usuarios por el internet, seleccionan y organizan la información para ellos y crean su propio sitio web con un catálogo en línea y una biblioteca digital.",
+    "Como se ve, la web 2.0 quizás empieza a ir por el camino del sueño formulado por Tim Berners-Lee, el inventor de la web en 1990, quien escribió en un ensayo con fecha de abril de 1998: “El sueño que se esconde detrás de la web es un espacio de información común en donde comuniquemos compartiendo la información."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

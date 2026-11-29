@@ -1,0 +1,51 @@
+{
+  "gutenberg_id": 61164,
+  "title": "Permalaisten uskonto",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Harva, Uno, 1882-1949",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2020-01-13",
+  "description": "\"Permalaisten uskonto\" by Uno Harva is an anthropological study written in the early 20th century. This work delves into the ancient religious beliefs and practices of the Permi people, focusing on their traditions surrounding the worship of ancestors, spirits, and nature. The book examines various rituals and cultural aspects related to their spirituality, particularly emphasizing the significance of ancestor veneration.  The opening of this study introduces the context of the Permi tribe's religious beliefs, tracing their historical interactions with other cultures, especially the Norse, through trade and conflict. The text begins by discussing early encounters with the Bjarmian land and the accounts of the Viking expeditions as they gained knowledge about the local customs and beliefs, including primitive practices of ancestor worship. The introduction sets the stage for a comprehensive exploration of how these ancient beliefs evolved over time and were influenced by surrounding cultures, preparing readers for a deeper understanding of the complex relationship between the Permi people, their spirituality, and the natural world.",
+  "subjects": [
+    "History - Other",
+    "Archaeology & Anthropology",
+    "Religion/Spirituality"
+  ],
+  "topic_subjects": [
+    "Permians -- Religion",
+    "Komi -- Religion",
+    "Udmurts -- Religion"
+  ],
+  "locc": [
+    "BL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/61164",
+  "table_of_contents": [
+    "Johdanto",
+    "Vainajainpalvonta",
+    "Kuala-palvonta",
+    "Lud-palvonta",
+    "Kylien yhteinen uhripalvonta",
+    "Ihmisenkaltaiset haltiat ja niiden palvonta",
+    "Luonnonhaltiat ja niiden palvonta",
+    "Maanviljelysjuhlat",
+    "Taudinhaltiat ja tietäjät"
+  ],
+  "introduction": null,
+  "passages": [
+    "Syrjänien aikaisemmista peijaismenoista on varsin vähäpätöisiä tietoja olemassa. Kuitenkin on heilläkin säilynyt jälkiä käsityksestä, että vainaja itse ottaa osaa muistoateriaan. Smirnov kertoo Solikamskin piirissä olleen tapana asettaa vainajan pään kohdalle pannukakku ja kupillinen mesijuomaa, jolloin samalla lausutaan toivomus, että kuollut söisi eikä vihastuisi.",
+    "Vainajainpalveluksen suuri merkitys ilmaantuu lisäksi siinä, että votjakit eivät pidä esi-isiään ainoastaan tapojensa ja uskonnollisten menojensa säätäjinä, vaan myös niiden suojelijoina. Vainajat ovat heidän käsityksensä mukaan vanhojen tapojen vartiat.",
+    "Määräaikaisina kuala-juhlina votjakit palvovat sekä perhekunnittain vähässä kualassa, että yhteisesti kylän suku-kualassa; joskus lähetetään sitä paitsi edustajia vielä emäkylänkin sukupyhäkköön. Palvontamenot niin hyvin eriarvoisissa kualoissa kuin myös eri votjakkialueilla muistuttavat, vähäpätöisiä poikkeuksia lukuunottamatta, suuresti toisiaan.",
+    "Satunnaisia uhreja votjakit toimittavat ludissa jokaisen onnettomuuden, varsinkin vaikean taudin kohdatessa, jonka tietäjä (tuno) ilmoittaa aiheutuvan siitä, että lud-kuzo haluaa uhria. Niin kertoo Wichmann, että ludille uhrataan paitsi vuotuisia uhreja myös jonkun kovan taudinkohtauksen sattuessa.",
+    "Itse uhripuuhun oli ripustettu pyyhinliina. Maassa puun oikealla puolella oli uhriantimia. Tullessaan lehtoon otti kukin tuomiset tuohikontistaan sekä asetti leivät, pannukakut, ohukaiset ynnä kumyshkapullon riviin maahan levitetylle liinalle. Juomaa oli jokaisen perhekunnan tuotava pyhäkköön.",
+    "Kansan alkuperäisen käsityksen mukaan ei kul' kuitenkaan ole ollut ehdottoman paha olento. Zhakov sanoo, että kun vetehiselle uhraa, se antaa kaloja sekä sallii ihmisten matkustaa joilla. Wichmannin muistiinpanoissa kerrotaan, että syrjänit uhraavat järvenhaltialle hyvän kalasaaliin vuoksi voita ja leipää."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

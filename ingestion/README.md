@@ -7,7 +7,7 @@ python ingestion/ingest.py            # up to the per-language caps in LIMITS
 python ingestion/ingest.py --limit 50 # a quick sample: at most 50 books per language
 ```
 
-`LIMITS` in `download_full_texts.py` caps each language: 1,000 English books and 400 for each other language. French and German have more nonfiction than that; Dutch is just over; Finnish, Italian, Spanish and Portuguese are taken whole (about 220-370 each). The subset order is fixed, so a larger `--limit` keeps the same books and adds more. Each run clears and rewrites `data/books/`, which is committed so the dataset is ready to use without running anything.
+`LIMITS` in `download_full_texts.py` caps each language: 1,000 English books and 400 for each other language. French and German have more nonfiction than that; Dutch is just over; Finnish, Italian, Spanish and Portuguese are taken whole (about 220-370 each). The subset order is fixed, so a larger `--limit` keeps the same books and adds more. Each run clears and rewrites `data/books/`, which is committed so the dataset is ready to use without running anything. A full run takes about an hour. Failed downloads are retried twice; if one still fails, the run stops, and `python ingestion/ingest.py --resume` finishes it, keeping the books already written. Only resume with the same code and `--limit` as the interrupted run.
 
 ## Fields
 
@@ -30,9 +30,21 @@ Each file is one flat record combining the book's catalog metadata with text ext
 | `conclusion` | About a page from a conclusion, afterword or epilogue, if the book has one (rare) |
 | `index_terms` | Top-level entries from the back-of-book index, sampled evenly across the alphabet, if there is one |
 
-In the 1,000-book dataset, 672 books have a table of contents, 633 an introduction, 94 a conclusion and 210 index terms; 971 have all six passages. Seven books (copyright registers, a list of post offices and four short Bible books) have no extracted text at all, only metadata.
+Of the 1,000 English books, 691 have a table of contents, 643 an introduction, 96 a conclusion and 207 index terms; 971 have all six passages. Eight books (copyright registers, a list of post offices and short Bible books) have no extracted text at all, only metadata.
 
-For the other languages, headings are matched in the book's own language (`HEADING_WORDS` in `ingest.py`). French, Italian, Spanish and Portuguese books usually put the table of contents at the end, so it's looked for there too. In a sample of 50 books per language, 18 (Dutch) to 39 (French, Finnish, Italian) have a table of contents and 16 to 29 an introduction; conclusions and back-of-book indexes are rare.
+For the other languages, headings are matched in the book's own language (`HEADING_WORDS` in `ingest.py`). French, Italian, Spanish and Portuguese books usually put the table of contents at the end, so it's looked for there too. Coverage in the full dataset (2026-11-29):
+
+| Language | Books | ToC | Introduction | Conclusion | Index | 6 passages |
+|---|---|---|---|---|---|---|
+| fr | 400 | 291 | 204 | 45 | 14 | 396 |
+| de | 400 | 235 | 191 | 18 | 38 | 398 |
+| nl | 400 | 163 | 153 | 16 | 17 | 398 |
+| fi | 370 | 272 | 140 | 9 | 0 | 370 |
+| it | 280 | 211 | 118 | 26 | 20 | 279 |
+| es | 239 | 158 | 104 | 21 | 0 | 236 |
+| pt | 218 | 69 | 49 | 6 | 5 | 211 |
+
+Most Dutch and Portuguese books without a ToC have no ToC heading at all. Conclusions and back-of-book indexes are rare in these books.
 
 ## Raw data
 

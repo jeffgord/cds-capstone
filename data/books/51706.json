@@ -1,0 +1,109 @@
+{
+  "gutenberg_id": 51706,
+  "title": "La vita Italiana nel Rinascimento: Conferenze tenute a Firenze nel 1892",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Masi, Ernesto, 1837-1908",
+      "role": "Contributor",
+      "order": 1
+    },
+    {
+      "name": "Biagi, Guido, 1855-1925",
+      "role": "Contributor",
+      "order": 2
+    },
+    {
+      "name": "Del Lungo, Isidoro, 1841-1927",
+      "role": "Contributor",
+      "order": 3
+    },
+    {
+      "name": "Giacosa, Giuseppe, 1847-1906",
+      "role": "Contributor",
+      "order": 4
+    },
+    {
+      "name": "Lee, Vernon, 1856-1935",
+      "role": "Contributor",
+      "order": 5
+    },
+    {
+      "name": "Martelli, Diego, 1839-1896",
+      "role": "Contributor",
+      "order": 6
+    },
+    {
+      "name": "Mazzoni, Guido, 1859-1943",
+      "role": "Contributor",
+      "order": 7
+    },
+    {
+      "name": "Molmenti, Pompeo, 1852-1928",
+      "role": "Contributor",
+      "order": 8
+    },
+    {
+      "name": "Nencioni, Enrico, 1837-1896",
+      "role": "Contributor",
+      "order": 9
+    },
+    {
+      "name": "Panzacchi, Enrico, 1840-1904",
+      "role": "Contributor",
+      "order": 10
+    },
+    {
+      "name": "Rajna, Pio, 1847-1930",
+      "role": "Contributor",
+      "order": 11
+    },
+    {
+      "name": "Tocco, Felice, 1845-1911",
+      "role": "Contributor",
+      "order": 12
+    }
+  ],
+  "language": "it",
+  "issued": "2016-04-09",
+  "description": "\"La vita Italiana nel Rinascimento: Conferenze tenute a Firenze nel 1892\" by Masi et al. is a historical account written in the late 19th century. The work consists of a series of lectures presented in Florence, focusing on the significant figures and events during the Italian Renaissance, particularly examining Lorenzo de' Medici and the impact of the Medici family on Florence and Italy as a whole. The book delves into the complexities of historical interpretations and the ongoing debates surrounding the legacy of Lorenzo il Magnifico.  The opening of the text features a detailed examination of the historical figure of Lorenzo de' Medici through a discourse that highlights the varied perceptions of his character, ranging from tyrant to unifying leader. The speaker reflects on how historical judgment has fluctuated over time, influenced by political climates and personal biases of historians. The narrative introduces the paradox of Lorenzo's legacy, where he is simultaneously accused of fostering tyranny and praised for his contributions to the arts and the stability of Florence. This complex evaluation sets the tone for a deeper exploration of Renaissance history and the Medici’s significant role within it.",
+  "subjects": [
+    "IT Storia",
+    "History - European",
+    "History - Early Modern (c. 1450-1750)",
+    "History - Royalty"
+  ],
+  "topic_subjects": [
+    "Renaissance -- Italy"
+  ],
+  "locc": [
+    "DG"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/51706",
+  "table_of_contents": [
+    "ERNESTO MASI Lorenzo il Magnifico",
+    "GIUSEPPE GIACOSA La vita privata ne' Castelli",
+    "GUIDO BIAGI La vita privata dei Fiorentini",
+    "ISIDORO DEL LUNGO La donna fiorentina nel Rinascimento",
+    "e negli ultimi tempi della libertà",
+    "GUIDO MAZZONI Il Poliziano e l'Umanesimo",
+    "ENRICO NENCIONI La lirica del Rinascimento",
+    "PIO RAJNA L'Orlando innamorato del Boiardo",
+    "FELICE TOCCO Il Savonarola e la Profezia",
+    "DIEGO MARTELLI La pittura del 400 a Firenze",
+    "VERNON LEE La scultura del Rinascimento",
+    "ENRICO PANZACCHI Leonardo da Vinci",
+    "POMPEO MOLMENTI L'arte veneziana del Rinascimento"
+  ],
+  "introduction": null,
+  "passages": [
+    "Quale fosse la Firenze del Tre e del Quattrocento non è facile immaginare. A riguardarla dall'alto, da uno di quei colli che le fanno ridente corona e oggi son per lei mutati in altrettanti giardini, mentre forse allora nereggiavano d'alberi folti, di macchie e di scopeti, appariva come una bruna massa di torri merlate, cinta di mura e di baluardi.",
+    "In altre parti della elegia lunghissima è mitologizzata la malattia e la morte d'Albiera. La sua bellezza ha attirato il bieco sguardo di Nemesi, la dea che con misteriosi decreti governa le umane vicende. Ritirasi la giovinetta alle sue case, finito il ballo, in sull'annottare; nell'ora, o Signore, nella quale a voi, pe' balli vostri, cominciano appena le operazioni della toeletta.",
+    "Ma per pochissimi che delle lettere classiche sapevano tanto da valersene come di nutrimento vitale al pensiero, per pochi che almeno modellavano lingua e stile su questo o su quell'autore de' buoni, quanti (e parlo sempre degli uomini colti) confondevano le forme della grammatica in un gergo strano, dove non era nè il latino corretto nè il volgare schietto, e le cose e gli uomini dell'antichità",
+    "Ma il personaggio più magneticamente poetico del Quattrocento, quello la cui vita è una vera lirica di bellezza, di aspirazioni e di entusiasmi, è Pico della Mirandola: e non vi dispiaccia, o Signori, che io concluda col suo simpatico nome, questi miei rapidi cenni su la poesia del Quattrocento.",
+    "Qui sono accenni e fatti determinati, come la presa del castello Orsino e la battaglia di Marino, accaduti nel 1379. E nessun profeta nè antico nè nuovo entra in particolari, se non è contemporaneo dei fatti che annunzia. Comunque sia, fra Tommasuccio crede anch'egli nel papa angelico:",
+    "Per intendere questo sistema, d'alterare la forma a seconda della collocazione e della luce, basta rammentarsi l'aneddoto delle due cantorie di Donatello e di Luca della Robbia, di cui la prima parve brutta nella bottega dello scultore, ma bellissima messa al posto; mentre la seconda, che era piaciuta straordinariamente veduta da vicino, scomparve del tutto nell'altezza buia di Santa Maria del"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,53 @@
+{
+  "gutenberg_id": 65268,
+  "title": "Sairaanhoitajan maailmasta",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Mannerheim, Sophie, 1863-1928",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2021-05-06",
+  "description": "\"Sairaanhoitajan maailmasta\" by Sophie Mannerheim is a collection of memoirs written in the early 20th century. The book presents a poignant exploration of life within a hospital setting, focusing on the experiences of the nursing staff and their interactions with patients, particularly children and their hardships during challenging times.\"  The opening of the memoir introduces the author reflecting on her decision to share her memories, emphasizing how the perspective of those living within hospital walls differs from those outside. She describes the impact of war and the emergence of \"war babies,\" whose lives intertwine with the narratives of the ill and the suffering. The narrative begins with a vignette about Leslie, a war baby brought to the hospital, and his encounter with a mysterious young woman claiming to be connected to his deceased mother. This sets the stage for a series of touching and personal stories about the lives of both the patients and their caregivers, highlighting the themes of loss, resilience, and compassion in the face of adversity.",
+  "subjects": [
+    "Biographies",
+    "Health & Medicine"
+  ],
+  "topic_subjects": [
+    "Nurses -- Biography",
+    "Mannerheim, Sophie, 1863-1928"
+  ],
+  "locc": [
+    "RT"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/65268",
+  "table_of_contents": [
+    "Esipuhe",
+    "Sotalapsi",
+    "Georgie",
+    "Blanche",
+    "Vakuutuslapsi",
+    "Vapaapäivä",
+    "Joulu Englannissa",
+    "Albert",
+    "Kaksi hätäkastetta",
+    "Pikku Matti",
+    "Frans",
+    "Pieni tyttö",
+    "Kolme rukiinjyvää"
+  ],
+  "introduction": "Kun kauan epäröityäni päätin julkaista nämä vaatimattomat muistot, tein sen pääasiallisesti ajatellen sitä ahtaampaa piiriä, jolle ne ovat omistetut. Niille ihmisille, joiden elämä kuluu sairaalan seinien sisäpuolella, näyttää nimittäin elämä ilmiöineen jonkun verran toisenlaiselta kuin sellaisille, jotka elävät ulkopuolella. Heille on kuolema usein nähty vieras, ja se kadottaa siten osaksi peloittavat ominaisuutensa, voipa välistä saapua rakkaana ja kaivattuna ystävänäkin.\n\nSentähden ei tuntune oudolta, että se usein häämöttää seuraavilla lehdillä, varsinkin kun otetaan huomioon, että juuri ne tapaukset, jotka muistossa säilyvät päättyneenä kokonaisuutena, ovat ne, joille, ennenkuin ne ainiaaksi muistosta häipyvät, mieluimmin tahtoisi antaa hiukan eloa ja väriä kertomalla ne muille.\n\nSota-innostus oli silloin ihmeellisen yleinen, ja niitä vapaaehtoisten joukkoja, jotka ensimmäisten englantilaisten vastoinkäymisten jälkeen lähtivät vahvistamaan Etelä-Afrikassa toimivaa armeijaa, tervehdittiin riemuhuudoin heidän kulkiessaan Lontoon katuja.\n\nMuistan erään aamun, jolloin me, jotka työskentelimme lastenosastolla, äkkiä jätimme kaiken käsistämme ja ryntäsimme ulos parvekkeelle huiskuttamaan vapaaehtoisille, jotka kulkivat ohitse sytyttävän soiton tahdissa. Moni meistä tunsi jonkun tai joitakuita niistä, jotka nyt lähtivät sotaan, ja sydäntä kalvoi ajatellessa, että moni heistä varmaankaan ei koskaan palajaisi.\n\nSe sota-innostus, joka silloin valtasi kaikki miehet Englannissa, ei jättänyt naisiakaan välinpitämättömiksi, ja silloin, niinkuin nytkin, suorastaan rynnättiin niihin toimistoihin, joissa sai ilmoittautua sairaanhoitajattareksi. Sekä hienoston naiset että muut pukeutuivat vaatettavaan sairaanhoitajatarpukuun ja matkustivat sotanäyttämölle. Muutamia vei sinne seikkailunhalu, toisia varmaankin jalommat vaikuttimet, ja muutamista näistä hoitajattarista oli varmaankin todellista hyötyä heidän synnynnäisen käytännöllisen älynsä vuoksi.\n\nJa moni heistä kohtasi myös tiellään seikkailun, jota oli hakenut, sillä sota-aikoina tapahtuu sellainen ihme, että samalla kuin maa peittyy tuleen ja vereen, ja elämä ja kuolema seisovat rinnakkain käsi kädessä, on rakkaus usein vieressä kolmantena, ja ne kukat, jotka se nuoruuden innossa ojentaa, tuntuvat vain saaneen ihanamman kukoistuksen ja hurmaavamman tuoksun siitä verenkastamasta maasta, jossa ne ovat kasvaneet.",
+  "passages": [
+    "Oi, tiesinhän niin hyvin, mitä se merkitsi. Meillä oli ollut niin monta sellaista pientä raukkaa, jotka kuolevina tuotiin meille, jotta vanhemmat saisivat sairaalasta kuolintodistuksen -- jotta sitten saisivat nostaa henkivakuutuksen.",
+    "\"Niinkö te luulette, Nurse, oliko teillä todellakin niin huonot ajatukset minusta, että minä voisin tuottaa omalle tytölleni niin suuren surun. Ajatelkaahan, että hän on kasvanut ylellisyydessä, eikä koskaan ole tiennyt muuta, kuin että hän on kasvattivanhempiensa oma lapsi.",
+    "Sellaisella mielellä palasin merimiessairaalaan tekemältäni matkalta, ja tätä retkeä seurasi monta samanlaista, sillä nyt ei minulla enää koskaan ollut huolta siitä, miten viettäisin vapaapäiväni. Minulla oli ystäväni, joiden luokse saatoin lähteä, ja jotka yhtä kärsimättömästi kuin minä itse laskivat päiviä siihen, jolloin taas kohtaisimme toisemme.",
+    "\"Vielä yhdestä asiasta tahdon teitä huomauttaa, Nurse\", lisäsi sisar, \"olkaa varovainen, kun kirjoitatte muistiin, millainen potilaanne taloudellinen asema on teidän mielestänne, sillä ne köyhät italialaiset, joihin me olemme tutustuneet täällä Lontoossa, ovat niin siisteyttä ja kauneutta rakastavia, että siitä voi helposti erehtyä.",
+    "\"Onhan se sopivan haaleata, Nurse\", kysyy sisar, joka täysin puettuna kauniiseen tummansiniseen pukuunsa, esiliina ja myssy yllä, itse on mukana tähän harvinaiseen aikaan päivästä, jolloin tavallisesti vain yöhoitajattaret ovat osastolla.\n\nMutta jotakin sangen tavatonta onkin yöllä tapahtunut. Pieni tyttölapsi on aivan odottamatta ja paljon ennen aikojaan syntynyt maailmaan meidän osastollamme.",
+    "Ja niin kului kesä ja Iida Saarinen suoritti vaivoin työnsä, eikä suinkaan loistolla, mutta sentään välttävästi. Me kutsuimme häntä Sven Tuuvaksi ja pidimme hänestä, vaikka olimmekin saaneet luopua toiveesta saada hänestä milloinkaan mallisiivoojaa."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

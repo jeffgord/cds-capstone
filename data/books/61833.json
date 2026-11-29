@@ -1,0 +1,61 @@
+{
+  "gutenberg_id": 61833,
+  "title": "Der Harz",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Günther, Friedrich, 1843-1912",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2020-04-14",
+  "description": "\"Der Harz\" by Friedrich Günther is a geographical monograph written in the early 20th century. This detailed work explores the natural features, climate, and historical significance of the Harz mountain range in Germany. It aims to provide an in-depth understanding of the region, its geology, and its diverse flora and fauna, reflecting on the cultural history of the area as well.  At the start of the monograph, the author expresses a deep affection for the Harz mountains, contrasting them with greater mountain ranges. Quotations from historical figures like Martin Luther and Heinrich Rosla illustrate the region's cultural and literary significance. The introduction discusses the beauty of the Harz, with its lush forests, charming landscapes, and the folklore that permeates its history. The text sets the stage for a comprehensive examination of the region's geography, geological formations, and climate, leading into a more detailed analysis of its ecological and historical elements.",
+  "subjects": [
+    "German Literature",
+    "History - European",
+    "Science - Earth/Agricultural/Farming",
+    "Nature/Gardening/Animals",
+    "Archaeology & Anthropology"
+  ],
+  "topic_subjects": [
+    "Harz Mountains (Germany) -- Description and travel"
+  ],
+  "locc": [
+    "DD"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/61833",
+  "table_of_contents": [
+    "Einleitung",
+    "Geographischer Überblick",
+    "Geologische Übersicht",
+    "Das Klima",
+    "Geschichtlicher Überblick",
+    "Land und Leute",
+    "Die Hochebene von Klausthal",
+    "Die Söselandschaft",
+    "Die Innerstelandschaft",
+    "Die Okerlandschaft",
+    "Die Oderlandschaft",
+    "Der Brocken und das Brockenfeld",
+    "Radau, Ecker und Ilse",
+    "Die Holtemme",
+    "Die Bodelandschaft",
+    "Die Selkelandschaft",
+    "Die Wipperlandschaft. -- Mansfelder Bergbaugebiet",
+    "Die Helmelandschaft",
+    "Register"
+  ],
+  "introduction": "»Mag Samaria und Judäa ein sehr fruchtbares Land gewesen sein, ich lobe mir dafür meine Güldene Au.« So sprach, wie D. Luther erzählt, Botho der Glückselige, Graf zu Stolberg, als er am 9. Februar 1494 von seiner »Meerfahrt« in das Gelobte Land in seine harzische Heimat zurückkehrte. Ja, und wenn es auch gar viel gewaltigere Gebirge gibt mit himmelanstrebenden, von den Wolken benetzten Spitzen und Hörnern, mit glitzernden Gletschern und ewigem Firn: ich lobe mir doch meinen bescheidenen Harz und ich liebe ihn und preise ihn, so gut ich kann.\n\nsingt Heinrich Rosla (gegen 1300) in seiner Herlingsberga; und Konrad Celtis, der die Vorlande unseres Gebirges im Jahre 1498 durchreiste, rühmt an diesem die Fülle mannigfaltigen Erzes, die mit Taxus und Fichte geschmückten Höhen, die dunkelschattigen Thäler, die rauschenden, jählings durch die Felsen herabstürzenden Gießbäche, wodurch die matterleuchtete Gegend das Ansehen der Unterwelt gewönne.\n\n»Vom Harz der Fichte« leitet Celtis den Namen unseres Waldgebirges ab, und noch Johann Rauws spricht's hundert Jahre später ihm nach. Aber wenn sie hierin auch irren, strömt uns nicht aus dem Worte »Harz« gleichsam der würzige Duft der unabsehbaren Nadelwälder erfrischend entgegen, hören wir nicht bei seinem Klange gleichsam das geheimnisvolle Rauschen und Flüstern der weithin schauenden Wipfel unserer »nordischen Palme«? Und die Töne der Schwarzdrossel und ihrer sangeskundigen Schwestern klingen melancholisch darein, und über die klaren, blinkenden Teiche hallt leise und feierlich wie aus »verlorener Waldkirche« das harmonische Geläut der friedlich weidenden braunen Rinderherden herüber, und der Gießbach stimmt murmelnd ein in den Abendpsalm. Und wenn die Schwingen des Waldes ruhen und die Töne mählich verklingen und nur noch die Saiten des Herzens andächtig nachzittern, und der letzte Sonnenstrahl, der so eben noch hier die grüne Nacht des Hochwaldes zu durchdringen sich bemühte, dort auf dem weichen, dichten Moospolster und den dichtgedrängten, losen Farnwedeln neckisch spielte, scheidend erlischt -- dann erheben Sage und Märchen ihr Haupt. Schaut hier nicht König Hübich Gaben verheißend aus dem Felsenspalt, schreitet dort nicht der Bergmönch mit flackerndem Grubenlicht hinter dem ältesten der Baumriesen hervor? Und das zottige Flechtengewirr an den Zweigen und die knorrigen, weit hervorragenden Wurzeln nehmen gar seltsame Gestalten an, und wie ein Geisterhauch fliegt's durch die Kronen.",
+  "passages": [
+    "Das Jahresmittel des Brockens soll nach den letztjährigen Beobachtungen nur +0,87°C betragen; doch ist bis zur Gewinnung eines längere Perioden umfassenden Durchschnitts vorläufig noch an dem aus sämtlichen früheren Beobachtungen berechneten Mittel von 2,40°C festzuhalten. Der Brockengipfel hat demnach fast genau das gleiche Mittel mit Tromsö im nördlichen Norwegen.",
+    "Erst unter der Regierung des Herzogs Heinrich des Jüngeren erstand der im Todesschlafe liegende Oberharz zu neuem Leben. Nachdem schon die Herzogin Elisabeth von ihrem Witwensitze Staufenburg aus sich des Eisensteinbergbaues bei Grund mit großem Erfolge angenommen hatte, beschloß ihr Enkel Heinrich, auch die Silbergruben des »alten Mannes« wieder in Betrieb zu setzen, erließ 1524 eine Bergordnung",
+    "Die Innerste, der zweite und wichtigste Fluß der Klausthaler Hochebene, hat ihre Quelle in dem auf alten Karten Innerstesprung genannten Entensumpfe, unfern des Dorotheer Zechenhauses, verstärkt sich durch die Abflüsse der großen Bergwerksteiche, von denen der Bärenbrucher, der Pixheier, der Schwarzenbacher, der Ziegenberger und der Große Sumpfteich bei Buntenbock die bedeutendsten sind, sammelt",
+    "Von der Klausthaler Hochebene, deren Flüsse uns bislang als Wegweiser gedient haben, wird das »Andreasberger Dreieck« durch den Bruchberg-Acker abgetrennt. Eine Wanderung den auf dem Kamme des Ackers laufenden Fastweg entlang wird durch die stetig wechselnden Bilder, die sich bald rechts nach Klausthal hin, bald links über Andreasberg auf den Ravensberg und Jagdkopf (Stöberhai) aufthun, zuletzt",
+    "Der berühmte Bischofssitz Halberstadt (Abb. 61) ist eine der ältesten Städte in unsern Gegenden und trägt in seinen alten Straßen ein ehrwürdiges, mittelalterliches Gepräge. Besonders interessant ist der in der zweiten Hälfte des fünfzehnten Jahrhunderts in Fachwerk erbaute Ratskeller am Fischmarkte. Ihm gegenüber erhebt sich das altertümliche Rathaus (Abb.",
+    "Durch Kauf 1387 in den Besitz der Grafen von Mansfeld gelangt, wurde sie 1530, als hier eine der Linien des »Vordernorts« ihre Residenz nahm, gründlich restauriert. Aber zwei Jahrhunderte später war sie bereits Ruine. Die Mauern des fünfstöckigen Hauptgebäudes stehen noch 20 Meter hoch, und der riesige Rundturm ist noch auf 100 Stufen im Treppenturm zu ersteigen."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

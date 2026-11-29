@@ -1,0 +1,70 @@
+{
+  "gutenberg_id": 56193,
+  "title": "Suomalaisia sankareita I: Historiallisia kertomuksia",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Ivalo, Santeri, 1866-1937",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Wilkuna, Kyösti, 1879-1922",
+      "role": "Author",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2017-12-17",
+  "description": "\"Suomalaisia sankareita I: Historiallisia kertomuksia\" by Santeri Ivalo and Kyösti Wilkuna is a historical account written in the early 20th century. This work presents a collection of narratives focusing on the heroic figures from Finnish history, recounting their valor and significant actions in various battles and conflicts. The book aims to revive the memory of notable Finnish soldiers and leaders, illustrating their contributions to the nation’s heritage.  The opening of the book sets the stage for the exploration of Finnish warriors, beginning with a preface that emphasizes the importance of remembering national heroes, especially in times of adversity. It mentions how wars often reveal exceptional personalities willing to sacrifice for their homeland. The first narrative describes Matti Kurki, a leader among the Pirkkalaiset, who celebrates a successful expedition return but soon faces a looming threat from Novgorod raiders. As the tension builds, Matti's leadership qualities and the deep-seated fears of his men come into focus, foreshadowing the challenges they will encounter ahead.",
+  "subjects": [
+    "History - Other"
+  ],
+  "topic_subjects": [
+    "Heroes",
+    "Finland -- Biography"
+  ],
+  "locc": [
+    "DL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/56193",
+  "table_of_contents": [
+    "Alkulause",
+    "Santeri Ivalo:",
+    "Omapäinen mies",
+    "Erämaanlinnan puolustaja",
+    "Suomalainen merisankari",
+    "Vesaisen kuolema",
+    "Arkimies sankarina",
+    "\"Huomispäivän kuninkaan\" apumies",
+    "Taistelevain valtakuntain raossa",
+    "Hakkapeliittain päällikkö",
+    "Pohjolan Leonidas",
+    "Loistossa ja kurjuudessa",
+    "Juhlataistelu",
+    "Käkisalmen puolustus vuonna 1656",
+    "Kyösti Wilkuna:",
+    "Ensimäinen suomalainen aatelismies",
+    "Sotaisa kirkkoruhtinas",
+    "Ovela kuin kettu",
+    "Loistavien voittojen sankari",
+    "Rautamarski",
+    "Petetty kansanjohtaja",
+    "Iloinen kuoleman porteillakin",
+    "Talonpoikainen ratsumestari",
+    "Jalo veljespari",
+    "Nuori lippujunkkari",
+    "Mustan rykmentin sankarit"
+  ],
+  "introduction": "Nykyään, jolloin koko sivistysmaailma elää Mars-jumalan merkeissä, on syytä palauttaa muistoomme niitä omia urhojamme, jotka kuluneina aikoina ovat vertaan vuodattaneet synnyinmaansa puolesta, piirtäen miekankärjellä nimensä sen historian lehdille. Tasapuolisesti historian kulkua tarkastaessamme on meidän myöntäminen, että sodilla ja miekkamiehilläkin, erittäinkin silloin, kun kalpaan on tartuttu isänmaan puolustamiseksi, on kansojen ja valtioiden kehityksessä enemmän kuin yksistään kielteinen merkitys, kuten nykyaikana ollaan taipuvaiset väittämään. Joka tapauksessa ovat sodatkin -- katsoaksemme asiaa yksinomaan persoonallisuuden kannalta -- kansojen keskuudessa nostaneet näkyville merkitseviä persoonallisuuksia, joihin meillä on syy tutustua jo yksin kasvattavassakin mielessä. Sillä ovathan tällaiset ahdingon ja tuskan ajat kansain elämässä tilanteita, jotka, jos kohta ne paljon pahaakin saavat aikaan, jännittävät äärimmilleen kansojen ja varsinkin johtoasemaan joutuneiden yksilöiden kykyjä sekä siten, niin sanoaksemme, korkeapaineen alla, lyhyessä ajassa kypsyttävät itsesäilytyksen kannalta lujia ja keinokkaita henkilöllisyyksiä sekä rohkeita ja päättäviä luonteita.\n\nNiin köyhäksi kuin maatamme ja historiaamme tavallisesti sanotaankin, niin ainakaan se ei sitä ole sodan telmeistä. Niitä on maamme ja kahden vieraan rodun väliin puristunut pieni kansamme saanut kestää enemmän kuin moni isompikin kansa. Ja kun esi-isämme ovat useimmista sodistaan saaneet suoriutua omin voimin, vieläpä oloissa, jolloin maan raavain miehistö on ollut vierailla sotatanterilla, niin ovat kansamme muinaiset taistelut olleet juuri erikoisesti omiaan luomaan monikeinoisia ja sitkeitä sotaurhoja. Tällaisissa olosuhteissa on meillä eri aikoina kehittynyt sangen huomattavia talonpoikaisia kansanjohtajia, kuten Wesaiset, Räsäset, Roivaat, Luukkoset ja Tiaiset. Mutta eipä sotahistoriastamme puutu laajempaakin mainetta saavuttaneita sekä suurempia loistotekoja suorittaneita sotasankareita, kuten esim. useat Horn-suvun jäsenet sekä moniaat Kolmikymmenvuotisen sodan urhot.",
+  "passages": [
+    "Taisteli ja kuoli -- lyhyt tarina! Mutta sillä taistelulla, jonka Kylliäinen suoritti Savon uudessa linnassa, oli ehkä kuitenkin eteenkinpäin tähtäävä merkitys. Se ei ainoastaan suojellut erämaan nuorta asutusta ja nousevaa viljelystä häviämästä, se pelasti myös täperällä ajankohdalla koko Savon maakunnan sortumasta sitä vaativain vihollisten käsiin, -- myöhemmin tämä seikka kyllä oivallettiin",
+    "Amiraali nauroi nyt ääneensä ja hilpeä mieliala levisi yli kannen. Samassa alkoi saaren rannalta kuulua säkkipillin ääni. Sinne oli pitkin päivää kerääntynyt saaren kansaa katsomaan sitä komeata näkyä, jonka ankkurissa lepäävä suuri sotalaivasto monivärisine viireineen ja lippuineen tarjosi. Nyt olivat nuoret alottaneet tanssin.",
+    "Mutta kun tämä matkue vihdoin syyspuolella kesää palasi Oulunjärvelle, oli siellä jo vienalainen käynyt kostamassa. Vanhat eleet uudistuivat: verityö ei milloinkaan jäänyt verellä maksamatta, vienalaiset eivät tahtoneet koskaan jäädä velallisiksi enempää kuin pohjolaisetkaan.",
+    "\"Kolmas toden tekee, sanotaan, ja tässä on nyt lähdössä kolmannen kerran kolme kirjettä kolmelle eri henkilölle, siis kolmikertainen kolmen luku\", alkoi Stålarm. \"Kolme kertaa kolme on yhdeksän, ja niin monella naulallahan meidän Herramme, joka on yksi jäsen kolmiyhteydessä, kiinnitettiin ristinpuuhun. Meillä on siis kaikki syyt odottaa mitä suosituimpia tuloksia avunhuudoistamme.",
+    "\"Kas, siinähän sinä jo olet, Ivergorn\", huudahti de la Gardie, käyttäen ystävästään tuota armeijassa käytäntöön tullutta venäläistä nimenväännöstä. \"Mutta katsohan, mitä tuo on?\"",
+    "Pauke yltyi, tuli sakeni. Mutta turha oli senkin toisen päivän ponnistus, turha vielä kolmannenkin. Sillä aina kun keisarilliset suitsutuksensa jälkeen hyökkäsivät avaamilleen muurinaukoille, vallatakseen pilalle pommitetun pikkukaupungin, aina olivat silloin nuo sitkeähenkiset puolustajat joka paikassa vastassa, niittäen ryntääjät rivi riviltä maahan."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,50 @@
+{
+  "gutenberg_id": 74241,
+  "title": "Ruumiin elimistä ja niiden toimista",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Palmén, J. A. (Johan Axel), 1845-1919",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2024-08-12",
+  "description": "\"Ruumiin elimistä ja niiden toimista\" by J. A. Palmén is a scientific publication written in the late 19th century. The work dives into the anatomy and functions of various organs in the human body, aiming to provide an understanding of how these components work together to sustain life. It discusses intricate bodily systems including digestion, circulation, respiration, and reproduction, focusing on human physiology while frequently drawing comparisons with other animals.  The opening of the text introduces the concept of what an \"elimistö\" (organ system) is, framing the body as a complex machine made up of interconnected parts that each serve specific functions. Palmén elaborates on the definition of organs, emphasizing that they are integral parts of living beings, distinguishing them from lifeless machines. He goes on to explain the role of different organs, including digestive and circulatory systems, while suggesting that understanding these systems requires a detailed analysis of their structure and function. This groundwork sets the stage for a deeper exploration of human anatomy and physiology in the subsequent chapters.",
+  "subjects": [
+    "Science - Biology",
+    "Health & Medicine"
+  ],
+  "topic_subjects": [
+    "Anatomy"
+  ],
+  "locc": [
+    "QP"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/74241",
+  "table_of_contents": [
+    "Elimestä yleensä",
+    "Ruoansulatuselimet",
+    "Kiertokulkuelimet",
+    "Hengityselimet",
+    "Erittämiselimet",
+    "Liikuntaelimet",
+    "Hermosto ja aistimet",
+    "Siitoselimet",
+    "Aineiden waihdos",
+    "Ruumis kokonaisuutena",
+    "Elimestä yleensä"
+  ],
+  "introduction": null,
+  "passages": [
+    "Ennenkuin käymme selittämään ruumiin elimiä, tahdomme kuitenkin wielä muistuttaa muutamista kokemuksista jokapäimäisestä elämästämme ja sowittaa ne aineesemme. Mistä syystä on käsityöläisellä niin monta eri lajia työaseita, jotka kuitenkin tarkoittawat melkein samanlaisen työn tekemistä; esim.",
+    "Älköön kukaan kuitenkaan luulko ruumiin myöskin woiwan täyttää kaikkea sitä ruokaa, mitä näin on oikein pureksittu ja nielty. Ei, jo jokaisessa suupalassa leipää löytyy aineita, jotka seuraawat mukana mitään hyötyä tekemättä.",
+    "Minnekäs kaikki tämä werenpaljous joutuu, jonka sydän tällä tawoin lakkaamatta lewittää ympärille, tahi toisin sanoen, mihin kaikki nämä werisuonet kulkewat? Saadaksemme selwän tästä, katselkaamme kuwia. Suuri werisuoni, joka kuwassa 1 on merkitty kirjaimella a, kulkee kaikkiin ruumiin osiin, ja sen lukuisista haaroituksista näemme tärkeimmät kuwassa 4.",
+    "Nämä werisolut, samoin kuin myös weren muut osat, eiwät synny wälittömästi weressä itsestään, eikä maitonesteessä, waan ne muodostuwat omituisissa elimissä, joita löytyy eri paikoissa ruumiissa. Suurin niistä on meille tuttu nimellä perna, eräs punaisen ruskea kappale, joka on watsaontelon wasemmassa puolessa, ja johon kulkee suuri joukko werisnonia.",
+    "Lihakset waikuttawat ruumiissa suureen joukkoon luita, jotka yhteensä tekewät luurangon. Luurakennuksella on sentähden sekä liikuntoelimenä, että ruumiin tukena hywin suuri merkitys.",
+    "Toisella paikalla ihoa taas on omituinen kyky ilmoittaa meille minkälaisia kaasuja ilmassa löytyy, niiden hajun. Moidakseen tehdä tämän, on tämä elin saanut sijansa semmoisella paikalla, josta kautta ilma alinomaa wirtaa sisään ja ulos; niinkuin tiedetään on ruumiin elin hajun aistia warten nenässä."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

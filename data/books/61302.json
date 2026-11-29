@@ -1,0 +1,75 @@
+{
+  "gutenberg_id": 61302,
+  "title": "Elämäni ja työni",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Ford, Henry, 1863-1947",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Crowther, Samuel, 1880-1947",
+      "role": "Author",
+      "order": 2
+    },
+    {
+      "name": "Voionmaa, Eino, 1872-1928",
+      "role": "Translator",
+      "order": 3
+    }
+  ],
+  "language": "fi",
+  "issued": "2020-02-02",
+  "description": "\"Elämäni ja työni\" by Henry Ford and Samuel Crowther is an autobiographical account written in the early 20th century. The book explores Ford's philosophies on work, industry, and societal progress, providing insights from his personal journey in the automotive industry. Through his reflections, readers can expect a discussion on the interplay between industry and society, addressing both personal experiences and broader economic principles.  The opening of \"Elämäni ja työni\" introduces Ford's vision of progress and the purpose of work, emphasizing a belief that true advancement requires understanding the mechanical and industrial aspects of life. Ford argues against the perception that machinery and nature are in opposition, instead suggesting that technology should enhance the quality of life. He reflects on his childhood experiences and formative moments, portraying his commitment not only to the development of automobiles but also to a broader philosophy advocating for smarter and more efficient labor practices that benefit society as a whole. Through his personal anecdotes, the initial chapters set the groundwork for deeper discussions on economic reform and the responsibilities of individuals in contributing to their communities.",
+  "subjects": [
+    "Biographies",
+    "Business/Management",
+    "Economics"
+  ],
+  "topic_subjects": [
+    "Industrialists -- United States -- Biography",
+    "Ford, Henry, 1863-1947",
+    "Ford Motor Company -- History",
+    "Automobile industry and trade -- United States -- History",
+    "Automobiles -- History",
+    "Businesspeople -- United States -- Biography"
+  ],
+  "locc": [
+    "HD"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/61302",
+  "table_of_contents": [
+    "Johdanto. -- Mikä on tarkoitus?",
+    "Työ alkaa",
+    "Mitä opin kauppatoimesta",
+    "Todellinen liiketoiminta alkaa",
+    "Valmistuksen ja myynnin salaisuus",
+    "Tuotantotapamme",
+    "Koneet ja miehet",
+    "Koneen hirmuvalta",
+    "Työpalkat",
+    "Miksi ei aina ole hyviä liikeaikoja?",
+    "Kuinka halvaksi tavaran tuotanto voidaan saada?",
+    "Rahat ja tavarat",
+    "Raha -- isäntäkö vai palvelija?",
+    "Miksi olla köyhä?",
+    "Traktori ja voimakoneiden käyttö maanviljelyksessä",
+    "Miksikä hyväntekeväisyyttä?",
+    "Rautatiet",
+    "Minkä mitäkin",
+    "Kansanvaltaisuus ja teollisuus",
+    "Mitä voimme odottaa?"
+  ],
+  "introduction": "Olemme vasta aloittaneet maamme kehittämisen. Tähän saakka emme ole, huolimatta kaikesta, mitä tarinoimme sen ihmeellisestä edistyksestä, saaneet enempää aikaan kuin vain raapineet pintaa. Edistysaskelet ovat tosin olleet kylläkin merkittäviä, mutta kun vertaamme sitä, mitä olemme tehneet, siihen, mitä vielä on tehtävänä, tuntuvat tähän saakka saavuttamamme tulokset melkein tyhjiltä. Kun otamme huomioon, että maan kyntämiseen yksin käytetään enemmän voimaa kuin maamme kaikkiin teollisuushaaroihin yhteensä, niin saamme vaikkapa heikonkin aavistuksen siitä, mitä mahdollisuuksia avautuu eteemme; ja juuri nyt, kun niin monet maailman maista ovat kuohumatilassa, on erinomaisen sopiva aika kaiken sen valossa, mitä on tehty, viitata hiukan vastaisiin tehtäviimme.\n\nKun puhutaan kasvavasta voimasta, konevoimasta ja teollisuudesta, tulee tajuntaan kylmä, metallinen maailma, missä tehtaat karkoittavat tieltään puut, kukkaset, linnut ja vihreät niityt, joiden tilalle nousee metallikoneiden ja ihmiskoneiden maailma. Minä en ole sitä mieltä. Minä olen päinvastoin sitä mieltä, että me emme saata nauttia puista ja linnuista ja kukkasista ja vihreistä niityistä, ellemme tiedä enempää koneista ja niiden käyttämisestä, ellemme paremmin ymmärrä elämän mekaanista puolta.\n\nMe olemme jo, minun nähdäkseni, menneet liian pitkälle elämän viehättäväisyyden karkoittamisessa uskoessamme, että eläminen ja elämisen keinojen hankkiminen ovat jotakin vastakohtaista. Me tuhlaamme niin paljon aikaa ja tarmoa, että meille ei jää paljoa nauttiaksemme elämästä. Voima ja koneet, raha ja tavarat ovat hyödyllisiä vain sikäli, mikäli ne vapauttavat meitä elämään ihmisarvoisesti. Ne ovat vain keinoja päämäärän saavuttamiseksi. En katso esim. niitä koneita, joilla on minun nimeni, ainoastaan koneiksi. Jos siinä olisi kaikki, niin ryhtyisin johonkin muuhun. Minä näen niissä kouraantuntuvan todistuksen eräästä liiketeoriasta, joka toivoakseni on jotain enemmän kuin pelkkä liiketeoria -- nimittäin teoriasta, jonka tarkoituksena on tehdä auvompi paikka tästä maailmasta, jonka keskellä elämme. Sillä seikalla, että Ford-yhtiön kauppamenestys on ollut aivan tavaton, on merkitystä vain sikäli, että se todistaa tavalla, jonka jokainen ymmärtää, että tämä teoria on tähän saakka ollut oikea. Kun minä siis nyt ainoastaan tässä valossa käyn arvostelemaan vallitsevaa teollisuusjärjestelyä ja voimassaolevaa raha- ja yhteiskuntajärjestelmää, niin saatan sen tehdä miehenä, joka itse ei niiden alaisena ole epäonnistunut.",
+  "passages": [
+    "Yleisö ei kysynyt automobiilia, ellei se saavuttanut vauhtiennätystä. Kunnianhimo rakentaa maailman nopeakulkuisin auto sai minut suunnittelemaan nelisilinteristä moottoria. Mutta siitä tuonnempana.",
+    "On itsestään selvää, että ihmisten enemmistö ei kykene henkisesti -- vaikka kykeneekin ruumiillisesti -- hankkimaan itselleen saaliista toimeentuloa. Toisin sanoen, he eivät kykene omin käsinsä hankkimaan riittävää määrää niitä välineitä, joita tämä maailma tarvitsee, kyetäkseen vaihtamaan omaa tuotantoansa niihin välineihin, joita he itse tarvitsevat.",
+    "Luvattomaan poissaoloon nähden on välttämätöntä olla hyvin ankara. Työmies ei saa tulla ja mennä kuinka haluaa; hän voi aina pyytää lomaa päällysmieheltä, mutta jos hän on ilmoittamatta poissa, tutkitaan hänen palattuaan hänen poissaolonsa syytä ja asia lykätään joskus lääketieteellisen osaston käsiteltäväksi.",
+    "Se mallin vakiinnuttaminen, jonka tuloksena on suuri säästö kuluttajalle, hankkii tuottajalle sellaiset tulot, että hän tuskin tietää, mihin rahojansa panna. Mutta hänen työnsä täytyy olla kunniallista, perusteellista ja huolellista. Monien mallien hylkääminen ei ole samaa kuin mallin vakiinnuttaminen (standardisointi).",
+    "Vaikeus ei ole siinä, että tuotantoyrityksillä ei olisi kykyä oikeudenmukaisesti jakaa luomaansa rikkautta, vaan siinä, että tuhlaus on niin suuri, että ylijäämää ei ole riittävästi työmiehelle eikä omistajalle, siitä huolimatta että tuotteet tavallisesti myydään niin korkeihin hintoihin, että nämä ehkäisevät kulutusta.",
+    "Epäonnistumisen tottumus riippuu kokonaan sielullisista tekijöistä ja on pelonalaisuuden äiti. Ihmiset epäonnistuvat, kaikki epäonnistuvat -- ja heidän on kokeiltava eteenpäinpääsyä; kokeneisuutta voidaan saavuttaa vain epäonnistumisen kautta."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

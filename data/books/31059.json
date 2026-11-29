@@ -1,0 +1,39 @@
+{
+  "gutenberg_id": 31059,
+  "title": "Verklaring van het stoomwerktuig",
+  "subtitle": "zijnde eene algemeen bevattelijke beschrijving van deszelfs onderscheidene deelen, zamenstelling en werking.",
+  "contributors": [
+    {
+      "name": "Bosch, D. van den",
+      "role": "Translator",
+      "order": 1
+    }
+  ],
+  "language": "nl",
+  "issued": "2010-01-24",
+  "description": "\"Verklaring van het stoomwerktuig\" by D. van den Bosch is a scientific publication written in the early 19th century. This work provides a comprehensive explanation of the steam engine, detailing its various components, construction, and operation. The text aims to illuminate the fundamental principles of steam technology, which was of great significance during this period of industrial advancement.  The opening of this work establishes the importance of the steam engine in various arts and trades, noting that it powers an array of machinery essential for manufacturing and resource extraction. The author explains how steam engines facilitate processes such as spinning fibers into thread and mining, laying the groundwork for later detailed discussions on the principles of heat, expansion, and pressure governing steam. Key concepts like the behavior of gases and liquids under heat are introduced, setting the stage for a deeper exploration of how steam power operates and its transformative impact across industries.",
+  "subjects": [
+    "History - Modern (1750+)",
+    "Science - Physics",
+    "Engineering & Technology"
+  ],
+  "topic_subjects": [
+    "Steam-engines"
+  ],
+  "locc": [
+    "TJ"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/31059",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Deze eenvoudige toestel is nu in der daad een stoomwerktuig, en de lezer zal wel doen, om met aandacht de beschrijving na te gaan, die wij van denzelven gegeven hebben; want door het goed begrijpen van de grondbeginselen der werking, zullen de volgende beschrijvingen des te gemakkelijker verstaan worden.",
+    "Het meer of minder verwijderen der kogels van de spil B B brengt, door de tusschengekoppelde kleinere stangen D G, eene op en neder beweging van den ring G G te weeg, en dus ook van de daarin gevatte vork op het einde des hefbooms H; wanneer dus door versnelling van beweging de kogels C C van elkander gaan, dan zal dat hefboom-einde met den ring G G moeten rijzen, en tegenover gesteld, dalen,",
+    "Door de opvolgende beurtelingsche toe- en afvloeijingen van den stoom naar en van den stoomzuiger, ontvangt deze laatste de vermogende op- en nedergaande beweging, welke aan de bovengelegene balans medegedeeld, de kruk van het vliegwiel omvoert.",
+    "In sommige gevallen, wanneer meer op het verkrijgen van een groot vermogen, dan wel op de bezuiniging van brandstoffen gelet wordt, vult men de cilindervormige ruimte boven en onder den zuiger zoo geheel met stoom overeenkomstig de gedane berekening.",
+    "Vermenigvuldig eerst het getal Ned. looden stoomspanning per vierkanten Ned. duim, hetwelk de stoommeter aanwijst, met den overeenkomstigen factoor voor stoomontspanning, (wanneer die plaats vindt), volgens de tafel van § 62; noem dit produkt zuigerdruk; vermenigvuldig, ten andere, het getal Ned.",
+    "Onder de vele soorten van stoomwerktuigen treft men wel eens zoogenaamde rotative machinen aan, waarin de rondgaande beweging dadelijk, dat is zonder tusschenkomst van eenen heen en weder gaanden stoomzuiger plaats vindt."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

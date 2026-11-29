@@ -1,0 +1,86 @@
+{
+  "gutenberg_id": 70676,
+  "title": "Lettres sur l'histoire de France",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Thierry, Augustin, 1795-1856",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2023-04-30",
+  "description": "\"Lettres sur l'histoire de France\" by Augustin Thierry is a collection of essays written in the early 19th century. The work seeks to address and critique the prevailing historical narratives of France, focusing specifically on the formation of the nation and the communal revolution. Thierry aims to illuminate historical inaccuracies while advocating for a deeper understanding of France's past beyond the traditional focus on monarchs and elite classes.  The opening of \"Lettres sur l'histoire de France\" presents Thierry’s intentions and motivations for writing the collection, emphasizing the necessity for a history that reflects the collective experiences of all layers of society, not just the nobility. He expresses his belief that the common narrative, which stems from historical writings, has often been misleading and devoid of the true essence of the French people. Through a series of letters, he critiques earlier historians, voices his admiration for medieval democratic roots, and illustrates the need for a more comprehensive retelling of France’s history to foster national identity and understanding, setting the stage for a discussion on what constitutes a true national history.",
+  "subjects": [
+    "Essays, Letters & Speeches",
+    "French Literature",
+    "History - European",
+    "History - Modern (1750+)"
+  ],
+  "topic_subjects": [
+    "France -- History"
+  ],
+  "locc": [
+    "DC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/70676",
+  "table_of_contents": [
+    "DES LETTRES SUR L’HISTOIRE DE FRANCE",
+    "Préface",
+    "Avertissement pour la seconde édition",
+    "Lettre Ire.--Sur le besoin d’une histoire de France et le",
+    "principal défaut de celles qui existent",
+    "Sur la fausse couleur donnée aux premiers temps de",
+    "l’histoire de France et la fausseté de la méthode suivie par",
+    "les historiens modernes",
+    "Sur l’Histoire de France de Velly",
+    "Sur les Histoires de France de Mézeray, Daniel et",
+    "Anquetil",
+    "Sur les différentes manières d’écrire l’histoire, en",
+    "usage depuis le quinzième siècle",
+    "Sur le caractère des Franks, des Burgondes et des",
+    "Visigoths",
+    "Sur l’état des Gaulois après la conquête",
+    "Suite de la précédente.--Mission",
+    "d’Arcadius.--Aventures d’Attale (533-534)",
+    "Sur la véritable époque de l’établissement de la",
+    "monarchie",
+    "Sur les prétendus partages de la monarchie",
+    "Sur le démembrement de l’empire de Karl le Grand",
+    "Sur l’expulsion de la seconde dynastie franke",
+    "Sur l’affranchissement des communes",
+    "Sur la marche de la révolution communale.--Communes",
+    "du Mans et de Cambrai",
+    "Sur les communes de Noyon, de Beauvais et de",
+    "Saint-Quentin",
+    "Histoire de la commune de Laon",
+    "Suite de l’histoire de la commune de Laon",
+    "Fin de l’histoire de la commune de Laon",
+    "Sur les communes d’Amiens, de Soissons et de Sens",
+    "Histoire de la commune de Reims",
+    "Fin de l’histoire de la commune de Reims",
+    "Histoire de la commune de Vézelay",
+    "Suite de l’histoire de la commune de Vézelay",
+    "Fin de l’histoire de la commune de Vézelay",
+    "Sur l’histoire des assemblées nationales",
+    "Appendice I.--Noms des rois des deux races frankes, rectifiés",
+    "d’après l’ancienne orthographe et le son de la",
+    "langue tudesque",
+    "Explication des noms franks d’après les racines",
+    "de l’ancien idiome tudesque",
+    "FIN DE LA TABLE",
+    "Imp. A. DERSÉ 9, Rue Édouard-Jacques, Paris"
+  ],
+  "introduction": "Des vingt-cinq Lettres qui forment ce recueil, dix ont été publiées dans le Courrier français, vers la fin de 1820; les autres paraissent pour la première fois. Les nombreuses questions historiques traitées dans ces dernières se rapportent toutes, d’une manière directe, à deux chefs principaux: la formation de la nation française, et la révolution communale. J’ai cherché à déterminer le point précis où l’histoire de France succède à l’histoire des rois franks[1], et à marquer de ses véritables traits le plus grand mouvement social qui ait eu lieu depuis l’établissement du christianisme jusqu’à la révolution française. Quant aux dix Lettres anciennement publiées, elles ont, en général, pour objet de soumettre à un examen sévère plusieurs ouvrages sur l’histoire de France regardés alors comme classiques. J’ai besoin d’exposer en peu de mots les motifs qui m’ont décidé à reproduire presque textuellement ces morceaux de critique, malgré l’espèce d’anachronisme que présentent des jugements portés il y a sept ans sur notre manière d’écrire et d’envisager l’histoire.",
+  "passages": [
+    "Cette énergie de critique semblait promettre quelque chose; mais du Haillan, comme presque tous ceux qui, après lui, ont écrit notre histoire, avait plus de volonté que de talent. Dès les premières pages, sa passion d’imiter les Italiens et de faire des harangues lui fait violer, de la manière la plus bizarre, la vérité historique.",
+    "C’était le dimanche, et ce jour-là, l’Église, dans sa rigidité primitive, ne permettait aux fidèles de prendre aucune nourriture avant la messe. Mais les voyageurs, qui mouraient de faim, dirent à leur hôte: «Dieu nous pardonne, et sauf le respect dû à son saint jour, il faut que nous mangions quelque chose; car voici le quatrième jour que nous n’avons touché ni pain ni viande.» Le prêtre,",
+    "[215] Otho, Othe, dans le dialecte saxon, comme Odo, Ode, dans le dialecte franko-tudesque, signifiait riche. La terminaison en o appartient à la forme la plus ancienne. L’n dont on fait suivre ce nom est étrangère à la langue germanique. Autrefois on écrivait Othes pour le nominatif, et Othon pour les autres cas.",
+    "[288] Nemo de agrariis ingrediebatur in urbem... qui non incarceratus ad redemptionem cogeretur... (Guiberti de Novigent., de Vita sua, lib. III, apud ejusdem Opera omnia, ed. Luc d’Achery, 1651, p. 503.)",
+    "Le pouvoir, dont les empiétements successifs diminuèrent, à Reims, les prérogatives des magistrats civils élus par les citoyens, fut celui des archevêques. D’abord magistrats eux-mêmes et défenseurs de la cité[400], ils transformèrent, à la longue, cet office de patronage légal en une domination absolue, comme celle des seigneurs féodaux.",
+    "[486] Ad mandatum igitur legati, et rege imperante, fossata implentur; trecentæ domus turrales quæ in villa erant, et omnes muri circumquaque solo diruti coæquantur... (Gesta Ludovici VIII, apud Script. rer. gallic. et francic., t. XVII, p. 309.)"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

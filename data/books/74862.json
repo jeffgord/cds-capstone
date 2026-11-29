@@ -1,0 +1,72 @@
+{
+  "gutenberg_id": 74862,
+  "title": "Suuri lähetystö",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Nylander, John William, 1869-1949",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Ivalo, Santeri, 1866-1937",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2024-12-09",
+  "description": "\"Suuri lähetystö: Muistoja ja tuokiokuvia\" by John William Nylander is a historical account written in the late 19th century. This work reflects on a significant period in Finnish history, likely relating to political events and national identity, as it documents the experiences of Nylander, who was a member of a delegation from Tammisaari.  At the start of the narrative, Nylander reflects on the ominous atmosphere prevailing in Finland, following a critical declaration that threatened the nation's identity. He describes the waves of rumors and the palpable sense of dread among the citizens. The opening conveys strong emotions of loss and trepidation, with characters such as local politicians and ordinary people grappling with the implications of these changes. The author also sets the stage for the formation of a grand delegation aimed at addressing these challenges, suggesting a burgeoning activism among the Finnish populace. This beginning establishes the emotional and political stakes of Nylander’s journey, drawing readers into a poignant story about perseverance and national aspiration.",
+  "subjects": [
+    "History - Other"
+  ],
+  "topic_subjects": [
+    "Finland -- Foreign relations -- Russia",
+    "Russia -- Foreign relations -- Finland"
+  ],
+  "locc": [
+    "DK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/74862",
+  "table_of_contents": [
+    "Esipuhe",
+    "Huolettavia huhuja",
+    "Kun julistuskirja saapui Tammisaareen. Maan suru",
+    "Kuinka Suomen kansassa taas toivo syttyi",
+    "Matkalla Helsinkiin. Tapaan ensimmäiset edustajat",
+    "Vierasvarainen isäntä. Miten adressin allekirjoitukset",
+    "edustajilta koottiin",
+    "Ruunun puolesta. Teen juonnissa",
+    "Sunnuntaiaamun kävelyretki",
+    "Eräs varoitusmerkki",
+    "Kukkaismielenosotukset maalisk. 13 p:nä. Päivällisillä",
+    "uusmaalaisten ylioppilasten luona",
+    "Valmistava kokous",
+    "Lähetystön ensimmäinen suuri kokous",
+    "Onko kenraalikuvernöörille ilmoitus annettava",
+    "Pari lähetystön johtajaa",
+    "Äkki päätös",
+    "Matkalla Pietariin",
+    "Ensi päivämme Pietarissa. Hieno kortteeripaikka",
+    "Vastauksia ja pettyneitä toiveita",
+    "Kodikas asunto. Hiukan Iisakinkirkosta",
+    "Odottamaton lähtö",
+    "Kotimatkalla",
+    "Jäähyväisjuhla",
+    "Lähetystön viimeinen kokous. Ero",
+    "Taas kotona Tammisaaressa",
+    "Adressi",
+    "Lähetystön jäsenten luettelo"
+  ],
+  "introduction": "Nämä lehdet eivät esiinny sillä vaatimuksella, että muodostaisivat suuren lähetystön täydellisen historian, ne ovat, kuten jo nimilehtikin osottaa, ainoastaan persoonallisia muistoja äsken kuluneilta, tapausrikkailta, surullisilta, mutta myöskin erittäin mieltäkiinnittäviltä ajoilta.\n\nLähinnä olen lehtiseni kirjoittanut kiitokseksi sille kunnalle, joka luottamuksella valitsi minut valtuutetukseen lähetystöön. Jos ne sen lisäksi voisivat innostuttaa jonkun näihin asti välinpitämättömän myötätuntoiseksi syrjäisen kansamme hiljaiselle, aseettomalle taistelulle kateutta, pilkkaa ja pahoja aikeita vastaan, silloin ne eivät olisi pudonneet siemeninä hankeen, silloin olisivat nekin pieneltä osaltaan edistäneet isänmaan kallista asiaa.\n\n«Vastaiset tapaukset luovat varjon ympärilleen«, sanoo englantilainen sananlasku. Ja kahdellakin tavalla loi helmik. 15 p:n hallayö taikka toisin sanoen tuo niin kuuluisa armollinen julistuskirja varjonsa rauhallisiin maaseutuihimme. Se levisi synkkänä sumuna yli koko maan ja sen sumun koskesta kuumotti kummituksia. Ei hirmuvallan verenpunertavia kummituksia, vaan hädän ja surun ja kurjain aikojen hallavankalpeita kuvia. Eikä ne kuvat huhun siivillä lennellen kertoneet murhista, väkivallasta eikä maanpakolaisuudesta, vaan nuo surumieliset, synkät äänet kuiskivat hyytävän usvan keskeltä, että Suomi ei enää jäisi suomalaiseksi. Mistä lensivät nämä huhut, oliko niissä perää?\n\nEi kenkään rauhaisella kotikulmallani sitä tiennyt. Kuka ne toi? Sanomalehdetkö? Kenties oli joku rivien välitse lukenut jotakin salaperäistä noista usein uudistuvista uutisista: «Lehti on myöhästynyt painoesteen takia« taikka noista omituisista — — —, jotka huolellinen painoasiamies usein asetteli pääkirjoituksen keskelle. Kenties toi meille huhun kunnianarvoinen valtiopäivämiehemme, joka aina, kun pikimmältään käväsi kotonaan pääkaupungista, näytti yhä umpimielisemmältä ja yhä kumarammalta. Painoiko häntä ainoastaan sääli sitä kansamme nuorisoa kohtaan, joka hänen ja muiden esittämistä järkisyistä huolimatta lähetettäisiin tuon suuren, vieraan maan harjoituskentille? En tiedä, — vaan kuulin hänen kerran kotiintullessaan sanovan ijäkkäälle ystävälleen, hänen kättään puristaessaan: «Terveiset haudasta.«",
+  "passages": [
+    "«Helppoa kai olisi nyt julistuskirjan nojalla säätää valtion paloviinamonopooli meillekin, samanlaiseksi turmioksi kuin se koitui Itämeren maakunnille«, virkkoi isäntä, — ja taas oltiin päivän polttavissa kysymyksissä.",
+    "«Koko maailma on näkevä, että olemme rauhaarakastava kansa. Missä koko maan päällä hajaantuisi kansanjoukko sillä tavoin kuin nyt tämä tästä?«",
+    "Kello oli lähes yhdeksän, ennenkuin kokous päättyi ja vielä kauan jatkettiin väittelyä pikkupöytäin ääressä ravintolahuoneessa, jossa nautittiin teetä ja voileipiä ja vanhat herrat tekivät iltatotinsa ja siinä levähdellen kokosivat ajatuksiaan.",
+    "Kansa, joka maantiepuomin takana odotti junan ohimenemistä, ei enää ollut meidän suomalaista kansaamme. Miehillä oli pitkä, vanukkeinen tukka ja tuuhea, takkuinen parta; pukuna oli repaleisia, ruskeita, sanomattoman likaisia turkkeja ja nahkareunaisia lakkeja.",
+    "«Niin, mainio meidän on täällä olla«, virkkoi Brunström, seivästäen perunan kahveliinsa, «ja huokea. Talonväki ei tahdo maksua muusta kuin ruoasta.«\n\nKyökistä kuului kahvikuppien kolinaa ja kohta kun aamiainen oli päättynyt toi emäntä tarjottimen sisään; hyvää, tuoksuvaa kahvia vaaleanpunaisissa kupeissa, ja leipää lisäksi.",
+    "Lähetystön puolesta kiittivät nyt pastori Bäck ja kapteeni Sundman, kokousten puheenjohtaja, isäntiä ja emäntiä. Vaan vielä ei ollut juhla lopussa."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

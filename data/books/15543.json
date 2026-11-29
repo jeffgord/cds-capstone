@@ -1,0 +1,51 @@
+{
+  "gutenberg_id": 15543,
+  "title": "D'Alembert",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Bertrand, Joseph, 1822-1900",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2005-04-04",
+  "description": "\"D'Alembert\" by Joseph Bertrand is a historical account written in the late 19th century. The work delves into the life and contributions of Jean d'Alembert, a prominent figure in the field of mathematics and philosophy during the Enlightenment. The text not only highlights his scientific achievements but also explores his personal struggles and relationships, providing readers with a comprehensive look at the life of this influential thinker.  The opening of the work introduces d'Alembert's early life, detailing his abandonment shortly after birth and subsequent upbringing. His mother placed him in the care of a wet nurse, while his father was a military officer unaware of his existence. As the narrative progresses, it showcases d'Alembert's intellectual development, his education at a prestigious college, and the early influences that shaped his character. The text hints at the challenges he faced throughout his life, from his beginnings as an abandoned child to his eventual rise as a celebrated member of the scientific community, emphasizing the resilience and determination that defined him.",
+  "subjects": [
+    "FR Biographie, Mémoires, Journal intime, Correspondance",
+    "Biographies",
+    "History - Modern (1750+)",
+    "Mathematics",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Alembert, Jean Le Rond d', 1717-1783",
+    "Authors, French -- 18th century -- Biography"
+  ],
+  "locc": [
+    "B"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/15543",
+  "table_of_contents": [
+    "L'enfance de d'Alembert",
+    "D'Alembert et l'Académie des sciences",
+    "D'Alembert et l'Encyclopédie",
+    "D'Alembert et l'Académie française",
+    "D'Alembert et la suppression des jésuites",
+    "D'Alembert et Frédéric",
+    "D'Alembert et mademoiselle de Lespinasse",
+    "Deux portraits"
+  ],
+  "introduction": null,
+  "passages": [
+    "La promotion de Lemonnier laissait vacante une place d'adjoint: d'Alembert la demanda. L'Académie nomma l'abbé de Gua. Vaincu une troisième fois par l'astronome Lacaille, le jeune candidat fut enfin nommé, le 17 mars 1742, adjoint pour la section d'astronomie. Il était âgé de vingt-quatre ans.",
+    "Voltaire n'a pas même remarqué le géomètre; le nom de Lagrange dans ses lettres n'est pas prononcé. On l'aurait bien surpris en lui prédisant que ce jeune homme insignifiant, qui le trouvait curieux à voir, occuperait dans l'histoire de l'esprit humain une place plus haute sinon plus grande que la sienne.",
+    "Voltaire était arrivé à Lyon le 15 novembre 1754, avec l'intention de s'y établir. La tradition rapporte même qu'il devait fixer sa résidence sur les bords de la Saône, près de l'île Barbe.",
+    "Les jésuites sont irréprochables dans leurs moeurs, fidèles à leurs voeux, laborieux dans leurs études et dévoués à la tâche qui leur est confiée. On a bien fait cependant de les supprimer. On ferait mieux encore de supprimer leurs ennemis les jansénistes et avec eux tous les ordres religieux.",
+    "En prévenant d'Alembert des dangers qu'il connaissait bien, Voltaire n'avait aucun tort. La main gantée de velours que Frédéric tendait gracieusement à d'Alembert pouvait égratigner les imprudents et broyer les ingrats. L'amitié de Frédéric n'était pas banale, et s'il respectait les génies sublimes, c'étaient ceux que lui-même jugeait tels.",
+    "«Si vous êtes amoureux, dites-vous, restez à Paris. A propos de quoi me supposez-vous l'amour en tête? Je n'ai pas ce bonheur ou ce malheur-là. J'imagine bien qui peut vous avoir écrit cette impertinence et à propos de quoi; mais il vaut mieux qu'on vous écrive que je suis amoureux que si l'on vous écrivait des faussetés plus atroces dont on est bien capable. On n'a voulu que me rendre ridicule.»"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

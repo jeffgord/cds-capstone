@@ -1,0 +1,40 @@
+{
+  "gutenberg_id": 25783,
+  "title": "Experimentelle Untersuchungen über die Frage »Ist die Furcht vor Krankheitsübertragung durch das Telephon berechtigt«?",
+  "subtitle": "Inaugural-Dissertation zur Erlangung der Doktorwürde in der Medizin, Chirurgie und Geburtshülfe der Hohen Medizinischen Fakultät der Königlichen Universität Greifswald",
+  "contributors": [
+    {
+      "name": "Weiss, Carl, 1887-",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2008-06-14",
+  "description": "\"Experimentelle Untersuchungen über die Frage »Ist die Furcht vor Krankheitsübertragung durch das Telephon berechtigt«?\" by Carl Weiss is a scientific publication written in the early 20th century. This work discusses the potential health risks associated with using telephones, particularly concerns regarding the transmission of infectious diseases via the device. It comprehensively analyzes various bacteriological studies to address public fears of contagion through telephone use.  In his investigation, Weiss conducts a series of experiments examining the presence and pathogenicity of microorganisms found on telephones in Greifswald. He meticulously describes the bacteria identified, their colonies, and the outcomes from using laboratory animals in tests to assess whether these bacteria could cause disease. The results of Weiss's studies suggest that the risk of infection through telephone use is minimal, dispelling prevalent fears and advocating for proper hygiene rather than unnecessary disinfection. Ultimately, the work offers a detailed and empirical conclusion that highlights the lack of justification for the societal anxieties regarding disease transmission through telephonic communication.",
+  "subjects": [
+    "Microbiology",
+    "Science - Biology",
+    "Health & Medicine"
+  ],
+  "topic_subjects": [
+    "Thesis (Ph. D.)",
+    "Microbiology"
+  ],
+  "locc": [
+    "QR"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/25783",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Speziell bezüglich der Ansteckungsmöglichkeit mit Tuberkelbazillen hat der Londoner Bakteriologe Dr. Spitta eingehende Untersuchungen mit dem Fernsprecher angestellt. Es wurden Fernsprechapparate in Krankensälen angebracht, wo sie ausschließlich von Lungenkranken benutzt wurden. Während der Dauer eines ganzen Jahres hat man die Apparate weder gereinigt noch desinfiziert.",
+    "Von 10 derartigen Versuchen sind 9 vollkommen negativ ausgefallen, negativ insbesondere auch die Trompetenversuche, bei denen das Telephon so heftig in Schwingungen versetzt worden war, wie es bei gewöhnlichem Gebrauch garnicht vorkommt.",
+    "Je zwei Platinösen wurden auf Agar-Agarplatten verimpft und von diesen die eine bei Zimmertemperatur, die andere im Brutschrank bei 37° aufbewahrt und 14 Tage lang beobachtet.",
+    "Die Konsistenz der Kolonieen ist durchweg weich, das Material für die Untersuchungen ist mit der Platinöse stets leicht zu entnehmen.",
+    "Weiterhin sind plumpe Gram positive Kurzstäbchen nachzuweisen in großen, gelblichgrauen, glänzenden, glattrandigen, runden Kolonieen mit concentrischen Ringen. Die Stäbchen aus diesen Kolonieen liegen meist paarweise aneinander.",
+    "Auf jeder Platte wachsen ferner im Durchschnitt 2 bis 3 Kolonieen von Schimmelpilzen. Sie waren leicht mit schwacher Vergrößerung an ihren Hyphen als Mukor, Aspergillus, Penizillium und Oidiumarten zu differenzieren."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

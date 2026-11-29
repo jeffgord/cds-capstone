@@ -1,0 +1,48 @@
+{
+  "gutenberg_id": 72414,
+  "title": "Histoire du Bas-Empire. Tome 01",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Le Beau, Charles, 1701-1778",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Saint-Martin, J. (Jean), 1791-1832",
+      "role": "Editor",
+      "order": 2
+    }
+  ],
+  "language": "fr",
+  "issued": "2023-12-14",
+  "description": "\"Histoire du Bas-Empire. Tome 01\" by Charles Le Beau is a historical account written in the early 19th century. This work delves into the history of the Eastern Roman Empire, also known as the Byzantine Empire, exploring its decline and the significant events leading to its fall. The topics covered include political developments, historical figures, and the socio-political conditions that defined the era.  The opening of the text introduces the author's intention to chronicle the history of Constantinople and its successors, beginning from a time of relative strength to their eventual downfall under Ottoman conquest. It highlights the complexity of the empire's governance, the challenges posed by both internal strife and external threats from various barbarian groups, and the varying character of emperors like Dioclétien and Galérius. Set against the backdrop of religious transformations, particularly the rise of Christianity, the narrative establishes a framework for understanding the intricate dynamics that led to the ultimate decline of one of history's most influential empires.",
+  "subjects": [
+    "History - European",
+    "History - Ancient",
+    "History - Medieval/Middle Ages"
+  ],
+  "topic_subjects": [
+    "Byzantine Empire -- History"
+  ],
+  "locc": [
+    "DF"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/72414",
+  "table_of_contents": [
+    "CONTENUES",
+    "DANS LE TOME PREMIER",
+    "DE L'HISTOIRE DU BAS-EMPIRE"
+  ],
+  "introduction": "L'Histoire romaine, commencée par Rollin et achevée par Crevier; l'Histoire des Empereurs, composée par ce dernier, et qui n'est réellement qu'une continuation du travail entrepris par Rollin; et l'Histoire du Bas-Empire, de Lebeau, terminée par Ameilhon, seront toujours, malgré les jugements très-divers qu'on a pu en porter, trois ouvrages recommandables et propres à honorer la littérature française. Ils ne brillent pas toujours et partout par les mêmes qualités, mais on ne peut leur refuser un mérite assez rare dans les grandes compilations: c'est d'offrir le recueil le plus complet, et en même temps le plus clair et le plus méthodique, de tous les renseignements que les auteurs anciens nous ont transmis sur l'histoire du peuple-roi, dont le nom et les souvenirs remplissaient encore le monde à l'époque même où son empire avait depuis long-temps cessé d'être redoutable.\n\nL'Histoire romaine et celle des Empereurs sont encore parmi nous les seuls livres que l'on puisse consulter pour ce qui concerne cette partie de l'histoire ancienne jusqu'au temps de Constantin. Il n'est guère probable que de nouveaux ouvrages les fassent oublier. On y trouve tout ce que l'antiquité nous a laissé, et on y prend une idée plus juste de la liaison des faits et de la succession des événements, qu'on ne pourrait le faire en lisant les auteurs originaux eux-mêmes. Rollin et Crevier ont mis à profit toutes les observations publiées avant eux par les savants modernes; les découvertes plus récentes et les travaux scientifiques publiés de nos jours ajouteraient peu de choses à leurs recherches.",
+  "passages": [
+    "Galérius avait donné le consulat de cette année à Sévère et à Maximin: le premier n'avait pas été reconnu dans les états de Maxence, qui avait nommé son père consul pour la neuvième fois: et Maximien, en donnant à Constantin la qualité d'Auguste, l'avait fait consul avec lui, sans s'embarrasser du titre de Maximin.",
+    "[Note 19: L'année macédonienne julienne, en usage dans toute l'Asie-Mineure et à ce qu'il paraît dans la province de Macédoine, commençait le 24 septembre; il est probable, sans aller plus loin, que c'est de là que vint l'usage de commencer à la même époque les années de l'indiction.--S.-M.]",
+    "[Note 29: Le texte de cette loi ne présente cependant aucune ambiguité. Propter Crispi et Helenæ partum omnibus indulgemus. On ne voit pas d'ailleurs pourquoi Crispus n'aurait pas eu pour femme une princesse nommée Hélène, dont il ne serait pas resté d'autre souvenir que cette loi.--S.-M.]",
+    "Le concile aurait bien souhaité terminer toutes les disputes qui agitaient l'église. Il traita Mélétius avec plus d'indulgence qu'Arius: il lui laissa le nom et la dignité d'évêque, mais il lui ôta les ordinations.",
+    "L'empereur la passa à Constantinople jusqu'au mois de novembre: il fit alors en Mésie un voyage dont on ignore le sujet. Le repos que lui procurait la paix fut troublé par des fléaux plus terribles que la guerre. Salamine, dans l'île de Cypre, fut renversée par un tremblement de terre, et quantité d'habitants périrent dans ses ruines.",
+    "La mort du jeune Delmatius et de son frère Hanniballianus troublait l'ordre établi par Constantin dans sa succession. La Thrace, la Macédoine, l'Achaïe, c'est-à-dire, la Grèce, qu'il avait données à Delmatius; la petite Arménie, le Pont et la Cappadoce, qui composaient le royaume d'Hanniballianus, restaient à distribuer entre les trois empereurs."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

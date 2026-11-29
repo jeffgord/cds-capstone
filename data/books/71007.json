@@ -1,0 +1,58 @@
+{
+  "gutenberg_id": 71007,
+  "title": "Kesämatkoilla kanootissa",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Ramsay, August, 1859-1943",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Suppanen, Aatto, 1855-1898",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2023-06-21",
+  "description": "\"Kesämatkoilla kanootissa\" by August Ramsay is a travelogue written in the late 19th century. This book chronicles the author's canoeing journeys through the scenic waterways of Finland, particularly focusing on the experiences and reflections of the adventurers as they navigate the beautiful but sometimes challenging landscapes. The narrative captures the essence of freedom and exploration felt by the characters as they engage with nature.  The opening of the book introduces us to the author's excitement about embarking on a canoeing trip after a long academic year. He sets off with friends, describing the initial challenges of their journey, including a boat leak that forces them to take a detour. They reach the picturesque Puumala, where they repair their canoe and immerse themselves in the tranquility of the Finnish lakes. The sense of adventure is palpable as they paddle through serene waters, taking in the summer beauty around them. This opening segment effectively establishes the book's theme of adventure, the joys of outdoor life, and the camaraderie shared among travelers.",
+  "subjects": [
+    "Adventure",
+    "Travel Writing"
+  ],
+  "topic_subjects": [
+    "Finland -- Description and travel",
+    "Canoes and canoeing"
+  ],
+  "locc": [
+    "DK"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/71007",
+  "table_of_contents": [
+    "Alkusanat",
+    "Matkalla",
+    "Saimaalla",
+    "Saimaalta Päijänteelle",
+    "Kymin uittoväylä",
+    "Ätsäristä ja Viiroilta Poriin",
+    "Vuoksella",
+    "Nevalla",
+    "Ohjeita ja neuvoja",
+    "Kanootti-matkoja Suomessa",
+    "Kanootin rakennus",
+    "Varustautuminen pitkälle matkalle",
+    "Yleisiä ohjeita"
+  ],
+  "introduction": "Jo siitä on muutamia vuosia, kuin minä tein ensimmäisen pitkän matkani kanootilla. Sitä ennen olin ollut innokas astuskelija ja kesäaikoina kuljeksinut, laukku seljässä, ympäri maita. Nyt olin oppinut tuntemaan matkailijalle uuden kulkuneuvon, ja se on joka vuosi houkutellut minua uusille matkoille.\n\nKanootilla pitää Sisä-Suomessa matkustella. Kanoottimatkailija määrää vapaasti retkensä, pitämättä lukua tavallisista kulkuteistä, ja jos hän tahtoo poiketa maamatkalle, jätetään vene rannalle, jossa se palatessa on valmiina kantamaan häntä edelleen, taikka myöskin saattaa sen edeltä päin lähettää seuraavan matkan alkupäähän. Hän nauttii kaikkia jalkaisin matkustajan etuja eikä kuitenkaan ole kahlehdittu maahan.\n\nKanootilla! Mutta sehän on vaarallista, sitä paitsi vielä väsyttävää, epämukavaa j.n.e. Niin, vastaväitteitä tosiaankin on paljo suunnitellessa kanoottimatkaa. Ehkäpä sen tähden muutamat kuvaelmat kanoottielämästä voisivat haihduttaa tuota epäluuloa ja jonkun verran innostuttaa koettelemaan tätä vaarallista kulkua sekä olla ohjeena varustautuessa.\n\nKuvaukset, vähäksi osaksi ennen julaistuja Sporten nimisessä aikakauskirjassa ja Matkailijayhdistyksen 1888 vuoden vuosikirjassa, eivät ole saadut varsinaisilta urheiluretkiltä, joilla nopeus tai hyvät tulokset ovat tarkoituksena. Soutu on ollut ainoastaan kulun välittimenä, soutaja oikeana matkailijana, joka on malttanut rauhassa nauttia kaikkea, kuin on sattunut eteen, ja levätessään katsella seutuja, joissa on käynyt. Matkan huviin nähden ovat siis voimat olleet vähempi-arvoiset kuin avoin mieli ja kevyt sydän. Kanootti on tullut kulkuneuvoksi matkailijalle, yhtä hyvin naiselle kuin miehellekin.",
+  "passages": [
+    "Aamun viileydessä käy soutu helposti. Viimeisestä pysähdyspaikasta mieleen tarttuneet havainnot antavat puheen ainetta. Tasaisessa tahdissa luistavat kanootit rinnakkain, ja kohta on ensimmäinen peninkulma kuljettuna. Päivä kuluu edelleen, aurinko paahtaa yhä kuumemmin, vieno aamutuuli kuolee pois, airot liikkuvat yhä harvempaan ja säännöttömämmin, puhelu lakkaa ja kanootit hajautuvat.",
+    "Tämän urhotyön ilo tarvittiinkin korvaamaan vähän ennen tapahtunutta vastoinkäymistä. Eräs hyväntahtoinen soutaja oli näyttänyt meille oikotien, mutta se veikin meidät lahden pohjaan, jossa maa oli edessä. Kääntyminen takaisin olisi tuottanut meille peninkulman pituisen kierroksen niemen ympäri.",
+    "Kaikista vastuksista huolimatta saatoimme kuitenkin olla varsin iloiset, että olimme valinneet Ätsärin lähtöpaikaksi. Kiemurteleva kulkuväylä tarjosi alinomaa katseltavaksi vaihtelevia maisemia; täällä meillä ei ollut Saimaan yksitoikkoisia metsärantoja, ympärillämme näkyi viljavia vainioita ja vauraita taloja.",
+    "Pienemmistä koskisia olimme päässeet ja tulimme pitkälle, polvikkaalle Merstolankoskelle. Perin pohjin punnittuamme asemaa kävimme taas kanootteihimme. Tosin rannalta vanha mies meille varoittaen huuteli, mutta kohta kohina sotki ukon sanat, arpa oli heitetty. Seuraavana silmänräpäyksenä olimme jo keskellä pyörteitä.",
+    "Vuoksen matka oli vienyt meitä pitkin jokea Käkisalmeen, jossa nousimme ensimmäiseen Pietariin menevään Laatokan höyrylaivaan. Lähtö tapahtui illalla; kello 4 seuraavana aamuna ajettiin meidät ylös valmistautumaan lähiöön laivasta. Me lähestyimme Slyyssinää ja aikomuksemme oli laskea sieltä kanootilla alas Nevaa myöten.",
+    "Matkailija katsoo myöskin rahavaroja. Jos jokin kulkuneuvo on saatavana ilman suurta rahan uhrausta, vasta sitte voi se tulla käytetyksi suuremmassa määrässä. Tältäkin kannalta katsoen, joka ei suinkaan ole mitätön, kilpailee kangaskanootti hyvällä menestyksellä puukanootin kanssa. Kangaskanootti saadaan muutamilla kymmenillä markoilla, vaan kelvollinen puukanootti maksaa monta vertaa enemmän."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

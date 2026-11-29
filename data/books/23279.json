@@ -1,0 +1,81 @@
+{
+  "gutenberg_id": 23279,
+  "title": "La mer",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Michelet, Jules, 1798-1874",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2007-11-01",
+  "description": "\"La mer\" by Jules Michelet is a scientific publication written in the mid-19th century. The work delves into the multifaceted nature of the ocean, exploring its beauty, power, and the myriad ways it influences humanity and the natural world. Through poetic and vivid descriptions, Michelet examines various aspects of the sea, from its depths and tempests to its role in shaping both geography and culture.  The opening of the book sets the tone for this exploration, presenting the sea as a profound and daunting force. Michelet begins with the perspective of a seasoned Dutch sailor, who expresses the inherent fear that the ocean evokes in anyone unfamiliar with its vastness. He describes the shoreline and the transition from land to sea, highlighting the unsettling beauty of the waves and the intimidating silence of the deep. Through evocative imagery, he captures the psychological impact of the sea on both humans and animals, suggesting a complex relationship marked by both reverence and trepidation. As the narrative unfolds, it becomes clear that Michelet aims not only to observe the sea but also to understand its essence and significance within the broader context of existence.",
+  "subjects": [
+    "FR Sciences et Techniques",
+    "Science - Earth/Agricultural/Farming"
+  ],
+  "topic_subjects": [
+    "Natural history",
+    "Ocean"
+  ],
+  "locc": [
+    "GC",
+    "QH"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/23279",
+  "table_of_contents": [
+    "LIVRE Ier.--UN REGARD SUR LES MERS",
+    "La mer vue du rivage",
+    "Plages, grèves et falaises",
+    "Plages, grèves et falaises (suite)",
+    "Cercle des eaux, cercles de feux. Fleuves de la mer",
+    "Le pouls de la mer",
+    "Les tempêtes",
+    "La tempête d'octobre",
+    "Les phares",
+    "LA GENÈSE DE LA MER",
+    "Fécondité",
+    "La mer de lait",
+    "L'atome",
+    "Fleur de sang",
+    "Les faiseurs de mondes",
+    "Fille des mers",
+    "Le piqueur de pierres",
+    "Coquilles, nacre, perles",
+    "L'écumeur de mer (poulpe, etc.)",
+    "Crustacés. La guerre et l'intrigue",
+    "Le poisson",
+    "La baleine",
+    "Les sirènes",
+    "CONQUÊTE DE LA MER",
+    "Le harpon",
+    "Découverte des trois océans",
+    "La loi des tempêtes",
+    "Les mers des pôles",
+    "La guerre aux races de la mer",
+    "Le droit de la mer",
+    "LA RENAISSANCE PAR LA MER",
+    "L'origine des bains de mer",
+    "Choix du rivage",
+    "L'habitation",
+    "Première aspiration de la mer",
+    "Bains.--Renaissance de la beauté",
+    "La renaissance du cœur et de la fraternité",
+    "Vita nuova des nations",
+    "NOTES",
+    "FIN DE LA TABLE"
+  ],
+  "introduction": null,
+  "passages": [
+    "De sa nature, elle est généralement régulière, soumise à de grands mouvements uniformes, périodiques. Les tempêtes sont des violences passagères que lui font les vents, les forces électriques ou certaines crises violentes d'évaporation. Ce sont des accidents qui se passent à la surface, et qui ne révèlent nullement la vraie, la mystérieuse personnalité de la mer.",
+    "Regardez au fond d'une source, vous ne voyez rien d'abord; puis, vous distinguez des gouttes un peu troubles. Avec une bonne lunette, ce trouble est un petit nuage, gélatineux, ou floconneux. Au microscope, ce flocon devient multiple, comme un groupe de filaments, de petits cheveux. On croit qu'ils sont mille fois plus fins que le plus fin cheveu de femme.",
+    "Toutes ces belles, à l'envi flottant sur le vert miroir dans leurs couleurs gaies et douces, dans les mille attraits d'une coquetterie enfantine et qui s'ignore, ont embarrassé la science, qui, pour leur trouver des noms, a dû appeler à son secours et les reines de l'histoire et les déesses de la mythologie.",
+    "Autre liberté du poisson. Nombre d'espèces (saumons, aloses, anguilles, esturgeons, etc.) supportent également l'eau douce et l'eau de mer, alternent, et régulièrement vont de l'une à l'autre. Plusieurs familles de poissons ont des espèces marines et d'autres fluviatiles (exemples, les raies, les bars).",
+    "On sait que, sur trois vaisseaux, les Pinçon en fournirent deux et les menèrent eux-mêmes. Ils allèrent en avant. L'un d'eux, il est vrai, se trompa; mais les autres, François Pinçon et son jeune frère Vincent, pilote du vaisseau la Nina, firent signe à Colomb qu'il devait les suivre au sud-ouest (12 octobre 1492).",
+    "La mer, qui commença la vie sur ce globe, en serait encore la bienfaisante nourrice, si l'homme savait seulement respecter l'ordre qui y règne et s'abstenait de le troubler."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

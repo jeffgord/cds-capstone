@@ -1,0 +1,56 @@
+{
+  "gutenberg_id": 20930,
+  "title": "Cosmografía",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Guillemin, Amédée, 1826-1893",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2007-03-29",
+  "description": "\"Cosmografía\" by Amédée Guillemin is a scientific publication written in the late 19th century. The work examines the nature, structure, and movements of celestial bodies, including the Earth, Moon, and stars, providing insights into the foundational principles of cosmography. It serves both as an educational resource on astronomical phenomena and a study of how these celestial aspects interact with our understanding of the world.  The opening of the book introduces cosmography as the study of various celestial bodies and their movements. It describes the diurnal movement of the heavens, noting the apparent motions of the sun, moon, and stars as observed from Earth. The text highlights the significance of perceiving the Earth as a celestial body in motion, detailing aspects such as the fixed positions of stars, the concept of planets, and the nature of day and night. The author emphasizes that our understanding of these movements leads to the recognition of the Earth's spherical nature and its place within the universe, setting a foundation for the topics that will be further explored throughout the publication.",
+  "subjects": [
+    "Astronomy",
+    "Science - Earth/Agricultural/Farming"
+  ],
+  "topic_subjects": [
+    "Stars",
+    "Solar system"
+  ],
+  "locc": [
+    "QB"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/20930",
+  "table_of_contents": [
+    "MOVIMIENTO DIURNO DEL CIELO",
+    "LA TIERRA",
+    "La Tierra es redonda",
+    "La Tierra gira sobre si misma",
+    "Dimensiones De la Tierra",
+    "Movimiento de translación de la Tierra alrededor del Sol",
+    "Órbita de la Tierra",
+    "Los días y las noches",
+    "Las estaciones",
+    "LA LUNA",
+    "Fases de la Luna, etc",
+    "Eclipses de Sol y de Luna",
+    "EL SOL",
+    "LOS PLANETAS",
+    "LOS COMETAS",
+    "LAS ESTRELLAS"
+  ],
+  "introduction": null,
+  "passages": [
+    "Pues bien, el plano vertical que la contiene es el meridiano ó apenas se diferencia de éste. Desde este momento, la dirección de la meridiana es conocida, pues se tiene el punto cardinal norte por la parte de la estrella, y el punto sur en la dirección opuesta. La línea que corta la meridiana formando ángulos rectos, dará á la derecha del norte el punto este y á la izquierda el oeste.",
+    "Así es que se ha considerado suficiente medir una parte del meridiano, lo que se llama un grado, que es, como lo enseña la geometría, la 360ª parte de toda circunferencia. Una vez conocida la longitud del grado, se deduce de ese dato, por medio de una sencilla multiplicación, la de la circunferencia entera, y, por tanto, del meridiano. Tomemos un ejemplo.",
+    "En ese día, el astro sale por el punto preciso del horizonte oriental que marca el este, y después describe un semi-círculo, que es la mitad del ecuador celeste, para ir á ponerse precisamente por el oeste. La otra mitad de la circunferencia es descrita por el Sol debajo del horizonte, durante la noche.",
+    "Entre estas dos épocas, el calor recibido por el globo varía, á medida que cambian las distancias del Sol á la Tierra. Como el eje mayor de la órbita divide la curva en dos partes iguales recorridas en el mismo tiempo por el planeta, resulta que éste recibe del sol cantidades de calor iguales durante cada una de esas mitades de año.",
+    "Ahora es posible darse cuenta de la razón que ha hecho dar su nombre al plano de la Eclíptica ó de la órbita terrestre. Los eclipses no son posibles más que cuando la Luna pasa por este plano.",
+    "=74. Distancia de los Planetas al Sol.=--He aquí las distancias medias de los 8 planetas principales al Sol, representadas primero tomando por unidad la de la Tierra, y luego en millones de kilómetros:\n\n=78. Duración de las revoluciones de los Planetas.=--Las duraciones de las revoluciones en días y años de la Tierra son las siguientes:"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

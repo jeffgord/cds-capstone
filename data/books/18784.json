@@ -1,0 +1,42 @@
+{
+  "gutenberg_id": 18784,
+  "title": "Itinerario de Buenos Aires a Cordoba",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Sourryère de Souillac, José, 1750-1820",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "es",
+  "issued": "2006-07-08",
+  "description": "\"Itinerario de Buenos Aires a Cordoba\" by José Sourryère de Souillac is a geographical account written in the early 19th century. This work serves as an early exploration and surveying document, detailing the routes and notable geographical observations made by the author as he traveled from Buenos Aires to Córdoba. The likely topic of the book revolves around the geographic and astronomical observations of the regions in Argentina, providing valuable information about the country's landscape at that time.  In this detailed itinerary, Sourryère de Souillac notes various landmarks, rivers, and geographical challenges encountered during his journey. He meticulously records measurements of latitude and observations of natural features, offering insights into the terrain he traverses. The itinerary is presented in a systematic manner, beginning with the latitude of Buenos Aires and progressing through descriptions of rivers, posts, and towns, culminating in his arrival in Córdoba. The work emphasizes the practicalities of travel in 18th-century Argentina while also shedding light on the natural resources, fauna, and flora of the landscapes he describes, making it a significant contribution to early Argentine geography.",
+  "subjects": [
+    "Argentina",
+    "Travel Writing",
+    "History - Early Modern (c. 1450-1750)",
+    "Environmental Issues"
+  ],
+  "topic_subjects": [
+    "Argentina -- Discovery and exploration",
+    "Buenos Aires (Argentina : Province) -- Description and travel",
+    "Córdoba (Argentina : Province) -- Description and travel"
+  ],
+  "locc": [
+    "F2801"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/18784",
+  "table_of_contents": [],
+  "introduction": "Este ensayo debe mirarse con indulgencia, por ser el programa de una obra mas estensa, que emprendió el autor cuando fué á incorporarse á la Tercera Division de límites, de la que era el primer astrónomo. Su espíritu metódico y laborioso le habia acostumbrado á no descuidar ningun detalle, y á registrarlos con fidelidad en sus libros de memoria. Hacia lo que Rousseau recomendaba á su Emilio, y lo que un escritor moderno[1] quisiera que todos hiciesen, considerándolo como un instrumento general de educacion y perfeccionamiento.\n\nLos mayores defectos de este trabajo son de haber quedado incompleto, y de tratar de la parte mas conocida de las provincias argentinas. Ignoramos si el autor lo continuó hasta Santa Cruz de la Sierra: el cuaderno original de que nos hemos valido no contiene mas de lo que hemos publicado, y nos parece probable que sea todo cuanto existe de este itinerario.",
+  "passages": [
+    "[Nota 2: Observations sur la carte itinéraire des Romains, appelée communément Carte de Peutinger. En el V. tomo de las Memorias del Instituto de Francia.]",
+    "NOTA.--Esta latitud es mayor que la del Teniente de navio de la Real Armada, D. Rosendo Rico Negron, de 3 segundos; lo cual hace muy poco en la práctica de la náutica.\n\nLa refraccion la he tomado de la tabla que trae Magallanes para las alturas de los astros, dentro y fuera de los trópicos.",
+    "De Lujan á la estancia de D. Pedro José Piñeiro hay 15 leguas: esta estancia queda al O 27° NO.\n\nAl salir de la Villa de Lujan se encuentra un rio que lleva su nombre, con una puente de madera, que tiene 31 pasos de largo, y 10 de ancho.\n\nDe la estancia de D. Pedro José Piñeiro al paso del Rio de Arrecifes hay 5 leguas, que corre al O 6° NO.",
+    "Al amanecer pasé el Saladillo, cuyo fondo alcanzaba la cincha del caballo, y su anchura era de 48 pasos del caballo, su agua muy salada por causarlo la sierra de donde nace. A la media legua encontré el Fuerte del Saladillo, el cual es un cuadrado de estacas con sus cuatro baluartes terraplenados, sobre esto un tragante, y en él un cañon: tiene su foso con otras cortaduras que han formado de",
+    "Distante una legua del paso, y á una cuadra y media del rio, hácia el NE, se halla una laguna de nueve varas de profundidad, y 50 ó 60 de ancho, casi circular, con infinito pescado.",
+    "Segun se vé en la operacion, se deduce que, tomando un medio entre las expresadas cuatro observaciones, resulta la verdadera latitud de Córdoba, y asi se debe obrar siempre.\n\nNOTA.--Esta es la declinacion que me ha servido para la observacion de Arturo, que se hizo el dia 1 de Julio de este año; y así bajo el mismo sistema y elementos he procedido en las demas operaciones de esta especie."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

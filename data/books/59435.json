@@ -1,0 +1,46 @@
+{
+  "gutenberg_id": 59435,
+  "title": "Phaidros",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Plato, 428? BCE-348? BCE",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Lehmuskoski, Niilo, 1888-1948",
+      "role": "Illustrator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2019-05-04",
+  "description": "\"Phaidros\" by Plato is a dialogue written around 370 BC. Socrates and Phaedrus meet outside Athens to discuss a speech about love. Their conversation spirals into deeper questions about rhetoric, the human soul, and divine inspiration. Through three contrasting speeches and the famous chariot allegory, they explore whether it's better to favor a lover or non-lover, while examining what makes persuasive speech truly effective and how desire shapes human nature.",
+  "subjects": [
+    "Classics of Literature",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Socrates, 470 BC-399 BC",
+    "Rhetoric -- Early works to 1800",
+    "Love -- Early works to 1800",
+    "Soul -- Early works to 1800"
+  ],
+  "locc": [
+    "B"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/59435",
+  "table_of_contents": [],
+  "introduction": "Phaidros-dialogi tuntuu syntyneen niitten voimakkaitten vaikutelmien herättämänä, jotka Platon on saanut opettajatoiminnastaan Akademiassa. Se on persoonallisen, suusanallisen opetuksen ylistystä kuollutta kirjatietoa vastaan, joka ei Platonin mielestä voi antaa mitään uutta tietoa, vaan korkeintaan palauttaa muistiin, mitä entuudestaan tiedämme. Ensi sijassa suuntautuu hyökkäys retoriikkaa vastaan, joka pohjautumatta ja pyrkimättä todelliseen tietoon puhtaasti ulkonaisin keinoin koettaa vaikuttaa kuulijoihin. Vain sellaisen puhetaidon, joka perustuu todelliseen käsitteelliseen sekä synteettistä että analyyttistä tietä saavutettuun tietoon niin hyvin kyseessäolevasta aineesta kuin kuulijoitten luonteista, voi Platon myöntää taiteeksi. Sama kuin retoriikan on laita runouden ja lakienlaadinnan, jonka Platon lukee kirjallisuuteen. Niilläkin on arvoa vain sikäli kuin ne perustuvat tähän edellämainittuun käsitteellisen ajattelemisen taitoon. Sille, joka on tämän taidon saavuttanut, ovat nimitykset puhuja, lakienlaatija ja runoilija sopimattomat. Viisaudenystävä, filosofi, on hänen oikea nimensä.\n\nFilosofinen tietämys asetetaan siis ainoaksi arvonmittaajaksi kirjalliselle tuotannolle. Mutta ei edes silloin, kun se tältä kannalta arvosteltuna täyttää kaikki vaatimukset, se kohoa suullisen esityksen rinnalle. Todellisen filosofin on tässäkin tapauksessa myönnettävä harjoittavansa taidettaan vain leikin vuoksi.",
+  "passages": [
+    "PHAIDROS: Sinä ihmeellinen mies, taas osoittaudut perin kummalliseksi! Sillä, kuten itse sanot, näytät sinä kokonaan muukalaiselta, joka antaa kuljettaa itseään ympäri, etkä paikkakuntalaiselta. Siihen määrään sinä kartat retkiä kaupungista ympäristöön etkä minusta ainakaan näytä kulkevan edes kaupunginmuurin ulkopuolelle.",
+    "Sen, jota himo hallitsee ja joka on nautinnon orja, on välttämättä koetettava saattaa se, jota hän rakastaa, mieluisimmaksi itselleen. Mutta himosta sairaalle on kaikki suloista, joka ei tee vastarintaa, mutta väkevämpi tai tasavertainen vastenmielistä.",
+    "Ylitaivaallista paikkaa ei ole kukaan täkäläinen runoilija laulanut eikä ole milloinkaan laulava sen arvon mukaisesti. Mutta se on seuraavanlainen: (On näet uskallettava lausua totuus, erittäinkin kun puhuu totuudesta.) Värittömän, muodottoman ja näkymättömän todellisesti olevaisen olemuksen voi havaita ainoastaan sielun ohjaaja, järki, ja tämän tosiolevan ympärillä on tämä paikka sillä, mikä",
+    "Näitä näin suuria ja jumalallisia lahjoja antaa sinulle, rakas poika, rakastajan puolelta lähtenyt ystävyys. Mutta tuttavallisuus, joka on lähtöisin hänestä, joka ei rakasta, ja joka on sekoittunut maiseen tervejärkisyyteen, on vain kuolevaisten ja niukkojen lahjojen valtias, ja se synnyttää rakkaaseen sieluun joukon hyveeksi ylistämän alhaisuuden ja on syynä siihen, että se yhdeksäntuhatta",
+    "SOKRATES: Minusta näyttää, että kaikki muu todellisuudessa on puhuttu leikillä. Mutta kun nyt tämä sattumalta lausuttu jakautuu kahteen eri lajiin, ei olisi hullummaksi, jos joku taiteen avulla voisi käsittää näiden kahden lajin perusolemuksen.",
+    "SOKRATES: Kyllä osaan kertoa entisajan ihmisistä polveutuvan tarinan; totuuden tietävät vain he itse. Mutta jos me itse voisimme sen löytää, niin vieläkö pitäisimme lukua ihmisten mielipiteistä?"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

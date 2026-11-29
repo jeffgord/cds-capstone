@@ -1,0 +1,36 @@
+{
+  "gutenberg_id": 78190,
+  "title": "Die Geschichte der Diphtherie",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Behring, Emil von, 1854-1917",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2026-03-11",
+  "description": "\"Die Geschichte der Diphtherie\" by Emil von Behring is a scientific medical monograph written in the late 19th century. It traces the history, epidemiology, and clinical understanding of diphtheria with special emphasis on immunity and serum therapy, arguing that the disease can be prevented and effectively treated. The work blends historical critique, clinical observation, and experimental insight to show how ideas about contagion, croup, and immunization converged.\n\nThe opening of the treatise begins with a foreword that quantifies diphtheria’s heavy toll on children, declares it a preventable disease, and proposes serum from immunized animals as a practical tool for cure and prophylaxis; it also explains the plan to precede experiments with a historical survey and acknowledges help in gathering the literature. A contents list maps sections on epidemiology, etiology, therapy, immunization, and serum properties. The text then presents an open letter by P. Bretonneau arguing from observation that diphtheria spreads chiefly by direct inoculation and contact rather than through the air, illustrated by comparisons to smallpox and vivid transmission cases, with editorial notes clarifying dates and modern views on fetal smallpox. The subsequent historical-critical discussion praises Bretonneau’s unification of croup and malignant angina as one infectious process, warns against authority-driven but misleading separations, and stresses that clinical course must guide reading of pathology. It reviews unusual portals of entry, treats a “scorbutic” gingival form as diphtheritic (and possibly immunizing), and distinguishes scarlatinous angina from diphtheria. The excerpt closes as the author begins a precise anatomical account of diphtheritic inflammation.",
+  "subjects": [],
+  "topic_subjects": [
+    "Diphtheria",
+    "Diphtheria -- Immunological aspects"
+  ],
+  "locc": [
+    "RC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/78190",
+  "table_of_contents": [],
+  "introduction": "Die Diphtherie ist im Laufe der letzten 50 Jahre eine ständige Krankheit der europäischen Länder geworden, und erfahrene Beobachter schliessen sich der Ansicht Henoch’s an, welcher es für unbestreitbar hält, „dass die Diphtherie sowohl in Bezug auf Frequenz, wie auf Malignität in einer fortwährenden Steigerung begriffen ist“.\n\nUeber ihre Häufigkeit speciell im Kindesalter kann man sich ein ungefähres Bild aus folgenden Zahlen machen, die sich aus Angaben der Preussischen Statistik herausrechnen lassen.\n\nUnter den Ursachen für die so hohe Sterblichkeit im ersten Lebensjahre figuriren hauptsächlich „Krämpfe“, demnächst „angeborene Lebensschwäche“, dann kommen „Atrophie“, „Keuchhusten“ und erst in fünfter Reihe „Diphtherie und Croup“. Im 2. Lebensjahre stehen „die Krämpfe“ noch obenan; die Diphtherie aber rückt an die zweite Stelle, indem von den 1-2 Jahre alten, insgesammt sterbenden Kindern ihr etwa der 6. Theil zum Opfer fällt. Vom 3. bis 5. Lebensjahre aber ist die Diphtherie die am meisten mörderische Krankheit; mehr als der vierte Theil der Todesfälle wird in diesem Alter durch sie verursacht; es sterben von 10000 2-3 Jahre alten Kindern rund 400, davon an Diphtherie allein über 100; an zweiter Stelle stehen „Krämpfe“ mit 47, dann Scharlach mit 44, dann kommt „Atrophie“ mit 32, Masern mit 24, Keuchhusten mit 23, Tuberculose mit 13 u. s. w. Für die im 3. bis 5. Jahr stehenden Kinder, von welchen unter 10000 ca. 240 sterben, kommt aber auf die Diphtherie fast der dritte Theil der Sterbefälle (über 70); die anderen Krankheiten, wie Krämpfe (15), Atrophie (12), Keuchhusten (10), Tuberculose (7), treten da alle weit zurück; und Scharlach (35) und Masern (13), die jetzt ihre relativ höchste Frequenz haben, erreichen auch zusammen noch lange nicht die Mortalitätsziffer der Diphtherie. Auch vom 5. bis 10. Jahre dominirt noch die Diphtherie, wird dann aber in den späteren Lebensjahren immer weniger gefährlich.[1]",
+  "passages": [
+    "Schon bei dem nächsten Fall, der zur Section kam, einem siebenjährigen Kinde, bei welchem die maligne Angina mit den scheinbar gangränescirenden Eigenschaften des Krankheitsprocesses am Gaumensegel und den Pharynxwandungen noch ausgeprägter war, wurde die Vergesellschaftung mit ganz typischem Croup ganz evident.",
+    "Ferner erwähnt dann Henoch Störungen des Sehvermögens durch Paralyse des tensor choroideae; weiterhin Parese der Rachenmuskeln, Ataxie und Kraftlosigkeit der unteren Extremitäten, Aphonia paralytica, Lähmung der respiratorischen Muskeln mit sehr frequenter Athmung; Fehlen der Sehnenreflexe, insb. der patellaren.",
+    "So war durch die Löffler’sche Entdeckung von Neuem die glänzende Leistungsfähigkeit der durch R. Koch in die ätiologische Forschung eingeführten Principien erwiesen. Das zielbewusste Suchen nach geeigneten Thierarten für die Uebertragungsversuche, die Trennung der verschiedenen Mikroorganismen in den Krankheitsproducten durch ihre Züchtung auf festen Nährböden, die Ausscheidung derjenigen",
+    "Die Ungleichmässigkeit der experimentell zu erzeugenden Calomelvergiftungserscheinungen konnte nicht immer auf ihre Endursachen zurückgeführt werden. Ganz zweifellos von Einfluss war aber die Lufttemperatur und der Umstand, ob die Versuche in feuchter oder trockener Zeit angestellt wurden. Racenunterschiede machten demgegenüber nicht so viel aus (S. 204 ff. und besonders auch S. 449).",
+    "Aber auch wenn wir von dieser nicht zu beantwortenden Frage absehen, so bleiben doch noch eine Reihe von Ursachen, welche für sich ganz unabhängig von der Operation die Prognose beeinflussen. Vor Allem ist hier zu berücksichtigen die Verschiedenartigkeit der einzelnen Epidemien.",
+    "Ganz ähnliche Beobachtungen habe ich selbst im Laufe der beiden letzten Jahre mehrfach gemacht, und es ist gegenwärtig gar kein Zweifel mehr, dass man durch die von Löffler berichtete Behandlungsweise gleichfalls immune Meerschweinchen sich verschaffen kann."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

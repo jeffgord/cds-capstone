@@ -1,0 +1,39 @@
+{
+  "gutenberg_id": 26350,
+  "title": "Le péril jaune",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Novikov, Yakov Aleksandrovich, 1849-1912",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2008-08-18",
+  "description": "\"Le péril jaune\" by Yakov Aleksandrovich Novikov is a sociological treatise written in the late 19th century. The book discusses concerns surrounding the economic competition posed by Asian labor, particularly Chinese workers, to European workers. It delves into themes of race, labor, and economics, addressing the societal anxieties of the time regarding immigration and the perceived threat of non-European workers to Western civilization.  In this book, Novikov argues against the prevailing pessimistic views of his era that feared an imminent downfall of European civilization due to cheaper Asian labor. He critically examines the assumption that Chinese workers would undercut European wages and ultimately lead to the demise of Western society. Instead, he emphasizes that the wages of labor are determined by economic factors rather than racial characteristics, and he asserts that as economic mobility and educational opportunities increase, workers’ wages will also rise. He parallels the competition between Asian labor and European industrial practices, highlighting how technological advancements in industry diminish the significance of wage disparities and ultimately benefit consumers through lower prices. Throughout the book, Novikov provides a detailed analysis of labor dynamics and refutes the notion of a deterministic socio-economic decline due to the competition from Asian workers.",
+  "subjects": [
+    "FR Sciences et Techniques",
+    "Sociology",
+    "Economics"
+  ],
+  "topic_subjects": [
+    "Globalization"
+  ],
+  "locc": [
+    "DS",
+    "HG"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/26350",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "L'affirmation que les races inférieures se contentent d'un bas salaire quand elles peuvent obtenir un salaire élevé ne supporte pas l'examen un seul instant.\n\nAu Transvaal les ouvriers cafres ont des salaires de 75 francs par mois, plus la nourriture, qui revient à 85 francs. Cela leur fait donc 5 fr. 35 par jour. Les Chinois en Californie gagnent 5 francs par jour[4].",
+    "Si donc le plus grand danger de notre civilisation vient de ce que les Asiatiques se contenteront, soi-disant, toujours d'une poignée de riz, nous pouvons dormir tranquilles.",
+    "Peu importe l'endroit où le Chinois consomme ses économies; que ce soit l'Amérique ou le Céleste-Empire, ces capitaux rentrent dans la circulation universelle et produisent leur effet indirect dans le pays dont ils sont sortis.",
+    "Il en est de toutes les industries comme de celles du papier et du tissage. Le bon marché du produit provient de la substitution de la machine au travail humain. Dans l'Inde et la Chine, où les ouvriers se paient si peu, on trouve avantage à établir de grandes filatures mécaniques; donc, même dans les pays de salaires dérisoires, la machine bat l'homme.",
+    "Les Chinois et les Hindous pourraient arrêter nos manufactures le jour où ils seraient en état d'approvisionner non seulement leurs propres marchés mais encore les nôtres. Comme nous l'avons déjà montré ailleurs,[9] «l'industrie cotonnière anglaise emploie actuellement 53 millions de broches. Il faudrait que nos concurrents asiatiques possédassent un outillage au moins égal pour nous battre."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,63 @@
+{
+  "gutenberg_id": 57505,
+  "title": "El tratado de la pintura",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Leonardo, da Vinci, 1452-1519",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Alberti, Leon Battista, 1404-1472",
+      "role": "Author",
+      "order": 2
+    },
+    {
+      "name": "Rejón de Silva, Diego Antonio, 1740-1796",
+      "role": "Translator",
+      "order": 3
+    }
+  ],
+  "language": "es",
+  "issued": "2018-07-14",
+  "description": "\"El tratado de la pintura\" by Leonardo da Vinci is a collection of writings gathered from his notebooks between 1482 and 1499. Originally compiled by his heir Francesco Melzi and first published in abridged form in 1651, this treatise argues that painting is a science. Leonardo examines facial expressions, human emotion, and natural observations, including his famous branching rule about tree proportions. Drawing from earlier writers like Leon Battista Alberti, these manuscripts showcase Leonardo's scientific approach to understanding and teaching the art of painting.",
+  "subjects": [
+    "Art",
+    "How To ..."
+  ],
+  "topic_subjects": [
+    "Leonardo, da Vinci, 1452-1519",
+    "Painting -- Early works to 1800",
+    "Alberti, Leon Battista, 1404-1472"
+  ],
+  "locc": [
+    "ND"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/57505",
+  "table_of_contents": [
+    "La suma brevedad de las secciones en que está dividido el Tratado de",
+    "la Pintura de Vinci escusa el poner índice de ellas, pues con la misma",
+    "facilidad se puede hallar lo que se busca en el discurso de la obra",
+    "VIDA DE LEONARDO DE VINCI. Pag. I",
+    "EL TRATADO de la Pintura de Leonardo de Vinci. 3",
+    "NOTAS al Tratado de Vinci. 170",
+    "VIDA de Leon Bautista Alberti. 183",
+    "NOTAS á la vida de Alberti. 195",
+    "LIBRO primero de la Pintura. 197",
+    "LIBRO segundo. 220",
+    "LIBRO tercero. 251",
+    "NOTAS. 263"
+  ],
+  "introduction": "En todas las artes hay profesores que se contentan con ser meros prácticos, sin mas estudio que lo que comunmente ven hacer á los demas, ni mas reglas que las que les subministra su imaginacion; pero tambien hay otros que uniendo la práctica al estudio y aplicacion, emplean su entendimiento en buscar y aprender los preceptos sublimes que dieron los hombres eminentes de su profesion, y reflexîonar profundamente sobre ellos y sobre las máxîmas que establecieron; y de éste modo executa su mano las producciones de sus fatigas y desvelos con honor y aprovechamiento del artífice, y con universal satisfaccion y aplauso. Tal vez la Pintura será el arte que mas abunde de la una de estas dos especies, aunque no sé con qué razon se llamarán los de la primera profesores de Pintura, sino corruptores de ella. No se dirige á estos mi discurso, ni hallo en mí suficiente caudal de voces, ni tienen bastante fuerza mis argumentos y expresiones para pretender persuadirlos el grosero error que los alucina: solo hablo con los aplicados y estudiosos, con aquellos que se hacen cargo del número de ciencias que han de acompañar al arte sublime que profesan: en fin, con los Pintores Filósofos, cuyo anhelo es llegar al último grado de perfeccion en la Pintura.\n\nPara cooperar en quanto me es posible al aprovechamiento y utilidad de estos he traducido el Tratado de la Pintura del famoso Leonardo de Vinci, y los tres libros de Leon Bautista Alberti, que tratan del mismo arte. Instruido ya un jóven con fundamento en el dibuxo, y habiendo adquirido alguna práctica en el manejo de los colores, que es la materialidad del arte; se hace preciso que empiece á estudiar y reflexîonar sobre aquellos primores que caracterizan de divina á la Pintura, dedicándose enteramente al exâmen de la naturaleza para notar y admirar la estupenda variedad de todos los seres que la componen y constituyen su mayor belleza, observando los diversos efectos de la luz, y de la interposicion del ayre en todos los obgetos corpóreos, sacando de todo fecundidad, abundancia y amenidad para la composicion de sus obras, é imbuyéndose finalmente de las ideas sublimes de que debe estar adornado el que intente sobresalir en ésta profesion.",
+  "passages": [
+    "Éste uso tan universalmente seguido por muchos Pintores, por lo regular en los Templos, merece una severa crítica; porque lo que hacen es pintar en un plano una historia con su pais y edificios; luego suben un grado mas, y pintan otra mudando el punto de vista, y siguen del mismo modo hasta la tercera y quarta; de suerte que se ve pintada una fachada con quatro puntos de vista diferentes; lo qual",
+    "Entre los colores de una misma naturaleza, aquel que esté menos remoto de la vista, tendrá menos variacion: porque como el ayre interpuesto ocupa algo el obgeto que se mira, siendo mucha la quantidad de él, teñirá al obgeto de su propio color; y al contrario, siendo poco el ayre interpuesto, estará el obgeto mas desembarazado.",
+    "Nunca se debe pintar una figura delgada y con los músculos muy relevados; porque las personas flacas nunca tienen mucha carne sobre los huesos, antes bien por falta de ella son delgados; y en donde no hay carne, mal pueden ser gruesos los músculos.",
+    "Muchas veces parece un pais mayor ó menor de lo que es en realidad por la interposicion del ayre mas grueso ó mas sutil que lo ordinario, el qual se pone entre la vista y el orizonte.\n\nEntre dos orizontes iguales en distancia, respecto á la vista que los mira, aquel que delante de sí tenga ayre mas denso, parecerá mas lexano; y el que lo tenga mas sutil, se representará mas próxîmo.",
+    "[17] Toda la explicacion que hace Vinci en ésta § conviene exâctamente á los dos músculos llamados rectos que hay en el abdómen, uno á cada lado, cuyo oficio es doblar y extender el cuerpo del modo que refiere.",
+    "Ya hemos hablado de las superficies proporcionales á la seccion, esto es, de las que están igualmente distantes de la superficie pintada. Pero como nos verémos en la necesidad de pintar diversas superficies, que no serán equidistantes, debemos estudiar estas con mas diligencia, para poder conocer alguna razon de la seccion; y como sería sumamente dificil, y muy obscuro y prolixo explicar todo lo"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,53 @@
+{
+  "gutenberg_id": 51084,
+  "title": "Le chevalier Sarti",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Scudo, Paul, 1806-1864",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2016-01-30",
+  "description": "\"Le chevalier Sarti\" by Paul Scudo is a historical novel written in the mid-19th century. The narrative centers around the life and experiences of the titular character, the chevalier Sarti, as he navigates a world that intertwines love, art, and music against the backdrop of Venice and the decline of the Venetian Republic. The text promises to explore the profound connections between art, emotion, and the human experience, particularly through the lens of music.  The opening of \"Le chevalier Sarti\" introduces us to a moment of introspection and a complex conversation about Beethoven. One character expresses a deep emotional response to a Beethoven sonata, sparking a discourse on the relationship between art and personal sentiment. As he reminisces, he reflects on past encounters and love lost. The passage not only sets the tone for a philosophical exploration of art's emotional depth but also hints at Sarti’s own relationship with love and music, possibly steering the plot towards an intertwining of personal struggles and artistic expression as the story unfolds.",
+  "subjects": [
+    "FR Biographie, Mémoires, Journal intime, Correspondance",
+    "Historical Novels",
+    "Novels",
+    "French Literature"
+  ],
+  "topic_subjects": [
+    "Sarti, Lorenzo, 1774 or 1775-"
+  ],
+  "locc": [
+    "ML"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/51084",
+  "table_of_contents": [
+    "DÉDICACE",
+    "Une sonate de Beethoven",
+    "Beata",
+    "Venise",
+    "Farinelli et les sopranistes",
+    "Promenade à Murano",
+    "L’aristocratie de Venise",
+    "La musique de Venise",
+    "Les fiançailles de Beata",
+    "Le dernier carnaval de la république de Venise",
+    "Chute de la république de Venise",
+    "FIN DE LA TABLE DES MATIÈRES"
+  ],
+  "introduction": null,
+  "passages": [
+    "Et l’abbé Zamaria, de sa voix chevrotante qui avait dû être jadis un ténor, s’animait, s’exaltait comme un enfant qui joue pour la première fois d’un instrument dont il ne connaissait pas la puissance.",
+    "Le bonheur d’être et de vivre dans une sphère supérieure, les tressaillements sourds de la sensibilité qui s’éveille, un vague pressentiment des idées du siècle, la confiance qu’il commençait à avoir dans son activité, l’ivresse de l’amour, tout cela avait gonflé le cœur de Lorenzo, tout cela faisait sourdre de son âme exaltée ces mille désirs, ces mille espérances infinies qui montent,",
+    "Lorsque l’abbé Zamaria eut fini de lire son éloge de Galuppi, qui fut souvent interrompu par les acclamations enthousiastes de l’assemblée, et qui lui valut cette haute approbation du sénateur Zéno: «Tu m’as ému jusqu’aux larmes, cher abbé, en parlant si dignement d’un enfant et d’une gloire de Venise!» les jeunes filles des scuole chantèrent avec un ensemble parfait ce cantique des trois Hébreux",
+    "Parmi les étrangers qui affluaient alors à Venise, les uns attirés par le plaisir, les autres par les événements politiques qui préoccupaient l’Europe et particulièrement les puissances de l’Italie, on remarquait surtout un grand nombre d’émigrés français.",
+    "«Monteverde a beaucoup écrit, et dans tous les genres de musique connus de son temps, il a porté la fécondité, la hardiesse de son génie. Il fut un des premiers compositeurs à s’essayer dans la forme dramatique, inaugurée à Florence dans les dernières années du XVI^e siècle par un groupe de dilettanti et d’académiciens qui cherchaient à restaurer la mélopée des Grecs, cette pierre philosophale de",
+    "Venise, en effet, se trouvait dans un de ces moments solennels où les opinions politiques ont la gravité et l’importance des sentiments religieux, car elles impliquent une affirmation de l’ordre moral tout entier, comme le disait très-bien Zorzi au chevalier Sarti."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

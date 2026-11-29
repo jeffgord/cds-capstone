@@ -1,0 +1,39 @@
+{
+  "gutenberg_id": 31190,
+  "title": "Tratado das Cores",
+  "subtitle": "Que consta de tres partes: analytica, synthetica, hermeneutica",
+  "contributors": [
+    {
+      "name": "Sampaio, Diogo de Carvalho e, 1750-1807",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "pt",
+  "issued": "2010-02-05",
+  "description": "\"Tratado das Cores\" by Diogo de Carvalho e Sampaio is a scientific publication written in the late 18th century. The text explores the nature of colors, categorizing them into primary and secondary qualities, while detailing principles of color mixing and the effects of light on perception. The audience likely includes artists and enthusiasts of natural sciences looking to understand color theory in greater depth.  The opening of the work sets the stage for a comprehensive exploration of color, introducing the author’s intent to share his observations and hypotheses about how colors interact within the natural world. The text begins with a discussion on the distinctions between primary and secondary qualities of bodies, emphasizing that colors arise through various combinations of simple elements. The author references notable philosophical perspectives, including those of Aristotle, Cartesian thinkers, and Isaac Newton, aiming to establish a framework within which he examines the foundational elements of color and its manifestation in nature and art.",
+  "subjects": [
+    "PT Ciência e Técnica",
+    "Science - Physics",
+    "Art"
+  ],
+  "topic_subjects": [
+    "Colors"
+  ],
+  "locc": [
+    "QC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/31190",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "§ 15. Deixando a Cor branca, como desnecessaria, segundo o genero das minhas experiencias, dissolvi em cinco conchas as seguintes Cores [NOTA XXIII.]: Tinta da China, Carmim, Azul de Prussia, Verde-destilado e Gomma-gutta, e levando-as todas ao mesmo gráo de força, formei as cinco Cores, que com a Branca geralmente dominaõ no quadro do Universo.",
+    "§ 52. A formaçaõ das Cores consiste em hum simplez, e puro mechanismo. Mudar a superficie dos corpos, ou alteralla, he o mesmo que mudar, ou alterar a Cor dos mesmos corpos. Mudada a contextura, muda-se a refracçaõ, e muda-se a Cor.",
+    "NEGRO, Cor generica derivada. Pela experiencia Tab. I. n.º 2. elle se compoem de partes quasi iguaes de Vermelho, Azul, Verde, e Amarello, ou por melhor dizer, de partes desiguaes de Vermelho, e Verde; pois que pelas experiencias Tab. VI. VIII. X. XII. n.º 3. se prova com a mayor evidencia, que no Vermelho, e Verde se contem o Azul e Amarello.",
+    "17. Mas, dos Corpos lucidos à os opacos, ha huma consideravel differença, a qual consiste, em que os primeiros naõ tem sombra alguma de si mesmos, sendo os centros absolutos de outras tantas espheras de Luz propria, que delles parte ao mesmo tempo: em lugar que os segundos, naõ sendo, que centros parciaes de huma Luz precaria, a reflectem só de huma parte da sua massa, proporcionadamente á",
+    "46. A Luz, que emana dos Corpos lucidos, e a que he reflectida dos opacos, contem as mesmas Cores, e produz os mesmos phenomenos.\n\n47. Se, pelo prim. Prisma (n. 23.), se observa Cyrius, e Jupiter, ve-se em ambos, a mesma figura, e a mesma Cor (n. 24. 25.). Ora a Luz de Cyrius vem immediatamente de hum Corpo lucido, e a de Jupiter de hum opaco: logo este Principio he de huma absoluta evidencia.",
+    "77. A diversa refrangibilidade da Luz, que passa por hum Prisma, procedera, tal vez, de outra causa. O rayo de Luz do Sol, que attraveça hum Prisma, tem sempre dentro delle a figura de hum sylindro obliquo."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

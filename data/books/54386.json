@@ -1,0 +1,50 @@
+{
+  "gutenberg_id": 54386,
+  "title": "Paris en América",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Laboulaye, Édouard, 1811-1883",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Mansilla, Lucio V., 1831-1913",
+      "role": "Translator",
+      "order": 2
+    },
+    {
+      "name": "Sarmiento, Domingo Faustino, 1811-1888",
+      "role": "Translator",
+      "order": 3
+    }
+  ],
+  "language": "es",
+  "issued": "2017-03-18",
+  "description": "\"Paris en América\" by Édouard Laboulaye is a satirical novel written in the mid-19th century. The narrative follows Daniel Lefebvre, a Parisian doctor and spiritist, as he is unwittingly transported from France to America by the eccentric medium Mr. Jonatás Dream. The book humorously explores themes of cultural contrasts between Parisian and American life, touching upon politics, society, and the quest for personal identity in a new land.  At the start of the novel, Lefebvre receives an invitation to a spiritism session hosted by Jonatás Dream. Intrigued yet skeptical, he describes the gathering filled with eager spiritists and their attempts to communicate with famous figures from the past. Dream's overconfidence leads him to challenge Lefebvre, claiming he can transport him—and even Paris itself—to America. After accepting a mysterious pill offered by Dream, Lefebvre finds himself waking in a transformed home in America, where he encounters both the familiar comforts of domestic life and striking variations in culture and social norms. This whimsical beginning sets the stage for Lefebvre’s comical and enlightening exploration of American society.",
+  "subjects": [
+    "Humour",
+    "Novels",
+    "French Literature"
+  ],
+  "topic_subjects": [
+    "United States -- Description and travel",
+    "United States -- Social life and customs -- 1783-1865"
+  ],
+  "locc": [
+    "E151"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/54386",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "HORRIBLE INCENDIO. ¡¡¡El heróico bombero Smith, el nuevo Cincinato!!! DE QUE MODO LA AMERICA RECOMPENSA LA VIRTUD. 100,000 EJEMPLARES VENDIDOS. En prensa la nona edicion.",
+    "Esta farsa democrática divertia á Susana; M. Alfredo Rose estaba á su lado, con el venerable boticario y sus otros ocho hijos. Enrique bailaba de contento como un niño que se encanta con el barullo; por mi parte tengo poco gusto por esas orjias populares: una frase las reasume: Mucho ruido para nada.",
+    "Al llegar á casa, ví á Zambo, vestido de negro como un gentleman, con chaleco, corbata, medias y guantes de reluciente blancura. Parecia una gaviota. Apenas me reconoció, corrió á mí, ajitando impaciente los brazos.\n\n--¿Sois bastante nécio, esclamé, para creer que los católicos adoran á un ídolo? Eso queda para vuestros salvajes del Senegal.",
+    "--Muy bien, dije yo; pero la cuestion de dinero no es todo: falta la cuestion política. Darle al primero que se presente el derecho de establecer una iglesia,--es reconocer todas las asociaciones, es abrirle ancha arena á la ambicion relijiosa y al fanatismo,--es decir, á lo mas ardiente y pérfido que hay en el mundo.",
+    "--Señor Presidente, esclamé yo, solo por respeto á la corte, es que he sufrido hasta el fin la impertinencia de esas palabras; un attorney jeneral no tiene lecciones que recibir de un abogado, requiero....",
+    "--La América es la América, repuso riendo. Todos los cristianos están imbuidos de la misma locura; no hay disparate á que no pueda ser arrastrado un pueblo, gritándole con aplomo “Ingleses robad esa provincia, sois Ingleses! Franceses, batíos á troche y moche, sois Franceses! Americanos, sed insolentes con la Europa, sois Americanos?” El orgullo nacional, es la bandera roja que se tiende al toro"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

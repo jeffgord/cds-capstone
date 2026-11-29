@@ -1,0 +1,59 @@
+{
+  "gutenberg_id": 60806,
+  "title": "Souvenirs d'un musicien",
+  "subtitle": "précédés de notes biographiques écrites par lui même",
+  "contributors": [
+    {
+      "name": "Adam, Adolphe, 1803-1856",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2019-11-29",
+  "description": "\"Souvenirs d'un musicien\" by Adolphe Adam is an autobiographical account written in the mid-19th century. The book chronicles the life of the author, a musician and composer, as he reflects on his origins, education, and experiences in the world of music. Through personal anecdotes and observations, Adam provides insights into the musical scene of his time, including his relationships with other musicians and the dynamics of the artistic community.   The opening of the book begins with biographical notes written by Adam himself, detailing his early life growing up in Paris, the influence of his father—a prominent piano teacher—and his struggles in education. He recalls his reluctance to learn traditional subjects, preferring to play music freely, and describes his gradual entry into the world of music through different institutions, friendships, and formative experiences. The narrative establishes a backdrop of the cultural and musical currents of the time, leading into Adam's ambitions and the challenges he faced in pursuit of his musical career.",
+  "subjects": [
+    "FR Biographie, Mémoires, Journal intime, Correspondance",
+    "Biographies",
+    "French Literature",
+    "Music"
+  ],
+  "topic_subjects": [
+    "Musicians -- France",
+    "Music -- France"
+  ],
+  "locc": [
+    "ML"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/60806",
+  "table_of_contents": [
+    "Dédicace. V",
+    "Notes biographiques. VII",
+    "Boïeldieu",
+    "Le clavecin de Marie-Antoinette",
+    "Hérold",
+    "Les concerts d'amateurs. Tribulations d'un musicien",
+    "Les musiciens de Paris",
+    "De l'origine de l'opéra en France",
+    "L'Armide de Lully",
+    "Un début en province",
+    "Le violon de fer-blanc",
+    "Un musicien du XVIIIe siècle",
+    "Une conspiration sous Louis XVIII",
+    "Jean-Jacques Rousseau musicien",
+    "Dalayrac",
+    "FIN DE LA TABLE",
+    "IMPRIMERIE DE BEAU, A SAINT-GERMAIN-EN-LAYE"
+  ],
+  "introduction": null,
+  "passages": [
+    "La carrière artistique de Boïeldieu fut semée de peu d'incidents, ce fut une continuité de succès qui l'amenèrent insensiblement au premier rang: aussi sa biographie sera-t-elle fort courte, et n'offrira-t-elle, pour ainsi dire, que les dates de ses nombreux ouvrages; mais ayant été assez heureux pour être son élève, puis ensuite son protégé et son ami, je pourrai donner sur son caractère privé",
+    "--D'aucun, je ne sais même pas lire la musique, et voilà justement d'où vient la considération que chacun me témoigne ici. J'ai soin de ne jamais me mettre qu'à un pupitre où il y ait au moins deux instrumentistes.",
+    "Aussi pas un musicien de l'orchestre n'osait murmurer devant lui, quelque dure et brutale que fût sa manière d'être à son égard. On savait d'ailleurs que ses colères ne duraient pas longtemps. Il avait l'oreille si fine, que d'un bout du théâtre à l'autre, il distinguait de quel côté de l'orchestre était partie une fausse note: il entrait alors dans une fureur terrible; il s'élançait sur le",
+    "--Qu'importe! qu'il soit accordeur ou non; du moment qu'il est musicien, il est bien capable de remonter un instrument, et je désire qu'il vienne le plus prochainement possible.",
+    "Il existait souvent des rivalités de chapitre à chapitre, pour tel bon compositeur, tel organiste habile, tel chanteur à la voix puissante et sonore, et, en fin de compte, cette concurrence tournait toujours au profit des artistes qu'on s'enviait, soit qu'on augmentât leurs appointements pour les retenir, soit qu'on leur offrît plus d'avantages pour les enlever.",
+    "--Si je l'aime! oh! mère, vous ne savez donc pas ce que c'est que la musique, pour me demander si je l'aime? C'est que, voyez-vous, la musique, c'est, après vous, ce qu'il y a de meilleur au monde: c'est ce qui console quand on est triste, c'est ce qui donne du courage, c'est ce qui fait oublier tout ce qui est mauvais, ce qui fait penser à tout ce qui est bon, ce qui peut faire croire que l'on"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

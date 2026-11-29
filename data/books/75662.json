@@ -1,0 +1,57 @@
+{
+  "gutenberg_id": 75662,
+  "title": "Metsän koululaiset",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Long, William J. (William Joseph), 1867-1952",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Eskola, Mandi, 1883-1959",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2025-03-19",
+  "description": "\"Metsän koululaiset\" by William J. Long is a collection of animal stories written in the early 20th century. This work incorporates observations and narratives about various creatures living in the forest, focusing particularly on their behaviors and the lessons they learn through experience and parental guidance. The book aims to illustrate the education and survival instincts of wildlife, emphasizing the connection between instinct, learning, and nature.  At the start of this collection, the reader is introduced to the author's pioneering observations of wildlife in their natural habitat. The opening chapter describes the author's encounter with newborn mountain goat kids hidden beneath a fallen tree trunk, showcasing their novelty and innocence. As he interacts with them, themes of instinctual behavior and the guidance provided by their mother are highlighted, along with the gentle beauty of nature and the implicit lessons learned by these young animals. Through vivid descriptions, Long paints a portrait of life in the forest, where each creature has its own story shaped by parental instruction and the inherent understanding of their environment.",
+  "subjects": [
+    "Short Stories",
+    "Nature/Gardening/Animals"
+  ],
+  "topic_subjects": [
+    "Animal behavior",
+    "Animals -- Anecdotes"
+  ],
+  "locc": [
+    "QL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/75662",
+  "table_of_contents": [
+    "Mitä metsävuohen kilin pitää tietää",
+    "Öinen huuto",
+    "Ismaques kalasääski",
+    "Pienten kalastajien koulu",
+    "Kun karhu tulee vastaan",
+    "Quoskh Tarkkasilmä",
+    "Unk Wunk piikkisika",
+    "Laiskurin kujeet",
+    "Peltokanain iltahuuto",
+    "Umquenawis mahtava",
+    "Torven soidessa",
+    "Intianinkielisten nimien luettelo"
+  ],
+  "introduction": "Ken on nähnyt villieläimiä vain harvoin ja vilauksella metsässä, hänestä tuntuu varmaankin oudolta, että on olemassa sellaista, mitä saattaa nimittää metsänväen kouluksi, tai että opetuksella on osansa villieläinten elämässä. Kumminkin lienee varma, että kasvatuksella on ilmeinen merkityksensä korkeampien eläinten keskuudessa. Niiden tieto, miten yksinkertaista se onkin, on kumminkin tulos kolmesta tekijästä: vaistosta, opetuksesta ja kokemuksesta. Vaisto vain antaa alun; emon opetus kehittää ja täydentää vaistoa; ja kosketus ulkomaailmaan, äkillisine ja tuntemattomine vaaroilleen, päättää opetustyön.\n\nKirjoittaja on useita vuosia tarkannut eläimiä ja pannut muistiin havaintojaan saadakseen mikäli mahdollista selville, mikä näistä kolmesta on määräävä tekijä eläinten elämässä. Muutamia tuloksia näistä tutkimuksista on ennen julaislu kirjassa, jonka nimi on »Metsän koulu». Siinä on muutamia suoraan elämästä otettuja eläinkertomuksia ja lisäksi eräitä teorioja tutkielmien muodossa, joissa koetetaan selittää sitä, mitä kirjoittajan silmät ovat nähneet ja hänen omat korvansa kuulleet suuressa erämaassa eläinten keskuudessa.\n\nNuorison kirja ei ole sopiva paikka teorioille: sentähden ei sitä osaa kirjasta ole oteltu tähän. Tässä julaistaan vain eläinkertomukset, ja niistä lukija saattaa tehdä omat johtopäätöksensä vaiston ja opetuksen merkityksestä, jos hän tahtoo. Mutta siihen on toinen, parempi keino: tarkastele räystäspääskysiä siihen aikaan, jolloin nuoret linnut ensin jättävät kotinsa. Tai etsi variksen pesä ja katsele niiden näkemättä, miten emälinnut opettavat poikasiaan lentämään, tai seuraa kettua tai jotakin muuta villieläintä, kun se jättää pesänsä ja vie poikasensa ensi kerran tuntemattomien näkyjen, äänien ja hajujen maailmaan. Näin opit muutamien päivien havainnoista paremmin kuin koskaan mistään teorioista huomaamaan, mitä kasvatus merkitsee eläimille.\n\nNämä kertomukset koskevat eläinyksilöjä. Niiden tarkoituksena ei ole kuvata ryhmän tai lajin tapoja, sillä saman ryhmän eläimet ovat toistensa kaltaisia ainoastaan yleisin piirtein; harrastuksiltaan ja älyltään ne eroavat toisistaan aivan yhtä paljon kuin saman luokan ihmiset, jos vain tarkastat niitä kyllin läheltä.\n\nTässä käytetyt, nimet ovat milicete-intianien kieltä. Tapaukset ovat kaikki omia näkemiäni, ja minä olen kirjoittanut ne muistiin jo metsässä, teltassani tai kanootissani, aivan semmoisina kuin ne näin.",
+  "passages": [
+    "Koko ajan kun kalastat, on suuri pimeä metsä ympärilläsi hiljaa ja kuuntelee. Ilma on täynnä ääniä ja tuoksuja, jotka pääsevät valloilleen vasta yöllä, jolloin ilma on kasteinen. Oudot huudot, kutsuvat äänet ja kirkaisut kuuluvat pitkin mäenrinteitä, ne sukeltautuvat esiin vedestä, tipahtelevat alas ilmasta yläpuoleltasi, ne saavat sinut ihmetellen kysymään, mitä metsänväkeä onkaan ulkona näin",
+    "Muuan omituinen tapa oli näillä linnuilla, jommoista en koskaan ennen ollut huomannut. Toisinaan näet, kun oli tulossa sään muutos, tai kun linnut itse ja heidän poikasensa olivat syöneet itsensä kylläisiksi, Ismaques saattoi kohota suunnattoman korkealle, teki siellä hitaita kaarroksia, leveät siivet pingoitettuina lujasti tuulta vasten, aivan kuin se olisi ollut tavallinen kanahaukka, joka",
+    "Myöhemmin olen ajatellut, minkä verran se ymmärsi noista mietteistäni ja miten se tuli siihen johtopäätökseen, johon se varmasti tuli, nimittäin etten minä aikonut sille mitään pahaa, vaan tahdoin ainoastaan päästä eteenpäin enkä aikonut väistyä tieltä. Koko ajan katsoin siihen järkähtämättä kunnes sen silmät alkoivat menettää tarkkaavaisuutensa. Käteni kävi kiinni metsästyspuukkoni varteen.",
+    "Emo hämmästyi minun äkillisestä tulostani, — se ei ollut aavistanutkaan, että sitä pidettiin silmällä, — ja lensi ääneti tiehensä toivoen, etten minä huomaisi sen pesää tiheiden oksien läpi. Kiipesin vaivaloisesti puuhun, mutta vasta kun olin kymmenen jalan päässä saatoin erottaa tuon suuren tikkukasan yläpuolellani.",
+    "Jos Mooween löytää Unk Wunkin puusta, niin se toisinaan kiipeää niin ylös kuin oksa kestää sekä nykii ja kiskoo voimakkaasti ravistaakseen piikkisian alas. Tämä on tavallisesti turha yritys, sillä eläin, joka nukkuu sikeästi ja turvallisena puun latvassa ankaralla tuulellakin, ei välitä mitään karhun jykevästä ravistamisesta.",
+    "Muu parvi oli tällä välin hajaantunut laajalle. Yhden tai pari löysin ja seurasin niitä, mutta ne piiloutuivat tiheään lepikkoon, missä en voinut löytää niiden päitä kylliksi nopeasti ehtiäkseni tähdätä. Ammuttuani turhaan kerran tai pari menin takaisin kalastamaan."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

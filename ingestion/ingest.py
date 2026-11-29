@@ -7,9 +7,11 @@ For a random subset of nonfiction books in several languages, writes data/books/
 
 Which books are used, and how their texts are fetched, lives in download_full_texts.py. Texts saved
 in data/raw/full-texts/ by that script are reused; others are downloaded and processed in memory
-without being saved. data/books/ is cleared on each run so it always matches the current subset.
+without being saved. data/books/ is cleared on each run so it always matches the current subset,
+unless --resume is given: then books already in data/books/ are kept and skipped. Use it only to
+finish an interrupted run, with the same code and --limit.
 
-Usage: python ingestion/ingest.py [--limit N]   (at most N books per language; default: LIMITS)
+Usage: python ingestion/ingest.py [--limit N] [--resume]   (at most N books per language; default: LIMITS)
 """
 
 import argparse
@@ -36,11 +38,13 @@ END_MARKER = re.compile(r"\*{3,} ?END OF TH(E|IS) PROJECT GUTENBERG", re.M)
 
 
 def heading(names):
-    """Regex for a heading line with one of `names`. Either the line is only that word (any case,
-    optional trailing period or colon, optionally marked up as _italics_, =bold= or ~spaced~), or it's an all-caps line containing it, like
-    "AUTHOR'S PREFACE." or "V. CONCLUSION--BENEFITS OF SUNDAY-SCHOOLS." All-caps title-page credits
-    ending in "BY" ("WITH AN INTRODUCTION BY") don't count."""
-    exact = rf"^[ \t]*[_=~]?(?:{names})[.:]?[_=~]?[.:]?[ \t]*$"
+    """Regex for a heading line with one of `names`. Either the line is only that word (any case, but
+    capitalized; optional trailing period or colon; optionally marked up as _italics_, =bold= or
+    ~spaced~), or it's an all-caps line containing it, like "AUTHOR'S PREFACE." or "V. CONCLUSION--
+    BENEFITS OF SUNDAY-SCHOOLS." All-caps title-page credits ending in "BY" ("WITH AN INTRODUCTION BY")
+    don't count."""
+    # The bare word must start with a capital, so a wrapped sentence ending "...the\ncontents." isn't one.
+    exact = rf"^[ \t]*[_=~]?(?=(?-i:[A-ZÀ-Þ]))(?:{names})[.:]?[_=~]?[.:]?[ \t]*$"
     all_caps = rf"^(?=[^\n]*\b(?:{names})\b)(?![^\n]*\bBY[ \t]*$)[^a-z\n]{{1,70}}$"
     return re.compile(rf"(?i:{exact})|{all_caps}", re.M)
 
@@ -363,6 +367,7 @@ def extract_sample(body, language="en"):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--limit", type=int, help="most books to write per language (default: LIMITS in download_full_texts.py)")
+    parser.add_argument("--resume", action="store_true", help="keep books already in data/books/ and skip them (finish an interrupted run)")
     args = parser.parse_args()
 
     rows = load_subset()
@@ -370,8 +375,9 @@ def main():
     limits = {lang: min(n, args.limit or n) for lang, n in LIMITS.items()}
     print(f"{len(rows)} nonfiction texts in the catalog; writing up to {limits}.", flush=True)
 
-    shutil.rmtree(BOOKS, ignore_errors=True)
-    BOOKS.mkdir(parents=True)
+    if not args.resume:
+        shutil.rmtree(BOOKS, ignore_errors=True)
+    BOOKS.mkdir(parents=True, exist_ok=True)
 
     written = dict.fromkeys(LIMITS, 0)
     skipped = 0
@@ -381,6 +387,11 @@ def main():
         if written[row["Language"]] >= limits[row["Language"]]:
             continue
         book_id = int(row["Text#"])
+        path = BOOKS / f"{book_id}.json"
+        if args.resume and path.exists():
+            written[row["Language"]] += 1
+            progress.update()
+            continue
 
         text = download_text(book_id)
         body = strip_boilerplate(text) if text else None
@@ -391,7 +402,7 @@ def main():
             continue
 
         book = {**build_metadata(row, summaries.get(book_id, "")), **extract_sample(body, row["Language"])}
-        (BOOKS / f"{book_id}.json").write_text(json.dumps(book, indent=2, ensure_ascii=False), encoding="utf-8")
+        path.write_text(json.dumps(book, indent=2, ensure_ascii=False), encoding="utf-8")
         written[row["Language"]] += 1
         progress.update()
     progress.close()

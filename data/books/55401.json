@@ -1,0 +1,51 @@
+{
+  "gutenberg_id": 55401,
+  "title": "Kansalaissota Ranskassa",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Marx, Karl, 1818-1883",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Engels, Friedrich, 1820-1895",
+      "role": "Author of introduction, etc.",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2017-08-21",
+  "description": "\"Kansalaissota Ranskassa\" by Karl Marx is a historical account written in the late 19th century. The work analyzes the events surrounding the Paris Commune of 1871, focusing on the class struggles that characterized this revolutionary uprising of the working class against the existing government. It examines the political context of the time, particularly the effects of the Franco-Prussian War and the aftermath of Louis Bonaparte's regime.  The opening of the text introduces the reader to the aftermath of the Franco-Prussian War, leading to a surge in revolutionary sentiment among the Parisian working class. Marx emphasizes the inherent class struggles and contradictions that developed during this period, as workers sought to assert their rights in the face of governmental neglect and oppression. Friedrich Engels, who writes the introduction, highlights the necessity of analyzing the Commune within the greater context of the ongoing international struggle for workers' rights, framing it as a critical moment in history reflecting the deeper societal conflicts of the time. This portion sets the stage for a detailed examination of the events, decisions, and ideologies that influenced the Paris Commune and its eventual fate.",
+  "subjects": [
+    "History - European",
+    "History - Modern (1750+)",
+    "Politics"
+  ],
+  "topic_subjects": [
+    "Franco-Prussian War, 1870-1871",
+    "Paris (France) -- History -- Commune, 1871"
+  ],
+  "locc": [
+    "DC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/55401",
+  "table_of_contents": [
+    "Johdanto, kirj. Friedrich Engels",
+    "Kansainvälisen työväenliiton pääneuvoston ensimäinen selostus",
+    "saksalais-ranskalaisesta sodasta, kirj. Karl Marx",
+    "Saman toinen selostus siitä, kirj. Karl Marx",
+    "Saman selostus kansalaissodasta Ranskassa, kirj. Karl Marx"
+  ],
+  "introduction": "Kehoitus julkaista uudelleen kansainvälisen pääneuvoston julistus \"kansalaissodasta Ranskassa\" ja varustaa se johdannolla tuli minulle odottamatta. Voin siitä syystä tässä ainoastaan lyhyesti kosketella pääkohtia.\n\nMinä asetan pääneuvoston kaksi lyhempää selostusta saksalais-ranskalaisesta sodasta edellämainitun pitemmän teoksen edelle. Ensiksikin siitä syystä, että \"Kansalaissodassa\" viitataan toiseen niistä, jota taas ei voi täysin ymmärtää lukematta toista. Toiseksi, koska nämä molemmat, niinikään Marxin kirjoittamat selostukset yhtä suuressa määrässä kuin \"Kansalaissotakin\" ovat erinomaisia näytteitä kirjoittajan ihmeteltävästä, ensi kerran \"Louis Bonaparten 18. Brumaire\"-kirjassa koetellusta kyvystä selvästi käsittää suurten historiallisten tapausten luonne, merkitys ja välttämättömät seuraukset, jo aikana, jolloin nämä tapaukset vielä välähtelevät silmäimme edessä tai juuri ovat päättyneet. Ja lopuksi, koska me vielä tänä päivänä Saksassa saamme kärsiä noiden tapauksien aiheuttamista, Marxin ennustamista seurauksista.\n\nVai eikö ole tapahtunut se, mitä sanotaan ensimäisessä tiedonannossa, että jos Saksan puolustussota Louis Bonapartea vastaan turmeltuu valloitussodaksi Ranskan kansaa vastaan, kaikki se paha, mikä Saksaa kohtasi niin kutsuttujen vapautussotien jälkeen, jälleen tulee leimahtamaan esiin uusiutuneella ankaruudella? Eikö meillä ole ollut kaksikymmentä vuotta lisää Bismarck-hallitusta, kansanyllyttäjien vainoamisen sijasta poikkeuslaki ja sosialistivaino, mukana sama poliisimielivalta, kirjaimellisesti sama pääkarvoja nostattava laintulkinta?",
+  "passages": [
+    "Blanquisteille ei käynyt paremmin. Salaliittojen kouluissa kasvaneina ja niissä käytettävän ankaran kurin koossapitäminä oli niillä lähtökohtana mielipide, että suhteellisesti pieni määrä päättäväisiä, hyvin järjestyneitä miehiä pystyy suotuisan hetken tultua ei ainoastaan tarttumaan valtion ohjaksiin vaan myöskin suurta ja häikäilemätöntä tarmoa käyttämällä pitämään ne käsissään, siksi kunnes",
+    "Sitäpaitsi on Strassburg Etelä-Saksalle vaarana ainoastaan niin kauan kuin tämä on Pohjois-Saksasta erillään oleva valta. V. 1792-95 ei Etelä-Saksaa koskaan ahdistettu tältä taholta, koska Preussi otti osaa Ranskan vallankumousta vastaan käytyyn sotaan.",
+    "Kahdeksantoista kuukautta myöhemmin oli Thiers yhtenä kaikkein raivoisimmista puolustamassa Ranskan armeijan pommitusta Roomaa vastaan. Kuningas Bomban virhe näyttää olleen vain siinä, että hän rajoitti pommituksensa neljäänkymmeneenkahdeksaan tuntiin.",
+    "Luuloteltu aseettomien kansalaisten surmaaminen Place Vendôme'ella on satu, josta Thiers ja maajunkkarit ovat itsepintaisesti vaienneet ja jonka levittämisen he uskoivat ainoastaan eurooppalaisten sanomalehtien renkituville.",
+    "-- Kommuuni toteutti kaikkien porvarillisten vallankumousten ponsisanat -- halvan hallituksen -- lakkauttamalla molemmat suuret menolähteet, armeijan ja virkamiehistön. Sen pelkkä olemassaolo edellytti monarkian olemattomuutta, monarkian, joka ainakin Euroopassa on luokkavallan säännöllinen painolasti ja välttämätön verho. Se hankki tasavallalle todella kansanvaltaisten laitosten perustuksen.",
+    "Thiers'in Pariisi ei ollut todellinen Pariisi, -- \"ymmärtämättömien joukkojen\" Pariisi, -- vaan Haave-Pariisi, ranskalais-keikarien, boulevardien Pariisi, herrain ja naisten, rikkaitten, kapitalististen, kullassa kimaltelevien laiskottelijoiden Pariisi, joka nyt lakeijoineen, suurhuijareineen, kirjallistaiteellisine mustalaisjoukkoineen ja ilonaikkosineen parveili Versailles'issa, Saint"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

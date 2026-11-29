@@ -1,0 +1,60 @@
+{
+  "gutenberg_id": 52960,
+  "title": "Jean Jacques Rousseau ja hänen filosofiansa",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Høffding, Harald, 1843-1931",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Relander, O. (Oskar), 1863-1930",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2016-09-02",
+  "description": "\"Jean Jacques Rousseau ja hänen filosofiansa\" by Harald Høffding is a philosophical and biographical exploration written in the late 19th century. This work delves into the life and thoughts of the influential thinker Jean Jacques Rousseau, who grappled with fundamental questions concerning human nature, society, and the tension between civilization and natural instincts. Høffding aims to illuminate Rousseau's complex character and philosophical contributions, portraying him as an essential figure in the Enlightenment period.  At the start of the publication, Høffding introduces Rousseau's pivotal moment of awakening while on his way to visit Diderot, during which he comes across a contest question from the Dijon Academy about the effects of arts and sciences on morality. This encounter triggers a profound internal reflection in Rousseau, leading him to question the value of societal progress compared to the purity of nature. The opening passages capture Rousseau's emotional response and his immediate realization of the conflicts between civilized society and authentic human feeling. Høffding highlights Rousseau's lifelong struggle with these dilemmas, setting the stage for a deeper examination of his philosophy and literary works throughout the rest of the text.",
+  "subjects": [
+    "Biographies",
+    "History - Early Modern (c. 1450-1750)",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Rousseau, Jean-Jacques, 1712-1778"
+  ],
+  "locc": [
+    "B"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/52960",
+  "table_of_contents": [
+    "I Rousseaun herääminen ja hänen elämänkysymyksensä",
+    "II Rousseau ja hänen tunnustuksensa",
+    "III Elämä, Luonne ja Teokset",
+    "Nuoruus",
+    "Rousseau ja rouva De Worens",
+    "Oleskelu Parisissa",
+    "Rikkautuminen ensyklopedistein kanssa",
+    "Rikkautuminen Voltairen kanssa",
+    "Rousseaun päätökset ja niiden vaikutus hänen elämänsä loppuaikaan",
+    "Rousseaun filosofia",
+    "Rousseaun pääkäsitteet ja hänen ajattelemisensa muoto",
+    "Uskonnollinen kysymys",
+    "Politillis-sosiaalinen kysymys",
+    "Pedagooginen kysymys",
+    "Viitteet"
+  ],
+  "introduction": null,
+  "passages": [
+    "Rousseaun äidin, joka kuoli kohta hänen syntymisensä jälkeen, kerrotaan olleen kauniin, vilkkaan ja itsenäisen naisen. Hänen isänsä, joka oli kelloseppä niinkuin useimmat hänen esi-isistään, oli myös elämän haluinen, ja oli hänellä voimakas itsenäisyyden tunne, joka osaksi synnytti taistelunhalua, osaksi matkustushalua.",
+    "Ennenkuin se ilmestyi teki Rousseau Therèsensä kanssa matkan synnyinkaupunkiinsa (1754). Hänen arvossa pidetty kirjallinen nimensä tuotti hänelle hyvän vastaanoton, ja hän iloitsi suuresti saadessaan taas olla kotikaupungissaan. Sitä hän vaan suri, että hän kääntyessään katolinoppiin oli kadottanut kansalaisoikeutensa; saadakseen sen takaisin kääntyi hän jälleen protestanttiseen oppiin.",
+    "Perimmäisen taustan taistelulle löydämme me vasta tarkastamalla sitä kysymystä, joka on vieläkin laajaperäisempi kuin uskonnollinen, josta tämä on vaan osa. Rousseau ajaa vaiston, naivisuuden, tunteen ja neron oikeutta vastoin harkitsevaa, keinotekoista ja itsekästä elämäntapaa. Etusijassa hän moittii sivistystä, että se heikentää elämää jakamalla voimia.",
+    "Päähenkilö, Julie, on kaunis sielu. Hän seuraa oman sydämmensä evankeeliumia tarvitsematta mitään järkeä tai ulkonaista auktoriteettia. Hän antautuu kokonaan ja täydellisesti ja uskaltaa äärimmäisen jotta, hänen rakkautensa pääsisi voitolle. Rakastaja St. Preux, on passiivinen luonne, täydellisesti riippuvainen Juliesta, joka toimii hänen puolestaan ja joka tilassa ratkaisee yhteisen kohtalon.",
+    "Luonnollisesti on siitä syntynyt paljon epäselvyyttä, että Rousseau käyttää luonto sanaa näissä kolmessa eri merkityksessä sekaisin. On kuitenkin muistettava, että vasta Kantin kautta ruvettiin selvään käsittämään erotusta näkökannan tai johtavan aatteen ja dogmaattisesti otaksutun realisuuden välillä.",
+    "Tämä epäjohdonmukaisuus on kuvaava Rousseaun uskonnolliselle kannalle. Vaikka hän selvästi sanoo uskontoa tunteen asiaksi, ei hän ole luopunut vanhasta otaksumisestaan, että uskonnon, samalla kuin se ilmaisee meidän käytännöllisen arvosuhteemme olemukseen, samalla tulee antaa teoreettinen selitys olemuksesta."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

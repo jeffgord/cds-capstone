@@ -1,0 +1,66 @@
+{
+  "gutenberg_id": 13846,
+  "title": "Discours de la méthode",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Descartes, René, 1596-1650",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2004-10-25",
+  "description": "\"Discours de la méthode\" by René Descartes is a philosophical text published in 1637. Originally intended as an introduction to three scientific treatises, this work presents Descartes's method for pursuing truth through reason. Written after Galileo's condemnation and published anonymously, it combines autobiography with philosophical inquiry, outlining the author's intellectual journey and methodological principles. The text became one of the founding works of modern Western philosophy, demonstrating how Descartes's approach extends across metaphysics, physics, and medicine.",
+  "subjects": [
+    "FR Philosophie, Religion et Morale",
+    "Harvard Classics",
+    "Philosophy",
+    "FR Sciences et Techniques",
+    "Essays, Letters & Speeches",
+    "French Literature",
+    "History - Early Modern (c. 1450-1750)",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Science -- Methodology",
+    "Methodology"
+  ],
+  "locc": [
+    "B"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/13846",
+  "table_of_contents": [
+    "DES MATIÈRES CONTENUES DANS LE TOME PREMIER",
+    "ÉLOGE DE DESCARTES",
+    "NOTES",
+    "DISCOURS DE LA MÉTHODE",
+    "MÉDITATIONS MÉTAPHYSIQUES",
+    "ÉPÎTRE",
+    "PRÉFACE",
+    "ABRÉGÉ DES SIX MÉDITATIONS",
+    "MÉDITATION PREMIÈRE",
+    "MÉDITATION DEUXIÈME",
+    "MÉDITATION TROISIÈME",
+    "MÉDITATION QUATRIÈME",
+    "MÉDITATION CINQUIÈME",
+    "MÉDITATION SIXIÈME",
+    "OBJECTIONS ET RÉPONSES",
+    "PREMIÈRES OBJECTIONS, FAITES PAR M. CATÊRUS",
+    "RÉPONSES",
+    "SECONDES OBJECTIONS, RECUEILLIES PAR LE P. MERSENNE",
+    "RÉPONSES",
+    "TROISIÈMES OBJECTIONS, FAITES PAR M. HOBBES, ET RÉPONSES"
+  ],
+  "introduction": null,
+  "passages": [
+    "Tel est le sort que Descartes éprouva en Hollande. Dans son pays, je le vois presque inconnu, regardé avec indifférence par les uns, attaqué et combattu par les autres, recherché de quelques grands comme un vain spectacle de curiosité, ignoré ou calomnié à la cour [27].",
+    "Il est vrai que pendant que je ne faisois que considérer les moeurs des autres hommes, je n'y trouvois guère de quoi m'assurer, et que j'y remarquois quasi autant de diversité que j'avois fait auparavant entre les opinions des philosophes.",
+    "Il est vrai que pour ce qui est des expériences qui peuvent y servir, un homme seul ne saurait suffire à les faire toutes: mais il n'y sauroit aussi employer utilement d'autres mains que les siennes, sinon celles des artisans, ou telles gens qu'il pourrait payer, et à qui l'espérance du gain, qui est un moyen très efficace, ferait faire exactement toutes les choses qu'il leur prescriroit.",
+    "Quant aux idées claires et distinctes que j'ai des choses corporelles, il y en a quelques unes qu'il semble que j'ai pu tirer de l'idée que j'ai de moi-même; comme celles que j'ai de la substance, de la durée, du nombre, et d'autres choses semblables.",
+    "Mais je suis ici contraint de m'arrêter un peu, de peur de me fatiguer trop; car j'ai déjà l'esprit aussi agité que le flottant Euripe: j'accorde, je nie, j'approuve, je réfute, je ne veux pas m'éloigner de l'opinion de ce grand homme, et toutefois je n'y puis consentir. Car, je vous prie, quelle cause requiert une idée? ou dites-moi ce que c'est qu'idée.",
+    "Or, qu'un athée[1] puisse connoître clairement que les trois angles d'un triangle sont égaux à deux droits, je ne le nie pas; mais je maintiens seulement que la connoissance qu'il en a n'est pas une vraie science, parce que toute connoissance qui peut être rendue douteuse ne doit pas être appelée du nom de science; et puisque l'on suppose que celui-là est un athée, il ne peut pas être certain de"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

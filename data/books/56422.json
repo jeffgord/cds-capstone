@@ -1,0 +1,49 @@
+{
+  "gutenberg_id": 56422,
+  "title": "Napoleon",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Liisberg, H. C. Bering (Henrik Carl Bering), 1854-1929",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Meurman, A. (Agathon), 1826-1909",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2018-01-24",
+  "description": "\"Napoleon\" by H. C. Bering Liisberg is a historical account written in the early 20th century. The book offers a detailed exploration of the life and early experiences of Napoleon Bonaparte, focusing on his childhood, youth, and the formative events that shaped his character and ambitions.   At the start of the book, the narrative sets the stage in Corsica during a turbulent time in 1769, capturing the atmosphere of unrest among its inhabitants who are fighting against foreign rule. The opening details Napoleon’s early life, introducing his family background, his mother's struggles, and the fierce disposition of young Napoleone (later known as Napoleon). Through vivid descriptions of his wild and defiant nature, the text illustrates how he often clashed with his peers and exhibited a strong sense of independence, foreshadowing the qualities that would define him as a military leader and emperor. It further touches on his education and the experiences that ignited his passion for Corsican independence and his future ambitions.",
+  "subjects": [
+    "Biographies",
+    "History - European"
+  ],
+  "topic_subjects": [
+    "Napoleon I, Emperor of the French, 1769-1821"
+  ],
+  "locc": [
+    "DC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/56422",
+  "table_of_contents": [
+    "Lapsuus ja nuoruus",
+    "Kenraali Buonaparte",
+    "Konsulaatti",
+    "Keisari Napoleon",
+    "Euroopan vanki"
+  ],
+  "introduction": null,
+  "passages": [
+    "Kuningasvallan kukistuminen elokuun 10 p:nä ja uuden radikaalisen ministeristön asettaminen, johon muiden muassa kuului matematikko Monge, yksi Buonaparten entisiä hänelle suopeita opettajia, auttoi hänet onnen portaille. Jo seuraavana päivänä hän kirjoitti eräälle sedälleen: \"älkää enään huolehtiko veljenpojistanne; kyllä ne menestyvät\".",
+    "Ennen kaikkea hän tunsi välttämättömäksi hankkia itselleen Ranskan yhteiskunnassa lujemman aseman kuin minkä hän ennen, pitäen silmällä vain korsikalaisia suunnitelmiaan, oli voinut saada. On ennen mainittu, että Buonaparte Toulon'in valloituksen jälkeen siirsi kunnianhimoisen mielikuvituksensa toiselle näyttämölle ja ajatteli tulevaisuuttansa Ranskassa.",
+    "Italian sotaretki on pidettävä Napoleonin historian valoisimpina lehtinä. Se oli hänen hämmästyttävän lahjakkaisuutensa ensimäinen, tuore ilmaus, hänen ihmeellisen persoonallisuutensa ensimäinen, häikäisevä esiintyminen.",
+    "Bonaparten ensimäinen suuri taito oli kelvollisten miesten löytäminen. Ministerinsä hän valitsi yksinomaan pitämällä silmällä heidän kelvollisuuttaan ja kuntoaan, huolimatta heidän poliittisesta entisyydestään.",
+    "Sävel siellä olisi ehkä noussut kylläkin meluavaksi, ellei pelko, jota kaikki poikkeuksetta tunsivat Napoleonin läheisyydessä, olisi laskenut jarrua jokaisen vapaan ilonpurkauksen tielle; keisarin hovi tuli siten loistavan komeaksi, mutta ikäväksi, kylmäksi ja jäykäksi.",
+    "Keimaileva ja kevytmielinen rouva Bonaparte oli vuosien kuluessa muuttunut alamaisimmaksi, orjallisen nöyräksi keisarinna Josephine'iksi. Hän, joka aikanaan oli antanut miehelleen niin monta aihetta mustasukkaisuuteen, sai nyt itse kärsiä sen tuskia eikä rohjennut edes valittaa."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

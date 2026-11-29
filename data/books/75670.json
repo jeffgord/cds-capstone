@@ -1,0 +1,52 @@
+{
+  "gutenberg_id": 75670,
+  "title": "Chemische Unterhaltungen",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Wunder, Ludwig, 1878-1949",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "de",
+  "issued": "2025-03-20",
+  "description": "\"Chemische Unterhaltungen\" by Ludwig Wunder is a scientific publication written in the early 20th century. This work aims to demystify various concepts in chemistry by using informal conversational formats, such as letters and dialogues, to make complex topics more accessible to readers. The book covers fundamental principles of chemistry, including the nature of combustion, the differences between chemical and physical processes, and a discussion of atomic and molecular theories.  At the start of the text, the author sets the stage by explaining the importance of practical experiments in understanding chemistry, emphasizing that mere theoretical knowledge from books is insufficient. The opening chapter begins with a letter addressing a friend, discussing whether a layperson can grasp chemical concepts through self-study. Ludwig Wunder argues that, akin to learning a foreign language, a hands-on approach with experiments is essential. He conveys the idea that effective chemistry education must involve active engagement with the subject matter through experimentation rather than relying solely on textbook learning. This sets the tone for the following chapters, which will delve deeper into specific chemical processes and theories through engaging dialogues and reflections.",
+  "subjects": [
+    "Essays, Letters & Speeches",
+    "Science - Chemistry/Biochemistry"
+  ],
+  "topic_subjects": [
+    "Chemistry -- Popular works"
+  ],
+  "locc": [
+    "QD"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/75670",
+  "table_of_contents": [
+    "Wie man chemische Kenntnisse erwirbt (ein Brief)",
+    "Was ein Chemiker sich unter einer Verbrennung vorstellt",
+    "Über die Unterschiede zwischen chemischen und physikalischen",
+    "Vorgängen (ein Brief)",
+    "Atom und Molekül (ein Gespräch)",
+    "Die Wärmeänderung bei chemischen Vorgängen",
+    "Säuren, Basen und Salze (ein Gespräch)",
+    "Die Salpetersäure und was man daraus macht",
+    "Kohlehydrate und Alkohol",
+    "Brennstoffe",
+    "Fette, Öle, Seifen und Kitte",
+    "Die größte chemische Fabrik der Welt (ein Gespräch)",
+    "Das periodische System der Elemente (ein Gespräch)"
+  ],
+  "introduction": "Dieses Buch bedarf einer kurzen Erläuterung; nicht sowohl wegen seines Inhalts (von dem ich mit der Eitelkeit des Verfassers hoffe, daß er für sich selbst spricht), als vielmehr wegen seiner Darstellung. Denn ich habe in zwei Kapiteln die Briefform und in vier Kapiteln die noch subjektivere Form des Zwiegesprächs angewendet, und dies gerade bei solchen Stoffen, die unzweifelhaft schwieriger zu erklären sind als der übrige Inhalt. Ich hoffe nicht, daß mir jemand daraus den Vorwurf schmiedet, ich wolle den Ernst der Wissenschaft durch eine theatermäßige Spielerei profanieren; aber vielleicht ist es doch gut, die Gründe zu nennen, warum ich diese uralte, von den griechischen Philosophen geübte, von unseren eigenen Vorfahren bis vor 100 Jahren viel gepflegte Darstellungsform wieder aufgreife. Wer immer sich mit der Kunst der volkstümlichen Darstellung befaßt hat, der wird zugeben müssen, daß das eigentliche Wesen alles Erklärens darin beruht, daß man die +Gegensätze+ betont und heraushebt; gerade, wie man eine mathematische Formel oft dadurch am besten begreift, daß man für die veränderliche Größe die gegensätzlichen Grenzwerte Null und Unendlich einsetzt. Für die Betonung der Gegensätze eignet sich nun nach meinen Erfahrungen die Form des Zwiegesprächs ganz außerordentlich; sie schneidet mit Messerschärfe die Gegensätze heraus und rundet so überraschend schnell alle Begriffe, auch solche, über die man sonst wohl lange vergeblich reden könnte. Freilich ist es nicht immer leicht, Klippen zu vermeiden, die den Fragensteller als bloßen Statisten erscheinen lassen könnten, oder die darin bestehen, daß der Fragende alle Schwierigkeiten des Stoffes geschickt umgeht, und so zwar leichte, aber den Leser wenig befriedigende Antworten erhält. Der Leser wird zweifellos selbst am besten beurteilen können, wieweit es mir gelungen ist, diese Fehler zu vermeiden.",
+  "passages": [
+    "Es werden also die Verhältnisse bei chemischen Vorgängen von einem Gesetz beherrscht, welches der Engländer +John Dalton+, Lehrer in Manchester, um 1803 herum entdeckte und als „+Gesetz der bestimmten Gewichtsverhältnisse+“ bezeichnete.",
+    "Der erste Vorgang, die Zerspaltung des Eisenerzes in seine beiden Bestandteile, erfordert eine große Wärme+zufuhr+, da das Eisenoxyd eine stark exothermische Verbindung ist. Der zweite Vorgang, die Bildung des Aluminiumoxyds, +liefert+ eine noch viel größere Wärmemenge, als für den ersten Vorgang verbraucht wird.",
+    "Schüttet man Kollodium -- also sozusagen flüssige Schießbaumwolle -- in Wasser, so gerinnt es; das Wasser entzieht ihm die Alkohol-Äthermischung, infolgedessen scheidet sich die Schießbaumwolle als weißliche Gallerte ab.",
+    "Wir sehen, daß mit fortschreitender Verkohlung der Kohlenstoffgehalt scheinbar zunimmt, weil der Gehalt an Wasserstoff und Sauerstoff abnimmt. Daraus könnte man zunächst schließen, daß die natürliche Verkohlung des Holzes bei der Braun- und Steinkohlenbildung der gleiche Vorgang sei, wie die künstliche Verkohlung beim Erhitzen des Holzes, z. B. die Meilerverkohlung.",
+    "Die Reinigung oder „Raffinierung“ des Rohpetroleums geschieht jedoch nicht bloß durch Destillation, sondern außerdem noch durch eine chemische Behandlung mit konzentrierter Schwefelsäure, mit Wasser, Soda und Natronlauge. Schüttelt man nämlich Rohöl andauernd mit konzentrierter, noch besser mit rauchender Schwefelsäure, so wird es allmählich wasserhell, während sich die Säure schwarz färbt.",
+    "(Ein Gespräch zwischen einem Kommerzienrat und einem Botanikprofessor über den Chemismus der Pflanzen, über Wachstum und Düngung und den Kreislauf des Kohlenstoffs und Stickstoffs in der Natur.)"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

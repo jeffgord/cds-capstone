@@ -1,0 +1,52 @@
+{
+  "gutenberg_id": 78448,
+  "title": "Tropiikin kuvia",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Laiho, Lauri, 1895-1932",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2026-04-15",
+  "description": "\"Tropiikin kuvia\" by Lauri Laiho is a travelogue and popular ethnographic account written in the early 20th century. Through a Finnish journalist’s year in Rabaul and the Bismarck Archipelago, it portrays Australian New Guinea’s landscapes, colonial society, and Indigenous life—beliefs, languages, markets, missions, and plantations—seen at ground level. The tone is vivid and reportorial, mixing on-the-spot scenes with brisk historical sketches from a distinctly period perspective.\n\nThe opening of the book presents a foreword situating the author’s firsthand experience and intent, followed by a brief preface in which he explains his layman’s approach and acknowledgments. It then traces the arrival in Rabaul after a lively sea voyage, painting first-day impressions: the deep harbor and green hills, bungalow life on Namanula, a Malay driver and a kanak servant, a comic pidgin mix-up, the steep path to town, the cemetery and botanical garden, the Chinese quarter’s shops and markets, and a segregated cinema night. The next early chapters quickly survey German New Guinea’s rise and wartime transfer, note figures like missionaries and plantation pioneers, and outline Indigenous spirituality (spirits, sorcery, a secret society, and a cremation legend), everyday customs (diet, salt and fat hunger, marriage payments, clothing and modesty), and the basics of pidgin English illustrated with brief dialogues and a courtroom anecdote.",
+  "subjects": [],
+  "topic_subjects": [
+    "New Guinea -- Description and travel"
+  ],
+  "locc": [
+    "DU"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/78448",
+  "table_of_contents": [
+    "Esipuhe",
+    "Tekijän esipuhe",
+    "Ensimmäisen päivän vaikutelmat",
+    "Ent. Saksan Uuden Guinean synty ja myöhäisemmät vaiheet",
+    "Uskoa ja taikuutta",
+    "Kanakit omissa oloissaan",
+    "Pidgin-englantia",
+    "Kanakit ja heidän valkoiset herransa",
+    "Rakkautta päiväntasaajalla",
+    "Aasialaisia, polyneesialaisia ja sekarotuisia",
+    "Suomalaisia ja skandinaaveja Etelämerellä",
+    "Valkoinen mies tropiikissa",
+    "Luoteis-Tyynenmeren saarten tulevaisuus",
+    "Kierroksella tropiikin takalistoissa",
+    "What name?",
+    "Etelämeren lumoissa"
+  ],
+  "introduction": "Niin tapahtui tutustumiseni Lauri Laihon kanssa. Kun vieras sitten sovittuun aikaan saapui luokseni, katselin joltisenkin uteliaana sisäänastuvaa nuorta miestä. Vieraallani oli miellyttävä ulkomuoto, hyvin vaaleansiniset silmät, verraten terävät piirteet ja vilkas ja solakka olemus.\n\nEi kestänyt kauan, ennenkuin olimme syventyneet vilkkaaseen keskusteluun, kysellen ja kertoen kokemuksistamme kaukaisilla Etelämeren saarilla. Kuinka oli herra Laiho sattunut joutumaan niin syrjäiseen maailmankolkkaan kuin Uuteen Guineaan? Mahtaa olla seikkailujenjanoa veressä, vastaa hän. Ensin hän oli oleskellut pari vuotta Melbournessa, Australiassa, mutta, sitten hän oli saanut halun tutustua tropiikin kiehtoviin saariin ja hankkinut itselleen toimen pienen sanomalehden palveluksessa Rabaulissa, entisen Saksan Uuden Guinean territorion hallitus keskuksessa, Uuden Britannian (Neu Pommern) saarella, Bismarckin saaristossa.\n\nRabaulissa herra Laiho oleskeli yhden vuoden ja kolme päivää, ja sinä aikana hän ehti tehdä joukon hyviä havaintoja Etelämeren elämästä. Rabaul lähimpine ympäristöineen on enemmän sivistynyttä kuin villiä — autoja ja elokuvateatteri —, ja huomaa siellä kaikkialla vielä nytkin selviä merkkejä saksalaisten jättämästä vaikutuksesta. Mutta ei tarvitse tunkeutua kovinkaan syvälle saaren sisäosiin tullakseen kosketuksiin villin luonnon ja pääkallonmetsästäjä-alkuasukkaiden kanssa.\n\nHerra Laihon kirja osoittaa, että hän on kulkenut silmät avoinna matkoillaan, samoin kuin siitä saa sen vaikutuksen, että kaikki kuvaukset perustuvat tekijän omiin kokemuksiin. Hänen työnsä on siis ennen kaikkea havainnollinen esitys tropiikin elämästä. On myönnettävä, ettei tekijä ole voinut tunkeutua esityksessään niin syvälle kuin pitkäaikainen maassaolo ja säännöllinen, vartavasten suunniteltu tutkimustyö edellyttäisivät, jotka seikat olisivatkin luonnollisesti antaneet teokselle toisen luonteen, varsinkin alkuasukkaiden kansatieteelliseen kuvailuun nähden. Mutta se ei ole ollut hänen tarkoituksenaankaan. Tekijä antaa meille sensijaan vilkkaan ja eloisan esityksen tropiikista eurooppalaisen maallikon silmillä nähtynä. Eksoottisen aiheen kiintoisan kuvauksen lopettaa pirteä selostus seikkailusta, joka tekijälle sattuu kotimatkalla laivan ajaessa koralliriutalle Celebes-saaren ja päiväntasaajan välillä. Lukija vakuuttautuu pian tutustuvansa tekijässä kyvykkääseen kertojaan, jolla, on hyvä huomioimisvaisto ja paljon sanottavaa.",
+  "passages": [
+    "Mies, joka on tehnyt entisen Saksan Uuden Guinean rauhallisen sivistykselle valtaamisen hyväksi enemmän kuin kukaan muu, oli australialainen lähetyssaarnaaja, tohtori Brown. 50 vuotta sitten hän purjehti muutamien fidšiläisten alkuasukassaarnaajien kanssa Duke of Yorkin saaristoon, perustaen sinne Uuden Guinean ensimmäisen metodisti-lähetysaseman.",
+    "Se on runollinen harhaluulo. Metsäkanakit, s.o. kanakit, jotka eivät ole eurooppalaisten palveluksessa, elävät hyvin alkeellisissa ravinto-oloissa. Heidän pääasiallisin ravintonsa käsittää vain hiilihydraattipitoisia kasviksia, kuten yamssi, taro, kau-kau (makea peruna), kapiak (leipäpuun hedelmä, joka kuitenkin muistuttaa enemmän kylmää perunaa kuin leipää), mommi tapioca, sak-sak (raaka saago),",
+    "Myönnettävä on, että ruumiillinen rangaistus on raakaa meidän vuosisadallamme, mutta eittämätön tosiasia on, että se on ainoa rangaistusmuoto, jota sivistymätön alkuasukas pelkää. Vankeusrangaistus, jossa vankien työnä Uudessa Britanniassa muuten on asutuskeskuksien puhtaanapitolaitosten päivittäinen tyhjentäminen, ei herätä mustassa samaa vaikutusta kuin sivistyneen yhteiskunnan jäsenessä.",
+    "Omituista, kuinka toisen miehen vaimo näyttää houkuttelevalta noin matkan päästä katsoen. Aitungi ei ainakaan sen vaivan arvoinen, mikä minun täytyi nähdä toimittaessani hänen laillisesti vihityn aviomiehensä pois tieltä. Se pakana olikin vähällä nujertaa minut, vaikka odotin häntä väijyksissä rantapolulla.",
+    "Aamulla panin viisi miestä tiedusteluretkelle ympäristöön kieltäen ankarasti heitä ampumasta, ennenkuin heidän henkeänsä uhataan. Pojat palasivat leiriin vasta iltapäivällä tuoden mukanaan kaksi vankia, noin 60-vuotiaan ukon ja 14-vuotiaan pojan. Molemmat vangit töllistelivät minua ja vapisivat pelosta.",
+    "»Viime elokuussa jätin koprankaupat Salomoninsaarilla sikseen, kun kuulin näistä suurista kultaryntäyksistä. Värväsin 26 alkuasukasta kantajiksi ja työmiehiksi, hankin muonat ja työkalut Rabaulissa ja matkustin joukkoineni Salamoaan jatkaakseni sieltä matkaani Edie-joelle."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

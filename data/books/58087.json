@@ -1,0 +1,60 @@
+{
+  "gutenberg_id": 58087,
+  "title": "Kaunis ja sen lait",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Rydberg, Viktor, 1828-1895",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Palola, Eino, 1885-1951",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2018-10-13",
+  "description": "\"Kaunis ja sen lait\" by Viktor Rydberg is a philosophical treatise focusing on aesthetics, written in the late 19th century. This work derives from lectures given by Rydberg at the University of Gothenburg in 1881, compiling his thoughts on the nature of art, beauty, and their development through human history. The text delves into the fundamental principles underpinning beauty and aesthetics, suggesting a deep interconnection between art, culture, and human consciousness.  The opening portion of the work establishes Rydberg's viewpoint that art and beauty are rooted in a complex interplay of emotional and intellectual currents within humanity. He argues that the essence of art is not random but is intrinsically linked to the development of human thought and aspiration for beauty. At the start, Rydberg emphasizes that humanity's unique capacity for idealism separates it from animals, leading to the creation of art as a conscious pursuit. He posits that as aesthetic impressions evolve through time, they reflect broader cultural and historical contexts, necessitating an understanding of aesthetic judgments in relation to individual and collective human experience.",
+  "subjects": [
+    "Art",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "Aesthetics",
+    "Art -- Philosophy"
+  ],
+  "locc": [
+    "BH"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/58087",
+  "table_of_contents": [
+    "Suomentajan alkusanat",
+    "Taiteen synty ja kehitysoppi",
+    "Yleispätevät esteettiset arvostelmat",
+    "Ei-esteettisiä tekijöitä",
+    "Ulkonaisen luonnon vaikutelmat",
+    "Uskonnollinen tunne ja luonnonkäsitys",
+    "Muotojen kauneuslait",
+    "Symmetria",
+    "Värisymboliikka",
+    "Vastavärit",
+    "Kaunis ja tarkoituksenmukaisuus",
+    "Kaunis luonnossa ja taiteessa",
+    "Luonnontutkimuksen merkitys",
+    "Idealismi, skematismi, realismi, naturalismi",
+    "Kuvaavien taiteiden elinehdot"
+  ],
+  "introduction": null,
+  "passages": [
+    "\"Viimeksi kuluneina vuosisatoina vaikutti suunnaton jatkoperuukki mahtavammin kuin Kölnin tuomiokirkko, joka ei tehnyt minkäänlaista vaikutusta ja sai olla keskeneräisenä. Tuskin liioitellaan, jos väitetään, että jatkoperuukki oli sen ajan ihmisistä ylevämpi kuin Kölnin tuomiokirkko nyt on meistä.",
+    "Onpa Eddassa eräs luonnonkuvauskin, tosin niin vähäarvoinen kuin mahdollista, mutta aivan riittävä saattaakseen mielikuvituksemme toimimaan ja pakottaakseen sen täydentämään taulua. Se on ennustajattaren kuvaus siitä uudesta maasta, joka tulee Ragnarökin jälkeen, sittenkun jumalat ja jättiläiset ovat kaatuneet taistelussa toisiaan vastaan, ja vanha viallinen ja synnintahraama maa on hukkunut",
+    "Se polveutuu 1700-luvulta ja sai vauhtia Macphersonin \"Ossianista\" ja vielä enemmän Rousseaun \"Tunnustuksista\" ja \"Uudesta Heloisesta\". On kuitenkin myönnettävä, että tämä makusuunta oli alussa terveellisenä vastavaikutuksena sille laiminlyönnille, johon runous ja maalaustaide siihen saakka olivat joutuneet syyllisiksi alppiluontoa kohtaan. Vasta v.",
+    "Kaikki muu symmetria kuin se, josta viimeksi huomautin, on karkoitettava maisemastakin, luonnollisesti lukuunottamatta sitä symmetriaa, mikä itsestään saattaa esiintyä maiseman eri esineissä, kuten havupuissa ja muissa kasvimuodoissa.",
+    "Tämä ennemmin tai myöhemmin sattuva värisekaannus välttyy kuitenkin, jos maalauksen osat ovat niin järjestetyt, että viereiset tai läheiset väripinnat täydentävät toisiaan. Sininen pinta oranssinvärisen, keltainen violetin, vihreä punaisen rinnalla ei väsytä näköhermoja, sillä kun silmä esim.",
+    "Luonto esiintyy silmissämme alituisesti vaihtelevana: aamu on kaunis omalla, ilta omalla tavallaan. Meidät yllättää joskus valaistus, mikä tekee luonnon ympärillämme ylimaailmallisen ihanaksi; jonkun minuutin kuluttua pilvi peittää auringon, ja vaikutelma on kadonnut."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

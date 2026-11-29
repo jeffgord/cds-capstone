@@ -1,0 +1,43 @@
+{
+  "gutenberg_id": 61531,
+  "title": "Muutamia mietteitä kasvatuksesta",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Locke, John, 1632-1704",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Lehtonen, J. V. (Johannes Vihtori), 1883-1948",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2020-02-29",
+  "description": "\"Muutamia mietteitä kasvatuksesta\" by John Locke is a treatise published in 1693. This influential work on educating gentlemen transformed European educational thinking for over a century. Locke presents a revolutionary approach based on his \"blank slate\" theory of mind: children are not born with innate ideas but shaped entirely by experience. He outlines three methods for proper education—developing a healthy body, forming virtuous character, and choosing appropriate curriculum. Originally written as letters to an aristocratic friend, Locke's practical advice suggested that anyone could cultivate refined character through proper education.",
+  "subjects": [
+    "Philosophy & Ethics",
+    "Teaching & Education"
+  ],
+  "topic_subjects": [
+    "Education -- Early works to 1800"
+  ],
+  "locc": [
+    "LB"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/61531",
+  "table_of_contents": [],
+  "introduction": "John Locke, Englannin huomattavin järkeisfilosofian edustaja ja sen ensimmäinen klassillinen kasvatuskirjailija, syntyi 29 p. elok. 1632 Wringtonissa Bristolin lähellä. Hän oli vanhempainsa, lakimies John Locken (synt. 1606) ja tämän vaimon Agnes tai Anne Keenen v. 1630 solmitusta avioliitosta syntynyt esikoinen; veli Thomas syntyi viisi vuotta hänen jälkeensä, mutta kuoli jo hyvän aikaa häntä ennen. Hänen varhaisemmasta lapsuudestaan ja varsinkin hänen äidistään tiedetään hyvin vähän. Se vain on varmaa, että koti oli noina kuohuvina uskonriitojen ja vapaustaisteluiden aikoina ankarasti puritaaninen, ja että isä, joka lopulta tarttui aseisiinkin parlamentin puolesta kuningasta vastaan ja sai \"kapteenin\" arvonimen, kasvatti esikoistansa aluksi jyrkässä, alistavassa kurissa, mutta hellitti sitä pojan varttuessa yhä enemmän, niin että heistä lopulta tuli mitä parhaimmat ystävykset: kasvatustapa, jota filosofimme myöhemmällä ijällään kiitollisena muistelee ja jota hän suosittelee kaikkien noudatettavaksi. Tämä isän suuri vaikutus poikaan tämän lapsuusvuosina näyttääkin osaltaan kehittäneen Lockessa sitä järkevyyttä, miehekästä pontevuutta ja kaiken tunteen halveksimista, joka on hänelle niin luonteenomaista sekä elämässä että kirjoituksissa. Kun äiti, jolle Locke myöhemmin antaa sen mainesanan, että hän oli \"hurskas nainen ja hellä äiti\", kuoli jo varhain, ei Locke ole koskaan saanut tuntea naisellista suloa eikä lämpimyyttä ympärillään -- hän pysyi lisäksi vanhana poikana -- eikä hän siis niin monien muiden merkkimiesten tavoin ole suinkaan ollut \"äitinsä poika\".",
+  "passages": [
+    "§ 18. 2. Kun ei lapsen sallita juoda syömättä, estetään häntä siten tottumasta pitämään alituisesti lasia nenänsä alla, mikä on vaarallinen alku ja valmistus kevytmieliseen ilonpitoon. Ihmiset hankkivat usein totuttelemalla lakkaamattoman nälän ja janon.",
+    "Älkää olko milloinkaan huolissanne niistä virheistä, jotka tiedätte ijän parantavan: ja sentähden pitäisi käytöksestä puuttuvan hiotun kohteliaisuuden, kun ei kohteliaisuutta vain puutu sydämmestä (sillä sinnehän täytyy teidän istuttaa sitä jo aikaisin), kaikkein vähimmin huolestuttaman vanhempia lasten ollessa vielä nuoria.",
+    "Minä tiedän kyllä usein sanottavan, että jos paljastaa nuorelle miehelle hänen aikansa paheet, on se samaa kuin opettaa ne hänelle suorastaan. Tämä on osaksi totta, sen myönnän, riippuen siitä, miten se tehdään, ja sentähden kysytäänkin siinä ymmärtäväistä, lahjakasta miestä, joka tuntee maailman ja osaa arvostella hoidokkinsa luonnetta, taipumuksia ja heikkoja puolia.",
+    "§ 118. Lasten uteliaisuus (josta minulla on jo ollut tilaisuus lausua pari sanaa pykälässä 108) on vain tietämisen halua, ja sentähden olisi sitä edistettävä, ei ainoastaan hyvänä merkkinä, vaan myöskin oivallisena luonnon lahjoittamana välikappaleena heidän synnynnäisen tietämättömyytensä poistamiseksi, tietämättömyyden, joka ilman tätä toimeliasta tutkisteluhalua tekisi heistä tylsiä ja",
+    "§ 157. Isämeidän rukous, uskontunnustus ja kymmenet käskyt on lapsen tosin opittava täydellisesti ulkoa, mutta ei minun luullakseni lukemalla ne itse aapiskirjastaan, vaan toistamalla niitä jonkun jälkeen, jo ennenkuin osaa lukeakaan. Mutta oppiminen ulkoa ja oppiminen lukemaan ovat minun nähdäkseni pidettävät toisistaan erillään, jott'ei toinen vahingoittaisi toista.",
+    "Kun he osaavat kirjoittaa englantia riittävän yhtenäisesti, puhtaasti ja säännöllisesti ja kun he ovat saavuttaneet joltisenkin varmuuden välttävässä kertomistaidossa, voidaan heitä ohjata edelleen sepittämään kirjeitä; tässä suhteessa ei heiltä olisi kuitenkaan vaadittava mitään sukkelia tai ylenmäärin kohteliaita käänteitä, vaan on heitä opetettava ilmaisemaan omia yksinkertaisia, luonnollisia"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

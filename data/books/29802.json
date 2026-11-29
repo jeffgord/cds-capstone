@@ -1,0 +1,62 @@
+{
+  "gutenberg_id": 29802,
+  "title": "Une histoire de l'eBook",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Lebert, Marie",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fr",
+  "issued": "2009-08-26",
+  "description": "\"Une histoire de l'eBook\" by Marie Lebert is a historical account written in the early 21st century. This work chronicles the evolution of the eBook from the inception of the Project Gutenberg in 1971 to contemporary trends in digital publishing. The book focuses primarily on the technological advancements that have shaped the accessibility and distribution of literature in the digital age, highlighting key milestones such as the emergence of major digital libraries, online bookstores, and the wider impact of the internet on reading habits.  The opening of the text sets the stage for an insightful exploration of the origins and growth of the eBook format, beginning with the launch of Project Gutenberg, which aimed to provide free access to public domain works. It discusses the challenges and triumphs encountered in this journey, including the shift from printed to digital texts and the role of various authors, innovators, and platforms that contributed to this transformation. As the narrative unfolds, it highlights essential developments in the field of digital publishing over the decades, emphasizing how the various milestones reflect broader changes in technology and society's relationship with literature.",
+  "subjects": [
+    "FR Sciences et Techniques",
+    "History - Modern (1750+)",
+    "Engineering & Technology"
+  ],
+  "topic_subjects": [
+    "Electronic books"
+  ],
+  "locc": [
+    "Z"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/29802",
+  "table_of_contents": [
+    "==== Introduction",
+    "Le Projet Gutenberg est la première bibliothèque numérique",
+    "Le web booste l'internet",
+    "L'Online Books Page recense les ebooks gratuits",
+    "De plus en plus de textes sont disponibles en ligne",
+    "Amazon.com est la première grande librairie en ligne",
+    "Des éditeurs se lancent sur l'internet",
+    "La convergence multimédia est le sujet d'un colloque",
+    "Les bibliothèques emménagent sur le web",
+    "Les bibliothécaires deviennent cyberthécaires",
+    "L'information devient multilingue",
+    "Copyright, copyleft et Creative Commons",
+    "Le web devient une vaste encyclopédie",
+    "Les nouveautés sont en version numérique",
+    "Des auteurs sont créatifs sur le net",
+    "Google s'intéresse à l'ebook",
+    "Vers une bibliothèque numérique planétaire",
+    "Nous lisons sur divers appareils électroniques",
+    "Les ebooks sont partout",
+    "Cyberespace et société de l'information",
+    "==== Chronologie",
+    "==== Remerciements"
+  ],
+  "introduction": "Le livre imprimé a cinq siècles et demi. Le livre numérique a bientôt quarante ans. Il est né avec le Projet Gutenberg, créé en juillet 1971 par Michael Hart pour distribuer gratuitement les oeuvres du domaine public par voie électronique. Mais il faut attendre le web et le premier navigateur au début des années 1990 pour que le Projet Gutenberg trouve sa vitesse de croisière.\n\nSigne des temps, en novembre 2000, la British Library met en ligne la version numérique de la Bible de Gutenberg, premier livre à avoir jamais été imprimé. Datant de 1454 ou 1455, cette Bible aurait été imprimée par Gutenberg en 180 exemplaires dans son atelier de Mayence, en Allemagne. 48 exemplaires, dont certains incomplets, existeraient toujours, dont trois - deux version complètes et une partielle - à la British Library.\n\nDes milliers d’oeuvres du domaine public sont en accès libre sur le web. Les libraires et les éditeurs ont pour la plupart un site web. Certains naissent directement sur le web, avec la totalité de leurs transactions s'effectuant via l’internet. De plus en plus de livres et revues ne sont disponibles qu’en version numérique, pour éviter les coûts d’une publication imprimée. On peut désormais lire un livre sur son ordinateur, sur son assistant personnel (PDA), sur son téléphone, sur son smartphone ou sur un appareil dédié.\n\nL’internet est devenu indispensable pour se documenter, pour communiquer, pour avoir accès aux documents et pour élargir ses connaissances. Le web est devenu une gigantesque encyclopédie, une énorme bibliothèque, une immense librairie et un médium des plus complets. De statique dans les livres imprimés, l’information est devenue fluide, avec possibilité d’actualisation constante.\n\nNous n'avons plus besoin de courir désespérément après l'information dont nous avons besoin. L'information dont nous avons besoin est enfin à notre portée. Y compris pour ceux qui suivent leurs études par correspondance, qui vivent en rase campagne, qui travaillent à domicile ou qui sont cloués dans un lit.",
+  "passages": [
+    "Le web est toutefois une formidable aventure. Selon les termes mêmes de Tim Berners-Lee, son inventeur, «le rêve derrière le web est un espace d’information commun dans lequel nous communiquons en partageant l’information.",
+    "En 2000, le catalogue comprend 600 titres, qui comprennent une centaine d’oeuvres originales et des rééditions électroniques d’ouvrages publiés par d’autres éditeurs. Les oeuvres originales sont réparties en plusieurs collections: nouvelles écritures interactives et hypertextuelles, premiers romans, documents d’actualité, études sur les NTIC (nouvelles technologies de l’information et de la",
+    "Peter Raggett est sous-directeur (puis directeur) de la Bibliothèque centrale de l’OCDE (Organisation de coopération et de développement économiques), rebaptisée ensuite Centre d'information et de documentation (CDI).",
+    "Des auteurs et autres créateurs souhaitent respecter la vocation première du web, réseau de diffusion à l’échelon mondial. De ce fait, les adeptes de contrats flexibles - copyleft, GPL (general public license) et Creative Commons - sont de plus en plus nombreux.",
+    "Répartis à l’origine en trois grandes catégories - savoir, guides pratiques et littérature - les livres sont disponibles en plusieurs formats: format PDF pour lecture sur l’Acrobat Reader (devenu l’Adobe Reader en mai 2003), format LIT pour lecture sur le Microsoft Reader et format PRC pour lecture sur le Mobipocket Reader.",
+    "Europeana et ses deux millions de documents sont disponibles en novembre 2008, avec un serveur qui déclare rapidement forfait suite à la très forte demande des premières heures, puis une période expérimentale avec consultation partielle des collections suite au «renforcement» de la capacité de ce serveur."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

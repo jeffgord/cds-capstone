@@ -1,0 +1,81 @@
+{
+  "gutenberg_id": 43760,
+  "title": "Les grands froids",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Bouant, Emile, 1847-1926",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Weber, Theodore",
+      "role": "Illustrator",
+      "order": 2
+    }
+  ],
+  "language": "fr",
+  "issued": "2013-09-17",
+  "description": "\"Les grands froids\" by Émile Bouant is a scientific publication written in the late 19th century. The work explores the effects of extreme cold on humans, animals, and plants, drawing on historical observations to illustrate its points. The book delves into the physiological adaptations of humans against cold temperatures and examines how various climates influence life forms across the globe.  The opening of \"Les grands froids\" introduces the relationship between temperature sensations and actual thermometric measurements. Bouant discusses the inaccuracies in assessing heat and cold through direct bodily sensations, emphasizing the need for a precise instrument—the thermometer—which allows for standardized measurement of temperature fluctuations. He further outlines the different physiological responses of humans to extreme cold and heat, detailing how both clothing choices and biological processes help maintain body temperature. The beginning sets a scientific tone, highlighting the importance of understanding temperature impacts on life and preparing for extreme weather conditions.",
+  "subjects": [
+    "FR Sciences et Techniques",
+    "Science - Biology",
+    "Science - Earth/Agricultural/Farming"
+  ],
+  "topic_subjects": [
+    "Winter",
+    "Polar regions",
+    "Cold -- Physiological effect",
+    "France -- Climate"
+  ],
+  "locc": [
+    "QC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/43760",
+  "table_of_contents": [
+    "INTRODUCTION V",
+    "LIVRE PREMIER",
+    "LES EFFETS DU FROID",
+    "Action du froid sur l'homme",
+    "Action du froid sur les animaux et sur les plantes",
+    "La neige",
+    "La glace",
+    "Effets divers du froid",
+    "LES RÉGIONS DES GRANDS FROIDS",
+    "Description des régions polaires",
+    "Voyages dans les régions polaires",
+    "Faune et flore des régions polaires",
+    "Les habitants des régions polaires",
+    "Le froid dans les montagnes",
+    "LES GRANDS HIVERS FRANÇAIS",
+    "Les grands hivers avant celui de 1709",
+    "Le grand hiver de 1709",
+    "Les hivers de 1709 à 1830",
+    "Le grand hiver de 1830",
+    "Les hivers de 1830 à 1879",
+    "LE GRAND HIVER DE",
+    "Les températures du grand hiver",
+    "La neige, le verglas et la prise des rivières",
+    "Le dégel et les débâcles",
+    "Les hommes, les animaux et les plantes pendant le grand hiver",
+    "LES GRANDS FROIDS ET LES CLIMATS",
+    "Les causes du froid",
+    "Les divers climats",
+    "Les variations de climat",
+    "La périodicité des grands hivers et la prévision du temps",
+    "PARIS.--TYPOGRAPHIE DU MAGASIN PITTORESQUE",
+    "(JULES CHARTON, ADMINISTRATEUR DÉLÉGUÉ)",
+    "rue des Missions"
+  ],
+  "introduction": "Nous estimons d'habitude l'état calorifique d'un corps par l'impression qu'il produit sur la main. Le corps nous semble chaud ou froid suivant qu'il donne de la chaleur à la main ou qu'il lui en enlève. Mais le jugement que nous portons ainsi est incomplet et sujet à bien des erreurs. Il nous suffira de le montrer par quelques exemples.\n\nPlongeons la main droite dans un vase rempli d'eau très froide, la gauche dans un second vase rempli d'eau très chaude. Après quelques instants d'attente, sortons les mains du liquide et plongeons-les toutes les deux à la fois dans de l'eau tiède: nous la trouverons chaude à la main droite, froide à la gauche.\n\nVoici, rapprochées l'une de l'autre, une plaque de cuivre et une de bois: la main, étendue de façon à s'appuyer sur les deux plaques, trouve la première beaucoup plus froide que la seconde, quoiqu'elles soient certainement toutes les deux dans le même état calorifique. C'est que le cuivre, qui conduit bien la chaleur, refroidit la main beaucoup plus rapidement que ne le fait le bois.\n\nJe suis dans la campagne, exposé au froid le plus vif, je retire mon gant et j'applique ma main sur mon visage. Mon visage est glacé, la main me semble chaude; je la pose sur ma poitrine, qui est chaude, la main me semble glacée.\n\nLorsqu'il s'agit d'apprécier le degré de chaleur ou de froid de l'air, que nous ne pouvons toucher directement, les erreurs sont encore plus faciles. L'impression produite sur l'organisme entier dépend alors de mille circonstances: de notre état de santé ou de maladie, des vêtements qui nous couvrent, de l'endroit d'où nous sortons... De plus, la sensation ne laissant aucune trace, il est absolument impossible de comparer le froid éprouvé à deux époques différentes, si peu éloignées qu'elles soient.\n\nAussi, dès le dix-septième siècle, les savants ont-ils senti le besoin d'imaginer un instrument précis, susceptible de nous renseigner exactement sur le froid et le chaud, susceptible en même temps de traduire par des nombres l'état calorifique des divers corps avec lesquels on le met en contact: cet instrument se nomme le thermomètre. Après maintes transformations, il est arrivé à la disposition que nous allons indiquer.\n\nDans une petite boule de verre munie d'un col très long et extrêmement étroit, a, on introduit un liquide, alcool ou mercure; puis on ferme le col à la lampe.",
+  "passages": [
+    "M. de Gasparin divise l'Europe en trois régions au point de vue de la neige. La région du midi, où la neige fond en tombant; la région du centre, où elle reste un certain temps sur le sol. Le nord de la France est dans la seconde de ces régions, le midi dans la première. Enfin la région du nord, qui conserve la neige pendant tout l'hiver.",
+    "Nous voici maintenant arrivés au terme de la première partie de cette étude. Nous connaissons tous les phénomènes qui se produisent dans les hivers rigoureux, et qui peuvent servir à les caractériser. Il est bon de les réunir en quelques lignes.",
+    "Pendant l'hiver, les Lapons de Russie et les Samoyèdes mangent de la mousse, des écorces d'arbres, et une sorte d'herbe amère et malsaine. Les plus favorisés, et ils sont peu nombreux, y ajoutent du pain d'orge et de seigle, et quelques produits importés.",
+    "Le grand froid de cet hiver attira beaucoup l'attention des savants. Meissier, Lavoisier, notamment, firent des travaux importants, principalement dans le but de le comparer à l'hiver de 1709. Le public lui-même ne resta pas indifférent; voilà ce que nous dit Meissier à ce sujet: «Le grand froid intéressait généralement les habitants de la capitale.",
+    "Cette moyenne a été produite par une longue succession de températures extrêmement basses. Voici, pour ce mois, la série des températures minima notées à l'Observatoire de Saint-Maur:",
+    "Les loups, ne trouvant plus dans les forêts et sur les hauteurs de quoi pourvoir à leur nourriture, descendirent dans la plaine en plein jour, arrivant jusque dans les fermes, jusque dans les villes, s'attaquant aux enfants, aux femmes, quelquefois même aux hommes, détruisant beaucoup de bétail."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

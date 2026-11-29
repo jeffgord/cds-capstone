@@ -1,0 +1,47 @@
+{
+  "gutenberg_id": 37945,
+  "title": "Untersuchungen über die radioaktiven Substanzen von Marie Curie, übersetzt und mit Litteratur-Ergänzungen versehen von W. Kaufmann",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Curie, Marie, 1867-1934",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Kaufmann, Walter, 1871-1947",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "de",
+  "issued": "2011-11-06",
+  "description": "\"Untersuchungen über die radioaktiven Substanzen\" by Marie Curie is a scientific publication written in the early 20th century. This work provides a detailed overview of Curie's research on radioactive substances, particularly focusing on the discovery and analysis of radium and its properties. The book serves as a historical account of the early discoveries in radioactivity and the methodologies developed during that time.  At the start of the publication, Curie outlines her extensive research conducted over several years, beginning with the work on uranium rays discovered by Antoine Henri Becquerel. She describes the collaborative efforts with her husband, Pierre Curie, to extract and analyze new radioactive elements, leading to the identification of radium. The opening portion also discusses various studies by contemporaneous physicists that contributed to the understanding of radioactivity, setting the stage for Curie’s findings and methods introduced later in the text. This early exposition presents not only the significance of the research but also Curie's appreciation for the scientific community that aided her investigations.",
+  "subjects": [
+    "DE Sachbuch",
+    "History - Modern (1750+)",
+    "Science - Physics",
+    "Science - Chemistry/Biochemistry",
+    "Women in Science, Technology, Engineering, and Mathematics"
+  ],
+  "topic_subjects": [
+    "Radioactivity",
+    "Radioactive substances"
+  ],
+  "locc": [
+    "QC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/37945",
+  "table_of_contents": [],
+  "introduction": "Die vorliegende Arbeit bezweckt, eine Übersicht über die Untersuchungen an radioaktiven Substanzen zu geben, die ich seit mehr als vier Jahren ausführe. Der Ausgangspunkt war eine Untersuchung der von Herrn Becquerel entdeckten Uranstrahlen. Die Resultate, zu welchen diese Arbeit mich führte, schienen eine so interessante Perspektive zu eröffnen, daß Herr Curie, unter Aufgabe seiner eigenen Arbeiten, sich mit mir vereinigte und wir gemeinsam auf das Ziel hinarbeiteten, die neuen radioaktiven Substanzen zu extrahiren und näher zu erforschen.\n\nVon Anfang unserer Untersuchungen an hielten wir uns für verpflichtet, Proben der von uns entdeckten und hergestellten Substanzen an einige Physiker zu verleihen, vor allen Dingen an Herrn Becquerel, den Entdecker der Uranstrahlen. So haben wir selbst die Untersuchungen andrer über die radioaktiven Substanzen erleichtert. Bald nach unsren ersten Veröffentlichungen befaßte sich auch Herr Giesel in Deutschland mit der Herstellung dieser Substanzen und verlieh ebenfalls Proben davon an mehrere deutsche Physiker. Später wurden die Substanzen in Deutschland und Frankreich in den Handel gebracht und die immer mehr zunehmende Wichtigkeit des Gegenstandes wurde die Veranlassung zu einer wissenschaftlichen Bewegung, so daß zahlreiche Arbeiten über die radioaktiven Körper erschienen sind und noch fortwährend erscheinen, vor allem im Ausland. Die verschiedenen französischen und ausländischen Arbeiten führen natürlich zum Teil zu gleichen Resultaten, wie bei jedem neuen und in Bildung begriffenen Wissenszweig. Das Aussehen der Frage ändert sich sozusagen von Tag zu Tag.\n\nVom chemischen Standpunkt aus ist jedoch ein Punkt definitiv gesichert: Die Existenz eines neuen stark radioaktiven Elements, des Radiums. Die Herstellung des reinen Radiumchlorids und die Bestimmung des Atomgewichts des Radiums bilden den wichtigsten Teil meiner persönlichen Mitarbeit. Diese Arbeit fügt nicht nur den bisher bekannten einfachen Körpern mit Sicherheit einen neuen von sehr merkwürdigen Eigenschaften hinzu, sondern enthält auch die Darlegung und Rechtfertigung einer neuen Methode chemischer Untersuchungen. Diese auf der Radioaktivität, als einer dem Atom anhaftenden Eigenschaft, beruhende Methode ist es, die uns, Herrn Curie und mir, die Entdeckung des Radiums ermöglichte.",
+  "passages": [
+    "Nach Demarçay kann man das Radium zu den Körpern allerempfindlichster Spektralreaktion rechnen. Ich konnte aus meiner Koncentrirungsarbeit schließen, daß in der ersten Probe, die die Linie 381,47 deutlich zeigte, das Verhältniß des darin enthaltenen Radiums sehr klein sein mußte (vielleicht 0,02 Proz).",
+    "Vergleichen wir zwei Proben radioaktiver Substanz mit einander, von denen die eine Radium, die andere Polonium enthält, und die in dem in Fig. 1 dargestellten Plattenapparat gleiche Activität zeigen. Bedeckt man beide mit einem dünnen Aluminiumblatt, so wird das zweite beträchtlich schwächer aktiv erscheinen als das erste und dasselbe wird bei Benutzung desselben Fluorescenzschirms für beide der",
+    "Der größte Teil der Radiumstrahlung besteht aus α-Strahlen, die wahrscheinlich hauptsächlich von der Oberfläche der strahlenden Substanz emittirt werden. Wenn man die Dicke der strahlenden Schicht variirt, so wächst die Stromstärke mit dieser Dicke; die Vermehrung ist aber nicht für die Gesamtheit der Strahlen der Zunahme der Dicke proportional; sie ist für die β-Strahlen viel beträchtlicher als",
+    "Wenn man mit derselben Anordnung die Leitfähigkeit der Luft oder eines andren Gases unter der Einwirkung der Becquerelstrahlen untersucht, so findet man, daß die Stromstärke nur so lange der Potentialdifferenz der Elektroden proportional ist, als diese nicht einige Volt überschreitet; bei höheren Spannungen dagegen wächst der Strom immer weniger schnell und der Sättigungsstrom wird praktisch bei",
+    "Flüssigkeiten können inducirte Radioaktivität annehmen. Man kann z. B. reines Wasser radioaktiv machen, wenn man es in das Innere einer geschlossenen Hülle stellt, die außerdem eine Lösung Radium-haltigen Salzes enthält.",
+    "Wenn das Salz 13 Tage lang in Lösung war, so findet man für die totale Anfangsstrahlung 0,22 der totalen Endstrahlung, und für die eine 0,01 mm dicke Aluminiumschicht durchdringende Anfangsstrahlung 0,13 der Endstrahlung."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

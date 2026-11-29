@@ -1,0 +1,67 @@
+{
+  "gutenberg_id": 46771,
+  "title": "Comentarios a la Constitucion de los Estados Unidos de América",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Kent, James, 1763-1847",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Mexia, J. Carlos",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "es",
+  "issued": "2014-09-05",
+  "description": "\"Comentarios a la Constitución de los Estados Unidos de América\" by James Kent is a historical and legal publication written in the late 19th century. This work serves as an exhaustive commentary on the U.S. Constitution, drawing from Kent's extensive legal experience and scholarship. Kent’s insights are considered among the best in their field in the United States, emphasizing the Constitutional principles and their historical context.  The opening of the text introduces the purpose and significance of the work, highlighting its role as an essential resource for those studying democratic institutions in Mexico following its translation. Kent’s commentary stems from a deep understanding gained over decades of practice in law and academia. He analyzes the evolution of the American Union, detailing important historical milestones, including early confederations of New England colonies, the formation of the Continental Congress, and the drafting and ratification processes of the Constitution. This foundational historical context sets the stage for a detailed exploration of the political framework established by the Constitution and its impact on governance in the United States.",
+  "subjects": [
+    "History - American",
+    "Law & Criminology",
+    "Politics"
+  ],
+  "topic_subjects": [
+    "Constitutional law -- United States"
+  ],
+  "locc": [
+    "KF"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/46771",
+  "table_of_contents": [
+    "PRÓLOGO",
+    "Historia de la Union Americana",
+    "Del Poder Legislativo",
+    "De las declaraciones judiciales sobre",
+    "las facultades del Congreso",
+    "Del Poder Ejecutivo",
+    "Del Poder Judicial",
+    "De la jurisdiccion que tiene la Suprema",
+    "Corte, tanto originariamente como en apelacion",
+    "De la jurisdiccion de los Tribunales",
+    "Federales con relacion al derecho comun y á las",
+    "partes",
+    "De los Tribunales de Distrito y de los",
+    "Tribunales Territoriales de la Federacion",
+    "De las facultades que conservan los",
+    "Estados en concurrencia con el Gobierno General",
+    "Apéndice.--Acta de la Declaracion de Independencia",
+    "hecha el 4 de Julio de 1776",
+    "Artículos de la Confederacion y Perpetua Union",
+    "entre los Estados",
+    "Constitucion de los Estados Unidos de América",
+    "Notas"
+  ],
+  "introduction": "Apesar de que se han publicado muchas y muy buenas obras sobre derecho constitucional de pocos años á esta parte, creemos prestar un servicio á cuantos en nuestro país se dedican al estudio de las instituciones democráticas, facilitándoles la lectura de los Comentarios á la Constitucion de los Estados Unidos que escribió el canciller Kent, traducidos hoy al español por primera vez, segun creemos. Ellos son estimados como una de las mejores obras que se conocen sobre esa importante materia en los Estados Unidos, tanto que allí sirven de texto en las escuelas de Jurisprudencia.\n\nKent escribió su obra despues de haber desempeñado por espacio de veinticinco años la magistratura en el Estado de Nueva York, y de haber consagrado gran parte de su vida á la enseñanza del derecho constitucional en el colegio de Colombia, perteneciente á dicho Estado. Sus elucubraciones deben considerarse, por tanto, como el fruto de sus meditaciones y larga experiencia. Si á esto se agrega el estilo claro, conciso y muchas veces elegante que emplea al desarrollar sus doctrinas; el sistema metódico segun el cual ha expuesto los grandes principios del derecho constitucional, y la vasta erudicion con que enriqueció su obra, se comprenderá la importancia que ésta tiene, conviniendo en que el autor pudo decir con justicia: «He pagado el tributo que, segun Bacon, debe todo hombre á su profesion.» Hemos procurado presentar exactamente los conceptos del autor, mediante una traduccion tan literal cuanto ha sido posible, supuesta la diversa índole de ambos idiomas; y como la obra ha sido anotada por su autor y sucesivamente por sus editores, el traductor ha creido conveniente colocar las suyas al fin del volumen.[1] Para mayor claridad de las doctrinas de Kent, damos en un apéndice el texto igualmente traducido de la acta de Independencia, de los artículos de Confederacion y de la Constitucion actual de los Estados Unidos de América, con sus adiciones y reformas.\n\n[1] De esta obra se han hecho ya catorce ediciones en los Estados Unidos. El Traductor consultó la última para formar el presente trabajo.",
+  "passages": [
+    "[29] La facultad de expeler á un miembro es discrecional por su naturaleza, y su ejercicio es de un carácter mas sumario que el de las facultades que tienen los tribunales de justicia. Caso de J. Smith, 1807.",
+    "El Presidente y Vice Presidente son elegidos por el mismo término de cuatro años (Art. 2, sec. 1) que segun la ley del Congreso de 1.º de Marzo de 1792, comenzará á contarse siempre desde el dia 4 del mes de Marzo inmediato al dia en que los electores hubieren sufragado.",
+    "Con respecto al poder judicial, se puede decir en general lo que la Suprema Corte decia en el caso de \"Turner v. The Bank of North América (4 Dallas 8)\", que si se esceptuan unos cuantos casos que especifica la carta fundamental, al Congreso toca la facultad de conferirlo; que sin su intervencion los tribunales no podrian ejercer jurisdiccion en todos los casos á que se extiende dicho poder; y",
+    "[125] En el caso de \"Alexander v. The Duke of Wellington\" [Russ and Myene 35] Lord Brougham dijo que las presas militares descansaban en los mismos principios de derecho que las marítimas, á pesar de que no hay ningun estatuto sobre el particular.",
+    "Cuando se sometió al exámen de las convenciones de los Estados la Constitucion federal para su aprobacion, la facultad general con que se investia al gobierno de la nacion de imponer contribuciones á todos los objetos que pudieran gravarse con ellas, causó suma desconfianza, pues se temia que esa facultad discrecional del Congreso llegara de facto á destruir la que concurrentemente conservaban",
+    "[186] 1 Hall's journal of jurisprudence, 47. En el caso United States v. Ames, [1 Wood Minot 76] seguido ante el tribunal federal del circuito de Massachusetts, (Octubre de 1845) el Sr. Magistrado Woodbury, hizo un análisis muy prolijo y erudito de la jurisdiccion sobre las tierras ubicadas en sitios enagenados á ella por un Estado, declarando, que si las posee en propiedad, sin haber mediado"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

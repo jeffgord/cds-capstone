@@ -1,0 +1,49 @@
+{
+  "gutenberg_id": 44453,
+  "title": "Chroniques de J. Froissart, tome 01/13, 1re partie",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Froissart, Jean, 1338?-1410?",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Luce, Siméon, 1833-1892",
+      "role": "Editor",
+      "order": 2
+    }
+  ],
+  "language": "fr",
+  "issued": "2013-12-17",
+  "description": "\"Chroniques de J. Froissart, tome 01/13, 1re partie: 1307-1340\" by Jean Froissart is a medieval chronicle written in the 14th century. This prose narrative chronicles the Hundred Years' War, beginning with events preceding Edward II's deposition in 1326 and continuing through 1400. Froissart gathered firsthand testimonies at royal courts across France, England, and Scotland, creating vivid descriptions of battles and chivalric exploits. The work offers essential insight into Western European history, though modern historians note its occasional inaccuracies and biases toward the author's patrons.",
+  "subjects": [
+    "FR Histoire",
+    "History - European",
+    "History - Medieval/Middle Ages"
+  ],
+  "topic_subjects": [
+    "Europe -- History -- 476-1492",
+    "Great Britain -- History -- 14th century",
+    "Burgundy (France) -- History",
+    "Hundred Years' War, 1339-1453",
+    "Flanders -- History",
+    "France -- History -- House of Valois, 1328-1589"
+  ],
+  "locc": [
+    "D"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/44453",
+  "table_of_contents": [],
+  "introduction": "Froissart est un monde. Au triple point de vue historique, littéraire, philologique, on pourrait même ajouter romanesque et poétique, le chroniqueur de Valenciennes représente à peu près seul pour le commun des lecteurs un siècle presque entier, et ce siècle est le quatorzième, époque de transition et de crise, de décomposition et d'enfantement où finit le moyen âge, où commencent véritablement les temps modernes. Froissart n'a pas borné ses récits au pays qui l'a vu naître et dont la langue est la sienne: il a raconté l'Angleterre aussi bien que la France, la France de la Seine, de la Loire et de la Garonne aussi bien que celle de l'Escaut et de la Meuse, l'Espagne et le Portugal aussi bien que l'Italie; son œuvre intéresse à la fois, quoiqu'à des degrés divers, toutes les nations qui jouaient au temps où il a vécu un rôle plus ou moins marqué dans la civilisation occidentale.",
+  "passages": [
+    "Les mss. B1, B2-3 et B4 ont cela de particulier qu'aucun des trois n'a été copié sur l'un des deux autres[53]; en d'autres termes, chacun d'eux a sa valeur propre et indépendante. La rareté relative des exemplaires de la première rédaction revisée rend cette circonstance doublement précieuse.",
+    "«Quant la congnissance en fu venue au duch de Normendie comment messires Gautiers de Mauni estoit pris et mis en prison, si en fu durement courouchiés[139].»",
+    "Soit que l'on compare les diverses rédactions du premier livre au point de vue de leurs ressemblances, soit qu'on les confronte sous le rapport de leurs divergences, on voit que l'esprit désintéressé, chevaleresque de Froissart et la fidélité, sinon l'impartialité de ses récits, ressortent victorieusement de cette comparaison.",
+    "[212] Ce chiffre est très-exagéré. Du côté des Flamands, le nombre des victimes, d'après un relevé officiel et nominal, dressé dans les diverses paroisses complices de la révolte, ne fut que de 3192, auxquels il faut ajouter les morts de Cassel non compris dans le relevé exécuté pour la chambre des comptes. Voyez Mannier, Les Flamands à la bataille de Cassel, p. 15.",
+    "Le roi de Hongrie, le vaillant Hugues IV de Lusignan, roi de Chypre, Robert, roi de Naples informent Philippe de Valois qu'ils sont disposés à livrer passage aux pèlerins de Dieu à travers leurs États. Le grand prieur de France, à qui les Templiers obéissent, est chargé de préparer des vivres et des approvisionnements dans l'île de Rhodes.",
+    "1337. RETOUR DES ENVOYES ANGLAIS DANS LEUR PAYS; PRÉPARATIFS DE GUERRE ET ÉCHANGE DE DÉFIS ENTRE LES ROIS DE FRANCE ET D'ANGLETERRE (§ 62)."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

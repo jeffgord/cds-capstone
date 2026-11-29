@@ -1,0 +1,44 @@
+{
+  "gutenberg_id": 49868,
+  "title": "Johannes Kalvin",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Oehninger, Friedrich, 1837-1914",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Kantele, Väinö",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2015-09-03",
+  "description": "\"Johannes Kalvin\" by Friedrich Oehninger is a historical account written in the early 20th century. This work delves into the significant life and influence of John Calvin, particularly focusing on his arrival in Geneva and the tumultuous impact he had on the city amidst its political and religious upheaval. It provides insights into Calvin's contributions to the Protestant Reformation and paints a portrait of a man whose ideas and leadership greatly shaped the course of Christianity.  The opening of the book sets the stage for Calvin's journey to Geneva in August 1536, illustrating the chaotic backdrop of the city where political and religious tensions had created a volatile environment. As Calvin arrives, he is described as a frail yet determined figure, recognized not only for his writings but also for his potential to bring order to the turmoil surrounding Geneva. The narrative highlights the challenges faced by the citizens, who were amidst a struggle against both external and internal corruptions within the church. Calvin's meeting with the local preacher Farel marks a turning point as Farel perceives Calvin as the crucial leader needed to instigate change, thus initiating the profound transformation of Geneva that would echo through history.",
+  "subjects": [
+    "Biographies",
+    "History - Early Modern (c. 1450-1750)",
+    "History - Religious"
+  ],
+  "topic_subjects": [
+    "Calvin, Jean, 1509-1564"
+  ],
+  "locc": [
+    "BX"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/49868",
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "Kalvinissa tapahtui täydellinen muutos. Pelkäämättä ja epäröimättä astui hän eteenpäin. Hänelle selvisi, ettei hän pyhässä innossa kirkon erehdyksistä ja väärinkäytöksistä luopuessaan silti mitenkään vastenmielisyydestä eronnut kirkosta. Kohta saikin hän tilaisuutta seurata käskyä. \"Kun sinä kerran palajat, niin vahvista veljiäsi\" (Luuk. 22: 32).",
+    "Kirkollisessa suhteessa oli se tosin vielä piispan alaisena, jolla oli valtiollistakin valtaa. Mutta tämänkin vallan piti murtua. Sitä järkyttelivät osittain berniläiset, jotka kaikkialla, mihin heidän valtansa ulottui, koettivat saada uskonpuhdistusta toimeen, osittain hengellisten virkojen kantajat itse väärinkäytöksillään ja huonolla elämällään.",
+    "Vielä samana päivänä kokoontui neuvosto, seuraavana päivänä kahdensadan neuvosto, ja tiistaina yleinen kansalaisneuvosto antamaan tuomiota saarnaajille. Enemmistö päätti, että Kalvinin ja Farelin oli kolmen vuorokauden kuluessa jätettävä kaupunki. Määräpäivänä jättivät he Geneven \"iloisempina kuin oikeastaan oli sopinut\" (kuten Kalvin myöhemmin sanoi).",
+    "Strassburgissa ollessa tapahtui Kalvinin yksityiselämässä jotain tärkeää: hänen naimisensa. Ystävät olivat hänelle avioliittoa suositelleet ja etsivät hänelle soveliasta vaimoa. \"Ainoa kauneus\" kirjoittaa asiasta Kalvin, \"joka minuun vaikuttaa, on siinä että vaimo on hiljainen, siveä, vaatimaton, talouteen taipuisa, kärsivällinen ja pitää miehensä hoitamisen pääasiana\".",
+    "Pastorien ja vanhempien ohella, jotka olivat tapain tuomareina, oli vielä kaksi muuta virkakuntaa, oppineet ja diakonit. Edellisillä oli huolenaan koulutoimi, jota Kalvinin aikana paljon parannettiin muodostamalla kimnaasi ja akatemia, jossa opetettiin etupäässä teologiaa. Diakonit pitivät huolta köyhistä ja sairaista, ja laitoksille, joissa näitä hoidettiin, annettiin suurta kannatusta.",
+    "Näiltä etsi apua muuan Berthelier, sen kuuluisan Berthelierin poika, joka Savoijan herttuaa vastaan taistellessa oli joutunut vapauden marttyyriksi. Puolitoista vuotta oli konsistori kieltänyt häneltä pyhän ehtoollisen. Neuvosto vaati Perrinin esityksestä 1553, että hänet päästettäisiin pyhälle ehtoolliselle. Kalvin pani vastaan. Ehtoollisvietto oli sama kuin pyhä tuli."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

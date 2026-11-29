@@ -1,0 +1,63 @@
+{
+  "gutenberg_id": 70064,
+  "title": "Estudios americanos (primera serie)",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "García Mérou, Martín, 1862-1905",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Díaz Romero, Eugenio, 1877-1927",
+      "role": "Author of introduction, etc.",
+      "order": 2
+    }
+  ],
+  "language": "es",
+  "issued": "2023-02-18",
+  "description": "\"Estudios Americanos (Primera Serie)\" by Martín García Mérou is a collection of essays and observations written in the early 20th century. The text appears to delve into various aspects of American culture, society, and intellectual life, likely focusing on the impressions of the author after his travels in the United States. It is rooted in the author's personal experiences and critical analysis, framing a perspective of Argentine and South American views on American society.  The opening portion introduces the author, detailing his background in literature and his diplomatic career, and sets up the premise of a literary and cultural critique of American life. Mérou reflects on the distinct character of Boston, which he describes as an intellectual and cultural hub, steeped in literary traditions. He shares humorous anecdotes about local stereotypes while simultaneously highlighting the city's commitment to education and culture through an exploration of its historical landmarks, influential authors, and academic institutions, establishing a rich tapestry of the American experience as perceived by an outsider.",
+  "subjects": [
+    "Essays, Letters & Speeches",
+    "Travel Writing",
+    "History - American"
+  ],
+  "topic_subjects": [
+    "United States -- Description and travel",
+    "United States -- Politics and government -- 1865-1933"
+  ],
+  "locc": [
+    "E151"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/70064",
+  "table_of_contents": [
+    "Martín García Mérou",
+    "Martín García Mérou, por Eugenio Díaz Romero",
+    "Impresiones de Boston",
+    "De paso por Chicago",
+    "En Saint-Louis",
+    "Una visita a Amherst",
+    "Viajeros en Sud América",
+    "Temas de verano",
+    "Un poco de filosofía política",
+    "Gobierno municipal americano",
+    "El Congreso",
+    "Maravillas de la piscicultura",
+    "John Hay",
+    "“American ideals”",
+    "David Ames Wells",
+    "Un Christmas sombrío",
+    "Henry Cabot Lodge"
+  ],
+  "introduction": null,
+  "passages": [
+    "No he querido abandonar el oeste, sin arrojar una ojeada a esta extraordinaria ciudad de Saint-Louis, que es, no solamente la metrópoli del valle del Mississippi, sino como ha sido dicho con exactitud, el corazón comercial de la inmensa región comprada a Francia en 1804. De aquí nace su abolengo de ciudad antigua.",
+    "La guerra, que todo lo perturba, ha quitado este año algo de su animación habitual a la temporada de verano. Es uno de los privilegios de este país extraordinario en que todo es grande, en que todo parece transportado a la escala de aquellos habitantes de Saturno pintados por Voltaire en la historia de la peregrinación de Micrómegas, poseer uno de los veranos más abrasadores de la tierra.",
+    "El uso acertado del poder para hacer nombramientos, y la elección de jefes eficientes para los diversos departamentos municipales, naturalmente aseguran el éxito de la administración de la ciudad en su parte ejecutiva. Mr.",
+    "El congreso decimocuarto se distinguió principalmente por su sanción de la tarifa promulgada en 1816. Ella fué la primera que intentó proteger eficazmente lo que Madison llamó «the infant industries» de los Estados Unidos. Hasta aquel tiempo--escribe Mr.",
+    "Esta nota social y humanitaria se repite varias veces en el volumen de los poemas. Hemos mencionado La esfinge de las Tullerías, destinada a predecir el advenimiento de un Pueblo-Edipo que destruya el poder de la fiera dinástica. En la Oración de los romanos resalta el mismo voto en favor de la libertad vencedora al fin del báculo y la corona.",
+    "Otros capítulos notables del libro del señor Wells son los que se refieren a las restricciones opuestas al comercio por la política fiscal proteccionista, triunfante en la mayor parte de los países europeos y en los Estados Unidos. Todos los hombres públicos argentinos deberían leer esas páginas con atención y encontrarían en ellas útiles enseñanzas."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

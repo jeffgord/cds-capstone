@@ -1,0 +1,39 @@
+{
+  "gutenberg_id": 75330,
+  "title": "Yleinen Maatiede",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Corander, Klas, 1822-1872",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2025-02-09",
+  "description": "\"Yleinen Maatiede: Luonnollinen Maatiede ynnä Venäjän valtakunta, Euroopassa…\" by Lavus Korander is a scientific publication written in the mid-19th century. The text chiefly focuses on geography and natural science, detailing the Earth's structure, celestial bodies, and the surrounding regions of the Russian Empire and Europe. It aims to educate readers about geographic concepts and the natural forces that shape our world.  The opening of this work introduces the fundamental idea of geography, explaining that the study of the Earth is not limited to the land itself but extends to celestial phenomena such as the sun and stars. The author discusses the apparent movements of celestial objects, notably challenging misconceptions about the Earth’s motion in relation to these bodies. The initial chapters elaborate on the nature of planetary orbits and seasonal changes, reinforced by historical perspectives on early scientific thought, including references to ancient Greek philosophers and the astronomical contributions of Copernicus. This sets a foundation for further exploration into the Earth's characteristics and its interactions with the universe.",
+  "subjects": [
+    "History - Other",
+    "Science - Physics",
+    "Science - Earth/Agricultural/Farming"
+  ],
+  "topic_subjects": [
+    "Geography"
+  ],
+  "locc": [
+    "G"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/75330",
+  "table_of_contents": [],
+  "introduction": "Kertoelma maasta, minkäläinen se on ja mitä siinä on, nimitetään Maatieteeksi, eli muukalaisella nimellä Geografiaksi. Maatieteen pää-aineena on siis maa; mutta maan täydelliseen tuntemiseen tarvitaan myös muutamia tietoja auringosta, kuusta ja tähdistä. Sentähden jutellaan tässä johdatuksessa vähän taivaankin rakennuksesta. Jos selkeänä talvi-yönä silmäillään taivaan kirkasta kantta, niin pian kyllä havaitaan sen muuttelevan muotoansa melkein joka silmäräpäys. Muutamat tähdet näkyvät nousevan idästä ja pyrkivän keskitaivaalle, josta taas toiset, yhtä kiireesti, katoavat länteen. Koko taivaan avara laki näkyy, paljain silmin sitä katsellessa, kiepuvan idästä länteen, vieden mukanansa auringon, kuun ja kaikki tähdet; vaikka ei olekaan niin. Tämän asian selvitykseksi, muistutetaan jo alussa, ettei ihmisen silmiin olekaan yksin luottamista, vaikka sanotaan, totuuden vakuutukseksi: \"oma silmä näki\". Sillä kaikista luojan antamista aistimista on näkö useimmin pettävä. Se tarvitsee enemmin, kuin muut aistimet, ymmärryksen apua ja johdatusta, ettei se saattaisi meitä vääriin luuloihin. Jos esimerkiksi ajaessa istumme takaperin rattailla, niin emme älyäkään kulkuamme eteenpäin, vaan silmissämme näkyy ikäänkuin puut, huoneet ja muut paikallaan pysyväiset kappaleet pakenisivat meistä takaperin. Kun silmät näin vähällä matkalla meitä jo näin pettävät, miten paljon eivätkö sitten petä meitä taivasta katsellessa. Sillä samoinkuin, ankarasti ajaessa ja rajusti purjehtiessa, kaikki näkyy silmissämme meistä pakenevan, samoin näkyy taivaan lakikin kiepuvan idästä länteen, vaikka se tulee siitä, että maa kerran vuorokaudessa pyörähtää keskensä ympäri, lännestä itään.\n\nJo kauan Kristuksen syntymää ennen arvelivat muutamat Greekan maan viisaat maan liikkuvan ja taivaan olevan liikkumatta, jota taas toiset väittivät vääräksi. Niin oli Greekalainen Pythagoras sanonut: \"miten se on mahdollista, että koko taivas kääntäiksen vuorokaudessa maan ympäri? Eiköhän se ole paljoa luonnollisempi, että maa itse käännäiksen, ja että aurinko, kuu ja tähdet siten näkyvät pyörivän maan ympäri\". Vasta tuhansien vuosien kuluttua, tuli tämä tarkoin tunnetuksi. Preussin maalla majaileva Puolalainen Kopernikus oli ensimäinen, joka täydelleen oli vakuutettu maan liikunnosta lännestä itään; sanoen, auringon ja taivaan pyörimisen maan ympäri olevan, kuin se todella onkin, ainoasti pelkän eksyttäväisen näkövirheen.",
+  "passages": [
+    "Kevät on taas se vuoden aika, jona napapiirin alat pääsevät puolen vuoden pimeydestä yhtä pitkään valoon. Niihin koskevaiset lämpimät ilman alat, joissa toisessa me Suomalaiset asumme, vaihtavat silloin heidän 15 ja 20 hetkeä kestävät yönsä yhtä pitkiksi päiviksi. Lumi, joka on peittänyt koko kylmän alan ja osan lämmintäkin alaa, sulaa silloin pois.",
+    "Tyyni- eli Aava-meri peittää paremmin kuin puolen länteistä ja hyvän osan itäistäkin maa-puoliskoa. Tämä on suurin kaikista valtameristä, ja nimitetään senvuoksi myös Aavaksi mereksi. Idässä koskee tähän Amerikan länsi-ranta, lännessä Aasian ja Uuden Hollannin itärannat, pohjoisessa se yhtyy Pohjois- jäämereen Beringin salmen kautta, kaakkos-puolella Atlantin meren kanssa Magelhaenin salmen",
+    "Mustaan mereen menee: Donau (eli Donava), joka alkaa Schwarzwald'ista (eli Mustasta metsästä), saapi oikealta puolelta lisä-virrat Lech, Isar, Inn, Drau eli Drave, Sau ja vasemmalta puolelta Theiss, Aluta, Sereth ja Pruth. Mustaan mereen myös Dniester, Bog ja Dnieper, ja Asovan mereen Don.",
+    "1. Kansakuntia: Lappalaisia sanotaan Suomen vanhimmiksi asukkaiksi, jotka Suomalaisien maahan muuttaissa olivat ottaneet pakonsa perimäiseen pohjoiseen. Jos tällä puheella on perää, niin se on niin ymmärrettävä, että kala-lappalaisia on ennen asunut järvien rannoilla ja jokien varsilla; mutta peura-lappalaisia el Suomesse ole ollutkaan, sillä peura kuolisi täällä nälkään, kun ei ole kylliksi",
+    "1. Historiallinen jako. Suomen kansan sanoimme olevan kolmea eri sukukuntaa, nimittäin: hämäläisiä, karjalaisia ja kainuulaisia. Vaan jo vanhoista ajoista on Suomen maa jaettu yhdeksään eri maakuntaan, joiden asukkaat erottaiksen toisistansa kielen murteessa, ruumiin rakennuksessa, tavoissa ja elatuskeinoissa. Ruotsin vallan aikana annettiin kullenkin maakunnalle omituinen kunnianimi.",
+    "1. Kansoja. Venäjän avarassa maassa asuu monta eri-kansaa. Enin osa, 47 miljonaa, on Venäläisiä, joita sanotoan suuriksi, pieniksi ja valkeiksi Venäläisiksi sen paikan nimeltä, jossa asuntoa pitävät. Näihin on luettava myös Kasakoita joku 3 miljonaa, jotka majailevat Dnieper-virran tienoilla, Don ja Ural-virtojen varsilla ja Mustan meren koillis-rannalla."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,48 @@
+{
+  "gutenberg_id": 61282,
+  "title": "Lappalaisten uskonto",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Harva, Uno, 1882-1949",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "fi",
+  "issued": "2020-02-01",
+  "description": "\"Lappalaisten uskonto\" by Uno Harva is a scientific publication written in the early 20th century. The book explores the religious beliefs and practices of the Sámi people, commonly known as Lappalaiset, focusing on their mythology, rituals, and the evolution of their spiritual practices over time. It presents a scholarly examination of the various elements of Sámi religion, including ancestor worship, natural deities, and the relationship between their traditional beliefs and later Christian influences.  The opening of the work sets the stage by providing a detailed introduction to the geographical and cultural background of the Sámi people. It describes their way of life, including their subsistence methods and the diversity of their communities across regions like Norway, Sweden, Finland, and Russia. The author outlines the historical context of Sámi spiritual beliefs, introducing key themes that will be expanded in subsequent chapters, such as ancestor worship and the significance of natural elements in their religious practices. Harva hints at a complex interplay between ancient beliefs and external religious influences, thereby emphasizing the ongoing evolution of Sámi spirituality.",
+  "subjects": [
+    "Mythology, Legends & Folklore",
+    "Archaeology & Anthropology",
+    "Religion/Spirituality"
+  ],
+  "topic_subjects": [
+    "Sami (European people) -- Religion"
+  ],
+  "locc": [
+    "BL"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/61282",
+  "table_of_contents": [
+    "Johdanto",
+    "Vainajainpalvonta",
+    "Seita-palvonta",
+    "Karhunpalvonta",
+    "Luonnonjumalat",
+    "Synnytyksenjumalattaret",
+    "Kodin-, metsän- ja vedenhaltiat",
+    "Noita"
+  ],
+  "introduction": "Pohjan perillä, missä talvi kauan viihtyy jäineen ja lumineen, valjuine kuutamoineen ja roihuavine revontulineen, mutta kesä valoisine öineen on vain lyhytaikainen vieras, on lappalaisten laaja kotimaa. Heidän harvaanasuttu asuma-alueensa ulottuu suurena kaarena Trondhjemin seuduilta lännessä itään Vienanmerelle asti, jakaantuen Norjan, Ruotsin, Suomen ja Venäjän Lappiin. Norjan Lapissa on lappalaisia koko Finmarkenin (Ruijan) ja Tromssan sekä osittain Nordlandin Trondhjemin ja Hedemarkin amteissa. Ruotsissa tavataan heitä kaikissa tunturiseuduissa, vieläpä Taalainmaankin pohjoisosissa; talveksi he laskeutuvat metsäseutuun liikkuen Pohjanlahden rannikkoa kohti. Suomessa on lappalaisia pääasiallisesti Utsjoella ja Inarissa, joiden aluetta entisaikaan nimitettiin Kemin Lapiksi, sekä Enontekiössä, joka ennen luettiin Tornion Lappiin. Venäjän puolella asuu Lappalaisia Kuollan niemimaalla. Yhteensä nousee mainitun kansan lukumäärä noin 30,000 henkeen.\n\nEntisinä aikoina oli lappalaisten yksinomaisena elatuksena kalat ja metsänriista. Kalastuksesta elävät vieläkin n.s. kalastajalappalaiset, jotka elinkeinonsa vuoksi ovat sijoittuneet paitsi sisävesistöjen varsille myös kalarikkaiden vuonojen rannoille, missä asuvina heitä nimitetään merilappalaisiksi. Metsänriistasta arvokkaimpana on pidetty karhua ja peuraa. Viimeksimainittu on kotieläimeksikin kesytetty, ja tuottaa poronhoito lappalaisille monenlaista hyötyä. Poron lihaa ja maitoa käytetään ravinnoksi, sen jänteistä valmistetaan lankaa, nahasta vaatteita y.m., sarvista tarve- ja koriste-esineitä. Porolappalaisia, jotka karjansa mukana nousevat jäkäläpeitteisille tuntureille, nimitetään myös tunturilappalaisiksi. Vaivaloisinta on näiden elämä, se kun on alituista vaeltamista porokarjan kintereillä. Kun lumi keväällä hankeutuu tehden jäkälän saannin vaikeaksi, alkavat porot vaelluksensa tunturien alapuolisiin koivumetsiin, missä käyvät laitumella poikimisaikana, kunnes kesäksi nousevat tuntureille. Alkusyksystä laskeudutaan jälleen metsäseutuun ja vaellusta täällä kestää jouluun asti. Toisin paikoin porot kulkevat pitkätkin matkat, mutta tavallisesti on kunkin kyläkunnan kulkureitti sama. Syksyllä lappalaiset teurastavat porojaan; silloin he entiseen aikaan näyttävät saapuneen pyhäkköjensä läheisyyteen, missä samalla toimitettiin uhreja. Paimentolaiselämä pakoittaa tunturilappalaisen matkoillaan käyttämään asumuksenaan helposti siirrettävää telttakotaa.",
+  "passages": [
+    "Vainajia muisteltiin myös pitoja pidettäessä. Randulf sanoo, että minkä maljan lappalainen juokin, kaataa hän ennen juontiaan osan maahan jumalien, mutta etenkin kuolleiden kunniaksi. Lundius kertoo heidän pidoissaan uhraavan juustoa, lihaa, kalaa, rasvaa, ydintä y.m. ruokaa, minkä he vakkasessa jumalankuvan kera hautaavat maahan.",
+    "Yhtä pyhinä pitivät Suomen ja Venäjän lappalaiset seita-alueitaan. Itkonen mainitsee muistiinpanoissaan erään Kuollan Lapin pyhäkön, joka sijaitsee noin 1 1/2 peninkulman päässä Suomen rajalta, olevan yhä vieläkin taikauskoisen kunnioituksen esineenä. Se on kapea, rannasta kahdelta puolen jyrkkänä kohoava kallioharju, nimeltään Algazjärvenpahta.",
+    "Teurastaessaan miehet koko ajan joikuvat ilmoille tilapäisiä tunnelmiaan joko arvoitellen karhun kotiperää, kiittäen sitä sen turkista tai huomauttaen sille siitä, mikä kunnia nyt on tullut sen osaksi. Samalla he pyytävät sitä kertomaan juhlallisuuksista muillekin karhuille, jotta ne sitä halukkaammin antautuisivat pyydystäjälleen.",
+    "Useimmilla lappalaisrummuilla onkin auringon kuvalla kunnia-sija muiden mytologisten kuvioiden keskellä. Siinä se usein esiintyy neliön muotoisena, jonka jokaisesta kärkipisteestä lähtee hieno viiva ikäänkuin auringonsäteitä kuvaten. Mutta tavallisin auringon merkki, jota käytetään varsinkin sille uhrattaessa, on luonnollisesti ympyränmuotoinen rengas.",
+    "Randulf tietää kertoa myös eräästä tuulen taikomisesta, jota lappalaiset muka ennen muinoin paljon harjoittivat: \"Kun he ovat vihoissaan jollekin, pyytävät he tuulenjumalalta tuulta, jonka he loitsimalla sitovat kolmeen solmuun.",
+    "Muuttolintujen haltiatar on barbmo-akka (vrt. barbmolodde \"muuttolintu\"), joka palauttaa linnut pohjolaan lämpimistä maista. Lintujen yleinen haltia on loddis-edne (\"lintu-emo\"). Helland vertaa näitä norjalaisissa kansansaduissa esiintyviin eri eläinlajien suojelushaltioihin."
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

@@ -1,0 +1,53 @@
+{
+  "gutenberg_id": 58481,
+  "title": "Jumalan etsijöitä",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Farrar, F. W. (Frederic William), 1831-1903",
+      "role": "Author",
+      "order": 1
+    },
+    {
+      "name": "Impiwaara, Heikki, 1876-1964",
+      "role": "Translator",
+      "order": 2
+    }
+  ],
+  "language": "fi",
+  "issued": "2018-12-16",
+  "description": "\"Jumalan etsijöitä\" by F. W. Farrar is a philosophical account written in the early 20th century. The book explores the lives and ideas of three prominent pagan philosophers—Seneca, Epictetus, and Marcus Aurelius—who sought truths that could make their lives more righteous in a morally corrupt society. By labeling them as \"God seekers,\" it suggests a pursuit of ethical living that transcends the boundaries of traditional religious thought.  The opening of the work sets the stage for a thoughtful exploration of these philosophers' contributions and their struggles to find meaning and virtue in an imperfect world. Farrar emphasizes the richness of their insights, highlighting that despite their pagan backgrounds, their moral teachings resonate with and can challenge contemporary understandings of virtue. He notes that the book will delve into each philosopher's life, starting with Seneca, while also painting a broader picture of the historical and societal context in which these thinkers operated, hinting at the intersections between philosophy and early Christian thought that are to unfold in subsequent chapters.",
+  "subjects": [
+    "Biographies",
+    "History - Ancient",
+    "Philosophy & Ethics",
+    "Religion/Spirituality"
+  ],
+  "topic_subjects": [
+    "Marcus Aurelius, Emperor of Rome, 121-180",
+    "Seneca, Lucius Annaeus, approximately 4 B.C.-65 A.D. -- Religion",
+    "Epictetus"
+  ],
+  "locc": [
+    "B"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/58481",
+  "table_of_contents": [
+    "Esipuhe",
+    "Seneca",
+    "Epiktetos",
+    "Marcus Aurelius",
+    "Loppusana"
+  ],
+  "introduction": "Olen koettanut seuraavilla sivuilla laatia helppotajuisen esityksen kolmen suuren pakanallisen filosoofin elämästä ja mielipiteistä, sikäli kuin käytettävissäni oleva tila salli. Kirjan nimessä olen kutsunut heitä \"Jumalaa etsiviksi\", ja he ansaitsevat tosiaan tämän nimityksen, mikäli se voidaan antaa miehille, jotka uskomattoman vaikeissa olosuhteissa ja siveellisesti turmeltuneessa yhteiskunnassa antausivat mitä vakavimpiin tutkimuksiin etsien totuuksia sellaisia, jotka voisivat tehdä heidän elämänsä \"Herralle otolliseksi\".\n\nJumalallinen lupaus \"anokaa, niin teille annetaan; etsikää, niin te löydätte; kolkuttakaa, niin teille avataan\", ei ole sovellettavissa yksinomaan kristikuntaan. Olisipa se tosiaan lemmetön ja ahdasmielinen maailmanhistorian käsityskanta, joka pyytää kieltää tunnustuksensa niiltä siveellisiltä periaatteilta ja siltä siveelliseltä elämältä, jota näkymätönnä työskentelevä Jumalan henki synnytti monessa pakanassa. Me tiedämme, että heidän joukossaan oli semmoisia, joiden hyveitten, huolimatta heidän hämärästä ja epätäydellisestä tiedostaan, pitäisi saada monikin kristitty häpeämään; meidän pitäisi teeskentelemättömän iloisina tunnustaa, että he \"etsiessään Herraa, jos ehkä voisivat hapuilla hänen luokseen ja löytää hänet, tulivat käsittämään, sen syvän ja ylhäisen totuuden, jonka jotkut heidän omat runoilijansa ovat tulkinneet sanoen: 'me olemme myös hänen sukuansa'.\"\n\nEpiktetos ja Marcus Aurelius eivät ainoastansa ole vanhanajan filosoofeista selvänäköisimmät moralistit, vaan vieläpä, jos luemme pois Sokrateen, parhaat ja puhtaimmat luonteet, mitä vanhalta ajalta on olemassa. Monessa suhteessa on Seneca aivan arvoton asetettavaksi heidän rinnallensa, enkä olekaan koettanut kaunistella hänen hirvittäviä epäjohdonmukaisuuksiansa. Mutta virheistänsä huolimatta hän kuitenkin oli hyväsydäminen ja hyväätarkoittava ihminen, ja meidän on pakko niitä vastaan, jotka hillittömästi ja epäjalosti tuomitsevat hänet, viitata Goethen rankaiseviin sanoihin:\n\nUnd steh' beschämt, wenn Du bekennen musst: Ein guter Mensch in seinem dunkeln Drange Ist sich des rechten Weges wohl bewusst.",
+  "passages": [
+    "II. Se oli aikaa samalla sekä ateismin että taikauskon. Kumma kyllä, nämä kaksi seikkaa tavallisesti käyvät käsikkäin. Juuri samalla tapaa kuin Philippe Egalité, Orleansin herttua, ei uskonut Jumalaan, mutta kuitenkin koetti arvailla kohtaloansa tutkimalla kahvisekoitusta kuppinsa pohjalla, -- juuri samalla tapaa kuin Ludvig XI ei kavahtanut mitään väärää valaa eikä muuta mointa rikosta, mutta",
+    "Valtiollisten karkoitettujen tyyssijaksi Välimeren rannoilla määrätyt kalliosaaret -- Skyros, Seriphos, Skyathos, Patmos, Pontia, Pandataria -- olivat yleensä vuorisia, karuja, kuumehöyryisiä paikkoja, tähän valitut ehdoin tahdoin, koska olivat mahdollisimman kehnoja koloja, missä ihmiselämää ylipäänsä voitaisiin viettää.",
+    "Meidän on syytä uskoa, että Senecalla ei ollut minkäänlaista osallisuutta tähän rikokseen, mutta me saatamme tuskin uskoa, että hän olisi pysynyt tietämättömänä siitä sen tapahduttua, tahi että hänellä ei ollut mitään osuutta siihen äärettömän teeskentelevään ediktiin, julistukseen, jossa Nero vaikeroi velipuolensa kuolemaa, pyyteli anteeksi hänen pikaista hautaamistaan ja heittäytyi edelleenkin",
+    "Seneca (kirje 38): \"Sanat täytyy kylvää kuten siemenet, jotka, miten pieniä ovatkin, otolliseen maaperään langenneina paljastavat voimansa ja hyvin vähäisestä koosta paisuvat erittäin mahtaviksi. Totuus tekee samoin... Julkilausutut totuudet ovat harvat; mutta jos mieli on ne oikein ottanut vastaan, niin ne varttuvat ja kasvavat.\"",
+    "Ojennusnuora on jonkinlainen Epiktetoksen eetillisten periaatteiden lyhyt luonnos. Samat periaatteet, seikkaperäisemmin vain ja monilla esimerkeillä varustettuina esitetään myös Tutkielmissa. Molemmat kirjat olivat niin suosittuja, että Arrianos vasta niitten kautta tuli yleisesti tunnetuksi ja viimein erittäin kunnioitetuksi ja arvossapidetyksi.",
+    "Pariin henkilöön nähden tämä kiitollisuudenvelka on vieläkin kuvaavampaa ja merkittävämpää. Rusticukselta esim., oivalliselta ja pystyvältä mieheltä, jonka neuvoja hän oli vuosikausia tavannut etsiä, hän oli oppinut halveksimaan sofismia ja pöyhkeilyä, kirjoittamaan yksinkertaisesti, olemaan aulis sovintoon, olemaan huolellinen ja säntillinen, ja hänen kauttansa hän tutustui Epiktetoksen"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}
