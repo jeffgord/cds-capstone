@@ -294,12 +294,6 @@ button {
   background: var(--accent-soft);
 }
 
-.guide .guide-note {
-  margin: 0;
-  font-size: 13px;
-  color: var(--muted);
-}
-
 /* ---- status line ---- */
 .status {
   margin-top: var(--s4);
@@ -923,16 +917,9 @@ mark {
 }
 
 .graph-title {
-  margin: 0 0 var(--s2);
+  margin: 0;
   font-size: 28px;
   letter-spacing: -0.01em;
-}
-
-.graph-intro {
-  max-width: 70ch;
-  margin: 0;
-  color: var(--ink-2);
-  font-size: 16px;
 }
 
 .graph-note {
