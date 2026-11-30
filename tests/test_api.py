@@ -329,20 +329,24 @@ def feedback_client(tmp_path):
 def test_feedback_appends_one_line_per_vote(feedback_client):
     client, path = feedback_client
     up = {"query": "  history   of rome ", "gutenberg_id": IDS[0], "vote": "up", "rank": 1, "score": 0.61}
-    down = {"query": "history of rome", "gutenberg_id": IDS[1], "vote": "down", "reason": " About Greece, not Rome "}
+    down = {"query": "history of rome", "gutenberg_id": IDS[1], "vote": "down", "reason_code": "off_topic",
+            "reason": " About Greece, not Rome ", "why_opened": True}
     assert client.post("/api/feedback", json=up).status_code == 201
     assert client.post("/api/feedback", json=down).status_code == 201
     lines = [json.loads(l) for l in path.read_text().splitlines()]
     assert [l["vote"] for l in lines] == ["up", "down"]
     assert lines[0]["query"] == "history of rome"  # whitespace collapsed
     assert lines[0]["model"] == "none" and lines[0]["time"]
-    assert lines[1]["reason"] == "About Greece, not Rome"
+    assert lines[1]["reason"] == "About Greece, not Rome" and lines[1]["reason_code"] == "off_topic"
+    assert lines[1]["why_opened"] is True and lines[0]["why_opened"] is False
 
 
 def test_feedback_drops_a_reason_on_an_up_vote(feedback_client):
     client, path = feedback_client
-    client.post("/api/feedback", json={"query": "q", "gutenberg_id": IDS[0], "vote": "up", "reason": "typed then liked"})
-    assert json.loads(path.read_text())["reason"] == ""
+    client.post("/api/feedback", json={"query": "q", "gutenberg_id": IDS[0], "vote": "up", "reason_code": "too_broad",
+                                       "reason": "typed then liked"})
+    line = json.loads(path.read_text())
+    assert line["reason"] == "" and line["reason_code"] is None
 
 
 @pytest.mark.parametrize("body", [
@@ -350,6 +354,7 @@ def test_feedback_drops_a_reason_on_an_up_vote(feedback_client):
     {"query": "", "gutenberg_id": IDS[0], "vote": "up"},
     {"query": "q", "gutenberg_id": IDS[0], "vote": "down", "reason": "x" * 1001},
     {"query": "q", "vote": "up"},
+    {"query": "q", "gutenberg_id": IDS[0], "vote": "down", "reason_code": "boring"},
 ])
 def test_bad_feedback_is_rejected_and_not_saved(feedback_client, body):
     client, path = feedback_client

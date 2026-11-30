@@ -96,14 +96,17 @@ The evidence behind "Why this book", computed when the box is opened so search s
 
 ### `POST /api/feedback`
 
-A thumbs up or down on one search result, saved as evaluation data. The body is JSON:
+Is this result a good match for the search? A thumbs up or down on one result, saved as evaluation data. The body is JSON:
 
 ```json
-{ "query": "history of rome", "gutenberg_id": 12345, "vote": "down", "reason": "About the empire, not the republic",
-  "rank": 3, "score": 0.612, "language": "en" }
+{ "query": "history of rome", "gutenberg_id": 12345, "vote": "down", "reason_code": "off_topic",
+  "reason": "About the empire, not the republic", "why_opened": true, "rank": 3, "score": 0.612, "language": "en" }
 ```
 
-- `query`, `gutenberg_id` and `vote` (`"up"` or `"down"`) are required. `reason` (up to 1,000 characters) is kept only on a down vote. `rank`, `score` and `language` come from the search result, so a vote can be read without rerunning the search.
+- `query`, `gutenberg_id` and `vote` (`"up"` or `"down"`) are required.
+- `reason_code` is the main reason for a down vote, one of `off_topic`, `too_broad`, `too_narrow`, `wrong_language`, `wrong_period`, `wrong_details`, `other`. The UI requires one; the API accepts a down vote without. `other` also catches "I don't like this book", so those votes can be left out of relevance labels. `reason` is an optional comment (up to 1,000 characters). Both are dropped on an up vote.
+- `why_opened`: whether "Why this book" was opened before voting.
+- `rank`, `score` and `language` come from the search result, so a vote can be read without rerunning the search.
 - Answers 201 `{"saved": true}`. 422 for a bad body, 404 for an unknown book.
 - Each vote is one JSON line in `data/feedback.jsonl` (gitignored; `FEEDBACK_PATH` changes it), with the time and the search model added. Nothing about the person is stored: no IP, account or cookie.
 

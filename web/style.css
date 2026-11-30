@@ -694,14 +694,25 @@ button.chip:hover {
   transform: rotate(180deg);
 }
 
-.feedback-note {
+.feedback-label {
   font-size: 13px;
-  color: var(--muted);
+  color: var(--ink-2);
   margin-right: var(--s1);
 }
 
+.feedback-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
 .feedback-heart {
-  color: var(--heading);
+  width: 13px;
+  height: 13px;
+  fill: var(--heading);
+  stroke: var(--heading);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
 }
 
 .feedback-form {
@@ -718,9 +729,44 @@ button.chip:hover {
   display: none;
 }
 
+.feedback-question {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.reason-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s2);
+}
+
+.reason-chip {
+  font: inherit;
+  font-size: 13px;
+  min-height: 28px;
+  padding: 2px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--page);
+  color: var(--ink-2);
+  cursor: pointer;
+}
+
+.reason-chip:hover {
+  border-color: var(--accent);
+}
+
+.reason-chip[aria-pressed="true"] {
+  background: var(--tint);
+  border-color: var(--accent-strong);
+  color: var(--accent-strong);
+  font-weight: 600;
+}
+
 .feedback-form label {
   font-size: 13px;
-  font-weight: 600;
   color: var(--ink-2);
 }
 
@@ -757,8 +803,14 @@ button.chip:hover {
   cursor: pointer;
 }
 
-.feedback-send:hover {
+.feedback-send:hover:not(:disabled) {
   background: var(--accent-strong);
+}
+
+.feedback-send:disabled {
+  background: var(--line);
+  color: var(--muted);
+  cursor: not-allowed;
 }
 
 .why {

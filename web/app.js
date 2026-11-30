@@ -338,6 +338,20 @@ function tagList(subjects, max = 4) {
 // ---- result feedback: thumbs up, or thumbs down with an optional reason ----
 const THUMB = "M7 10v12M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z";
 
+const HEART = "M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z";
+
+function heartIcon() {
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("class", "feedback-heart");
+  svg.setAttribute("aria-hidden", "true");
+  const p = document.createElementNS(ns, "path");
+  p.setAttribute("d", HEART);
+  svg.append(p);
+  return svg;
+}
+
 function thumbIcon(down) {
   const ns = "http://www.w3.org/2000/svg";
   const svg = document.createElementNS(ns, "svg");
@@ -350,49 +364,70 @@ function thumbIcon(down) {
   return svg;
 }
 
-async function sendFeedback(r, vote, reason = "") {
+// The main reason for a thumbs down, sent as a code. "Other" also catches "I don't like this book", so those
+// votes can be kept out of relevance labels.
+const REASONS = [["off_topic", "Off topic"], ["too_broad", "Too broad"], ["too_narrow", "Too narrow"],
+  ["wrong_language", "Wrong language"], ["wrong_period", "Wrong time period"], ["wrong_details", "Wrong details shown"],
+  ["other", "Other"]];
+
+async function sendFeedback(r, vote, extra = {}) {
   const res = await fetch(API_BASE + "/api/feedback", {
     method: "POST", headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ query: state.query, gutenberg_id: r.gutenberg_id, vote, reason, rank: r.rank,
-                           score: r.score, language: state.language || null }),
+    body: JSON.stringify({ query: state.query, gutenberg_id: r.gutenberg_id, vote, rank: r.rank, score: r.score,
+                           language: state.language || null, why_opened: Boolean(r.whyOpened), ...extra }),
   });
   if (!res.ok) throw new Error(res.statusText);
 }
 
-// Returns the thumbs (for the actions row) and the reason form (shown under it after a thumbs down).
+// Returns the "Good match?" thumbs (for the actions row) and the reason form (shown under it after a thumbs
+// down). The question is about the match to the search, not the book, so the form repeats the query.
 function feedbackControls(r) {
   const formId = `feedback-${r.gutenberg_id}`;
-  const note = h("span", { class: "feedback-note", role: "status" });
-  const up = h("button", { type: "button", class: "thumb-button", "aria-pressed": "false", "aria-label": "Useful" }, thumbIcon(false));
-  const down = h("button", { type: "button", class: "thumb-button", "aria-pressed": "false", "aria-label": "Not useful",
+  // "Good match?" until a vote, then the thanks (or an error) in its place for a moment, so the row keeps its width
+  const label = h("span", { class: "feedback-label", role: "status" }, "Good match?");
+  const up = h("button", { type: "button", class: "thumb-button", "aria-pressed": "false", "aria-label": "Yes, a good match" }, thumbIcon(false));
+  const down = h("button", { type: "button", class: "thumb-button", "aria-pressed": "false", "aria-label": "No, not a good match",
                              "aria-expanded": "false", "aria-controls": formId }, thumbIcon(true));
-  const reason = h("textarea", { id: `${formId}-text`, rows: "3", maxlength: "1000",
-                                 placeholder: "Optional. For example: wrong topic, wrong language, too general" });
-  const form = h("form", { class: "feedback-form", id: formId, hidden: true },
-    h("label", { for: `${formId}-text` }, "What was wrong with this result?"), reason,
-    h("div", { class: "feedback-form-actions" },
-      h("button", { type: "submit", class: "feedback-send" }, "Send"),
+  let reasonCode = null;
+  const chips = REASONS.map(([code, label]) => h("button", {
+    type: "button", class: "reason-chip", "aria-pressed": "false",
+    onclick: () => pickReason(reasonCode === code ? null : code),
+  }, label));
+  const text = h("textarea", { id: `${formId}-text`, rows: "2", maxlength: "1000",
+                               placeholder: "Please don't include names or email addresses." });
+  const send = h("button", { type: "submit", class: "feedback-send", disabled: true }, "Send");
+  const form = h("form", { class: "feedback-form", id: formId, hidden: true, "aria-labelledby": `${formId}-q` },
+    h("p", { class: "feedback-question", id: `${formId}-q` }, `Why isn't this a good match for "${state.query}"?`),
+    h("div", { class: "reason-chips", role: "group", "aria-label": "Main reason" }, chips),
+    h("label", { for: `${formId}-text` }, "Anything else? (optional)"), text,
+    h("div", { class: "feedback-form-actions" }, send,
       h("button", { type: "button", class: "text-button", onclick: () => closeForm(true) }, "Cancel")));
   let thanksTimer;
 
+  function pickReason(code) {
+    reasonCode = code;
+    chips.forEach((c, i) => c.setAttribute("aria-pressed", String(REASONS[i][0] === code)));
+    send.disabled = !code; // a reason is required, so relevance misses and other complaints stay apart
+  }
   function closeForm(focusDown) {
     form.hidden = true;
-    reason.value = "";
+    text.value = "";
+    pickReason(null);
     down.setAttribute("aria-expanded", "false");
     if (focusDown) down.focus();
   }
-  async function vote(kind, text = "") {
+  async function vote(kind, extra) {
     try {
-      await sendFeedback(r, kind, text);
+      await sendFeedback(r, kind, extra);
     } catch {
-      note.textContent = "Couldn't save that. Try again?";
+      label.textContent = "Couldn't save that. Try again?";
       return;
     }
     up.setAttribute("aria-pressed", String(kind === "up"));
     down.setAttribute("aria-pressed", String(kind === "down"));
-    note.replaceChildren(h("span", { class: "feedback-heart", "aria-hidden": "true" }, "♥"), " Thanks for the feedback!");
+    label.replaceChildren(heartIcon(), " Thanks for the feedback!");
     clearTimeout(thanksTimer);
-    thanksTimer = setTimeout(() => { note.textContent = ""; }, 2500);
+    thanksTimer = setTimeout(() => { label.textContent = "Good match?"; }, 2500);
   }
 
   up.addEventListener("click", () => {
@@ -403,19 +438,21 @@ function feedbackControls(r) {
     const open = form.hidden;
     form.hidden = !open;
     down.setAttribute("aria-expanded", String(open));
-    if (open) reason.focus();
+    if (open) chips[0].focus();
   });
   form.addEventListener("submit", (e) => {
     e.preventDefault();
-    const text = reason.value.trim();
+    if (!reasonCode) return;
+    const extra = { reason_code: reasonCode, reason: text.value.trim() };
     closeForm(false);
-    vote("down", text);
+    vote("down", extra);
   });
-  reason.addEventListener("keydown", (e) => {
+  form.addEventListener("keydown", (e) => {
     if (e.key === "Escape") closeForm(true);
     if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) form.requestSubmit();
   });
-  const group = h("div", { class: "feedback", role: "group", "aria-label": "Was this result useful?" }, note, up, down);
+  const group = h("div", { class: "feedback", role: "group", "aria-label": "Good match for your search?" },
+    label, up, down);
   return { group, form };
 }
 
@@ -438,6 +475,7 @@ function resultItem(r) {
       const open = whyButton.getAttribute("aria-expanded") !== "true";
       whyButton.setAttribute("aria-expanded", String(open));
       why.hidden = !open;
+      if (open) r.whyOpened = true; // sent with a vote: did they check the evidence first
       if (open) why.load();
     },
   }, h("span", { class: "score" }, r.score.toFixed(3)), h("span", {}, "Why this book"), svgChevron()) : null;

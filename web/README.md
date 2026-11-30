@@ -82,10 +82,10 @@ Spacing scale: 4, 8, 12, 16, 24 and 32px (`--s1` to `--s6`). Radii: 12px cards, 
   - The URL (`?q=&book=`) is the one source of truth. Every search and every opened book writes it, and rendering reads it, so back and forward work, links can be shared, and the box always shows the query on screen.
   - Recent searches (up to 6, in this browser only) drop down from the search box, with keyboard support and a clear button.
 - **No gate before search.** Nobody has to answer a question or give feedback before searching.
-- **Feedback on a result** (search results only, since a vote needs a query). A thumbs up and a thumbs down at the right end of each result's action row, outline icons in `--muted` that fill in once picked.
-  - Thumbs down opens a small form under the row: "What was wrong with this result?", an optional text box, Send and Cancel. Esc cancels, Cmd or Ctrl+Enter sends.
-  - Thumbs up sends right away. It also closes the form and clears anything typed in it.
-  - After either vote, "♥ Thanks for the feedback!" shows next to the thumbs for 2.5 seconds. The vote can be changed; the newest one is the one that counts.
+- **Feedback on a result** (search results only, since a vote needs a query). The vote is about the match to the search, not the book, so the wording says so: "Good match?" then a thumbs up and down, at the right end of each result's action row. Outline icons in `--muted` that fill in once picked. No hover text.
+  - Thumbs down opens a small form under the row, modeled on OpenSquare's: "Why isn't this a good match for "{query}"?", then one main reason as chips (Off topic, Too broad, Too narrow, Wrong language, Wrong time period, Wrong details shown, Other), then "Anything else? (optional)". Send stays disabled until a reason is picked, so every down vote says what kind of miss it was. A picked chip is tinted, not blue-filled, since blue fill means a filter. Esc cancels, Cmd or Ctrl+Enter sends.
+  - Thumbs up sends right away. It also closes the form and clears the reason and text.
+  - After either vote, "Thanks for the feedback!" with a small red heart (an SVG, so it looks the same in every font) replaces "Good match?" for 2.5 seconds, so the row doesn't change width. The vote can be changed; the newest one is the one that counts. Whether "Why this book" was opened is sent along.
   - Votes go to `POST /api/feedback` (see `api/README.md`) and aren't remembered in the page, so a reload shows the thumbs empty again.
 - **Every state has a box.** Loading the model, no index (with the build command), API not running (with the start command), searching, no results, missing summary, and no extracted text.
 
