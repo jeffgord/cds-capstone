@@ -55,21 +55,22 @@ def parse_args() -> argparse.Namespace:
         default=None,
         help="Optional limit on number of books for quick tests.",
     )
+    parser.add_argument(
+        "--data-dir",
+        type=Path,
+        default=DATA_DIR,
+        help="Directory containing book JSON files (default: data/books).",
+    )
     return parser.parse_args()
 
 
-def load_docs_for_variant(variant: str, limit: int | None):
+def load_docs_for_variant(variant: str, limit: int | None, model_name: str, data_dir: Path = DATA_DIR):
     if variant == "baseline":
-        return build_documents(DATA_DIR, limit=limit, include_sections=False)
+        return build_documents(data_dir, limit=limit, model_name=model_name, include_sections=False, include_full_text=False)
     if variant == "sections":
-        return build_documents(DATA_DIR, limit=limit, include_sections=True)
+        return build_documents(data_dir, limit=limit, model_name=model_name, include_sections=True, include_full_text=False)
     if variant == "fulltext":
-        # Import your sandbox full-text builder here so full-text stays isolated
-        from embedding.create_embed_document_fulltext import (
-            build_documents as build_fulltext_documents,
-        )
-
-        return build_fulltext_documents(DATA_DIR, limit=limit)
+        return build_documents(data_dir, limit=limit, model_name=model_name, include_sections=False, include_full_text=True)
     raise ValueError(f"Unknown variant: {variant}")
 
 def main():
@@ -78,7 +79,7 @@ def main():
 
     # 1. Load documents for the selected variant
     limit = getattr(args, "limit", None)
-    docs = load_docs_for_variant(args.variant, limit=limit)
+    docs = load_docs_for_variant(args.variant, limit=limit, model_name=args.model, data_dir=args.data_dir)
     print(f"[{args.variant}] Total documents built: {len(docs)}")
 
     # 2. Initialize the embedding model (default bge-base: 512-token limit, 768 dims)
