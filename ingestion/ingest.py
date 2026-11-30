@@ -37,16 +37,18 @@ START_MARKER = re.compile(r"\*{3,} ?START OF TH(E|IS) PROJECT GUTENBERG.*$", re.
 END_MARKER = re.compile(r"\*{3,} ?END OF TH(E|IS) PROJECT GUTENBERG", re.M)
 
 
-def heading(names):
+def heading(names, cased=True):
     """Regex for a heading line with one of `names`. Either the line is only that word (any case, but
     capitalized; optional trailing period or colon; optionally marked up as _italics_, =bold= or
     ~spaced~), or it's an all-caps line containing it, like "AUTHOR'S PREFACE." or "V. CONCLUSION--
     BENEFITS OF SUNDAY-SCHOOLS." All-caps title-page credits ending in "BY" ("WITH AN INTRODUCTION BY")
-    don't count."""
-    # The bare word must start with a capital, so a wrapped sentence ending "...the\ncontents." isn't one.
-    exact = rf"^[ \t]*[_=~]?(?=(?-i:[A-ZÀ-Þ]))(?:{names})[.:]?[_=~]?[.:]?[ \t]*$"
-    all_caps = rf"^(?=[^\n]*\b(?:{names})\b)(?![^\n]*\bBY[ \t]*$)[^a-z\n]{{1,70}}$"
-    return re.compile(rf"(?i:{exact})|{all_caps}", re.M)
+    don't count. Chinese has no case, so with cased=False only the bare-word form counts: otherwise every
+    short line containing 序 ("preface", but also part of 秩序, "order") would be a heading."""
+    # The bare word mustn't start lowercase, so a wrapped sentence ending "...the\ncontents." isn't one.
+    # Leading space may be the wide Chinese space (U+3000).
+    exact = rf"^[ \t\u3000]*[_=~]?(?!(?-i:[a-zß-ÿά-ώ]))(?:{names})[.:]?[_=~]?[.:]?[ \t\u3000]*$"
+    all_caps = rf"^(?=[^\n]*\b(?:{names})\b)(?![^\n]*\bBY[ \t]*$)[^a-zά-ώ\n]{{1,70}}$"
+    return re.compile(rf"(?i:{exact})|{all_caps}" if cased else rf"(?i:{exact})", re.M)
 
 
 # Section heading words per book language, from a survey of 50 books per language. Accents are often
@@ -104,7 +106,20 @@ HEADING_WORDS = {
         "index": "ÍNDICE ALFABÉTICO|INDICE ALFABETICO|INDICE ALPHABETICO|ÍNDICE ONOMÁSTICO|INDEX",
     },
 }
-HEADINGS = {lang: {kind: heading(names) for kind, names in words.items()} for lang, words in HEADING_WORDS.items()}
+HEADING_WORDS["zh"] = {  # traditional and simplified; most of these classical texts have no headings at all
+    "toc": "目錄|目录",
+    "intro": "序|自序|序言|前言|引言",
+    "conclusion": "跋|後記|后记|結論|结论",
+    "index": "索引",
+}
+HEADING_WORDS["el"] = {  # monotonic, capitals without accents and with them, katharevousa forms ("ΠΙΝΑΞ")
+    "toc": "ΠΕΡΙΕΧΟΜΕΝΑ|Περιεχόμενα|ΠΙΝΑΞ ΠΕΡΙΕΧΟΜΕΝΩΝ|ΠΙΝΑΚΑΣ ΠΕΡΙΕΧΟΜΕΝΩΝ|ΠΙΝΑΞ|Πίναξ|ΠΙΝΑΚΑΣ|Πίνακας",
+    "intro": "ΠΡΟΛΟΓΟΣ|Πρόλογος|ΕΙΣΑΓΩΓΗ|Εισαγωγή|ΠΡΟΛΕΓΟΜΕΝΑ|Προλεγόμενα",
+    "conclusion": "ΕΠΙΛΟΓΟΣ|Επίλογος|ΣΥΜΠΕΡΑΣΜΑ|Συμπέρασμα|ΣΥΜΠΕΡΑΣΜΑΤΑ|Συμπεράσματα",
+    "index": "ΕΥΡΕΤΗΡΙΟΝ|Ευρετήριον|ΕΥΡΕΤΗΡΙΟ|Ευρετήριο",
+}
+HEADINGS = {lang: {kind: heading(names, cased=lang != "zh") for kind, names in words.items()}
+            for lang, words in HEADING_WORDS.items()}
 MIN_INDEX_TERMS = 10  # fewer means the "index" heading was something else, like a table column
 
 SPREAD_POINTS = 6  # evenly spaced points through the body to take a short passage from
@@ -120,6 +135,10 @@ CREDITS = re.compile(
 )
 MAX_DIGIT_SHARE = 0.05  # paragraphs with more digits than this are tables, errata or lists of page numbers
 MIN_WORDS = 20  # shorter paragraphs are title-page lines, headings or separators
+# Chinese has no spaces between words: its characters count as about half a word each, and unwrapping its
+# fixed-width lines mustn't put a space between two characters (or Chinese punctuation).
+HAN = re.compile(r"[\u3400-\u9fff\uf900-\ufaff]")
+CJK_WRAP = re.compile(r"(?<=[\u3000-\u9fff\uf900-\ufaff\uff00-\uffef])\s+(?=[\u3000-\u9fff\uf900-\ufaff\uff00-\uffef])")
 # Words for "chapter", "part", "book", "letter" in our languages, and for "page(s)" in ToC entries.
 TOC_WORDS = (
     "chapter|chap|part|book|lecture|section|letter|chapitre|livre|partie|lettre|kapitel|abschnitt|teil|buch"
@@ -142,6 +161,37 @@ TOC_JUNK = re.compile(
     rf"|table|sommaire|sommario)?\.?\s*[\dIVXLCDM.]*",
     re.I,
 )
+
+
+# Publication year. Gutenberg's `issued` is only the date a book was added to Gutenberg, so the original
+# year is guessed from the summary and the title page (offline: no other catalogs). Based on
+# ingestion/publication_years.py, which also tried Open Library and Wikidata.
+YEAR = re.compile(r"(?<!\d)(1[4-9]\d\d|20[0-2]\d)(?!\d)")
+# "published in 1916" in Gutenberg's summary (English for every language).
+SUMMARY_YEAR = re.compile(r"\b(?:published|written|printed|issued|composed|appeared|released)\b[^.]{0,40}?\b(1[4-9]\d\d)\b", re.I)
+# "written in the late 19th century": a range the year must fall in, with 10 years' margin.
+SUMMARY_ERA = re.compile(r"\b(early|mid|late)[- ](1[5-9]|20)(?:st|nd|rd|th) century", re.I)
+# Imprint lines on a title page: publishers, printing towns and their words, in our languages.
+# Place names are whole words, so "parisien" in a sentence isn't Paris.
+IMPRINT = re.compile(
+    r"press|publish|printed|copyright|edition|\bsons\b|company|\bco\.|imprim|librair|éditeur|verlag|druck"
+    r"|auflage|uitg|drukk|kustan|kirjapaino|painos|editor|tipogr|\btip\.|edizion|imprenta|edición|typogr"
+    r"|\btyp\.|edição|livraria|εκδοτ|εκδοσ|εκδόσ|τυπογρ|τύποις|τυποις|βιβλιοπωλ|φεξη|\b(?:αθηναις|αθηναι|αθηνα|london|new york|boston|philadelphia|chicago|edinburgh|oxford|cambridge"
+    r"|paris|leipzig|berlin|wien|münchen|stuttgart|amsterdam|leiden|haarlem|gravenhage|rotterdam|helsingissä"
+    r"|helsinki|porvoo|porvoossa|milano|firenze|torino|roma|napoli|venezia|madrid|barcelona|buenos aires"
+    r"|méxico|lisboa|porto|coimbra|rio de janeiro)\b",
+    re.I,
+)
+# "First published 1922", "Erste Auflage 1901": the first edition, preferred over later impressions.
+FIRST_EDITION = re.compile(
+    r"first (?:published|edition|printed|issued)|erste auflage|première édition|eerste druk|ensimmäinen painos"
+    r"|prima edizione|primera edici[oó]n|primeira edi[cç]ão",
+    re.I,
+)
+TITLE_PAGE = 6000  # characters at the start of the book that count as the title page
+TITLE_BLOCK = 160  # longer blocks (between blank lines) are prose, whose years are mostly what the book is about
+# "1822-1899", "1873-", "-1882", "1505?-1581?" at the end of an author's catalog name.
+AUTHOR_DATES = re.compile(r"(\d{3,4})?\??-(\d{3,4})?\??$")
 
 
 def load_summaries():
@@ -207,6 +257,52 @@ def build_metadata(row, summary):
     }
 
 
+def plausible_years(record):
+    """(earliest, latest, latest for a posthumous edition): the years the book can have been published in.
+    From age 15 of its first author to 10 years after their death, and before the year it was added to
+    Gutenberg (years in that year are digitization notes). A posthumous edition only has to come before
+    the Gutenberg release. Without author dates, the era the summary names (with 10 years' margin) is
+    used instead; it's machine-written and often describes the book's subject rather than its date, so
+    author dates win when there are both."""
+    released = int(record["issued"][:4]) - 1 if record["issued"][:4].isdigit() else 2100
+    lo, hi = 1450, released
+    authors = [c["name"] for c in record["contributors"] if c["role"] == "Author"]
+    dates = AUTHOR_DATES.search(authors[0]) if authors else None
+    era = SUMMARY_ERA.search(record["description"] or "")
+    if dates and any(dates.groups()):
+        born, died = dates.groups()
+        lo = max(lo, int(born) + 15) if born else lo
+        hi = min(hi, int(died) + 10) if died else hi
+    elif era:
+        start = (int(era.group(2)) - 1) * 100 + {"early": 0, "mid": 33, "late": 66}[era.group(1).lower()]
+        lo, hi = max(lo, start - 10), min(hi, start + 34 + 10)
+    return lo, hi, released
+
+
+def publication_year(body, record):
+    """The book's original publication year and where it came from, or None for both. A year the summary
+    states comes first: it's usually the first edition, while the title page shows the edition that was
+    scanned. Then the title page's imprint lines ("London: Macmillan, 1916", "Leipzig, Verlag ..., 1902"),
+    then any year on the title page. On a title page the last year is usually the imprint; earlier ones
+    tend to be dates the book is about, except a "first published" line, which beats later impressions.
+    Years outside plausible_years() or in the book's own title don't count, and neither do digitization
+    credits. Imprint lines may be posthumous editions, so only they may be after the author's death."""
+    lo, hi, posthumous = plausible_years(record)
+    in_title = set(YEAR.findall(f"{record['title']} {record['subtitle']}"))
+    fits = lambda y, latest=hi: lo <= int(y) <= latest and y not in in_title
+    stated = [int(y) for y in SUMMARY_YEAR.findall(record["description"] or "") if fits(y)]
+    if stated:
+        return {"published_year": min(stated), "published_year_source": "summary"}
+    blocks = re.split(r"\n\s*\n", clean(body[:TITLE_PAGE]))
+    short = [b for b in blocks if len(" ".join(b.split())) <= TITLE_BLOCK]  # title pages are centered with spaces
+    lines = [line for b in short for line in b.splitlines() if not CREDITS.search(line)]
+    first = [int(y) for line in lines if FIRST_EDITION.search(line) for y in YEAR.findall(line) if fits(y, posthumous)]
+    imprint = [int(y) for line in lines if IMPRINT.search(line) for y in YEAR.findall(line) if fits(y, posthumous)]
+    anywhere = [int(y) for line in lines for y in YEAR.findall(line) if fits(y)]
+    year = min(first) if first else max(imprint or anywhere, default=None)
+    return {"published_year": year, "published_year_source": "title_page" if year else None}
+
+
 def strip_boilerplate(text):
     """Keep only the text between Gutenberg's START and END markers. Returns None if they're missing."""
     text = text.replace("\r\n", "\n")
@@ -230,7 +326,7 @@ def truncate(text, limit):
     if len(text) <= limit:
         return text
     text = text[:limit]
-    sentence_end = text.rfind(". ")
+    sentence_end = max(text.rfind(". "), text.rfind("。"))
     return text[: sentence_end + 1] if sentence_end > limit // 2 else text.rsplit(" ", 1)[0]
 
 
@@ -239,8 +335,8 @@ def prose(text, limit=PAGE):
     Skips title-page lines, headings, separators, credits and digit-heavy tables or lists."""
     out, size = [], 0
     for para in re.split(r"\n\s*\n", clean(text)):
-        para = " ".join(para.split())
-        if len(para.split()) < MIN_WORDS or CREDITS.search(para):
+        para = CJK_WRAP.sub("", " ".join(para.split()))
+        if len(para.split()) + len(HAN.findall(para)) // 2 < MIN_WORDS or CREDITS.search(para):
             continue
         if sum(ch.isdigit() for ch in para) > len(para) * MAX_DIGIT_SHARE:
             continue
@@ -401,7 +497,8 @@ def main():
             skipped += 1
             continue
 
-        book = {**build_metadata(row, summaries.get(book_id, "")), **extract_sample(body, row["Language"])}
+        meta = build_metadata(row, summaries.get(book_id, ""))
+        book = {**meta, **publication_year(body, meta), **extract_sample(body, row["Language"])}
         path.write_text(json.dumps(book, indent=2, ensure_ascii=False), encoding="utf-8")
         written[row["Language"]] += 1
         progress.update()

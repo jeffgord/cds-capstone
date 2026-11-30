@@ -1,13 +1,13 @@
 # Ingestion
 
-`ingest.py` downloads a random subset of nonfiction books from Project Gutenberg in eight languages (English, French, German, Dutch, Finnish, Italian, Spanish, Portuguese) and writes one file per book to `data/books/{id}.json`. Run it from the repo root with the virtual environment activated:
+`ingest.py` downloads a random subset of nonfiction books from Project Gutenberg in ten languages (English, French, German, Dutch, Finnish, Italian, Spanish, Portuguese, Chinese, Greek) and writes one file per book to `data/books/{id}.json`. Run it from the repo root with the virtual environment activated:
 
 ```sh
 python ingestion/ingest.py            # up to the per-language caps in LIMITS
 python ingestion/ingest.py --limit 50 # a quick sample: at most 50 books per language
 ```
 
-`LIMITS` in `download_full_texts.py` caps each language: 1,000 English books and 400 for each other language. French and German have more nonfiction than that; Dutch is just over; Finnish, Italian, Spanish and Portuguese are taken whole (about 220-370 each). The subset order is fixed, so a larger `--limit` keeps the same books and adds more. Each run clears and rewrites `data/books/`, which is committed so the dataset is ready to use without running anything. A full run takes about an hour. Failed downloads are retried twice; if one still fails, the run stops, and `python ingestion/ingest.py --resume` finishes it, keeping the books already written. Only resume with the same code and `--limit` as the interrupted run.
+`LIMITS` in `download_full_texts.py` caps each language: 1,000 English books and 400 for each other language. French and German have more nonfiction than that; Dutch is just over; Finnish, Italian, Spanish and Portuguese are taken whole (about 220-370 each), and so are Chinese (about 130, almost all classical texts) and Greek (about 36), the only non-Latin scripts Gutenberg has much nonfiction in. The subset order is fixed, so a larger `--limit` keeps the same books and adds more. Each run clears and rewrites `data/books/`, which is committed so the dataset is ready to use without running anything. A full run takes about an hour. Failed downloads are retried twice; if one still fails, the run stops, and `python ingestion/ingest.py --resume` finishes it, keeping the books already written. Only resume with the same code and `--limit` as the interrupted run.
 
 ## Fields
 
@@ -19,6 +19,7 @@ Each file is one flat record combining the book's catalog metadata with text ext
 | `title`, `subtitle` | From the catalog |
 | `contributors` | List of `{name, role, order}`; role is "Author" unless the catalog says otherwise (Editor, Translator, ...) |
 | `language`, `issued` | Language code; `issued` is the Gutenberg release date, not the original publication date |
+| `published_year`, `published_year_source` | The original publication year, or `null`, guessed during ingestion: a year the summary states (`"summary"`), else the title page's imprint lines (`"title_page"`). Checked by hand on ~100 books: when there's a year it's exact about 85% of the time and within a year about 92%; about 77% of books get one (Dutch only ~40%, their texts rarely have a title page). |
 | `description` | Gutenberg's auto-generated summary of the book (almost every book has one) |
 | `subjects` | Gutenberg "bookshelves": broad categories like "History - American" |
 | `topic_subjects` | Library of Congress subject headings |

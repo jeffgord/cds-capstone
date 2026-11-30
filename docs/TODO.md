@@ -20,6 +20,11 @@ Open work on the search app. Reasons and history are in `decisions.md`.
 - [x] Rerun ingestion, commit `data/books/`, update the root README's dataset line.
 - [ ] Next full ingestion run: picks up the capitalized-heading fix for books other than 12863 and 69595 (the dataset was built just before it; only those two are known to change).
 
+- [x] Chinese and Greek in ingestion (selection, headings, Chinese paragraphs, Greek imprints and volumes).
+- [ ] Chinese and Greek in language detection (`api/language.py`), the UI menu (中文, Ελληνικά) and `tests/test_language.py`.
+- [ ] Full ingestion run (adds Chinese, Greek and `published_year` to every book; `--resume` won't add the year to existing books), then rebuild the bge-m3 index and redeploy.
+- [ ] Show the publication year in the app.
+
 ## Index
 
 - [ ] Try BGE's recommended query prefix for short queries.

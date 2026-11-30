@@ -28,8 +28,8 @@ RAW = DATA / "raw"
 FULL_TEXTS = RAW / "full-texts"
 
 # Most books per language. English, French and German have more nonfiction than this; the rest are
-# taken whole (about 220-370 each).
-LIMITS = {"en": 1000, "fr": 400, "de": 400, "nl": 400, "fi": 400, "it": 400, "es": 400, "pt": 400}
+# taken whole (about 220-370 each; Chinese ~130 and Greek ~36).
+LIMITS = {"en": 1000, "fr": 400, "de": 400, "nl": 400, "fi": 400, "it": 400, "es": 400, "pt": 400, "zh": 400, "el": 400}
 
 # Volume, part or chapter numbers in titles, e.g. "Vol. 2", "t. 3/4", "Tome II", "Band 2", "Deel 2",
 # "Hoofdstuk 02", "Tomo 2", "parte 2". Spelled-out ordinals ("Zweiter Band") aren't caught. Up to 3
@@ -74,6 +74,10 @@ def wanted(row):
     if any(c.strip().startswith("P") for c in row["LoCC"].split(";")):
         return False
     if re.search(r"\bfiction\b", row["Subjects"], re.I) or re.search(r"\bperiodicals\b", row["Subjects"], re.I):
+        return False
+    # Greek volumes are numbered with letters or words: "Τόμος Δ", "Τόμος τρίτος"; only the first counts.
+    greek = re.search(r"\bτόμος\s+(\S+)", row["Title"], re.I)
+    if greek and greek.group(1).lower().rstrip(".") not in ("1", "α", "a", "α'", "i", "πρώτος", "πρώτον", "πρωτος"):
         return False
     # Any number that isn't 1: "Deel 1, Hoofdstuk 02" is a later part.
     return all(n.lower() == "i" or n.isdigit() and int(n) == 1 for n in LATER_VOLUME.findall(row["Title"]))
