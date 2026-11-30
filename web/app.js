@@ -393,8 +393,7 @@ function feedbackControls(r) {
     type: "button", class: "reason-chip", "aria-pressed": "false",
     onclick: () => pickReason(reasonCode === code ? null : code),
   }, label));
-  const text = h("textarea", { id: `${formId}-text`, rows: "2", maxlength: "1000",
-                               placeholder: "Please don't include names or email addresses." });
+  const text = h("textarea", { id: `${formId}-text`, rows: "2", maxlength: "1000" });
   const send = h("button", { type: "submit", class: "feedback-send", disabled: true }, "Send");
   const form = h("form", { class: "feedback-form", id: formId, hidden: true, "aria-labelledby": `${formId}-q` },
     h("p", { class: "feedback-question", id: `${formId}-q` }, `Why isn't this a good match for "${state.query}"?`),
