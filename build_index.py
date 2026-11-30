@@ -45,6 +45,11 @@ def parse_args() -> argparse.Namespace:
         help="Override output FAISS directory.",
     )
     parser.add_argument(
+        "--model",
+        default="BAAI/bge-base-en-v1.5",
+        help="Embedding model (default: BAAI/bge-base-en-v1.5). The API must use the same one (SEARCH_MODEL).",
+    )
+    parser.add_argument(
         "--limit",
         type=int,
         default=None,
@@ -76,9 +81,9 @@ def main():
     docs = load_docs_for_variant(args.variant, limit=limit)
     print(f"[{args.variant}] Total documents built: {len(docs)}")
 
-    # 2. Initialize the embedding model (512-token limit, 768 dims)
+    # 2. Initialize the embedding model (default bge-base: 512-token limit, 768 dims)
     embeddings = HuggingFaceEmbeddings(
-        model_name="BAAI/bge-base-en-v1.5",
+        model_name=args.model,
         encode_kwargs={"normalize_embeddings": True},
     )
 

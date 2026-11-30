@@ -13,6 +13,15 @@ uvicorn api.app:app --reload          # http://127.0.0.1:8000
 python -m pytest tests/               # no model or index needed
 ```
 
+All eight languages (English plus fr, de, nl, fi, it, es, pt) need the multilingual index, built with `BAAI/bge-m3` into its own folder so the English one stays as is:
+
+```sh
+python build_index.py --model BAAI/bge-m3 --index-dir gutenberg_faiss_multilingual
+python -m api --multilingual          # same server, pointed at that index and model; add --reload while developing
+```
+
+`python -m api` (`api/__main__.py`) starts the same server as `uvicorn api.app:app`; `--multilingual` just sets `SEARCH_MODEL` and `SEARCH_INDEX_DIR` for that process.
+
 The server starts in about a second and loads the model in the background. Until it's ready, `/api/health` says `"loading": true` and the UI shows "Loading the search model". Without an index, the server still starts, and health and the UI say how to build one.
 
 ## Endpoints
