@@ -160,6 +160,8 @@ After new commits land on `main`:
 cd ~/cds-capstone && git pull --ff-only && sudo systemctl restart cds-search
 ```
 
+Votes from the result thumbs are in `~/cds-capstone/data/feedback.jsonl`, one JSON line each. Pulling never touches it (it's gitignored), but deleting the VM does, so copy it off first: `scp azureuser@<hostname>:cds-capstone/data/feedback.jsonl .`
+
 Rebuild the index (step 3) only when `data/books/` or what gets embedded changes. Pulling UI or API code needs only the restart. Browsers pick up new UI files without a hard refresh, because the app tells them to revalidate.
 
 If SSH is blocked (for example your IP changed), Azure can run the same command without SSH:

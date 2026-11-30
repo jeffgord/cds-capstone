@@ -1,4 +1,6 @@
 """API contract tests. Uses a FakeSearcher, so no model or index is needed: python -m pytest tests/"""
+import json
+
 import pytest
 from fastapi.testclient import TestClient
 
@@ -314,3 +316,48 @@ def test_health_says_whether_multilingual(client):
 def test_english_server_doesnt_detect():
     body = TestClient(create_app(searcher=FakeSearcher())).get("/api/search", params={"q": "historia de España"}).json()
     assert body["detected_language"] is None and body["language"] is None
+
+
+# ---- feedback ----
+
+@pytest.fixture
+def feedback_client(tmp_path):
+    path = tmp_path / "feedback.jsonl"
+    return TestClient(create_app(searcher=FakeSearcher(), feedback_path=path)), path
+
+
+def test_feedback_appends_one_line_per_vote(feedback_client):
+    client, path = feedback_client
+    up = {"query": "  history   of rome ", "gutenberg_id": IDS[0], "vote": "up", "rank": 1, "score": 0.61}
+    down = {"query": "history of rome", "gutenberg_id": IDS[1], "vote": "down", "reason": " About Greece, not Rome "}
+    assert client.post("/api/feedback", json=up).status_code == 201
+    assert client.post("/api/feedback", json=down).status_code == 201
+    lines = [json.loads(l) for l in path.read_text().splitlines()]
+    assert [l["vote"] for l in lines] == ["up", "down"]
+    assert lines[0]["query"] == "history of rome"  # whitespace collapsed
+    assert lines[0]["model"] == "none" and lines[0]["time"]
+    assert lines[1]["reason"] == "About Greece, not Rome"
+
+
+def test_feedback_drops_a_reason_on_an_up_vote(feedback_client):
+    client, path = feedback_client
+    client.post("/api/feedback", json={"query": "q", "gutenberg_id": IDS[0], "vote": "up", "reason": "typed then liked"})
+    assert json.loads(path.read_text())["reason"] == ""
+
+
+@pytest.mark.parametrize("body", [
+    {"query": "q", "gutenberg_id": IDS[0], "vote": "meh"},
+    {"query": "", "gutenberg_id": IDS[0], "vote": "up"},
+    {"query": "q", "gutenberg_id": IDS[0], "vote": "down", "reason": "x" * 1001},
+    {"query": "q", "vote": "up"},
+])
+def test_bad_feedback_is_rejected_and_not_saved(feedback_client, body):
+    client, path = feedback_client
+    assert client.post("/api/feedback", json=body).status_code == 422
+    assert not path.exists()
+
+
+def test_feedback_on_an_unknown_book_is_404(feedback_client):
+    client, path = feedback_client
+    assert client.post("/api/feedback", json={"query": "q", "gutenberg_id": 999999999, "vote": "up"}).status_code == 404
+    assert not path.exists()

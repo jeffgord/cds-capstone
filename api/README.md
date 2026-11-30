@@ -94,6 +94,19 @@ The evidence behind "Why this book", computed when the box is opened so search s
 - `sentences` joined with spaces give back the `snippet`, so the UI can highlight the best one in place.
 - 400 for an empty `q`, 404 for an unknown id, 503 while the model loads, and 501 if the backend has no `similarity()`.
 
+### `POST /api/feedback`
+
+A thumbs up or down on one search result, saved as evaluation data. The body is JSON:
+
+```json
+{ "query": "history of rome", "gutenberg_id": 12345, "vote": "down", "reason": "About the empire, not the republic",
+  "rank": 3, "score": 0.612, "language": "en" }
+```
+
+- `query`, `gutenberg_id` and `vote` (`"up"` or `"down"`) are required. `reason` (up to 1,000 characters) is kept only on a down vote. `rank`, `score` and `language` come from the search result, so a vote can be read without rerunning the search.
+- Answers 201 `{"saved": true}`. 422 for a bad body, 404 for an unknown book.
+- Each vote is one JSON line in `data/feedback.jsonl` (gitignored; `FEEDBACK_PATH` changes it), with the time and the search model added. Nothing about the person is stored: no IP, account or cookie.
+
 ## Plugging in a different index
 
 A backend is any object with two methods (see `Searcher` in `searchers.py`):

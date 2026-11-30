@@ -10,6 +10,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
 from api import books as B
+from api import feedback as F
 from api import language as L
 from api.searchers import Searcher, best_per_book, load_searcher
 
@@ -37,18 +38,20 @@ class SearcherSlot:
 
 
 def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, load_in_background: bool = True,
-               multilingual: bool | None = None) -> FastAPI:
+               multilingual: bool | None = None, feedback_path: Path | None = None) -> FastAPI:
     """`multilingual` turns on query language detection: results default to books in the query's language.
     It's for the multilingual index (`python -m api --multilingual` sets SEARCH_MULTILINGUAL=1). The
     English index has no vectors for other languages, so there a detected Spanish query would find nothing."""
     if multilingual is None:
         multilingual = os.getenv("SEARCH_MULTILINGUAL") == "1"
+    feedback_path = feedback_path or F.feedback_path()
     app = FastAPI(title="Gutenberg Semantic Search API")
     # Locally the API serves web/ itself (same origin). When the UI is hosted elsewhere, e.g. Cloudflare
     # Pages, list its origin here: CORS_ORIGINS=https://our-site.pages.dev
     origins = [o.strip() for o in os.getenv("CORS_ORIGINS", "").split(",") if o.strip()]
     if origins:
-        app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET"], allow_headers=["Accept"])
+        app.add_middleware(CORSMiddleware, allow_origins=origins, allow_methods=["GET", "POST"],
+                           allow_headers=["Accept", "Content-Type"])
     books = B.load_books(books_dir)
     outline = B.load_lcc()
     slot = SearcherSlot()
@@ -203,6 +206,15 @@ def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, 
             "took_ms": round((time.perf_counter() - started) * 1000),
             "sentences": [{"text": t, "score": round(sc, 4)} for t, sc in zip(sents, scores)],
         }
+
+    @app.post("/api/feedback", status_code=201)
+    def feedback(vote: F.Vote):
+        """A thumbs up or down on one result, saved as evaluation data (see api/feedback.py)."""
+        if vote.gutenberg_id not in books:
+            raise HTTPException(404, "No such book")
+        model = slot.searcher.info().get("model") if slot.searcher else None
+        F.record(vote, model, feedback_path)
+        return {"saved": True}
 
     if B.COVERS_DIR.exists():
         app.mount("/covers", StaticFiles(directory=B.COVERS_DIR), name="covers")

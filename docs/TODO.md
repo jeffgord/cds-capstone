@@ -30,7 +30,8 @@ Open work on the search app. Reasons and history are in `decisions.md`.
 ## Next
 
 - [ ] Browse bookshelves from the home page (clicking a bookshelf on a result already works).
-- [ ] "Useful / not useful" feedback on results, saved as evaluation data.
+- [x] "Useful / not useful" feedback on results, saved as evaluation data (`POST /api/feedback`, `data/feedback.jsonl`).
+- [ ] Turn the collected votes into relevance labels for the evaluation set.
 - [ ] Dark mode.
 - [ ] Decide whether to show a relevance cutoff (needs evaluation data first).
 - [ ] Deploy: UI on Cloudflare, API on a separate host.

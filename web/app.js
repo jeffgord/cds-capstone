@@ -335,6 +335,90 @@ function tagList(subjects, max = 4) {
   return list;
 }
 
+// ---- result feedback: thumbs up, or thumbs down with an optional reason ----
+const THUMB = "M7 10v12M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z";
+
+function thumbIcon(down) {
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("class", down ? "thumb thumb-down" : "thumb");
+  svg.setAttribute("aria-hidden", "true");
+  const p = document.createElementNS(ns, "path");
+  p.setAttribute("d", THUMB);
+  svg.append(p);
+  return svg;
+}
+
+async function sendFeedback(r, vote, reason = "") {
+  const res = await fetch(API_BASE + "/api/feedback", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ query: state.query, gutenberg_id: r.gutenberg_id, vote, reason, rank: r.rank,
+                           score: r.score, language: state.language || null }),
+  });
+  if (!res.ok) throw new Error(res.statusText);
+}
+
+// Returns the thumbs (for the actions row) and the reason form (shown under it after a thumbs down).
+function feedbackControls(r) {
+  const formId = `feedback-${r.gutenberg_id}`;
+  const note = h("span", { class: "feedback-note", role: "status" });
+  const up = h("button", { type: "button", class: "thumb-button", "aria-pressed": "false", "aria-label": "Useful" }, thumbIcon(false));
+  const down = h("button", { type: "button", class: "thumb-button", "aria-pressed": "false", "aria-label": "Not useful",
+                             "aria-expanded": "false", "aria-controls": formId }, thumbIcon(true));
+  const reason = h("textarea", { id: `${formId}-text`, rows: "3", maxlength: "1000",
+                                 placeholder: "Optional. For example: wrong topic, wrong language, too general" });
+  const form = h("form", { class: "feedback-form", id: formId, hidden: true },
+    h("label", { for: `${formId}-text` }, "What was wrong with this result?"), reason,
+    h("div", { class: "feedback-form-actions" },
+      h("button", { type: "submit", class: "feedback-send" }, "Send"),
+      h("button", { type: "button", class: "text-button", onclick: () => closeForm(true) }, "Cancel")));
+  let thanksTimer;
+
+  function closeForm(focusDown) {
+    form.hidden = true;
+    reason.value = "";
+    down.setAttribute("aria-expanded", "false");
+    if (focusDown) down.focus();
+  }
+  async function vote(kind, text = "") {
+    try {
+      await sendFeedback(r, kind, text);
+    } catch {
+      note.textContent = "Couldn't save that. Try again?";
+      return;
+    }
+    up.setAttribute("aria-pressed", String(kind === "up"));
+    down.setAttribute("aria-pressed", String(kind === "down"));
+    note.replaceChildren(h("span", { class: "feedback-heart", "aria-hidden": "true" }, "♥"), " Thanks for the feedback");
+    clearTimeout(thanksTimer);
+    thanksTimer = setTimeout(() => { note.textContent = ""; }, 2500);
+  }
+
+  up.addEventListener("click", () => {
+    closeForm(false); // a thumbs up drops a half-written complaint
+    vote("up");
+  });
+  down.addEventListener("click", () => {
+    const open = form.hidden;
+    form.hidden = !open;
+    down.setAttribute("aria-expanded", String(open));
+    if (open) reason.focus();
+  });
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const text = reason.value.trim();
+    closeForm(false);
+    vote("down", text);
+  });
+  reason.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeForm(true);
+    if (e.key === "Enter" && (e.metaKey || e.ctrlKey)) form.requestSubmit();
+  });
+  const group = h("div", { class: "feedback", role: "group", "aria-label": "Was this result useful?" }, note, up, down);
+  return { group, form };
+}
+
 function resultItem(r) {
   const b = r.book;
   const whyId = `why-${r.gutenberg_id}`;
@@ -372,6 +456,9 @@ function resultItem(r) {
     }, "More");
   }
   actions.append(h("a", { class: "read-link", href: b.url, target: "_blank", rel: "noopener" }, "Read on Gutenberg"));
+  // Feedback only on search results: a vote needs the query it answers.
+  const feedback = hasScore && state.query ? feedbackControls(r) : null;
+  if (feedback) actions.append(feedback.group);
 
   return h("li", { class: "result", "data-id": r.gutenberg_id },
     cover(b, r.gutenberg_id),
@@ -388,6 +475,7 @@ function resultItem(r) {
       more,
       subjects.length ? tagList(subjects) : null,
       actions,
+      feedback && feedback.form,
       why,
     ),
   );

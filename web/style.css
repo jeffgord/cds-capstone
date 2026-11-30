@@ -644,6 +644,123 @@ button.chip:hover {
   font-size: 13px;
 }
 
+/* thumbs up / down on a result, pushed to the right of the actions row */
+.feedback {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s1);
+  margin-left: auto;
+}
+
+.thumb-button {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: var(--radius-button);
+  background: none;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.thumb-button:hover {
+  color: var(--accent-strong);
+  background: var(--tint);
+}
+
+.thumb-button[aria-pressed="true"] {
+  color: var(--accent-strong);
+  background: var(--tint);
+  border-color: var(--tint-line);
+}
+
+.thumb-button[aria-pressed="true"] .thumb {
+  fill: var(--accent-soft);
+}
+
+.thumb {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.thumb-down {
+  transform: rotate(180deg);
+}
+
+.feedback-note {
+  font-size: 13px;
+  color: var(--muted);
+  margin-right: var(--s1);
+}
+
+.feedback-heart {
+  color: var(--heading);
+}
+
+.feedback-form {
+  margin-top: var(--s3);
+  padding: var(--s3) var(--s4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-card);
+  background: var(--page);
+  display: grid;
+  gap: var(--s2);
+}
+
+.feedback-form[hidden] {
+  display: none;
+}
+
+.feedback-form label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.feedback-form textarea {
+  font: inherit;
+  font-size: 14px;
+  padding: var(--s2);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-input);
+  resize: vertical;
+  min-height: 64px;
+}
+
+.feedback-form textarea:focus {
+  border-color: var(--accent);
+  outline: 2px solid var(--accent-soft);
+  outline-offset: 0;
+}
+
+.feedback-form-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--s4);
+}
+
+.feedback-send {
+  border: 0;
+  border-radius: var(--radius-button);
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 6px var(--s4);
+  cursor: pointer;
+}
+
+.feedback-send:hover {
+  background: var(--accent-strong);
+}
+
 .why {
   margin-top: var(--s3);
   padding: var(--s3) var(--s4);

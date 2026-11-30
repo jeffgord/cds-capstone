@@ -65,7 +65,7 @@ Spacing scale: 4, 8, 12, 16, 24 and 32px (`--s1` to `--s6`). Radii: 12px cards, 
 
 - **Search first.** The search box should be the most visible thing on the page. The pill search is the first thing under the header band, with no hero or featured carousel above it.
 - **Two columns at 1024px and up,** so wide screens don't waste the right side. Results sit on the left (up to 640px) and a sticky detail panel on the right. The panel only appears once you pick a book. Below 1024px there's one column, and the panel opens as a full-screen sheet with a close button.
-- **Home guide is always visible,** because semantic search works differently from the keyword search people expect. It holds one sentence on how to search, four example queries checked against the index (on a multilingual server five, one of them Spanish and one German, so it shows that other languages work), and one honest line on weak spots.
+- **Home guide is always visible,** because semantic search works differently from the keyword search people expect. It holds one sentence on how to search, four example queries checked against the index (on a multilingual server five, one of them Spanish and one German, so it shows that other languages work), and nothing else.
 - **Result row.** Enough to judge a book without opening it: a summary and the subjects, not just a title.
   - Cover, title, authors with display names and roles ("edited by", "translated by").
   - "Added to Gutenberg" year (the release year; the data has no publication year).
@@ -81,7 +81,12 @@ Spacing scale: 4, 8, 12, 16, 24 and 32px (`--s1` to `--s6`). Radii: 12px cards, 
 - **History.** Going back to a previous search must work, and the box must always show the query on screen.
   - The URL (`?q=&book=`) is the one source of truth. Every search and every opened book writes it, and rendering reads it, so back and forward work, links can be shared, and the box always shows the query on screen.
   - Recent searches (up to 6, in this browser only) drop down from the search box, with keyboard support and a clear button.
-- **No gate before search.** Nobody has to answer a question or give feedback before searching. There's no intent question and no feedback widget yet.
+- **No gate before search.** Nobody has to answer a question or give feedback before searching.
+- **Feedback on a result** (search results only, since a vote needs a query). A thumbs up and a thumbs down at the right end of each result's action row, outline icons in `--muted` that fill in once picked.
+  - Thumbs down opens a small form under the row: "What was wrong with this result?", an optional text box, Send and Cancel. Esc cancels, Cmd or Ctrl+Enter sends.
+  - Thumbs up sends right away. It also closes the form and clears anything typed in it.
+  - After either vote, "♥ Thanks for the feedback" shows next to the thumbs for 2.5 seconds. The vote can be changed; the newest one is the one that counts.
+  - Votes go to `POST /api/feedback` (see `api/README.md`) and aren't remembered in the page, so a reload shows the thumbs empty again.
 - **Every state has a box.** Loading the model, no index (with the build command), API not running (with the start command), searching, no results, missing summary, and no extracted text.
 
 ## Interaction and accessibility
