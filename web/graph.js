@@ -9,10 +9,10 @@ const N_COLORS = 12; // the 12 biggest classes get a color token each, the rest 
 // Display names and a short note on where each method comes from and how it works. Keys are the model and
 // measure names in index.json.
 const MODELS = {
-  "bge-base": ["BGE base (search)", "Trained on large sets of query and passage pairs, so a search lands next to the passages that answer it."],
+  "bge-base": ["BGE", "Trained on large sets of query and passage pairs, so a search lands next to the passages that answer it."],
   "mpnet": ["MPNet", "From Sentence Transformers, built on Microsoft's MPNet. Tuned on about 1 billion sentence pairs to spot sentences that mean the same thing."],
-  "TF-IDF word overlap": ["Word overlap (no model)", "Books are close if they share the same rare words."],
-  "LCC": ["Library classes (the target)", "Books are close if their call numbers share more levels, like D, then DS, then a number range."],
+  "TF-IDF word overlap": ["TF-IDF", "Books are close if they share the same rare words."],
+  "LCC": ["LCC categories", "Books are close if their call numbers share more levels, like D, then DS, then a number range."],
 };
 const MEASURES = {
   "Cosine": "Two books are close if their vectors point the same way.",
@@ -151,7 +151,7 @@ function renderControls(cur) {
   $("compare").classList.toggle("is-active", p.compare);
   $("view-lcc").hidden = !p.compare;
   $("stage").classList.toggle("is-split", p.compare);
-  $("kicker-main").textContent = p.arrange === "lcc" ? "Grouped by library class, links from" : "Grouped by";
+  $("kicker-main").textContent = p.arrange === "lcc" ? "Grouped by LCC, links from" : "Grouped by";
   $("caption-main").textContent = variantName(cur.variant);
 }
 
@@ -202,11 +202,11 @@ function renderOverview(variant) {
   for (const b of state.index.books) for (const c of b.classes) counts[c] = (counts[c] || 0) + 1;
   const order = Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
   return [
-    h("h2", { className: "graph-side-head", textContent: "Match with library classes" }),
+    h("h2", { className: "graph-side-head", textContent: "Match with LCC" }),
     h("ul", { className: "graph-meters" },
       variant.scores.p10_class != null ? meter(variant.scores.p10_class, "of a book's 10 closest books share its class") : null,
       variant.scores.p10_sub != null ? meter(variant.scores.p10_sub, "share its subclass") : null),
-    h("h2", { className: "graph-side-head", textContent: "Library classes" }),
+    h("h2", { className: "graph-side-head", textContent: "LCC categories" }),
     h("ul", { className: "graph-legend" }, order.map((c) => {
       const btn = h("button", { type: "button", className: "graph-legend-item", ariaPressed: String(state.highlight === c) },
         dot(c), h("span", { textContent: `${className(c)} (${c})` }), h("span", { className: "graph-count", textContent: counts[c] }));
@@ -259,7 +259,7 @@ function renderBook(i, variant) {
       close),
     h("h3", { className: "graph-side-sub", textContent: "10 closest books" }),
     h("p", { className: "graph-side-stat",
-      textContent: `${nb.filter(shared).length} of 10 share its class. The library classes would pick ${nb.filter((j) => lccNb.has(j)).length} of the same 10.` }),
+      textContent: `${nb.filter(shared).length} of 10 share its LCC class. LCC itself would pick ${nb.filter((j) => lccNb.has(j)).length} of the same 10.` }),
     svg,
     h("ol", { className: "graph-nbs" }, list),
   ];
@@ -278,7 +278,7 @@ function renderBars(cur) {
   if (state.index.random) rows.push({ model: "Random", measure: "", scores: state.index.random, file: "" });
   $("bars").replaceChildren(...rows.map((v) => {
     const isRef = v.file === LCC_FILE || !v.file;
-    const name = v.file ? variantName(v) : "Random links (the floor)";
+    const name = v.file ? variantName(v) : "Fully random links";
     const fill = h("span", { className: "graph-bar-fill" });
     fill.style.width = `${v.scores.p10_class * 100}%`;
     const row = h(isRef ? "div" : "button", { className: "graph-bar" + (isRef ? " is-reference" : "") },

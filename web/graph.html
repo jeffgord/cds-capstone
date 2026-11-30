@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Book Graph | Gutenberg Semantic Search</title>
-  <meta name="description" content="How 1,000 Project Gutenberg books connect under different embedding models, compared with Library of Congress classes.">
+  <meta name="description" content="How 1,000 Project Gutenberg books connect under different embedding models, compared with LCC categories.">
   <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=6">
+  <link rel="stylesheet" href="style.css?v=7">
 </head>
 <body>
   <header class="band">
@@ -21,7 +21,7 @@
 
   <main class="graph-page">
     <section class="graph-hero">
-      <h1 class="graph-title">How the books connect</h1>
+      <h1 class="graph-title">A graph of all our books</h1>
     </section>
 
     <form class="graph-toolbar" id="controls" role="search" autocomplete="off">
@@ -41,7 +41,7 @@
         <span id="arrange-label">Group by</span>
         <div class="segmented" role="group" aria-labelledby="arrange-label">
           <button type="button" id="arrange-model" aria-pressed="true">Model</button>
-          <button type="button" id="arrange-lcc" aria-pressed="false">Library class</button>
+          <button type="button" id="arrange-lcc" aria-pressed="false">LCC</button>
         </div>
       </div>
       <button type="button" class="chip" id="compare" aria-pressed="false">Side by side</button>
@@ -64,15 +64,14 @@
         </div>
       </figure>
       <figure class="graph-view" id="view-lcc" hidden>
-        <figcaption><span class="graph-view-kicker">Grouped by</span> Library classes</figcaption>
-        <canvas id="canvas-lcc" aria-label="Book map grouped by Library of Congress class"></canvas>
+        <figcaption><span class="graph-view-kicker">Grouped by</span> LCC categories</figcaption>
+        <canvas id="canvas-lcc" aria-label="Book map grouped by LCC category"></canvas>
       </figure>
       <aside class="graph-side" id="side" aria-live="polite"></aside>
     </div>
 
     <section class="graph-board" aria-labelledby="board-title">
-      <h2 class="section-head" id="board-title">Which method groups books most like the library?</h2>
-      <p class="graph-note">How often a book's 10 closest books share its library class.</p>
+      <h2 class="section-head" id="board-title">Closest to LCC</h2>
       <ol class="graph-bars" id="bars"></ol>
     </section>
   </main>
@@ -83,6 +82,6 @@
   </footer>
   <script src="vendor/d3.v7.9.0.min.js"></script>
   <script src="graph-draw.js?v=2"></script>
-  <script src="graph.js?v=5"></script>
+  <script src="graph.js?v=6"></script>
 </body>
 </html>
