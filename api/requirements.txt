@@ -1,5 +1,6 @@
 fastapi>=0.115
 uvicorn[standard]>=0.30
+lingua-language-detector>=2.2  # query language detection (~290 MB installed)
 # tests
 httpx>=0.27
 pytest>=8

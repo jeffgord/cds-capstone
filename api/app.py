@@ -10,6 +10,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
 from api import books as B
+from api import language as L
 from api.searchers import Searcher, best_per_book, load_searcher
 
 WEB_DIR = Path(__file__).resolve().parent.parent / "web"
@@ -35,7 +36,13 @@ class SearcherSlot:
             self.loading = False
 
 
-def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, load_in_background: bool = True) -> FastAPI:
+def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, load_in_background: bool = True,
+               multilingual: bool | None = None) -> FastAPI:
+    """`multilingual` turns on query language detection: results default to books in the query's language.
+    It's for the multilingual index (`python -m api --multilingual` sets SEARCH_MULTILINGUAL=1). The
+    English index has no vectors for other languages, so there a detected Spanish query would find nothing."""
+    if multilingual is None:
+        multilingual = os.getenv("SEARCH_MULTILINGUAL") == "1"
     app = FastAPI(title="Gutenberg Semantic Search API")
     # Locally the API serves web/ itself (same origin). When the UI is hosted elsewhere, e.g. Cloudflare
     # Pages, list its origin here: CORS_ORIGINS=https://our-site.pages.dev
@@ -75,26 +82,36 @@ def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, 
         }
 
     @app.get("/api/search")
-    def search(q: str = "", shelf: str = "", lcc: str = "", k: int = Query(10, ge=1), offset: int = Query(0, ge=0)):
+    def search(q: str = "", shelf: str = "", lcc: str = "", lang: str = "", k: int = Query(10, ge=1),
+               offset: int = Query(0, ge=0)):
         """Semantic search, optionally only among books on one Gutenberg bookshelf and/or in one Library
         of Congress main class (a letter, e.g. "J"). With a filter and no query, it lists the matching
-        books by title (no scores), for browsing."""
+        books by title (no scores), for browsing.
+
+        `lang` limits results to one language ("es"), or "all". Without it, a multilingual server limits
+        a search to the query's detected language; browsing (no query) shows all languages."""
         query = " ".join(q.split())
         shelf = shelf.strip()
         lcc = lcc.strip().upper()
+        lang = lang.strip().lower()
         if not query and not shelf and not lcc:
             raise HTTPException(400, "Empty query")
+        if lang and lang != "all" and lang not in L.LANGUAGES:
+            raise HTTPException(400, f"Unknown language: {lang}")
+        detected = L.detect(query) if multilingual and query else None
+        language = None if lang == "all" else lang or detected  # None: every language
         k = min(k, MAX_K)
         started = time.perf_counter()
 
         def on_filter(gid: int) -> bool:
             record = books.get(gid)
             return record is not None \
+                and (not language or record.get("language") == language) \
                 and (not shelf or shelf in (record.get("subjects") or [])) \
                 and B.locc_matches(record.get("locc") or [], lcc)
 
         if not query:
-            return browse(shelf, lcc, on_filter, k, offset, started)
+            return browse(shelf, lcc, language, on_filter, k, offset, started)
         if slot.searcher is None:
             raise HTTPException(503, slot.error or "The search model is still loading")
         want = offset + k + 1  # one extra book tells us whether there's a next page
@@ -117,6 +134,8 @@ def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, 
             })
         return {
             "query": query,
+            "language": language,
+            "detected_language": detected,
             "shelf": shelf or None,
             "lcc": lcc or None,
             "lcc_label": B.lcc_filter_label(lcc, outline) if lcc else None,
@@ -128,12 +147,14 @@ def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, 
             "results": results,
         }
 
-    def browse(shelf: str, lcc: str, on_filter, k: int, offset: int, started: float) -> dict:
+    def browse(shelf: str, lcc: str, language: str | None, on_filter, k: int, offset: int, started: float) -> dict:
         """All books matching the filters, by title. There's no query, so there are no scores."""
         ids = sorted((gid for gid in books if on_filter(gid)), key=lambda gid: (books[gid].get("title") or "").lower())
         page = ids[offset:offset + k]
         return {
             "query": "",
+            "language": language,
+            "detected_language": None,
             "shelf": shelf or None,
             "lcc": lcc or None,
             "lcc_label": B.lcc_filter_label(lcc, outline) if lcc else None,

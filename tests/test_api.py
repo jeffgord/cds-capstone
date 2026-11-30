@@ -261,3 +261,51 @@ def test_filter_by_lcc_range():
     assert body["total"] > 0 and body["lcc_label"] == "World War I (1914-1918)"
     assert all(any(cl["code"] == "D" for cl in r["book"]["classes"]) for r in body["results"])
 
+
+
+def _multilingual_client():
+    # Fake hits for books in every language: the first 40 English books plus 10 of each other language.
+    by_lang = {}
+    for gid in IDS:
+        by_lang.setdefault(BOOKS[gid].get("language"), []).append(gid)
+    fake = FakeSearcher(n_books=0)
+    for i, gid in enumerate(by_lang["en"][:40] + [g for lang, ids in by_lang.items() if lang != "en" for g in ids[:10]]):
+        fake.hits.append(ChunkHit(gid, 0.9 - i * 0.001, "summary", None, "Title: x | Summary: z"))
+    return TestClient(create_app(searcher=fake, multilingual=True))
+
+
+def test_search_defaults_to_the_query_language():
+    c = _multilingual_client()
+    body = c.get("/api/search", params={"q": "historia de la independencia de América", "k": 50}).json()
+    assert body["detected_language"] == body["language"] == "es"
+    assert body["results"] and all(r["book"]["language"] == "es" for r in body["results"])
+
+
+def test_unsure_query_is_english():
+    body = _multilingual_client().get("/api/search", params={"q": "napoleon", "k": 50}).json()
+    assert body["language"] == "en" and all(r["book"]["language"] == "en" for r in body["results"])
+
+
+def test_lang_overrides_detection():
+    c = _multilingual_client()
+    de = c.get("/api/search", params={"q": "napoleon", "lang": "de", "k": 50}).json()
+    assert de["detected_language"] == "en" and de["language"] == "de"
+    assert de["results"] and all(r["book"]["language"] == "de" for r in de["results"])
+    every = c.get("/api/search", params={"q": "napoleon", "lang": "all", "k": 50}).json()
+    assert every["language"] is None and len({r["book"]["language"] for r in every["results"]}) > 1
+
+
+def test_unknown_lang_is_400():
+    assert _multilingual_client().get("/api/search", params={"q": "x", "lang": "xx"}).status_code == 400
+
+
+def test_browse_shows_all_languages():
+    c = TestClient(create_app(load_in_background=False, multilingual=True))
+    shelf = next(s for gid in IDS for s in BOOKS[gid]["subjects"])
+    body = c.get("/api/search", params={"shelf": shelf, "k": 5}).json()
+    assert body["language"] is None and body["total"] == sum(shelf in BOOKS[g]["subjects"] for g in IDS)
+
+
+def test_english_server_doesnt_detect():
+    body = TestClient(create_app(searcher=FakeSearcher())).get("/api/search", params={"q": "historia de España"}).json()
+    assert body["detected_language"] is None and body["language"] is None

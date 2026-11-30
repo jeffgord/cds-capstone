@@ -34,25 +34,27 @@ The server starts in about a second and loads the model in the background. Until
   "n_vectors": 6896, "score_kind": "cosine", "query_prefix": null }
 ```
 
-### `GET /api/search?q=&shelf=&lcc=&k=10&offset=0`
+### `GET /api/search?q=&lang=&shelf=&lcc=&k=10&offset=0`
 
 - `q` is trimmed and whitespace-collapsed.
 - `shelf` (optional) is a Gutenberg bookshelf name, e.g. `Politics`. `lcc` (optional) is a Library of Congress class at any depth: a main class (`D`, every call number starting with D), a subclass (`DS`), the single-letter subclass itself (`B*`: B but not BC or BX), a number (`AC200`) or a range (`D501-680`). Case doesn't matter, and an unknown code just matches nothing. Both filters can be used together.
 - With `q`, the semantic results are limited to books matching the filters. Without `q`, it lists the matching books by title, with `score: null`, `snippet: null` and a `total` count; this works even while the model is loading. The response echoes `shelf`, `lcc` and `lcc_label` (the class name, or `null` for an unknown code).
+- `lang` (optional) limits results to one language (`en`, `fr`, `de`, `nl`, `fi`, `it`, `es`, `pt`), or `all`. Without it, a multilingual server (`python -m api --multilingual`) limits a search to the query's detected language (`api/language.py`), and English when the detector isn't confident; browsing without `q` shows all languages. The English server doesn't detect, since its index only has English books. The response has `language` (the one used, `null` for all) and `detected_language` (`null` when nothing was detected). An unknown `lang` is a 400.
 - An empty `q` with no filter is a 400.
 - `k` is 1 to 50 (larger values are clamped to 50). `offset` pages through results.
 - Returns 503 while the model loads or when there's no index.
 
 ```json
 {
-  "query": "home remedies and herbal medicine", "k": 10, "offset": 0, "took_ms": 19,
+  "query": "home remedies and herbal medicine", "language": "en", "detected_language": "en",
+  "k": 10, "offset": 0, "took_ms": 19,
   "has_more": true, "score_kind": "cosine",
   "results": [{
     "rank": 1, "gutenberg_id": 12345, "score": 0.6671,
     "matched_via": "passage", "passage_index": 2, "n_passages": 6,
     "snippet": "text from the book that matched...",
     "book": {
-      "title": "...", "subtitle": null,
+      "title": "...", "subtitle": null, "language": "en",
       "authors": [{"name": "Sylvain, Adrien, 1826-1914", "display": "Adrien Sylvain (1826-1914)", "role": "Author"}],
       "added_year": 2009, "description": "...", "subjects": ["..."], "topic_subjects": ["..."],
       "locc": [{"code": "BV", "label": "Practical Theology"}],

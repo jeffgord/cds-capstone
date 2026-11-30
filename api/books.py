@@ -253,6 +253,7 @@ def card(record: dict, outline: dict, covers_dir: Path = COVERS_DIR) -> dict:
             trails.append(trail)
     return {
         "title": record.get("title") or "Untitled",
+        "language": record.get("language") or "en",  # ISO 639-1 code, e.g. "fr"
         "subtitle": record.get("subtitle") or None,
         "authors": [
             {"name": c["name"], "display": display_name(c["name"]), "role": c.get("role") or "Author"}

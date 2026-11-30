@@ -14,7 +14,7 @@ import os
 
 import uvicorn
 
-MULTILINGUAL = {"SEARCH_MODEL": "BAAI/bge-m3", "SEARCH_INDEX_DIR": "gutenberg_faiss_multilingual"}
+MULTILINGUAL = {"SEARCH_MODEL": "BAAI/bge-m3", "SEARCH_INDEX_DIR": "gutenberg_faiss_multilingual", "SEARCH_MULTILINGUAL": "1"}
 
 parser = argparse.ArgumentParser(description="Start the search API and UI.")
 parser.add_argument("--multilingual", action="store_true", help="use the multilingual index and model")
