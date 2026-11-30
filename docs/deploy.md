@@ -12,7 +12,7 @@ The setup is one process and one proxy:
 
 ## What you need
 
-- A VM with **at least 4 GB of RAM**. Azure's `Standard_B2als_v2` (2 vCPU, 4 GB) works. The English version takes about 1 GB once loaded. The multilingual one takes about 2.5–3 GB (bge-m3 is a 2.3 GB model), which fits in 4 GB but with little room, so add a swap file for it (step 2b).
+- A VM with **at least 4 GB of RAM**. Azure's `Standard_B2als_v2` (2 vCPU, 4 GB) works. The English version takes about 1 GB once loaded. The multilingual one shows about 1.4 GB used on the 4 GB VM (measured 2026-11-29; bge-m3's 2.3 GB of weights mostly count as reclaimable file cache). Add a swap file for it anyway (step 2b), as a safety net.
 - Ubuntu 24.04, about 30 GB of disk (the install uses about 6 GB).
 - No GPU. Everything runs on CPU.
 - A hostname. Azure gives a free one (`<dns-label>.<region>.cloudapp.azure.com`), and Caddy needs one to issue the certificate.
@@ -63,7 +63,7 @@ sudo mkswap /swapfile && sudo swapon /swapfile
 echo '/swapfile none swap sw 0 0' | sudo tee -a /etc/fstab   # keep it after reboots
 ```
 
-After the app is running (step 4), `free -h` shows real use. If "used" stays under about 3.5 GB, swap is only a backup and searches stay fast.
+After the app is running (step 4), `free -h` shows real use. If "used" stays under about 3.5 GB, swap is only a backup and searches stay fast. On the current VM it's about 1.4 GB used and swap stays empty.
 
 ## 3. Build the index and fetch covers
 
@@ -179,9 +179,11 @@ On a VM that already runs the English version from this guide:
 2. Add the swap file (step 2b).
 3. Copy the index from a laptop and download the model (the multilingual part of step 3).
 4. In `/etc/systemd/system/cds-search.service`, swap the `ExecStart` line for the multilingual one (step 4), then `sudo systemctl daemon-reload && sudo systemctl restart cds-search`.
-5. Check: `curl -s 127.0.0.1:8000/api/health` should show `"ready": true`, `"multilingual": true` and `"model": "BAAI/bge-m3"` within a minute or two, and `free -h` how much memory it uses.
+5. Check: `curl -s 127.0.0.1:8000/api/health` should show `"ready": true`, `"multilingual": true` and `"model": "BAAI/bge-m3"` (about 12 seconds after the restart), and `free -h` how much memory it uses.
 
-To go back, restore the English `ExecStart` line and restart. The English index is untouched.
+Keep a copy of the English service file before editing it (`sudo cp /etc/systemd/system/cds-search.service /etc/systemd/system/cds-search.service.english-backup`); the current VM has one.
+
+To go back, restore the English `ExecStart` line (or copy the backup over the service file), then `sudo systemctl daemon-reload && sudo systemctl restart cds-search`. The English index is untouched.
 
 ## Hosting the UI separately (optional)
 
@@ -196,7 +198,7 @@ The UI is static files, so it can live on a static host (for example Cloudflare 
 - **Caddy has no certificate.** The hostname has to resolve to the VM, and port 80 has to be open. Check with `journalctl -u caddy -n 50`.
 - **Killed during `pip install` or `build_index.py`.** Out of memory. Use a VM with 4 GB or more.
 - **Multilingual service keeps restarting, or `dmesg` shows "Out of memory: Killed process".** bge-m3 didn't fit. Check the swap file is on (`swapon --show`). If it still doesn't fit, switch back to the English version.
-- **Slow first search after a restart.** That's normal, the model loads in the background. After that a search takes about 50 ms on 2 CPU cores with the English model. bge-m3 is about 4× bigger, so expect slower searches on CPU; this hasn't been measured on the VM yet.
+- **Slow first search after a restart.** That's normal, the model loads in the background. After that a search takes about 50 ms on 2 CPU cores with the English model. With bge-m3 the model is ready about 12 seconds after a restart; the first search then takes about 8 seconds while it warms up, and later ones 0.2–0.5 s (measured 2026-11-29).
 
 ## Cost and shutting down
 
