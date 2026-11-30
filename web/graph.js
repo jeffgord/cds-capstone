@@ -200,13 +200,15 @@ function meter(value, text) {
 }
 
 // A shape next to a language name, as drawn on the map when zoomed in.
-function shapeIcon(lang) {
+// colorVar: a class token to fill it with, as on the map (the key leaves it out and stays neutral)
+function shapeIcon(lang, colorVar) {
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
   svg.setAttribute("class", "graph-shape");
   svg.setAttribute("viewBox", "-7 -7 14 14");
   svg.setAttribute("aria-hidden", "true");
   const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
   path.setAttribute("d", shapePath(state.langOrder.indexOf(lang), 60));
+  if (colorVar) path.style.fill = `var(${colorVar})`;
   svg.append(path);
   return svg;
 }
@@ -243,15 +245,22 @@ function renderBook(i, variant) {
   const lccNb = new Set(state.graphs[LCC_FILE]?.nb[i] || []);
   const shared = (j) => book(j).classes.some((c) => b.classes.includes(c));
   const otherLang = (j) => book(j).lang !== b.lang;
+  // The class it shares with the picked book if any, else its own first one
+  const classFor = (j) => book(j).classes.find((c) => b.classes.includes(c)) || classOf(j);
+  const mark = (j) => (shapesOn() ? shapeIcon(book(j).lang, state.colorVar[classOf(j)] || "--class-other") : dot(classOf(j)));
   const img = h("img", { src: b.cover, alt: "", loading: "lazy" });
   img.addEventListener("error", () => img.replaceWith(h("span", { className: "graph-cover-fallback", textContent: b.title[0] })));
   const close = h("button", { type: "button", className: "graph-close", ariaLabel: "Close", textContent: "×" });
   close.addEventListener("click", () => select(-1));
   const list = nb.map((j, k) => {
+    const c = classFor(j);
     const btn = h("button", { type: "button", className: "graph-nb" },
-      h("span", { className: "graph-nb-num", textContent: k + 1 }), dot(classOf(j)),
-      h("span", { className: "graph-nb-title", textContent: book(j).title }),
-      h("span", { className: "graph-nb-same", textContent: [otherLang(j) ? langName(book(j).lang) : "", shared(j) ? "same class" : ""].filter(Boolean).join(", ") }));
+      h("span", { className: "graph-nb-num", textContent: k + 1 }), mark(j),
+      h("span", { className: "graph-nb-text" },
+        h("span", { className: "graph-nb-title", textContent: book(j).title }),
+        h("span", { className: "graph-nb-meta" },
+          c ? h("span", { className: shared(j) ? "is-shared" : "", textContent: `${shortName(c)} (${c})` }) : null,
+          otherLang(j) ? h("span", { textContent: `in ${langName(book(j).lang)}` }) : null)));
     btn.addEventListener("click", () => select(j, { fly: true }));
     btn.addEventListener("pointerenter", () => { state.hover = j; view.draw(); });
     btn.addEventListener("pointerleave", () => { state.hover = -1; view.draw(); });

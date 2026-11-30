@@ -1563,8 +1563,8 @@ li.graph-legend-item {
 .graph-nb {
   width: 100%;
   display: grid;
-  grid-template-columns: 18px 10px 1fr auto;
-  align-items: center;
+  grid-template-columns: 18px 12px 1fr;
+  align-items: start;
   gap: var(--s2);
   text-align: left;
   font-size: 13px;
@@ -1592,10 +1592,29 @@ li.graph-legend-item {
   color: var(--accent-strong);
 }
 
-.graph-nb-same {
+.graph-nb > .graph-dot,
+.graph-nb > .graph-shape,
+.graph-nb-num {
+  margin-top: 3px; /* line up with the title's first line */
+}
+
+.graph-nb-text {
+  display: grid;
+  gap: 1px;
+}
+
+/* the class (darker when it's the picked book's class) and, if different, the language */
+.graph-nb-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--s2);
   font-size: 11px;
   color: var(--muted);
-  white-space: nowrap;
+}
+
+.graph-nb-meta .is-shared {
+  color: var(--ink-2);
+  font-weight: 600;
 }
 
 /* leaderboard */
