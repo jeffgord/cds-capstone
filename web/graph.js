@@ -260,7 +260,7 @@ function renderBook(i, variant) {
         h("span", { className: "graph-nb-title", textContent: book(j).title }),
         h("span", { className: "graph-nb-meta" },
           c ? h("span", { className: shared(j) ? "is-shared" : "", textContent: `${shortName(c)} (${c})` }) : null,
-          otherLang(j) ? h("span", { textContent: `in ${langName(book(j).lang)}` }) : null)));
+          book(j).lang ? h("span", { textContent: `in ${langName(book(j).lang)}` }) : null)));
     btn.addEventListener("click", () => select(j, { fly: true }));
     btn.addEventListener("pointerenter", () => { state.hover = j; view.draw(); });
     btn.addEventListener("pointerleave", () => { state.hover = -1; view.draw(); });
