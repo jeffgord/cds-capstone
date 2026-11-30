@@ -1,7 +1,7 @@
 """Exports the graph variants for the UI's graph page (web/graph.html) to web/graph-data/.
 
-- index.json: the books (title, author, cover, LCC main classes), class names, and the variants with
-  their scores from graph/cache/results.json
+- index.json: the books (title, author, cover, LCC main classes, language), class and language names, and
+  the variants with their scores from graph/cache/results.json
 - {variant}.json: a 2D position and the 10 nearest books (best first) for every book
 
 Positions are t-SNE on that variant's own similarities, so books the variant finds similar sit
@@ -25,8 +25,10 @@ from metrics import B, Labels  # noqa: E402
 
 OUT = HERE.parent / "web" / "graph-data"
 K = 10
-# The search index's model and the model closest to LCC, with plain cosine and the measure that helped most
-SHOWN_MODELS = ("bge-base", "mpnet")
+# Both multilingual models, with plain cosine and the measure that helped most
+SHOWN_MODELS = ("bge-m3", "mpnet-ml")
+LANGUAGES = {"en": "English", "de": "German", "fr": "French", "nl": "Dutch", "fi": "Finnish", "it": "Italian",
+             "es": "Spanish", "pt": "Portuguese"}
 MEASURES = {"cosine": "Cosine", "shared neighbours": "Shared neighbors"}
 
 
@@ -85,7 +87,10 @@ def book_list(records: list[dict], labels: Labels) -> list[dict]:
         c = B.card(rec, outline)
         out.append({"id": int(rec["gutenberg_id"]), "title": c["title"],
                     "author": ", ".join(a["display"] for a in c["authors"][:2]),
-                    "cover": c["cover_url"], "classes": sorted(main)})
+                    # The app's own copy, even if this machine lacks it: the server has every cover
+                    # (ingestion/download_covers.py), and the page shows a letter when one is missing.
+                    "cover": f"/covers/{rec['gutenberg_id']}.jpg", "classes": sorted(main),
+                    "lang": rec.get("language") or ""})
     return out
 
 
@@ -108,7 +113,7 @@ def main() -> None:
     outline = B.load_lcc()
     classes = {c: B._clean_label((outline.get(c) or {}).get("title") or c)
                for c in sorted({c for m in labels.main for c in m})}
-    index = {"books": book_list(records, labels), "classes": classes, "variants": listing,
+    index = {"books": book_list(records, labels), "classes": classes, "languages": LANGUAGES, "variants": listing,
              "random": results["similarity"]["random"]}  # the floor, for the leaderboard
     (OUT / "index.json").write_text(json.dumps(index, separators=(",", ":"), ensure_ascii=False))
 

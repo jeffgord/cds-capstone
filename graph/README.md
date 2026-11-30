@@ -1,45 +1,45 @@
 # Book graph (experiment)
 
-A graph of the 1,000 books where each book links to the books most similar to it. The question is which way of measuring similarity groups books most like the Library of Congress Classification (LCC). LCC is never used to build the graph, only to score it, the way labels are used in graph ML benchmarks. The search app doesn't use any of this. The UI shows it on a separate page, `web/graph.html`.
+A graph of all 3,307 books, in eight languages, where each book links to the books most similar to it. The question is which way of measuring similarity groups books most like the Library of Congress Classification (LCC). LCC is never used to build the graph, only to score it, the way labels are used in graph ML benchmarks. The search app doesn't use any of this. The UI shows it on a separate page, `web/graph.html`.
 
 ```sh
-python graph/features.py      # book vectors from 4 embedding models (~6 min first time), cached in graph/cache/
-python graph/experiments.py   # scores every variant, writes graph/results.md (~2 min)
+python graph/features.py      # book vectors from 2 multilingual models (~15 min first time), cached in graph/cache/
+python graph/experiments.py   # scores every variant, writes graph/results.md (~10 min)
 python graph/export.py        # t-SNE layouts + neighbour lists for web/graph.html, in web/graph-data/ (<1 min)
 ```
 
 ## What's compared
 
-- **Book text, leak-free:** each book's passages plus Gutenberg's description, embedded with no title, subjects or class. The search index's own summary vectors embed the text "Classification: <LCC label>", so they're included only as a leaky upper bound (`index summary`).
-- **Embedding models:** `bge-base` (the search index's model), `bge-small`, `minilm` (all-MiniLM-L6-v2) and `mpnet` (all-mpnet-base-v2).
+- **Book text, leak-free:** each book's passages plus Gutenberg's description, embedded with no title, subjects or class.
+- **Embedding models:** both read all eight languages, so books on the same topic in different languages can sit together. `bge-m3` (BAAI/bge-m3, the multilingual search index's model) and `mpnet-ml` (paraphrase-multilingual-mpnet-base-v2, trained to put a sentence and its translations in the same spot). English-only models would mostly sort the books by language.
 - **Similarity measures:**
   - cosine
   - whitened cosine: removes the direction all embeddings share
   - CSLS: down-weights "hub" books that are close to everything
   - shared neighbours: two books are close if the same books surround them
   - chunk max-sim: compares passage to passage instead of averaging first
-  - TF-IDF word overlap, as a baseline only
+  - TF-IDF word overlap, as a baseline only. Languages share almost no words, so it can't link across them.
 - **Graph construction:** kNN at k = 5, 10 and 20, mutual kNN, and a global similarity threshold.
 - **Learning from labels:** with 30% of books' classes known, an LDA projection learned from LCC, and GCN, GraphSAGE and GAT classifiers against an MLP that sees no graph.
 - **Reference:** the LCC network itself, where books are linked by how many levels of the LCC hierarchy they share.
 
-The UI page shows only a short list, since most variants score within a few points of each other: `bge-base` (the search model), `mpnet` (closest to LCC), each with cosine and shared neighbours, plus TF-IDF and the LCC reference.
-
 ## Scores
 
-All scores are on held-out books, averaged over 3 stratified splits. That's 988 books in 18 main classes with at least 10 books each.
+All scores are on held-out books, averaged over 3 stratified splits. That's 3,292 books in 19 main classes with at least 10 books each.
 
 - `p10_class` / `p10_sub`: of a book's 10 most similar books, the share in the same LCC main class / subclass
 - `edge_class`: the share of graph links that join books of the same main class
 - `nmi`: how well communities found in the graph (Louvain) line up with the main classes
 - `vote_f1`: macro-F1 when a book's class is guessed from its labelled neighbours
+- `same_lang`: of a book's 10 most similar books, the share in its own language. Not a target: LCC itself is at .32, random at .16, and a value near 1 means the model sorts by language rather than topic
 
 ## Findings (full tables in [results.md](results.md))
 
 These are exploratory. LCC is one librarian's view of a book, not ground truth for "similar".
 
-- **Closest to LCC: `mpnet` with shared neighbours.** p10_class is .578, against .990 for LCC itself and .120 for random links. On text alone it beats the leaky summary vectors (.559).
-- **Shared neighbours helps every model,** by 2 to 4 points over plain cosine. CSLS helps a little. Chunk max-sim is mixed. Whitening only ties cosine, and only at 16 dimensions; with more it overfits 1,000 books.
-- **The search index's model (`bge-base`, cosine, .509) barely beats TF-IDF word overlap (.500)** at matching LCC. `mpnet` does better (.538 cosine). Worth trying `mpnet` in the search index.
-- **How the graph is built matters less than the similarity.** A global threshold gives the cleanest links (70% same class) and the best communities (NMI .496), but leaves 10% of books with no links. kNN keeps every book connected.
-- **The graph carries information beyond the vectors.** GraphSAGE reaches macro-F1 .572 against .529 for the same network with no graph. GCN and GAT gain about 2 points. LDA learned from LCC barely moves p10_class (.584) and lowers the subclass score, so it learns the main classes and blurs the finer ones.
+- **Closest to LCC: `bge-m3` with shared neighbours.** p10_class is .606, against .999 for LCC itself and .188 for random links. Random is higher than in the English-only run (.120) because one class, D (history), holds 1,260 of the 3,307 books.
+- **The two models match LCC about equally, but mix languages very differently.** `mpnet-ml` puts 38% of a book's 10 closest books in its own language, `bge-m3` 58%. LCC itself is at 32%, so `mpnet-ml` mixes languages about as much as the librarians' classes do, while `bge-m3` leans toward its own language. TF-IDF is at 99%: without a model, each language is an island.
+- **Shared neighbours helps both models,** by about 2 points over plain cosine (as in the English-only run). Whitening hurts by 4 to 5 points.
+- **How the graph is built matters less than the similarity.** A global threshold gives the cleanest links (71% same class) and the best communities (NMI .401), but leaves 13% of books with no links. kNN keeps every book connected.
+- **The graph carries information beyond the vectors.** GraphSAGE reaches macro-F1 .497 against .425 for the same network with no graph. LDA learned from LCC lifts p10_class to .630 but drops the subclass score to .204 and pulls same-language down to 25%, so it learns the main classes and blurs everything finer.
+- **Earlier English-only run** (1,000 English books, four English models; [results-english.md](results-english.md)): `mpnet` with shared neighbours was closest (.578), and the search index's `bge-base` with cosine (.509) barely beat TF-IDF (.500).

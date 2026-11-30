@@ -10,7 +10,8 @@ const REDUCED_MOTION = matchMedia("(prefers-reduced-motion: reduce)").matches;
 // Shapes for a second category (language), when the page turns them on.
 const SHAPES = [d3.symbolCircle, d3.symbolSquare, d3.symbolTriangle, d3.symbolDiamond, d3.symbolCross,
   d3.symbolStar, d3.symbolWye, "triangle-down"];
-const SHAPE_R = 3.6; // with shapes on, dots grow to at least this radius so the shapes stay tellable apart
+const SHAPE_R = 3.6; // with shapes on, dots grow to at least this radius on a full-width map (scaled down on
+// narrower ones, where 3,307 bigger marks would cover the whole map), so the shapes stay tellable apart
 
 // SVG path for shape s at a given area, centered on 0,0 (also used by the page's legend).
 function shapePath(s, area) {
@@ -154,7 +155,7 @@ class GraphView {
     ctx.stroke();
 
     const shapes = n && this.opts.shapeOf(0) >= 0;
-    const r = Math.max(shapes ? SHAPE_R : 0, Math.min(5, 2.4 * Math.sqrt(this.t.k)));
+    const r = Math.max(shapes ? SHAPE_R * Math.min(1, w / 900) : 0, Math.min(5, 2.4 * Math.sqrt(this.t.k)));
     for (let i = 0; i < n; i++) {
       ctx.globalAlpha = dimmed(i) ? 0.12 : 0.92;
       ctx.fillStyle = this.opts.colorOf(i);

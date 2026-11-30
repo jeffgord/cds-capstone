@@ -10,6 +10,8 @@ from LCC labels are scored on books whose labels they never saw.
 - nmi:          communities found in the graph (Louvain) vs main classes, 0 to 1.
 - vote_f1:      macro-F1 when each held-out book takes the class most common among its labelled
                 neighbours. Small classes count as much as big ones.
+- same_lang:    of each book's 10 most similar books, the share in its own language. Not a target: LCC
+                itself is at about a third, and a high value means the model sorts by language.
 """
 import json
 import sys
@@ -33,8 +35,9 @@ class Labels:
 
     def __init__(self, ids: list[int]):
         outline = B.load_lcc()
-        codes = [json.loads((B.BOOKS_DIR / f"{g}.json").read_text(encoding="utf-8")).get("locc") or []
-                 for g in ids]
+        records = [json.loads((B.BOOKS_DIR / f"{g}.json").read_text(encoding="utf-8")) for g in ids]
+        self.lang = np.array([r.get("language") or "" for r in records])
+        codes = [r.get("locc") or [] for r in records]
         codes = [[c for c in cs if c] for cs in codes]
         self.main = [{c[0] for c in cs} for cs in codes]
         self.sub = [{B._parse_locc(c)[0] for c in cs} - {""} for cs in codes]
@@ -60,6 +63,14 @@ def precision_at_10(sim: np.ndarray, sets: list[set], test: np.ndarray) -> float
     nb = np.argpartition(-s, 10, axis=1)[:, :10]
     hits = [[bool(sets[test[i]] & sets[test[j]]) for j in row] for i, row in enumerate(nb)]
     return float(np.mean(hits))
+
+
+def same_language(sim: np.ndarray, lang: np.ndarray, test: np.ndarray) -> float:
+    """Share of each test book's 10 nearest test books in the same language."""
+    s = sim[np.ix_(test, test)].copy()
+    np.fill_diagonal(s, -np.inf)
+    nb = np.argpartition(-s, 10, axis=1)[:, :10]
+    return float((lang[test][nb] == lang[test][:, None]).mean())
 
 
 def edge_agreement(a: sparse.csr_matrix, sets: list[set], test: np.ndarray) -> float:
@@ -95,4 +106,5 @@ def score(sim: np.ndarray, a: sparse.csr_matrix, labels: Labels, train: np.ndarr
             "edge_class": edge_agreement(a, labels.main, test),
             "isolated": isolated(a, test),
             "nmi": community_nmi(a, labels, test),
-            "vote_f1": vote_f1(a, labels, train, test)}
+            "vote_f1": vote_f1(a, labels, train, test),
+            "same_lang": same_language(sim, labels.lang, test)}

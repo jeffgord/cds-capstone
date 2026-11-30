@@ -1,6 +1,6 @@
 """Ways to score how similar two books are, and ways to turn those scores into a graph.
 
-Every similarity function returns a dense n x n matrix (n = 1,000 books, so this is small). The
+Every similarity function returns a dense n x n matrix (n = 3,307 books, about 44 MB as float32). The
 diagonal is meaningless and the graph builders ignore it.
 """
 import numpy as np
@@ -19,7 +19,7 @@ def cosine(x: np.ndarray) -> np.ndarray:
 def whitened_cosine(x: np.ndarray, dims: int = 16) -> np.ndarray:
     """Cosine after centering and PCA whitening. Sentence embeddings all lean the same way
     (anisotropy), which squeezes cosines into a narrow band; whitening spreads them out. Only 16
-    dimensions: with 1,000 books, whitening more of them mostly amplifies noise (p10_class .54 at 16, .40
+    dimensions: with 1,000 books (the English-only run), whitening more of them mostly amplifies noise (p10_class .54 at 16, .40
     at 256 on mpnet)."""
     c = x - x.mean(0)
     u, s, vt = np.linalg.svd(c, full_matrices=False)
