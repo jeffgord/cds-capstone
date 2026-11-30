@@ -58,3 +58,75 @@
 {"query_id": "q_058", "query": "raising commercial honesty above fraud, deceit, and false weights through education", "query_type": "specific", "expected_gutenberg_ids": [29641]}
 {"query_id": "q_059", "query": "how George Washington's wealth compares to modern capitalized corporations", "query_type": "passage", "expected_gutenberg_ids": [29641]}
 {"query_id": "q_060", "query": "paraphrase: why business leaders should serve the public good like traditional professions", "query_type": "passage", "expected_gutenberg_ids": [29641]}
+{"query_id": "q_061", "query": "early twentieth century household manual on choosing and maintaining home stoves, heating, and lighting", "query_type": "thematic", "expected_gutenberg_ids": [46836]}
+{"query_id": "q_062", "query": "how to adjust gas stove air mixers, pilot lights, and cold-process gasoline or acetylene burners", "query_type": "specific", "expected_gutenberg_ids": [46836]}
+{"query_id": "q_063", "query": "alcohol vapor stoves with an elevated fuel tank feeding a small stream of alcohol to the burner", "query_type": "passage", "expected_gutenberg_ids": [46836]}
+{"query_id": "q_064", "query": "comparison between tungsten Mazda electric lamps and metallized carbon lamps for household lighting", "query_type": "passage", "expected_gutenberg_ids": [46836]}
+{"query_id": "q_065", "query": "nineteenth century scientific explanation of the chemical principles behind cooking food", "query_type": "thematic", "expected_gutenberg_ids": [53458]}
+{"query_id": "q_066", "query": "Count Rumford's roaster, albumen coagulation, and why boiled meat is not actually boiled", "query_type": "specific", "expected_gutenberg_ids": [53458]}
+{"query_id": "q_067", "query": "difference between dry heat transferred by radiation or convection versus water heating solely by direct contact", "query_type": "passage", "expected_gutenberg_ids": [53458]}
+{"query_id": "q_068", "query": "immersing fish completely in a bath of melted fat so heat transfers by convection without turning", "query_type": "passage", "expected_gutenberg_ids": [53458]}
+{"query_id": "q_069", "query": "late nineteenth century story-driven housekeeping guide for running a home on a ten dollar weekly budget", "query_type": "thematic", "expected_gutenberg_ids": [49521]}
+{"query_id": "q_070", "query": "managing leftover frying fat, true simmering, and economical dishes like beef pot-pie and breaded veal cutlets", "query_type": "specific", "expected_gutenberg_ids": [49521]}
+{"query_id": "q_071", "query": "Molly training her domestic helper Marta in bedroom housekeeping duties", "query_type": "passage", "expected_gutenberg_ids": [49521]}
+{"query_id": "q_072", "query": "Harry talking over Sunday breakfast about how a small income limits helping people in distress", "query_type": "passage", "expected_gutenberg_ids": [49521]}
+{"query_id": "q_073", "query": "seventeenth century cookbook on preserving fruits, candying, and distilling sweet waters", "query_type": "thematic", "expected_gutenberg_ids": [15019]}
+{"query_id": "q_074", "query": "early modern recipes for fruit conserves, candied sweets, and perfumed waters", "query_type": "specific", "expected_gutenberg_ids": [15019]}
+{"query_id": "q_075", "query": "beating egg whites and yolks for an hour with blanched almonds and finely beaten loaf sugar", "query_type": "passage", "expected_gutenberg_ids": [15019]}
+{"query_id": "q_076", "query": "crushing nine pounds of pitted cherries into claret wine with cinnamon, nutmeg, rosemary, and sweet marjoram", "query_type": "passage", "expected_gutenberg_ids": [15019]}
+{"query_id": "q_077", "query": "early twentieth century history of the Ulster Unionist movement opposing Irish Home Rule", "query_type": "thematic", "expected_gutenberg_ids": [14326]}
+{"query_id": "q_078", "query": "the Craigavon policy, Ulster Volunteer Force, Winston Churchill in Belfast, and the Solemn League and Covenant", "query_type": "specific", "expected_gutenberg_ids": [14326]}
+{"query_id": "q_079", "query": "how Lord Londonderry's past service as Viceroy of Ireland and Cabinet minister strengthened the Ulster cause", "query_type": "passage", "expected_gutenberg_ids": [14326]}
+{"query_id": "q_080", "query": "the Balmoral demonstration in Belfast affirming the Craigavon policy with endorsement from the English Unionist Party", "query_type": "passage", "expected_gutenberg_ids": [14326]}
+{"query_id": "q_081", "query": "medieval history of Norse jarls and the Freskyn family in northern Scotland using Norse sagas", "query_type": "thematic", "expected_gutenberg_ids": [15856]}
+{"query_id": "q_082", "query": "Pictish brochs, Gall-gaels, and early Orkney jarls like Thorstein the Red and Ragnvald of Maeri in northern Scotland", "query_type": "specific", "expected_gutenberg_ids": [15856]}
+{"query_id": "q_083", "query": "conquest of Caithness and Sutherland southward to Ekkjals-bakki near Ross and Moray by the Orkney jarl", "query_type": "passage", "expected_gutenberg_ids": [15856]}
+{"query_id": "q_084", "query": "Thorfinn becoming sole jarl of Orkney and Shetland and earl of Caithness and Sutherland with tributary lands down to Galloway", "query_type": "passage", "expected_gutenberg_ids": [15856]}
+{"query_id": "q_085", "query": "early nineteenth century survey of Birmingham's geography, manufacturing growth, and public institutions around 1818", "query_type": "thematic", "expected_gutenberg_ids": [11416]}
+{"query_id": "q_086", "query": "observations from an 1818 excursion describing Birmingham's urban environment, clean air and water, and industrial life", "query_type": "specific", "expected_gutenberg_ids": [11416]}
+{"query_id": "q_087", "query": "difficulty estimating church attendance in Birmingham because dissenting religious sectaries were so numerous", "query_type": "passage", "expected_gutenberg_ids": [11416]}
+{"query_id": "q_088", "query": "founding of the Birmingham Mining and Copper Company in 1790 to bring copper from Redruth in Cornwall and Swansea", "query_type": "passage", "expected_gutenberg_ids": [11416]}
+{"query_id": "q_089", "query": "early twentieth century analysis of German public opinion and perspectives on the causes of World War I", "query_type": "thematic", "expected_gutenberg_ids": [10166]}
+{"query_id": "q_090", "query": "German Social Democrats, annexation propaganda, and a Zeppelin attack on Liege during World War I", "query_type": "specific", "expected_gutenberg_ids": [10166]}
+{"query_id": "q_091", "query": "documents hastily gathered and presented with emphasis on the facts characterizing the official German stance", "query_type": "passage", "expected_gutenberg_ids": [10166]}
+{"query_id": "q_092", "query": "August warning from the Breslau municipality advising residents to take precautions against possible poisoning of the Oder river water", "query_type": "passage", "expected_gutenberg_ids": [10166]}
+{"query_id": "q_093", "query": "firsthand memoir of Royal Air Force night bombing raids and squadron life during World War I", "query_type": "thematic", "expected_gutenberg_ids": [26879]}
+{"query_id": "q_094", "query": "the Bedouin squadron at Ochey aerodrome and night bombing raids in World War I aviation", "query_type": "specific", "expected_gutenberg_ids": [26879]}
+{"query_id": "q_095", "query": "a station first lieutenant managing discipline across two hundred fifty mechanics, riggers, armorers, and drivers", "query_type": "passage", "expected_gutenberg_ids": [26879]}
+{"query_id": "q_096", "query": "a captain who flew a Handley-Page aircraft from London to Constantinople and back to Salonica over two thousand miles", "query_type": "passage", "expected_gutenberg_ids": [26879]}
+{"query_id": "q_097", "query": "essays connecting French moralist philosophy to the spirit of gallantry in early twentieth century war", "query_type": "thematic", "expected_gutenberg_ids": [19872]}
+{"query_id": "q_098", "query": "essays on La Rochefoucauld, La Bruyere, and Vauvenargues exploring the sources of gallantry among young French officers", "query_type": "specific", "expected_gutenberg_ids": [19872]}
+{"query_id": "q_099", "query": "the real author of the Maximes emerging around age forty beyond aristocratic violence and idleness", "query_type": "passage", "expected_gutenberg_ids": [19872]}
+{"query_id": "q_100", "query": "reflections in La Rochefoucauld teaching readers to look past social sham toward truth within themselves", "query_type": "passage", "expected_gutenberg_ids": [19872]}
+{"query_id": "q_101", "query": "firsthand World War I memoir of a chaplain serving with the First Canadian Division", "query_type": "thematic", "expected_gutenberg_ids": [19857]}
+{"query_id": "q_102", "query": "Canadian chaplain account of trench life, working parties, and frontline service in World War I", "query_type": "specific", "expected_gutenberg_ids": [19857]}
+{"query_id": "q_103", "query": "a chaplain left behind on his kit at Terdeghem after brigade transport missed his gear during a move", "query_type": "passage", "expected_gutenberg_ids": [19857]}
+{"query_id": "q_104", "query": "feeling out of place on wartime leave in London theaters and concerts while thinking of men in the trenches", "query_type": "passage", "expected_gutenberg_ids": [19857]}
+{"query_id": "q_105", "query": "late nineteenth century biography examining George Washington as a human being beyond historical myth", "query_type": "thematic", "expected_gutenberg_ids": [12300]}
+{"query_id": "q_106", "query": "George Washington's physique, education, tastes and amusements, and life as a farmer and employer", "query_type": "specific", "expected_gutenberg_ids": [12300]}
+{"query_id": "q_107", "query": "President Washington recovering from surgery for a large painful tumor on his thigh that left him feeble", "query_type": "passage", "expected_gutenberg_ids": [12300]}
+{"query_id": "q_108", "query": "Washington ordering salmon-colored tabby fabric with satin flowers and Brussels lace ruffles for his wife's clothing", "query_type": "passage", "expected_gutenberg_ids": [12300]}
+{"query_id": "q_109", "query": "study of the etiquette and manners maxims young George Washington copied into his childhood notebook", "query_type": "thematic", "expected_gutenberg_ids": [12029]}
+{"query_id": "q_110", "query": "origins of the rules of civility and decorum written by George Washington around age fourteen", "query_type": "specific", "expected_gutenberg_ids": [12029]}
+{"query_id": "q_111", "query": "spelling mistakes like writing abtain for abstain showing young Washington was copying oral dictation in haste", "query_type": "passage", "expected_gutenberg_ids": [12029]}
+{"query_id": "q_112", "query": "George Washington's boyhood financial disadvantages after his father's death and his limited public speaking ability", "query_type": "passage", "expected_gutenberg_ids": [12029]}
+{"query_id": "q_113", "query": "nineteenth century military biography of Confederate General Stonewall Jackson written by a British officer", "query_type": "thematic", "expected_gutenberg_ids": [12233]}
+{"query_id": "q_114", "query": "Stonewall Jackson at Harper's Ferry, First Manassas, Romney, Kernstown, and Winchester", "query_type": "specific", "expected_gutenberg_ids": [12233]}
+{"query_id": "q_115", "query": "capturing east-west railroad trains and hauling them thirty-two miles to Winchester and by horsepower to Strasbourg", "query_type": "passage", "expected_gutenberg_ids": [12233]}
+{"query_id": "q_116", "query": "Johnston defending Jackson's conduct and publishing the Confederate Congress's thanks to Jackson's division", "query_type": "passage", "expected_gutenberg_ids": [12233]}
+{"query_id": "q_117", "query": "pioneer woman's memoir of travel and frontier life in the early American Northwest Territory", "query_type": "thematic", "expected_gutenberg_ids": [12183]}
+{"query_id": "q_118", "query": "travels past Michilimackinac, Green Bay, and the Fox River with Canadian voyageurs and Winnebago Lake", "query_type": "specific", "expected_gutenberg_ids": [12183]}
+{"query_id": "q_119", "query": "arriving at Lake Puckaway past Butte des Morts where a local settler named Gleason inspired a pun about gold", "query_type": "passage", "expected_gutenberg_ids": [12183]}
+{"query_id": "q_120", "query": "resting after tea on a small bed in Mrs. Morrison's parlor while a husband arranged lodging for men and horses", "query_type": "passage", "expected_gutenberg_ids": [12183]}
+{"query_id": "q_121", "query": "early twentieth century history tracing the development of American labor unions and worker movements", "query_type": "thematic", "expected_gutenberg_ids": [14458]}
+{"query_id": "q_122", "query": "the Greenback period, the Knights of Labor, the American Federation of Labor, and craft unionism", "query_type": "specific", "expected_gutenberg_ids": [14458]}
+{"query_id": "q_123", "query": "how the outbreak of the Civil War caused business paralysis, unemployment, and the collapse of early labor unions until mid-1862", "query_type": "passage", "expected_gutenberg_ids": [14458]}
+{"query_id": "q_124", "query": "preamble calling for reserving public lands for actual settlers and repealing laws unequal between capital and labor", "query_type": "passage", "expected_gutenberg_ids": [14458]}
+{"query_id": "q_125", "query": "hive cell behavior and queen bee impregnation experiments in natural history", "query_type": "polysemy", "expected_gutenberg_ids": [26457]}
+{"query_id": "q_126", "query": "queen bee mating, combat between rival queens, and worker bees laying fertile eggs in hive cells", "query_type": "polysemy", "expected_gutenberg_ids": [26457]}
+{"query_id": "q_127", "query": "prison cell life, detention, and penal conditions in a British jail memoir", "query_type": "polysemy", "expected_gutenberg_ids": [44755]}
+{"query_id": "q_128", "query": "prison cell routine, Newgate jail officials, and daily life behind bars", "query_type": "polysemy", "expected_gutenberg_ids": [44755]}
+{"query_id": "q_129", "query": "electric current, circuits, and polarity in medical electro-therapy", "query_type": "polysemy", "expected_gutenberg_ids": [23813]}
+{"query_id": "q_130", "query": "the electric circuit, polarization, and electric current in electro-magnetic therapy", "query_type": "polysemy", "expected_gutenberg_ids": [23813]}
+{"query_id": "q_131", "query": "current history coverage of the European war rather than electric current", "query_type": "polysemy", "expected_gutenberg_ids": [16702]}
+{"query_id": "q_132", "query": "current events and wartime reporting in the European war rather than electrical circuits", "query_type": "polysemy", "expected_gutenberg_ids": [16702]}
