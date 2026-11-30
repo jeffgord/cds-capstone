@@ -1427,6 +1427,16 @@ mark {
   flex: none;
 }
 
+.graph-shape {
+  width: 12px;
+  height: 12px;
+  fill: var(--ink-2);
+}
+
+li.graph-legend-item {
+  cursor: default; /* a key only, not a filter */
+}
+
 /* a selected book */
 .graph-book {
   position: relative;

@@ -7,13 +7,24 @@
 const TAU = 2 * Math.PI;
 const MORPH_MS = 900;
 const REDUCED_MOTION = matchMedia("(prefers-reduced-motion: reduce)").matches;
+// Shapes for a second category (language), when the page turns them on.
+const SHAPES = [d3.symbolCircle, d3.symbolSquare, d3.symbolTriangle, d3.symbolDiamond, d3.symbolCross,
+  d3.symbolStar, d3.symbolWye, "triangle-down"];
+const SHAPE_R = 3.6; // with shapes on, dots grow to at least this radius so the shapes stay tellable apart
+
+// SVG path for shape s at a given area, centered on 0,0 (also used by the page's legend).
+function shapePath(s, area) {
+  const down = SHAPES[s] === "triangle-down";
+  const path = d3.symbol(down ? d3.symbolTriangle : SHAPES[s], area)();
+  return down ? path.replace(/(-?[\d.]+),(-?[\d.]+)/g, (_, x, y) => `${x},${-y}`) : path;
+}
 
 function css(name) {
   return getComputedStyle(document.documentElement).getPropertyValue(name).trim();
 }
 
 class GraphView {
-  // opts: colorOf(i), classOf(i), titleOf(i), classLabel(code), matches(i) -> bool (search),
+  // opts: colorOf(i), shapeOf(i) (index into SHAPES, or -1 for plain dots), classOf(i), titleOf(i), classLabel(code), matches(i) -> bool (search),
   //       onHover(i, event), onSelect(i), linkedState() -> {hover, selected, highlight}
   constructor(canvas, opts) {
     this.canvas = canvas;
@@ -142,13 +153,12 @@ class GraphView {
     }
     ctx.stroke();
 
-    const r = Math.min(5, 2.4 * Math.sqrt(this.t.k));
+    const shapes = n && this.opts.shapeOf(0) >= 0;
+    const r = Math.max(shapes ? SHAPE_R : 0, Math.min(5, 2.4 * Math.sqrt(this.t.k)));
     for (let i = 0; i < n; i++) {
       ctx.globalAlpha = dimmed(i) ? 0.12 : 0.92;
       ctx.fillStyle = this.opts.colorOf(i);
-      ctx.beginPath();
-      ctx.arc(...pts[i], r, 0, TAU);
-      ctx.fill();
+      ctx.fill(this.mark(pts[i], r, i));
     }
     ctx.globalAlpha = 1;
 
@@ -161,6 +171,21 @@ class GraphView {
       ctx.arc(...pts[hover], r + 6, 0, TAU);
       ctx.stroke();
     }
+  }
+
+  // The outline of book i at x, y: its shape when shapes are on, else a circle.
+  mark([x, y], r, i) {
+    const s = this.opts.shapeOf(i);
+    const out = new Path2D();
+    if (s <= 0) {
+      out.arc(x, y, r, 0, TAU);
+      return out;
+    }
+    const key = `${s}:${r}`;
+    this.shapes ||= {};
+    this.shapes[key] ||= new Path2D(shapePath(s, Math.PI * r * r * 1.15)); // about a circle's ink
+    out.addPath(this.shapes[key], new DOMMatrix().translate(x, y));
+    return out;
   }
 
   // Names each class where its books cluster most densely, and only if at least 8 of them sit within a
@@ -213,10 +238,9 @@ class GraphView {
       ctx.fillStyle = this.opts.colorOf(j);
       ctx.strokeStyle = j === focus ? css("--ink") : halo;
       ctx.lineWidth = j === focus ? 2.5 : 1.5;
-      ctx.beginPath();
-      ctx.arc(...pts[j], j === focus ? r + 4 : r + 1.5, 0, TAU);
-      ctx.fill();
-      ctx.stroke();
+      const m = this.mark(pts[j], j === focus ? r + 4 : r + 1.5, j);
+      ctx.fill(m);
+      ctx.stroke(m);
     }
     const { w, h } = this.size();
     const placed = [];
@@ -312,3 +336,4 @@ function shorten(text, max) {
 
 window.GraphView = GraphView;
 window.drawNeighborhood = drawNeighborhood;
+window.shapePath = shapePath;

@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Book Graph | Gutenberg Semantic Search</title>
-  <meta name="description" content="How 1,000 Project Gutenberg books connect under different embedding models, compared with LCC categories.">
+  <meta name="description" content="How 3,307 Project Gutenberg books in eight languages connect under different embedding models, compared with LCC categories.">
   <link rel="icon" href="data:,">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
 </head>
 <body>
   <header class="band">
@@ -44,6 +44,7 @@
           <button type="button" id="arrange-lcc" aria-pressed="false">LCC</button>
         </div>
       </div>
+      <button type="button" class="chip" id="shapes" aria-pressed="true" hidden>Language shapes</button>
       <button type="button" class="chip" id="compare" aria-pressed="false">Side by side</button>
       <div class="graph-field graph-find">
         <label class="visually-hidden" for="find">Find a book</label>
@@ -81,7 +82,7 @@
       <a href="https://www.gutenberg.org/">gutenberg.org</a>.</p>
   </footer>
   <script src="vendor/d3.v7.9.0.min.js"></script>
-  <script src="graph-draw.js?v=2"></script>
-  <script src="graph.js?v=6"></script>
+  <script src="graph-draw.js?v=3"></script>
+  <script src="graph.js?v=7"></script>
 </body>
 </html>
