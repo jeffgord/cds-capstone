@@ -85,7 +85,7 @@ Spacing scale: 4, 8, 12, 16, 24 and 32px (`--s1` to `--s6`). Radii: 12px cards, 
 - **Feedback on a result** (search results only, since a vote needs a query). A thumbs up and a thumbs down at the right end of each result's action row, outline icons in `--muted` that fill in once picked.
   - Thumbs down opens a small form under the row: "What was wrong with this result?", an optional text box, Send and Cancel. Esc cancels, Cmd or Ctrl+Enter sends.
   - Thumbs up sends right away. It also closes the form and clears anything typed in it.
-  - After either vote, "♥ Thanks for the feedback" shows next to the thumbs for 2.5 seconds. The vote can be changed; the newest one is the one that counts.
+  - After either vote, "♥ Thanks for the feedback!" shows next to the thumbs for 2.5 seconds. The vote can be changed; the newest one is the one that counts.
   - Votes go to `POST /api/feedback` (see `api/README.md`) and aren't remembered in the page, so a reload shows the thumbs empty again.
 - **Every state has a box.** Loading the model, no index (with the build command), API not running (with the start command), searching, no results, missing summary, and no extracted text.
 

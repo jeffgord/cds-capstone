@@ -390,7 +390,7 @@ function feedbackControls(r) {
     }
     up.setAttribute("aria-pressed", String(kind === "up"));
     down.setAttribute("aria-pressed", String(kind === "down"));
-    note.replaceChildren(h("span", { class: "feedback-heart", "aria-hidden": "true" }, "♥"), " Thanks for the feedback");
+    note.replaceChildren(h("span", { class: "feedback-heart", "aria-hidden": "true" }, "♥"), " Thanks for the feedback!");
     clearTimeout(thanksTimer);
     thanksTimer = setTimeout(() => { note.textContent = ""; }, 2500);
   }
