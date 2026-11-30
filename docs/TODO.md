@@ -15,7 +15,7 @@ Open work on the search app. Reasons and history are in `decisions.md`.
 - [x] Pick a multilingual model: `BAAI/bge-m3`, in its own index `gutenberg_faiss_multilingual/` (`python -m api --multilingual`).
 - [x] Build that index (~22 min on an M2) and try queries in each language.
 - [x] Query language detection (default English when unsure) and a language filter in the API; fetch extra hits when filtering.
-- [ ] Language filter control and a language badge in the UI.
+- [x] Language filter control and a language label in the UI.
 - [ ] Non-English queries in `evaluation/`.
 - [x] Rerun ingestion, commit `data/books/`, update the root README's dataset line.
 - [ ] Next full ingestion run: picks up the capitalized-heading fix for books other than 12863 and 69595 (the dataset was built just before it; only those two are known to change).

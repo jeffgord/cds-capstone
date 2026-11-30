@@ -306,6 +306,11 @@ def test_browse_shows_all_languages():
     assert body["language"] is None and body["total"] == sum(shelf in BOOKS[g]["subjects"] for g in IDS)
 
 
+def test_health_says_whether_multilingual(client):
+    assert client.get("/api/health").json()["multilingual"] is False
+    assert _multilingual_client().get("/api/health").json()["multilingual"] is True
+
+
 def test_english_server_doesnt_detect():
     body = TestClient(create_app(searcher=FakeSearcher())).get("/api/search", params={"q": "historia de España"}).json()
     assert body["detected_language"] is None and body["language"] is None

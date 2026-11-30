@@ -78,6 +78,7 @@ def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, 
             "loading": slot.loading,
             "error": slot.error,
             "n_books": len(books),
+            "multilingual": multilingual,  # the UI shows the language menu only then
             **info,
         }
 

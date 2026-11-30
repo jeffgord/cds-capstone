@@ -1,18 +1,33 @@
 // Gutenberg Semantic Search UI. Talks only to /api (contract in api/README.md).
-// The URL (?q=&book=) is the one source of truth for what's on screen: every action writes it,
+// The URL (?q=&lang=&book=) is the one source of truth for what's on screen: every action writes it,
 // render() reads it, so back/forward and shared links always show the same thing.
 "use strict";
 
 const PAGE_SIZE = 10;
 const RECENT_KEY = "gss.recent";
 const RECENT_MAX = 6;
-// Checked against the BGE-base index on 2026-11-15: each returns an on-topic top 3.
-// Recheck whenever the index changes.
+// Checked against the BGE-base index on 2026-11-15 and the bge-m3 index (English results) on 2026-11-29:
+// each returns an on-topic top 3. Recheck whenever the index changes.
 const EXAMPLES = [
   "peaceful diplomacy without military conflict",
   "daily life of pioneer settlers on the American frontier",
   "home remedies and herbal medicine",
   "women fighting for the right to vote",
+];
+// Each language in its own name, in that order. Only shown on a multilingual server (health.multilingual).
+const LANGUAGE_NAMES = {
+  de: "Deutsch", en: "English", es: "Español", fr: "Français",
+  it: "Italiano", nl: "Nederlands", pt: "Português", fi: "Suomi",
+};
+// On a multilingual server: two English examples swapped for Spanish and German ones, so the home page shows
+// that other languages work. Checked against the bge-m3 index on 2026-11-29: each is detected as its
+// language and returns an on-topic top 3 of different books. Recheck whenever the index changes.
+const MULTILINGUAL_EXAMPLES = [
+  "peaceful diplomacy without military conflict",
+  "daily life of pioneer settlers on the American frontier",
+  "women fighting for the right to vote",
+  "la vida de los indios de América",
+  "geschichte der philosophie",
 ];
 const ROLE_PHRASE = {
   Editor: "edited by", Translator: "translated by", Illustrator: "illustrated by",
@@ -26,7 +41,12 @@ const els = {
   more: $("more"), filter: $("filter"), panel: $("panel"), panelBody: $("panel-body"),
 };
 
-const state = { query: "", shelf: "", lcc: "", lccLabel: "", results: [], hasMore: false, health: null, searchToken: 0, bookToken: 0 };
+// `lang` is the language picked in the menu (the URL's lang=, "" = none picked); `language` is the one the API
+// used (null = all) and `detected` the one it detected in the query.
+const state = {
+  query: "", shelf: "", lcc: "", lang: "", lccLabel: "", language: null, detected: null,
+  results: [], hasMore: false, health: null, searchToken: 0, bookToken: 0,
+};
 
 // ---------- small DOM helpers (text goes in via textContent only; data is never parsed as HTML) ----------
 function h(tag, attrs = {}, ...children) {
@@ -147,7 +167,7 @@ function loccPills(locc) {
 // time: picking a class clears the bookshelf and the other way round.
 function setFilters(changes) {
   const only = changes.lcc ? { shelf: "" } : changes.shelf ? { lcc: "" } : {};
-  writeUrl({ q: state.query, shelf: state.shelf, lcc: state.lcc, book: null, ...changes, ...only });
+  writeUrl({ q: state.query, shelf: state.shelf, lcc: state.lcc, lang: state.lang, book: null, ...changes, ...only });
   render();
   window.scrollTo({ top: 0 });
 }
@@ -158,13 +178,14 @@ function readUrl() {
   const book = Number.parseInt(p.get("book") || "", 10);
   return {
     q: (p.get("q") || "").trim(), shelf: (p.get("shelf") || "").trim(), lcc: (p.get("lcc") || "").trim().toUpperCase(),
-    book: Number.isFinite(book) ? book : null,
+    lang: (p.get("lang") || "").trim().toLowerCase(), book: Number.isFinite(book) ? book : null,
   };
 }
 
-function writeUrl({ q, shelf, lcc, book }, push = true) {
+function writeUrl({ q, shelf, lcc, lang, book }, push = true) {
   const p = new URLSearchParams();
   if (q) p.set("q", q);
+  if (lang) p.set("lang", lang);
   if (shelf) p.set("shelf", shelf);
   if (lcc) p.set("lcc", lcc);
   if (book) p.set("book", String(book));
@@ -361,7 +382,7 @@ function resultItem(r) {
           onclick: (e) => { if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); openBook(r.gutenberg_id); },
         }, b.title)),
       h("p", { class: "authors" }, authorLine(b.authors)),
-      b.added_year ? h("p", { class: "meta" }, `Added to Gutenberg ${b.added_year}`) : null,
+      metaLine(b),
       shelfChips(b),
       summary,
       more,
@@ -372,6 +393,16 @@ function resultItem(r) {
   );
 }
 
+// Language only when the results mix languages; when they're all one language it would repeat on every row.
+function metaLine(b) {
+  const showLanguage = state.health && state.health.multilingual && !state.language;
+  const parts = [
+    showLanguage ? h("span", { lang: b.language }, LANGUAGE_NAMES[b.language] || b.language) : null,
+    b.added_year ? h("span", {}, `Added to Gutenberg ${b.added_year}`) : null,
+  ].filter(Boolean);
+  return parts.length ? h("p", { class: "meta" }, parts) : null;
+}
+
 function countText() {
   const n = `${state.results.length}${state.hasMore ? "+" : ""} books`;
   return state.query ? `${n} for "${state.query}"` : n;  // the filter bar says which filters apply
@@ -379,17 +410,35 @@ function countText() {
 
 // One chip per active filter, each with a × that removes just that filter.
 function renderFilter() {
+  const menu = languageMenu();
   const active = [];
   if (state.lcc) active.push(["Class", `${state.lccLabel || displayCode(state.lcc)} (${displayCode(state.lcc)})`, { lcc: "" }]);
   if (state.shelf) active.push(["Bookshelf", state.shelf, { shelf: "" }]);
-  els.filter.hidden = !active.length;
-  els.filter.replaceChildren(...active.map(([kind, text, clear]) => h("span", { class: "filter-item" },
+  els.filter.hidden = !active.length && !menu;
+  els.filter.replaceChildren(...(menu ? [menu] : []), ...active.map(([kind, text, clear]) => h("span", { class: "filter-item" },
     h("span", { class: "filter-label" }, `${kind}:`),
     h("span", { class: "chip chip-active" }, text,
       h("button", {
         type: "button", class: "chip-remove", "aria-label": `Remove the ${kind.toLowerCase()} filter "${text}"`,
         onclick: () => setFilters(clear),
       }, "\u00d7")))));
+}
+
+// "Language: Español (detected)". Picking the detected language drops lang= from the URL again, so the
+// URL only says something when it differs from what detection would pick.
+function languageMenu() {
+  if (!state.health || !state.health.multilingual) return null;
+  const option = (value, text, lang) => h("option", { value, lang, selected: (state.language || "all") === value }, text);
+  const select = h("select", {
+    id: "lang-select",
+    onchange: (e) => {
+      const automatic = state.detected || "all";  // what the API picks without lang=: browsing shows all
+      setFilters({ lang: e.target.value === automatic ? "" : e.target.value });
+    },
+  },
+  option("all", "All languages"),
+  Object.entries(LANGUAGE_NAMES).map(([code, name]) => option(code, code === state.detected ? `${name} (detected)` : name, code)));
+  return h("span", { class: "filter-item lang-field" }, h("label", { class: "filter-label", for: "lang-select" }, "Language:"), select);
 }
 
 function renderResults() {
@@ -402,18 +451,22 @@ function renderResults() {
 }
 
 function filterParams() {
-  return { ...(state.query && { q: state.query }), ...(state.shelf && { shelf: state.shelf }), ...(state.lcc && { lcc: state.lcc }) };
+  return {
+    ...(state.query && { q: state.query }), ...(state.lang && { lang: state.lang }),
+    ...(state.shelf && { shelf: state.shelf }), ...(state.lcc && { lcc: state.lcc }),
+  };
 }
 
 function searchParams(offset) {
   return new URLSearchParams({ ...filterParams(), k: PAGE_SIZE, offset });
 }
 
-async function runSearch(q, shelf, lcc) {
+async function runSearch(q, shelf, lcc, lang) {
   const token = ++state.searchToken;
   state.query = q;
   state.shelf = shelf;
   state.lcc = lcc;
+  state.lang = lang;
   els.q.value = q;
   els.guide.hidden = true;
   els.results.setAttribute("aria-busy", "true");
@@ -424,6 +477,8 @@ async function runSearch(q, shelf, lcc) {
     state.results = data.results;
     state.hasMore = data.has_more;
     state.lccLabel = data.lcc_label || "";
+    state.language = data.language || null;
+    state.detected = data.detected_language || null;
     setStatus(data.results.length
       ? h("span", { class: "visually-hidden" }, `${data.results.length} results`)
       : statusBox("No books matched. Try describing the topic another way."));
@@ -465,6 +520,7 @@ function showHome() {
   state.query = "";
   state.shelf = "";
   state.lcc = "";
+  state.lang = "";
   state.results = [];
   els.q.value = "";
   els.guide.hidden = false;
@@ -517,6 +573,7 @@ function renderBook(d) {
       factRow("Subjects", d.topic_subjects),
       factRow("Bookshelves", d.subjects),
       factRow("Classification", d.locc.length ? loccPills(d.locc) : null),
+      factRow("Language", h("span", { lang: d.language }, LANGUAGE_NAMES[d.language] || d.language)),
       factRow("Added to Gutenberg", d.added_year ? String(d.added_year) : null),
       factRow("Gutenberg ID", h("a", { href: d.url, target: "_blank", rel: "noopener" }, `#${d.gutenberg_id}, read or download`)),
     )),
@@ -561,13 +618,13 @@ function hideBook() {
 }
 
 function openBook(id) {
-  writeUrl({ q: state.query, shelf: state.shelf, lcc: state.lcc, book: id });
+  writeUrl({ q: state.query, shelf: state.shelf, lcc: state.lcc, lang: state.lang, book: id });
   render();
 }
 
 function closeBook() {
-  const { q, shelf, lcc, book } = readUrl();
-  writeUrl({ q, shelf, lcc, book: null });
+  const { q, shelf, lcc, lang, book } = readUrl();
+  writeUrl({ q, shelf, lcc, lang, book: null });
   render();
   // Return focus to the title that opened the panel, so keyboard users don't lose their place.
   const link = els.results.querySelector(`[data-id="${CSS.escape(String(book))}"] .result-title a`);
@@ -577,11 +634,11 @@ function closeBook() {
 // ---------- render from URL ----------
 let lastBook = null;
 async function render() {
-  const { q, shelf, lcc, book } = readUrl();
+  const { q, shelf, lcc, lang, book } = readUrl();
   if (!q && !shelf && !lcc) showHome();
-  else if (q !== state.query || shelf !== state.shelf || lcc !== state.lcc || !state.results.length) {
+  else if (q !== state.query || shelf !== state.shelf || lcc !== state.lcc || lang !== state.lang || !state.results.length) {
     // Browsing by filter needs no model, so it doesn't wait for the search model to load.
-    if (!q || (state.health && state.health.ready)) await runSearch(q, shelf, lcc);
+    if (!q || (state.health && state.health.ready)) await runSearch(q, shelf, lcc, lang);
     else { els.q.value = q; els.guide.hidden = true; }
   }
   if (book && book !== lastBook) showBook(book);
@@ -595,7 +652,7 @@ function submit(q) {
   saveRecent(q);
   hideRecent();
   const { shelf, lcc } = readUrl();
-  writeUrl({ q, shelf, lcc, book: null });  // a new search keeps the active filters
+  writeUrl({ q, shelf, lcc, book: null });  // a new search keeps the active filters, but detects the language again
   state.query = ""; // force a fresh search even when the query is unchanged
   render();
 }
@@ -623,8 +680,11 @@ document.addEventListener("keydown", (e) => {
 });
 window.addEventListener("popstate", render);
 
-for (const ex of EXAMPLES) {
-  els.examples.append(h("button", { type: "button", class: "example", onclick: () => submit(ex) }, ex));
+function renderExamples() {
+  const examples = state.health && state.health.multilingual ? MULTILINGUAL_EXAMPLES : EXAMPLES;
+  els.examples.replaceChildren(...examples.map((ex) => h("button", { type: "button", class: "example", onclick: () => submit(ex) }, ex)));
+  $("guide-languages").hidden = !(state.health && state.health.multilingual);
 }
 
-checkHealth().then(() => render());
+renderExamples();
+checkHealth().then(() => { renderExamples(); render(); });

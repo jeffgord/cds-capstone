@@ -965,7 +965,8 @@ mark {
 }
 
 .graph-field select,
-.graph-field input {
+.graph-field input,
+.lang-field select {
   font: inherit;
   font-weight: 400;
   font-size: 14px;

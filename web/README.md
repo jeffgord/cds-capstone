@@ -65,7 +65,7 @@ Spacing scale: 4, 8, 12, 16, 24 and 32px (`--s1` to `--s6`). Radii: 12px cards, 
 
 - **Search first.** The search box should be the most visible thing on the page. The pill search is the first thing under the header band, with no hero or featured carousel above it.
 - **Two columns at 1024px and up,** so wide screens don't waste the right side. Results sit on the left (up to 640px) and a sticky detail panel on the right. The panel only appears once you pick a book. Below 1024px there's one column, and the panel opens as a full-screen sheet with a close button.
-- **Home guide is always visible,** because semantic search works differently from the keyword search people expect. It holds one sentence on how to search, four example queries checked against the index, and one honest line on weak spots.
+- **Home guide is always visible,** because semantic search works differently from the keyword search people expect. It holds one sentence on how to search, four example queries checked against the index (on a multilingual server five, one of them Spanish and one German, so it shows that other languages work), and one honest line on weak spots.
 - **Result row.** Enough to judge a book without opening it: a summary and the subjects, not just a title.
   - Cover, title, authors with display names and roles ("edited by", "translated by").
   - "Added to Gutenberg" year (the release year; the data has no publication year).
@@ -76,6 +76,7 @@ Spacing scale: 4, 8, 12, 16, 24 and 32px (`--s1` to `--s6`). Radii: 12px cards, 
   - The raw score sits on the button. It opens a tinted box with the matched text. On first open it calls `/api/books/{id}/why`: the search model scores each sentence of that text, and the closest one is highlighted when the scores arrive. A one-line note says how to read the score.
   - The raw score stays, with no percentage and no cutoff. Scores aren't calibrated across queries (a nonsense query can still score around 0.4), so a percentage or threshold would claim more than we know.
 - **Detail panel.** A key/value table, which is easier to read than a paragraph of metadata: (authors and roles, LCSH subjects, bookshelves, classification, added, link), then the full summary, contents and an introduction excerpt. Esc and the close button close it, and focus returns to the title that opened it. Nothing pops up on its own.
+- **Language menu** (multilingual server only, `health.multilingual`). Results default to the language the query is in, so the reader needs to see that and be able to change it. A native `<select>` at the start of the filter bar: "Language: Español (detected)", then All languages and each language in its own name (Deutsch, English, Español, Français, Italiano, Nederlands, Português, Suomi). Browsing without a query starts on All languages. A pick goes in the URL as `lang=`, and picking what detection would pick removes it again. A new search drops `lang=` and detects again; paging, filters and opening a book keep it. Rows show the book's language in the meta line only when results mix languages; the detail panel always lists it.
 - **Paging.** 10 results and a "Show more" button. There's no count picker.
 - **History.** Going back to a previous search must work, and the box must always show the query on screen.
   - The URL (`?q=&book=`) is the one source of truth. Every search and every opened book writes it, and rendering reads it, so back and forward work, links can be shared, and the box always shows the query on screen.
@@ -112,6 +113,6 @@ Covers hotlink `https://www.gutenberg.org/cache/epub/{id}/pg{id}.cover.medium.jp
 ## Before a demo
 
 1. `python -m pytest tests/`
-2. Run the four example queries against the current index and replace any whose top 3 isn't clearly on topic (`EXAMPLES` in `app.js`).
+2. Run the example queries against the current index and replace any whose top 3 isn't clearly on topic (`EXAMPLES`, and `MULTILINGUAL_EXAMPLES` for the multilingual index, in `app.js`). Non-English ones must also be detected as their language.
 3. Take headless screenshots at 1280px and 390px of home, results, "Why this book" open, and the panel open. Check long titles, null summary, a book with no text, and the no-index and API-down states.
 4. Do a keyboard-only pass: `/`, type, Enter, Tab to a "Why this book" button, Enter, open a title, Esc.
