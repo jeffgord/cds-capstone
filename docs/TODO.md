@@ -13,7 +13,7 @@ Open work on the search app. Reasons and history are in `decisions.md`.
 - [x] Select books in fr, de, nl, fi, it, es, pt; per-language caps; Latin-1 texts.
 - [x] Teach the section finders other languages' headings (ToC at the end in French books), then survey ~50 books per language.
 - [x] Pick a multilingual model: `BAAI/bge-m3`, in its own index `gutenberg_faiss_multilingual/` (`python -m api --multilingual`).
-- [ ] Build that index (~22 min on an M2) and try queries in each language.
+- [x] Build that index (~22 min on an M2) and try queries in each language.
 - [ ] Query language detection (default English when unsure) and a language filter in the API; fetch extra hits when filtering.
 - [ ] Language filter control and a language badge in the UI.
 - [ ] Non-English queries in `evaluation/`.

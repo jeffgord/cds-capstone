@@ -85,6 +85,7 @@ def main():
     embeddings = HuggingFaceEmbeddings(
         model_name=args.model,
         encode_kwargs={"normalize_embeddings": True},
+        show_progress=True,
     )
 
     # 3. Embed all documents and build the FAISS index

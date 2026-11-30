@@ -24,4 +24,7 @@ args = parser.parse_args()
 
 if args.multilingual:
     os.environ.update(MULTILINGUAL)  # read by api/searchers.py; only for this process
+# On macOS, PyTorch and FAISS each bundle their own OpenMP, and with more than one thread the first
+# search segfaults. One thread is plenty: FAISS searches ~23k vectors in about a millisecond.
+os.environ.setdefault("OMP_NUM_THREADS", "1")
 uvicorn.run("api.app:app", port=args.port, reload=args.reload)
