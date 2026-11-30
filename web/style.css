@@ -1080,15 +1080,17 @@ mark {
 }
 
 .graph-hero {
-  border-left: 3px solid var(--heading);
-  padding-left: var(--s4);
   margin-bottom: var(--s5);
 }
 
+/* the page title in the same family as the section heads (gutenberg.org's red headings with a rule), larger */
 .graph-title {
   margin: 0;
-  font-size: 28px;
-  letter-spacing: -0.01em;
+  padding-bottom: var(--s2);
+  font-size: 30px;
+  font-weight: 700;
+  color: var(--heading);
+  border-bottom: 3px double var(--heading);
 }
 
 /* toolbar on a parchment strip, like gutenberg.org's search band */
