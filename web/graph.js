@@ -155,6 +155,10 @@ function renderControls(cur) {
   $("shapes").hidden = state.langOrder.length < 2;
   $("shapes").setAttribute("aria-pressed", String(p.shapes));
   $("shapes").classList.toggle("is-active", p.shapes);
+  // Which shape is which language, on the map itself so it stays visible with a book selected
+  $("lang-key").hidden = !shapesOn();
+  $("lang-key").replaceChildren(...state.langOrder.map((l) =>
+    h("li", {}, shapeIcon(l), h("span", { textContent: langName(l) }))));
   $("compare").setAttribute("aria-pressed", String(p.compare));
   $("compare").classList.toggle("is-active", p.compare);
   $("view-lcc").hidden = !p.compare;
@@ -233,11 +237,6 @@ function renderOverview(variant) {
   const counts = {};
   for (const b of state.index.books) for (const c of b.classes) counts[c] = (counts[c] || 0) + 1;
   const order = Object.keys(counts).sort((a, b) => counts[b] - counts[a]);
-  const langCount = (l) => state.index.books.filter((b) => b.lang === l).length;
-  const languages = shapesOn() ? [h("h2", { className: "graph-side-head", textContent: "Languages" }),
-    h("ul", { className: "graph-legend" }, state.langOrder.map((l) =>
-      h("li", { className: "graph-legend-item" }, shapeIcon(l), h("span", { textContent: langName(l) }),
-        h("span", { className: "graph-count", textContent: langCount(l) }))))] : [];
   return [
     h("h2", { className: "graph-side-head", textContent: "Match with LCC" }),
     h("ul", { className: "graph-meters" },
@@ -246,7 +245,6 @@ function renderOverview(variant) {
       variant.scores.same_lang != null ? meter(variant.scores.same_lang, "are in its own language") : null),
     h("h2", { className: "graph-side-head", textContent: "LCC categories" }),
     h("ul", { className: "graph-legend" }, order.map((c) => legendItem(c, dot(c), `${className(c)} (${c})`, counts[c]))),
-    ...languages,
   ];
 }
 
@@ -260,9 +258,6 @@ function renderBook(i, variant) {
   img.addEventListener("error", () => img.replaceWith(h("span", { className: "graph-cover-fallback", textContent: b.title[0] })));
   const close = h("button", { type: "button", className: "graph-close", ariaLabel: "Close", textContent: "×" });
   close.addEventListener("click", () => select(-1));
-  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-  svg.setAttribute("class", "graph-nbhd");
-  svg.setAttribute("aria-label", `${b.title} and its 10 closest books`);
   const list = nb.map((j, k) => {
     const btn = h("button", { type: "button", className: "graph-nb" },
       h("span", { className: "graph-nb-num", textContent: k + 1 }), dot(classOf(j)),
@@ -273,14 +268,6 @@ function renderBook(i, variant) {
     btn.addEventListener("pointerleave", () => { state.hover = -1; drawAll(); });
     return h("li", {}, btn);
   });
-  requestAnimationFrame(() => drawNeighborhood(svg, i, nb, (j) => state.graphs[variant.file].nb[j].slice(0, 10), {
-    colorOf: viewOpts.colorOf,
-    titleOf: (j) => book(j).title,
-    onSelect: (j) => select(j, { fly: true }),
-    onHover: (j) => {
-      document.querySelectorAll(".graph-nb").forEach((el, k) => el.classList.toggle("is-hover", nb[k] === j));
-    },
-  }));
   return [
     h("div", { className: "graph-book" }, h("div", { className: "graph-cover" }, img),
       h("div", {}, h("h2", { className: "graph-book-title", textContent: b.title }),
@@ -292,7 +279,6 @@ function renderBook(i, variant) {
     h("p", { className: "graph-side-stat",
       textContent: `${nb.filter(shared).length} of 10 share its LCC class. LCC itself would pick ${nb.filter((j) => lccNb.has(j)).length} of the same 10.${
         nb.some(otherLang) ? ` ${nb.filter(otherLang).length} are in another language.` : ""}` }),
-    svg,
     h("ol", { className: "graph-nbs" }, list),
   ];
 }

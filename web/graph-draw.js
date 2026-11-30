@@ -1,8 +1,7 @@
-// Drawing for the book graph page, on D3 (web/vendor/). Two parts:
-// - GraphView: the big map, drawn on a canvas (1,000 dots stay fast), with d3-zoom for zoom, pan and
-//   pinch, animated moves between layouts, class labels on clusters, and a labelled focus mode.
-// - drawNeighborhood: a small force-directed SVG of one book and its 10 closest books.
-// Neither knows about the page; graph.js feeds them positions, neighbor lists and colors.
+// Drawing for the book graph page, on D3 (web/vendor/). GraphView is the big map, drawn on a canvas
+// (3,307 dots stay fast), with d3-zoom for zoom, pan and pinch, animated moves between layouts, class labels
+// on clusters, language shapes, and a labelled focus mode. It doesn't know about the page; graph.js feeds it
+// positions, neighbor lists, colors and shapes.
 
 const TAU = 2 * Math.PI;
 const MORPH_MS = 900;
@@ -265,59 +264,6 @@ class GraphView {
   }
 }
 
-// One book in the middle, its 10 closest books around it as numbered dots (matching the list under it),
-// and a link between two neighbors when one is also among the other's 10 closest. The layout is solved
-// up front (300 ticks), so it appears settled instead of wobbling in.
-function drawNeighborhood(svgEl, center, nb, nbOf, opts) {
-  const width = svgEl.clientWidth || 300;
-  const height = 230;
-  const svg = d3.select(svgEl).attr("viewBox", `0 0 ${width} ${height}`);
-  svg.selectAll("*").remove();
-  const ids = [center, ...nb];
-  const nodes = ids.map((id, k) => ({ id, k }));
-  const inSet = new Set(ids);
-  const links = nb.map((id) => ({ source: center, target: id, main: true }));
-  for (const a of nb) {
-    for (const b of nbOf(a)) if (b !== center && inSet.has(b) && a < b) links.push({ source: a, target: b });
-  }
-  d3.forceSimulation(nodes)
-    .force("link", d3.forceLink(links).id((d) => d.id)
-      .distance((l) => (l.main ? 90 : 60)).strength((l) => (l.main ? 0.6 : 0.1)))
-    .force("charge", d3.forceManyBody().strength(-320))
-    .force("center", d3.forceCenter(width / 2, height / 2))
-    .force("collide", d3.forceCollide(20))
-    .stop()
-    .tick(300);
-  const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-  nodes.forEach((d) => {
-    d.x = clamp(d.x, 14, width - 14);
-    d.y = clamp(d.y, 14, height - 14);
-  });
-
-  svg.append("g").selectAll("line").data(links).join("line")
-    .attr("class", (l) => (l.main ? "nbhd-link is-main" : "nbhd-link"))
-    .attr("x1", (l) => l.source.x).attr("y1", (l) => l.source.y)
-    .attr("x2", (l) => l.target.x).attr("y2", (l) => l.target.y);
-  const node = svg.append("g").selectAll("g").data(nodes).join("g")
-    .attr("class", (d) => (d.k === 0 ? "nbhd-node is-center" : "nbhd-node"))
-    .attr("transform", (d) => `translate(${d.x},${d.y})`)
-    .attr("tabindex", (d) => (d.k === 0 ? null : 0))
-    .attr("role", (d) => (d.k === 0 ? null : "button"))
-    .attr("aria-label", (d) => opts.titleOf(d.id))
-    .on("click", (_, d) => d.k && opts.onSelect(d.id))
-    .on("keydown", (e, d) => {
-      if (d.k && (e.key === "Enter" || e.key === " ")) {
-        e.preventDefault();
-        opts.onSelect(d.id);
-      }
-    })
-    .on("pointerenter focus", (_, d) => opts.onHover(d.id))
-    .on("pointerleave blur", () => opts.onHover(-1));
-  node.append("title").text((d) => opts.titleOf(d.id));
-  node.append("circle").attr("r", (d) => (d.k === 0 ? 13 : 10)).style("fill", (d) => opts.colorOf(d.id));
-  node.append("text").attr("dy", "0.35em").text((d) => (d.k === 0 ? "" : d.k));
-}
-
 function label(ctx, text, x, y, color, halo) {
   ctx.lineWidth = 4;
   ctx.lineJoin = "round";
@@ -336,5 +282,4 @@ function shorten(text, max) {
 }
 
 window.GraphView = GraphView;
-window.drawNeighborhood = drawNeighborhood;
 window.shapePath = shapePath;

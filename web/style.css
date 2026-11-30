@@ -1321,6 +1321,37 @@ mark {
   background: var(--tint);
 }
 
+/* which shape is which language, bottom left of the map */
+.graph-lang-key {
+  position: absolute;
+  left: var(--s3);
+  bottom: var(--s3);
+  right: calc(var(--s3) + 48px);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px var(--s3);
+  margin: 0;
+  padding: 6px var(--s3);
+  list-style: none;
+  width: fit-content;
+  font-size: 12px;
+  color: var(--ink-2);
+  background: var(--page);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-input);
+  box-shadow: 0 1px 3px var(--shadow);
+}
+
+.graph-lang-key[hidden] {
+  display: none;
+}
+
+.graph-lang-key li {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
 .graph-side {
   background: var(--tint);
   border: 1px solid var(--tint-line);
@@ -1549,8 +1580,7 @@ li.graph-legend-item {
   cursor: pointer;
 }
 
-.graph-nb:hover,
-.graph-nb.is-hover {
+.graph-nb:hover {
   background: var(--page);
 }
 
@@ -1560,66 +1590,6 @@ li.graph-legend-item {
   color: var(--muted);
   text-align: right;
   font-variant-numeric: tabular-nums;
-}
-
-/* the selected book's neighborhood (D3 force layout) */
-.graph-nbhd {
-  display: block;
-  width: 100%;
-  height: 230px;
-  margin: var(--s2) 0;
-  background: var(--page);
-  border: 1px solid var(--tint-line);
-  border-radius: var(--radius-input);
-}
-
-.nbhd-link {
-  stroke: var(--graph-edge);
-  stroke-width: 1;
-}
-
-.nbhd-link.is-main {
-  stroke: var(--accent);
-  stroke-width: 1.4;
-  stroke-opacity: 0.6;
-}
-
-.nbhd-node {
-  cursor: pointer;
-}
-
-.nbhd-node circle {
-  stroke: var(--page);
-  stroke-width: 2;
-}
-
-.nbhd-node.is-center {
-  cursor: default;
-}
-
-.nbhd-node.is-center circle {
-  stroke: var(--ink);
-  stroke-width: 2.5;
-}
-
-.nbhd-node text {
-  font-size: 10px;
-  font-weight: 700;
-  fill: var(--page);
-  stroke: var(--ink); /* outlined so the number reads on light and dark dots alike */
-  stroke-width: 2px;
-  paint-order: stroke;
-  text-anchor: middle;
-  pointer-events: none;
-}
-
-.nbhd-node:hover circle,
-.nbhd-node:focus-visible circle {
-  stroke: var(--ink);
-}
-
-.nbhd-node:focus-visible {
-  outline: none;
 }
 
 .graph-nb-title {
