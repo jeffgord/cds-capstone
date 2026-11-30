@@ -106,14 +106,13 @@ Covers hotlink `https://www.gutenberg.org/cache/epub/{id}/pg{id}.cover.medium.jp
 `graph.html` shows the experiment in `graph/`: how all 3,307 books, in eight languages, connect under each embedding model and similarity measure. Color is the book's LCC main class; shape is its language. `graph.js` runs the page; `graph-draw.js` draws it with D3 (`vendor/d3.v7.9.0.min.js`, saved in the repo so there's no build step or CDN). It reads only `graph-data/`, which `python graph/export.py` builds, so it works without the search model loaded.
 
 - **Map:** each dot is a book, placed by t-SNE on that variant's similarities and drawn on a canvas, with faint links to its 3 closest books. d3-zoom handles zoom, pan and pinch. Class names sit where at least 8 books of a class cluster; a scattered class gets no label.
-- **Group by LCC:** animates every book to the LCC layout and keeps the model's links, so links crossing between clusters show where the model disagrees with LCC. Off under `prefers-reduced-motion`.
-- **Side by side:** the LCC network next to the model's map, sharing hover and selection.
+- **Group by LCC:** animates every book to the LCC layout and keeps the model's links, so links crossing between clusters show where the model disagrees with LCC. This is the one comparison view: an earlier side-by-side second map made the page too busy for what it added. Off under `prefers-reduced-motion`.
 - **Language shapes** (a toggle, on by default; hidden when the data has one language): each language gets a D3 symbol (circle for the biggest, then square, triangle, diamond, cross, star, wye, down-triangle), and dots grow to a 3.6px radius on a full-width map (less on narrow ones, where bigger marks would cover everything) so the shapes stay readable zoomed out. Color stays LCC: one map, two categories, instead of a color mode per category. A key at the bottom left of the map says which shape is which language (circle is English), so it stays in view with a book selected. `?shapes=0` turns shapes and key off.
 - **A selected book:** the map flies to it and labels its 10 closest books. The side panel lists those 10 (numbered, hovering one rings it on the map), how many share its class and how many are in another language. Neighbors in another language name it in the list. There's no second mini network: the zoomed-in map already shows the same 10.
 - **Plain-language notes:** the "?" next to Model and Similarity metric, and hovering a leaderboard row, say in a sentence or two where each option comes from and how it works. The text is in `MODELS` and `MEASURES` in `graph.js`.
 - **Find a book:** a plain search. Typing dims books whose title and author don't match; Enter flies to the first match.
 - **Leaderboard ("Closest to LCC"):** every variant ranked by how often a book's 10 closest books share its class, between LCC itself (the target) and fully random links (the floor). The page says "LCC" throughout, never "library class" or "LoC".
-- **URL state:** `?model=&measure=&arrange=lcc&shapes=0&compare=1&book=`.
+- **URL state:** `?model=&measure=&arrange=lcc&shapes=0&book=`.
 - **Keyboard:** the find box, the neighbor list and the leaderboard all work by keyboard, and Esc clears the selection. The big map itself is mouse and touch only.
 
 ## Before a demo

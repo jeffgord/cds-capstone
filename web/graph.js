@@ -1,5 +1,5 @@
 // Book graph page. Loads the precomputed variants from graph-data/ (built by graph/export.py) and drives
-// the drawing in graph-draw.js. The URL (?model=&measure=&arrange=lcc&shapes=0&compare=1&book=) is the single
+// the drawing in graph-draw.js. The URL (?model=&measure=&arrange=lcc&shapes=0&book=) is the single
 // source of truth for what's on screen.
 
 const DATA = "graph-data/";
@@ -34,7 +34,7 @@ function params() {
   const p = new URLSearchParams(location.search);
   const book = state.index?.books.findIndex((b) => String(b.id) === p.get("book")) ?? -1;
   return { model: p.get("model") || "", measure: p.get("measure") || "", arrange: p.get("arrange") || "",
-           shapes: p.get("shapes") !== "0", compare: p.get("compare") === "1", book };
+           shapes: p.get("shapes") !== "0", book };
 }
 
 function setParams(next, { animate = true } = {}) {
@@ -44,7 +44,6 @@ function setParams(next, { animate = true } = {}) {
   if (p.measure) q.set("measure", p.measure);
   if (p.arrange) q.set("arrange", p.arrange);
   if (!p.shapes) q.set("shapes", "0");
-  if (p.compare) q.set("compare", "1");
   if (p.book >= 0) q.set("book", state.index.books[p.book].id);
   history.replaceState(null, "", `${location.pathname}?${q}`);
   render(animate);
@@ -97,7 +96,7 @@ const viewOpts = {
   onHover(i, e) {
     if (i !== state.hover) {
       state.hover = i;
-      drawAll();
+      view.draw();
     }
     showBookTip(i, e);
   },
@@ -105,16 +104,11 @@ const viewOpts = {
     select(i === params().book ? -1 : i);
   },
 };
-const views = { main: new GraphView($("canvas-main"), viewOpts), lcc: new GraphView($("canvas-lcc"), viewOpts) };
-
-function drawAll() {
-  views.main.draw();
-  if (params().compare) views.lcc.draw();
-}
+const view = new GraphView($("canvas-main"), viewOpts);
 
 function select(i, { fly = false } = {}) {
   setParams({ book: i }, { animate: false });
-  if (fly && i >= 0) views.main.focusOn(i);
+  if (fly && i >= 0) view.focusOn(i);
 }
 
 // ---- floating tip (books on the map, rows of the leaderboard) ----
@@ -159,10 +153,6 @@ function renderControls(cur) {
   $("lang-key").hidden = !shapesOn();
   $("lang-key").replaceChildren(...state.langOrder.map((l) =>
     h("li", {}, shapeIcon(l), h("span", { textContent: langName(l) }))));
-  $("compare").setAttribute("aria-pressed", String(p.compare));
-  $("compare").classList.toggle("is-active", p.compare);
-  $("view-lcc").hidden = !p.compare;
-  $("stage").classList.toggle("is-split", p.compare);
   $("kicker-main").textContent = p.arrange === "lcc" ? "Grouped by LCC, links from" : "Grouped by";
   $("caption-main").textContent = variantName(cur.variant);
 }
@@ -173,13 +163,12 @@ function wireControls() {
   $("arrange-model").addEventListener("click", () => setParams({ arrange: "" }));
   $("arrange-lcc").addEventListener("click", () => setParams({ arrange: "lcc" }));
   $("shapes").addEventListener("click", () => setParams({ shapes: !params().shapes }, { animate: false }));
-  $("compare").addEventListener("click", () => setParams({ compare: !params().compare }, { animate: false }));
   $("find").addEventListener("input", (e) => {
     state.query = e.target.value.trim().toLowerCase();
     const n = state.query ? state.index.books.filter((_, i) => matches(i)).length : 0;
     $("find-count").textContent = state.query ? (n ? `${n} match${n === 1 ? "" : "es"}` : "No match") : "";
     if (params().book >= 0) select(-1); // a selected book would hide the matches
-    else drawAll();
+    else view.draw();
   });
   $("controls").addEventListener("submit", (e) => {
     e.preventDefault();
@@ -188,8 +177,8 @@ function wireControls() {
   });
   document.querySelectorAll("[data-zoom]").forEach((btn) => btn.addEventListener("click", () => {
     const z = btn.dataset.zoom;
-    if (z === "reset") views.main.reset();
-    else views.main.zoomBy(z === "in" ? 1.5 : 1 / 1.5);
+    if (z === "reset") view.reset();
+    else view.zoomBy(z === "in" ? 1.5 : 1 / 1.5);
   }));
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && params().book >= 0) select(-1);
@@ -228,7 +217,7 @@ function legendItem(key, mark, text, count) {
   btn.addEventListener("click", () => {
     state.highlight = state.highlight === key ? "" : key;
     renderSide();
-    drawAll();
+    view.draw();
   });
   return h("li", {}, btn);
 }
@@ -264,8 +253,8 @@ function renderBook(i, variant) {
       h("span", { className: "graph-nb-title", textContent: book(j).title }),
       h("span", { className: "graph-nb-same", textContent: [otherLang(j) ? langName(book(j).lang) : "", shared(j) ? "same class" : ""].filter(Boolean).join(", ") }));
     btn.addEventListener("click", () => select(j, { fly: true }));
-    btn.addEventListener("pointerenter", () => { state.hover = j; drawAll(); });
-    btn.addEventListener("pointerleave", () => { state.hover = -1; drawAll(); });
+    btn.addEventListener("pointerenter", () => { state.hover = j; view.draw(); });
+    btn.addEventListener("pointerleave", () => { state.hover = -1; view.draw(); });
     return h("li", {}, btn);
   });
   return [
@@ -329,8 +318,7 @@ async function render(animate = true) {
   renderControls(cur);
   renderBars(cur);
   const [g, lcc] = await Promise.all([loadGraph(cur.variant.file), loadGraph(LCC_FILE)]);
-  views.main.setData(p.arrange === "lcc" ? lcc.pos : g.pos, g.nb, animate);
-  if (p.compare) views.lcc.setData(lcc.pos, lcc.nb, false);
+  view.setData(p.arrange === "lcc" ? lcc.pos : g.pos, g.nb, animate);
   renderSide();
 }
 
@@ -354,7 +342,7 @@ async function init() {
   state.langOrder = Object.keys(langCounts).filter(Boolean).sort((a, b) => langCounts[b] - langCounts[a]);
   wireControls();
   await render(false);
-  if (params().book >= 0) views.main.focusOn(params().book);
+  if (params().book >= 0) view.focusOn(params().book);
 }
 
 init();

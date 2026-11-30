@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
   <header class="band">
@@ -45,7 +45,6 @@
         </div>
       </div>
       <button type="button" class="chip" id="shapes" aria-pressed="true" hidden>Language shapes</button>
-      <button type="button" class="chip" id="compare" aria-pressed="false">Side by side</button>
       <div class="graph-field graph-find">
         <label class="visually-hidden" for="find">Find a book</label>
         <input id="find" type="search" placeholder="Find a book or author">
@@ -65,10 +64,6 @@
         </div>
         <ul class="graph-lang-key" id="lang-key" aria-label="Shapes: one per language" hidden></ul>
       </figure>
-      <figure class="graph-view" id="view-lcc" hidden>
-        <figcaption><span class="graph-view-kicker">Grouped by</span> LCC categories</figcaption>
-        <canvas id="canvas-lcc" aria-label="Book map grouped by LCC category"></canvas>
-      </figure>
       <aside class="graph-side" id="side" aria-live="polite"></aside>
     </div>
 
@@ -84,6 +79,6 @@
   </footer>
   <script src="vendor/d3.v7.9.0.min.js"></script>
   <script src="graph-draw.js?v=5"></script>
-  <script src="graph.js?v=8"></script>
+  <script src="graph.js?v=9"></script>
 </body>
 </html>
