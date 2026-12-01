@@ -132,6 +132,9 @@ def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, 
 
         ranked = best_per_book(slot.searcher, query, want, keep=on_filter)
         page = ranked[offset:offset + k]
+        # Every book that passes the filters is ranked (there's no score cutoff), so this is how many books
+        # the results come from
+        total = sum(1 for gid in books if on_filter(gid))
 
         results = []
         for i, hit in enumerate(page):
@@ -159,6 +162,7 @@ def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, 
             "offset": offset,
             "took_ms": round((time.perf_counter() - started) * 1000),
             "has_more": len(ranked) > offset + k,
+            "total": total,
             "score_kind": slot.searcher.info().get("score_kind"),
             "results": results,
         }

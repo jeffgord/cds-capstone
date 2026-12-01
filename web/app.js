@@ -52,6 +52,8 @@ const state = {
   query: "", shelf: "", lcc: "", lang: "", published: "", lccLabel: "", language: null, detected: null,
   results: [], hasMore: false, health: null, searchToken: 0, bookToken: 0,
   years: { key: null, data: null },  // the date histogram's counts, for the filters they were fetched with
+  total: null,  // how many books pass the filters (every one is ranked)
+  moreOpen: null,  // "More filters" open; null until first shown, then it starts open if the URL has a range
 };
 
 // ---------- small DOM helpers (text goes in via textContent only; data is never parsed as HTML) ----------
@@ -535,14 +537,28 @@ function metaLine(b) {
 }
 
 function countText() {
-  const n = `${state.results.length}${state.hasMore ? "+" : ""} books`;
+  // A query alone ranks every book (there's no score cutoff), so it shows "10+" rather than the whole
+  // collection; with a class, bookshelf or date filter the exact number of books in it means something.
+  const filtered = Boolean(state.shelf || state.lcc || state.published);
+  const n = filtered && state.total != null
+    ? `${state.total.toLocaleString()} book${state.total === 1 ? "" : "s"}`
+    : `${state.results.length}${state.hasMore ? "+" : ""} books`;
   return state.query ? `${n} for "${state.query}"` : n;  // the filter bar says which filters apply
 }
 
 // One chip per active filter, each with a × that removes just that filter.
+// The language menu always shows; the date range sits behind "More filters". A range that's set shows as a
+// chip like the class and bookshelf, so it stays visible with the panel closed.
 function renderFilter() {
-  const menu = [languageMenu(), yearFilter()].filter(Boolean);
+  if (state.moreOpen === null) state.moreOpen = Boolean(state.published);
+  const more = h("button", {
+    type: "button", class: "more-filters", "aria-expanded": String(state.moreOpen), "aria-controls": "more-filters",
+    onclick: () => { state.moreOpen = !state.moreOpen; renderFilter(); },
+  }, "More filters");
+  const panel = state.moreOpen ? h("div", { class: "more-filters-panel", id: "more-filters" }, yearFilter()) : null;
+  const menu = [languageMenu(), more].filter(Boolean);
   const active = [];
+  if (state.published) active.push(["Published", publishedText(state.published), { published: "" }]);
   if (state.lcc) active.push(["Class", `${state.lccLabel || displayCode(state.lcc)} (${displayCode(state.lcc)})`, { lcc: "" }]);
   if (state.shelf) active.push(["Bookshelf", state.shelf, { shelf: "" }]);
   els.filter.hidden = !active.length && !menu.length;
@@ -552,7 +568,13 @@ function renderFilter() {
       h("button", {
         type: "button", class: "chip-remove", "aria-label": `Remove the ${kind.toLowerCase()} filter "${text}"`,
         onclick: () => setFilters(clear),
-      }, "\u00d7")))));
+      }, "\u00d7")))), panel || "");
+}
+
+// "1850 to 1899", "Up to 1799" or "1850 and later", from the URL's published=1850-1899.
+function publishedText(published) {
+  const [from, to] = published.split("-");
+  return from && to ? `${from} to ${to}` : from ? `${from} and later` : `Up to ${to}`;
 }
 
 // "Language: Español (detected)". Picking the detected language drops lang= from the URL again, so the
@@ -592,41 +614,44 @@ function yearFilter() {
   return field;
 }
 
-function yearRangeText(from, to, first, last) {
-  if (from <= first && to >= last) return "Any time";
-  if (from <= first) return `Up to ${to + 9}`;
-  if (to >= last) return `${from} and later`;
-  return `${from} to ${to + 9}`;
+// from and to are the first and last year in the range. The thumbs move by year; the bars stay per decade.
+// The first bar also holds every earlier book and the last every later one, so a thumb at either end means
+// no limit on that side.
+function yearRangeText(from, to, min, max) {
+  if (from <= min && to >= max) return "Any time";
+  if (from <= min) return `Up to ${to}`;
+  if (to >= max) return `${from} and later`;
+  return `${from} to ${to}`;
 }
 
 function yearHistogram({ decades, unknown }) {
-  const first = decades[0].decade, last = decades[decades.length - 1].decade;
+  const min = decades[0].decade, max = decades[decades.length - 1].decade + 9;
   const [fromText, toText] = (state.published || "-").split("-");
-  const clamp = (y, fallback) => (y ? Math.min(last, Math.max(first, Math.floor(Number(y) / 10) * 10)) : fallback);
-  let from = clamp(fromText, first), to = clamp(toText, last);
-  const max = Math.max(1, ...decades.map((d) => d.count));
-  const bars = decades.map((d) => {
-    const when = d.decade === first ? `Before ${first + 10}` : d.decade === last ? `${last} and later` : `${d.decade}s`;
+  const clamp = (y) => Math.min(max, Math.max(min, y));
+  let from = fromText ? clamp(Number(fromText)) : min;
+  let to = toText ? clamp(Number(toText)) : max;
+  const most = Math.max(1, ...decades.map((d) => d.count));
+  const bars = decades.map((d, i) => {
+    const when = i === 0 ? `Before ${d.decade + 10}` : i === decades.length - 1 ? `${d.decade} and later` : `${d.decade}s`;
     const bar = h("span", { class: "year-bar", title: `${when}: ${d.count} book${d.count === 1 ? "" : "s"}` });
-    bar.style.height = d.count ? `${Math.max(6, (d.count / max) * 100)}%` : "0";  // a few books still show
+    bar.style.height = d.count ? `${Math.max(6, (d.count / most) * 100)}%` : "0";  // a few books still show
     return bar;
   });
   const readout = h("span", { class: "year-readout" });
-  const slider = (label, value) => h("input", {
-    type: "range", min: first, max: last, step: 10, value, "aria-label": label, class: "year-thumb",
-  });
+  const slider = (label, value) => h("input", { type: "range", min, max, step: 1, value, "aria-label": label, class: "year-thumb" });
   const lo = slider("Published from", from), hi = slider("Published until", to);
   const paint = () => {
-    bars.forEach((bar, i) => bar.classList.toggle("is-in", decades[i].decade >= from && decades[i].decade <= to));
-    readout.textContent = yearRangeText(from, to, first, last);
+    const all = from <= min && to >= max;  // blue only means a filter is on, so no range shows no blue
+    bars.forEach((bar, i) => bar.classList.toggle("is-in", !all && decades[i].decade + 9 >= from && decades[i].decade <= to));
+    readout.textContent = yearRangeText(from, to, min, max);
     lo.setAttribute("aria-valuetext", String(from));
-    hi.setAttribute("aria-valuetext", String(to + 9));
+    hi.setAttribute("aria-valuetext", String(to));
   };
   let timer = null;
-  const commit = () => {  // waits a moment, so holding an arrow key runs one search, not one per decade
+  const commit = () => {  // waits a moment, so holding an arrow key runs one search, not one per year
     clearTimeout(timer);
     timer = setTimeout(() => setFilters({
-      published: from <= first && to >= last ? "" : `${from <= first ? "" : from}-${to >= last ? "" : to + 9}`,
+      published: from <= min && to >= max ? "" : `${from <= min ? "" : from}-${to >= max ? "" : to}`,
     }), 350);
   };
   lo.addEventListener("input", () => { from = Math.min(Number(lo.value), to); lo.value = from; paint(); });
@@ -636,12 +661,9 @@ function yearHistogram({ decades, unknown }) {
   paint();
   const chart = h("span", { class: "year-chart" }, h("span", { class: "year-bars", "aria-hidden": "true" }, bars), lo, hi);
   const note = state.published && unknown
-    ? h("span", { class: "filter-label" }, `${unknown.toLocaleString()} book${unknown === 1 ? "" : "s"} with no known year left out`)
+    ? h("span", { class: "filter-label" }, `${unknown.toLocaleString()} with no year hidden`)
     : null;
-  const clear = state.published
-    ? h("button", { type: "button", class: "chip-remove", "aria-label": "Clear the date range", onclick: () => setFilters({ published: "" }) }, "\u00d7")
-    : null;
-  return [chart, readout, clear, note];
+  return [chart, readout, note].filter(Boolean);  // append() would print a null as "null"
 }
 
 function renderResults() {
@@ -685,6 +707,7 @@ async function runSearch(q, shelf, lcc, lang, published) {
     if (token !== state.searchToken) return;
     state.results = data.results;
     state.hasMore = data.has_more;
+    state.total = data.total ?? null;
     state.lccLabel = data.lcc_label || "";
     state.language = data.language || null;
     state.detected = data.detected_language || null;

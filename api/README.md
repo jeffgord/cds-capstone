@@ -42,6 +42,7 @@ The server starts in about a second and loads the model in the background. Until
 - `/api/health` has `multilingual: true` on a multilingual server, so the UI knows to show the language menu.
 - `lang` (optional) limits results to one language (`en`, `fr`, `de`, `nl`, `fi`, `it`, `es`, `pt`, `zh`, `el`), or `all`. Without it, a multilingual server (`python -m api --multilingual`) limits a search to the query's detected language (`api/language.py`), and English when the detector isn't confident; browsing without `q` shows all languages. The English server doesn't detect, since its index only has English books. The response has `language` (the one used, `null` for all) and `detected_language` (`null` when nothing was detected). An unknown `lang` is a 400.
 - `published_from` / `published_to` (optional years, inclusive; either can be left out) keep only books whose estimated `published_year` falls in the range, so books without a year drop out. They work with a query, with the other filters, or on their own for browsing a period. The response echoes both.
+- `total` is how many books pass the filters (language, bookshelf, class, years). With a query every one of them is ranked, since there's no score cutoff, so it's the number of books the results come from, not a count of relevant ones.
 - An empty `q` with no filter is a 400.
 - `k` is 1 to 50 (larger values are clamped to 50). `offset` pages through results.
 - Returns 503 while the model loads or when there's no index.

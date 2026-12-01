@@ -1755,8 +1755,8 @@ button.graph-bar:hover {
 }
 
 /* "Published": books per decade, with two range thumbs under the bars (one input each, stacked; only the
-   thumbs take the pointer, so either can be dragged). The bars are padded by the thumb's radius so a
-   thumb sits under the decade it picks. */
+   thumbs take the pointer, so either can be dragged). The bars are padded by half the thumb's width so a
+   thumb sits under the year it picks. */
 .year-field {
   flex-wrap: wrap;
 }
@@ -1774,7 +1774,7 @@ button.graph-bar:hover {
   display: flex;
   align-items: flex-end;
   gap: 1px;
-  padding: 0 7px;
+  padding: 0 2px;
   border-bottom: 1px solid var(--band-line);
 }
 
@@ -1809,26 +1809,28 @@ button.graph-bar:hover {
   background: transparent;
 }
 
+/* Thin bars, not circles: one year is under a pixel, so two round thumbs on a short range sat on top of
+   each other. Two 4px bars stay side by side. */
 .year-thumb::-webkit-slider-thumb {
   -webkit-appearance: none;
-  width: 14px;
-  height: 14px;
-  border: 2px solid var(--page);
-  border-radius: 50%;
+  width: 4px;
+  height: 16px;
+  border: 0;
+  border-radius: 2px;
   background: var(--accent-strong);
-  box-shadow: 0 0 0 1px var(--accent-strong);
-  cursor: grab;
+  box-shadow: 0 0 0 1px var(--page);
+  cursor: ew-resize;
   pointer-events: auto;
 }
 
 .year-thumb::-moz-range-thumb {
-  width: 10px;
-  height: 10px;
-  border: 2px solid var(--page);
-  border-radius: 50%;
+  width: 4px;
+  height: 16px;
+  border: 0;
+  border-radius: 2px;
   background: var(--accent-strong);
-  box-shadow: 0 0 0 1px var(--accent-strong);
-  cursor: grab;
+  box-shadow: 0 0 0 1px var(--page);
+  cursor: ew-resize;
   pointer-events: auto;
 }
 
@@ -1837,15 +1839,46 @@ button.graph-bar:hover {
 }
 
 .year-thumb:focus-visible::-webkit-slider-thumb {
-  box-shadow: 0 0 0 1px var(--accent-strong), 0 0 0 4px var(--accent-soft);
+  box-shadow: 0 0 0 1px var(--page), 0 0 0 4px var(--accent-soft);
 }
 
 .year-thumb:focus-visible::-moz-range-thumb {
-  box-shadow: 0 0 0 1px var(--accent-strong), 0 0 0 4px var(--accent-soft);
+  box-shadow: 0 0 0 1px var(--page), 0 0 0 4px var(--accent-soft);
 }
 
 .year-readout {
   min-width: 9ch;
   font-weight: 600;
   color: var(--ink-2);
+}
+
+/* "More filters": an outlined button (blue fill is only for a filter that's on), and the row it opens. */
+.more-filters {
+  font: inherit;
+  font-size: 13px;
+  min-height: 34px;
+  padding: 0 var(--s3);
+  color: var(--accent-strong);
+  background: var(--page);
+  border: 1px solid var(--band-line);
+  border-radius: var(--radius-input);
+  cursor: pointer;
+}
+
+.more-filters::after {
+  content: " \25BE"; /* small down triangle; flips when open */
+}
+
+.more-filters[aria-expanded="true"]::after {
+  content: " \25B4";
+}
+
+.more-filters:hover,
+.more-filters[aria-expanded="true"] {
+  border-color: var(--accent);
+}
+
+.more-filters-panel {
+  flex-basis: 100%;
+  padding: var(--s2) 0 0;
 }

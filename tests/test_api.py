@@ -291,6 +291,12 @@ def test_published_years_follow_the_filters_but_keep_the_axis():
 
 
 
+def test_search_total_counts_the_books_that_pass_the_filters(client):
+    body = client.get("/api/search", params={"q": "history", "lcc": "D"}).json()
+    in_d = sum(1 for r in BOOKS.values() if any(str(c).startswith("D") for c in r.get("locc") or []))
+    assert body["total"] == in_d and len(body["results"]) <= body["total"]
+
+
 def _multilingual_client():
     # Fake hits for books in every language: the first 40 English books plus 10 of each other language.
     by_lang = {}
