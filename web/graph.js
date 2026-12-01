@@ -30,11 +30,17 @@ function h(tag, props = {}, ...kids) {
 }
 
 // ---- URL state ----
+// Read on every dot of every redraw (through shapeOf), so it's cached until the URL or the data changes.
+let paramsCache = {};
+
 function params() {
+  if (paramsCache.search === location.search && paramsCache.index === state.index) return paramsCache.value;
   const p = new URLSearchParams(location.search);
   const book = state.index?.books.findIndex((b) => String(b.id) === p.get("book")) ?? -1;
-  return { model: p.get("model") || "", measure: p.get("measure") || "", arrange: p.get("arrange") || "",
-           shapes: p.get("shapes") !== "0", book };
+  const value = Object.freeze({ model: p.get("model") || "", measure: p.get("measure") || "",
+                                arrange: p.get("arrange") || "", shapes: p.get("shapes") !== "0", book });
+  paramsCache = { search: location.search, index: state.index, value };
+  return value;
 }
 
 function setParams(next, { animate = true } = {}) {
@@ -96,7 +102,7 @@ const viewOpts = {
   onHover(i, e) {
     if (i !== state.hover) {
       state.hover = i;
-      view.draw();
+      view.requestDraw();
     }
     showBookTip(i, e);
   },
@@ -262,8 +268,8 @@ function renderBook(i, variant) {
           c ? h("span", { className: shared(j) ? "is-shared" : "", textContent: `${shortName(c)} (${c})` }) : null,
           book(j).lang ? h("span", { textContent: `in ${langName(book(j).lang)}` }) : null)));
     btn.addEventListener("click", () => select(j, { fly: true }));
-    btn.addEventListener("pointerenter", () => { state.hover = j; view.draw(); });
-    btn.addEventListener("pointerleave", () => { state.hover = -1; view.draw(); });
+    btn.addEventListener("pointerenter", () => { state.hover = j; view.requestDraw(); });
+    btn.addEventListener("pointerleave", () => { state.hover = -1; view.requestDraw(); });
     return h("li", {}, btn);
   });
   return [

@@ -32,30 +32,44 @@ class GraphView {
     this.pos = null; // Float32Array [x0, y0, x1, y1, ...] in 0..1000
     this.nb = [];
     this.t = d3.zoomIdentity;
+    this.layoutId = 0; // bumped whenever positions change, so cached label spots know they're stale
     this.zoom = d3.zoom().scaleExtent([0.6, 14]).on("zoom", (e) => {
       this.t = e.transform;
-      this.draw();
+      this.requestDraw();
     });
     d3.select(canvas).call(this.zoom);
     this.bindPointer();
-    new ResizeObserver(() => this.draw()).observe(canvas);
+    new ResizeObserver(() => this.requestDraw()).observe(canvas);
+  }
+
+  // At most one redraw per screen frame: mouse moves and wheel events can fire several times per frame.
+  requestDraw() {
+    this.frame ||= requestAnimationFrame(() => {
+      this.frame = 0;
+      this.draw();
+    });
   }
 
   setData(pos, nb, animate) {
     const next = Float32Array.from(pos.flat());
     this.nb = nb;
     this.timer?.stop();
+    this.layoutId++;
     if (!this.pos || !animate || REDUCED_MOTION) {
       this.pos = next;
       this.draw();
       return;
     }
     const from = this.pos.slice();
+    this.morphing = true; // class labels wait until the dots land
     this.timer = d3.timer((elapsed) => {
       const e = d3.easeCubicInOut(Math.min(1, elapsed / MORPH_MS));
       for (let i = 0; i < next.length; i++) this.pos[i] = from[i] + (next[i] - from[i]) * e;
+      if (elapsed >= MORPH_MS) {
+        this.timer.stop();
+        this.morphing = false;
+      }
       this.draw();
-      if (elapsed >= MORPH_MS) this.timer.stop();
     });
   }
 
@@ -158,12 +172,12 @@ class GraphView {
     for (let i = 0; i < n; i++) {
       ctx.globalAlpha = dimmed(i) ? 0.12 : 0.92;
       ctx.fillStyle = this.opts.colorOf(i);
-      ctx.fill(this.mark(pts[i], r, i));
+      this.mark(ctx, pts[i], r, i);
     }
     ctx.globalAlpha = 1;
 
     if (focus >= 0) this.drawFocus(ctx, pts, focus, r);
-    else this.drawClassLabels(ctx, pts, highlight);
+    else if (!this.morphing) this.drawClassLabels(ctx, w, h, highlight);
     if (selected >= 0 && hover >= 0 && hover !== selected) { // a book hovered in the side panel's list
       ctx.strokeStyle = css("--ink");
       ctx.lineWidth = 2;
@@ -173,47 +187,37 @@ class GraphView {
     }
   }
 
-  // The outline of book i at x, y: its shape when shapes are on, else a circle.
-  mark([x, y], r, i) {
+  // Fills (and, with stroke, outlines) book i at x, y: its shape when shapes are on, else a circle. A shape
+  // is built once per size and moved into place, since making 3,307 new paths per redraw is slow.
+  mark(ctx, [x, y], r, i, stroke = false) {
     const s = this.opts.shapeOf(i);
-    const out = new Path2D();
     if (s <= 0) {
-      out.arc(x, y, r, 0, TAU);
-      return out;
+      ctx.beginPath();
+      ctx.arc(x, y, r, 0, TAU);
+      ctx.fill();
+      if (stroke) ctx.stroke();
+      return;
     }
     const key = `${s}:${r}`;
     this.shapes ||= {};
     this.shapes[key] ||= new Path2D(shapePath(s, Math.PI * r * r * 1.15)); // about a circle's ink
-    out.addPath(this.shapes[key], new DOMMatrix().translate(x, y));
-    return out;
+    ctx.translate(x, y);
+    ctx.fill(this.shapes[key]);
+    if (stroke) ctx.stroke(this.shapes[key]);
+    ctx.translate(-x, -y);
   }
 
   // Names each class where its books cluster most densely, and only if at least 8 of them sit within a
   // small radius there. A class scattered over the map gets no label rather than a misleading one.
-  drawClassLabels(ctx, pts, highlight) {
-    const groups = {};
-    pts.forEach((p, i) => {
-      const c = this.opts.classOf(i);
-      if (c) (groups[c] ||= []).push(p);
-    });
-    const { w, h } = this.size();
-    const radius = Math.min(w, h) * 0.07;
+  drawClassLabels(ctx, w, h, highlight) {
     const placed = [];
     ctx.font = "700 12px 'Open Sans', sans-serif";
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
-    for (const [c, ps] of Object.entries(groups).sort((a, b) => b[1].length - a[1].length)) {
-      if (ps.length < 8 || (highlight && c !== highlight)) continue;
-      let best = [];
-      for (const p of ps) {
-        const near = ps.filter((q) => Math.hypot(q[0] - p[0], q[1] - p[1]) < radius);
-        if (near.length > best.length) best = near;
-      }
-      if (best.length < 8) continue;
-      const text = this.opts.classLabel(c);
+    for (const { text, x, y } of this.classSpots(w, h, highlight)) {
+      const [mx, my] = this.t.apply([x, y]);
+      const cy = my - 14; // just above the cluster
       const half = ctx.measureText(text).width / 2 + 4;
-      const mx = best.reduce((s, p) => s + p[0], 0) / best.length;
-      const cy = best.reduce((s, p) => s + p[1], 0) / best.length - 14; // just above the cluster
       if (mx < 0 || mx > w || cy < 0 || cy > h) continue;
       const cx = Math.min(Math.max(mx, half), w - half); // keep the whole label on the canvas
       const box = [cx - half, cy - 9, 2 * half, 18];
@@ -221,6 +225,34 @@ class GraphView {
       placed.push(box);
       label(ctx, text, cx, cy, css("--ink"), css("--page"));
     }
+  }
+
+  // Each class's densest spot, in unzoomed coordinates, biggest class first. Finding it compares every book
+  // with every book of its class (millions of distances for 3,307 books), so it's cached per layout, canvas
+  // size and highlight; zooming and panning only move the cached spots.
+  classSpots(w, h, highlight) {
+    const key = `${this.layoutId}|${w}x${h}|${highlight}`;
+    if (this.spots?.key === key) return this.spots.list;
+    const groups = {};
+    for (let i = 0; i < this.pos.length / 2; i++) {
+      const c = this.opts.classOf(i);
+      if (c && (!highlight || c === highlight)) (groups[c] ||= []).push(this.base(i, w, h));
+    }
+    const radius = Math.min(w, h) * 0.07;
+    const list = [];
+    for (const [c, ps] of Object.entries(groups).sort((a, b) => b[1].length - a[1].length)) {
+      if (ps.length < 8) continue;
+      let best = [];
+      for (const p of ps) {
+        const near = ps.filter((q) => (q[0] - p[0]) ** 2 + (q[1] - p[1]) ** 2 < radius * radius);
+        if (near.length > best.length) best = near;
+      }
+      if (best.length < 8) continue;
+      list.push({ text: this.opts.classLabel(c), x: best.reduce((t, p) => t + p[0], 0) / best.length,
+                  y: best.reduce((t, p) => t + p[1], 0) / best.length });
+    }
+    this.spots = { key, list };
+    return list;
   }
 
   // A book and its 10 closest: links, rings and titles that don't overlap or run off the canvas.
@@ -238,9 +270,7 @@ class GraphView {
       ctx.fillStyle = this.opts.colorOf(j);
       ctx.strokeStyle = j === focus ? css("--ink") : halo;
       ctx.lineWidth = j === focus ? 2.5 : 1.5;
-      const m = this.mark(pts[j], j === focus ? r + 4 : r + 1.5, j);
-      ctx.fill(m);
-      ctx.stroke(m);
+      this.mark(ctx, pts[j], j === focus ? r + 4 : r + 1.5, j, true);
     }
     const { w, h } = this.size();
     const placed = [];
