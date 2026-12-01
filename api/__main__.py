@@ -1,7 +1,7 @@
 """Start the API + UI server. Run from the repo root:
 
     python -m api                  # English index: gutenberg_faiss_test/, BAAI/bge-base-en-v1.5
-    python -m api --multilingual   # all eight languages: gutenberg_faiss_multilingual/, BAAI/bge-m3
+    python -m api --multilingual   # all ten languages: gutenberg_faiss_multilingual/, BAAI/bge-m3
     python -m api --reload         # restart on code changes
 
 Build the multilingual index first with:

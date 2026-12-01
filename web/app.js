@@ -17,7 +17,7 @@ const EXAMPLES = [
 // Each language in its own name, in that order. Only shown on a multilingual server (health.multilingual).
 const LANGUAGE_NAMES = {
   de: "Deutsch", en: "English", es: "Español", fr: "Français",
-  it: "Italiano", nl: "Nederlands", pt: "Português", fi: "Suomi",
+  it: "Italiano", nl: "Nederlands", pt: "Português", fi: "Suomi", el: "Ελληνικά", zh: "中文",
 };
 // On a multilingual server: two English examples swapped for Spanish and German ones, so the home page shows
 // that other languages work. Checked against the bge-m3 index on 2026-11-29: each is detected as its

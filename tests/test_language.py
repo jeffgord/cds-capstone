@@ -132,3 +132,12 @@ def test_english_queries_stay_english():
 def test_unsure_means_english():
     assert detect("napoleon") == "en"
     assert detect("historia de la independencia de América") == "es"
+
+
+def test_chinese_and_greek_are_detected_from_their_script():
+    # The only languages of ours in these scripts, so even one character or word is certain.
+    for q in ["中國歷史", "中国的历史", "史", "孔子", "老子 道德經"]:
+        assert detect(q) == "zh", q
+    for q in ["Ιστορία της Ελλάδας", "φιλοσοφία", "Ομηρος", "Πλάτων"]:
+        assert detect(q) == "el", q
+    assert detect("history of china") == "en" and detect("Geschichte Griechenlands") == "de"

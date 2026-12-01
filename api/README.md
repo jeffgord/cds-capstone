@@ -13,7 +13,7 @@ uvicorn api.app:app --reload          # http://127.0.0.1:8000
 python -m pytest tests/               # no model or index needed
 ```
 
-All eight languages (English plus fr, de, nl, fi, it, es, pt) need the multilingual index, built with `BAAI/bge-m3` into its own folder so the English one stays as is:
+All ten languages (English plus fr, de, nl, fi, it, es, pt, zh, el) need the multilingual index, built with `BAAI/bge-m3` into its own folder so the English one stays as is:
 
 ```sh
 python build_index.py --model BAAI/bge-m3 --index-dir gutenberg_faiss_multilingual
@@ -40,7 +40,7 @@ The server starts in about a second and loads the model in the background. Until
 - `shelf` (optional) is a Gutenberg bookshelf name, e.g. `Politics`. `lcc` (optional) is a Library of Congress class at any depth: a main class (`D`, every call number starting with D), a subclass (`DS`), the single-letter subclass itself (`B*`: B but not BC or BX), a number (`AC200`) or a range (`D501-680`). Case doesn't matter, and an unknown code just matches nothing. Both filters can be used together.
 - With `q`, the semantic results are limited to books matching the filters. Without `q`, it lists the matching books by title, with `score: null`, `snippet: null` and a `total` count; this works even while the model is loading. The response echoes `shelf`, `lcc` and `lcc_label` (the class name, or `null` for an unknown code).
 - `/api/health` has `multilingual: true` on a multilingual server, so the UI knows to show the language menu.
-- `lang` (optional) limits results to one language (`en`, `fr`, `de`, `nl`, `fi`, `it`, `es`, `pt`), or `all`. Without it, a multilingual server (`python -m api --multilingual`) limits a search to the query's detected language (`api/language.py`), and English when the detector isn't confident; browsing without `q` shows all languages. The English server doesn't detect, since its index only has English books. The response has `language` (the one used, `null` for all) and `detected_language` (`null` when nothing was detected). An unknown `lang` is a 400.
+- `lang` (optional) limits results to one language (`en`, `fr`, `de`, `nl`, `fi`, `it`, `es`, `pt`, `zh`, `el`), or `all`. Without it, a multilingual server (`python -m api --multilingual`) limits a search to the query's detected language (`api/language.py`), and English when the detector isn't confident; browsing without `q` shows all languages. The English server doesn't detect, since its index only has English books. The response has `language` (the one used, `null` for all) and `detected_language` (`null` when nothing was detected). An unknown `lang` is a 400.
 - An empty `q` with no filter is a 400.
 - `k` is 1 to 50 (larger values are clamped to 50). `offset` pages through results.
 - Returns 503 while the model loads or when there's no index.
