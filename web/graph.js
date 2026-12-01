@@ -257,8 +257,7 @@ function renderOverview(variant) {
     h("h2", { className: "graph-side-head", textContent: "Match with LCC" }),
     h("ul", { className: "graph-meters" },
       variant.scores.p10_class != null ? meter(variant.scores.p10_class, "of a book's 10 closest books share its class") : null,
-      variant.scores.p10_sub != null ? meter(variant.scores.p10_sub, "share its subclass") : null,
-      variant.scores.same_lang != null ? meter(variant.scores.same_lang, "are in its own language") : null),
+      variant.scores.p10_sub != null ? meter(variant.scores.p10_sub, "share its subclass") : null),
     h("h2", { className: "graph-side-head", textContent: "LCC categories" }),
     h("ul", { className: "graph-legend" }, order.map((c) => legendItem(c, dot(c), `${className(c)} (${c})`, counts[c]))),
   ];
