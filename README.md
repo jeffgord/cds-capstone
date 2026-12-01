@@ -16,7 +16,7 @@ pip install -r requirements.txt
 
 ## Data
 
-`data/books/{id}.json` has one file per book for 3,307 nonfiction books from Project Gutenberg: 1,000 in English and 2,307 in French, German, Dutch, Finnish, Italian, Spanish and Portuguese (the `language` field). Summaries and subject headings are in English for every book; titles and text are in the book's language. Each file combines catalog metadata (title, authors, Gutenberg's summary, subject headings) with text sampled from the book (table of contents, introduction, passages, conclusion, index terms).
+`data/books/{id}.json` has one file per book for 3,473 nonfiction books from Project Gutenberg: 1,000 in English and 2,473 in French, German, Dutch, Finnish, Italian, Spanish, Portuguese, Chinese and Greek (the `language` field). Summaries and subject headings are in English for every book; titles and text are in the book's language. Each file combines catalog metadata (title, authors, Gutenberg's summary, subject headings) with text sampled from the book (table of contents, introduction, passages, conclusion, index terms).
 
 See [ingestion/README.md](ingestion/README.md) for what each field contains and how to rebuild or extend the dataset.
 

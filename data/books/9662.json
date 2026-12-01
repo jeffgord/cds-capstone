@@ -31,6 +31,8 @@
     "B"
   ],
   "url": "https://www.gutenberg.org/ebooks/9662",
+  "published_year": 1748,
+  "published_year_source": "summary",
   "table_of_contents": [
     "Of the different Species of Philosophy",
     "Of the Origin of Ideas",
@@ -54,7 +56,7 @@
     "96. One of the best attested miracles in all profane history, is that which Tacitus reports of Vespasian, who cured a blind man in Alexandria, by means of his spittle, and a lame man by the mere touch of his foot; in obedience to a vision of the god Serapis, who had enjoined them to have recourse to the Emperor, for these miraculous cures.",
     "111. I observe (said I, finding he had finished his harangue) that you neglect not the artifice of the demagogues of old; and as you were pleased to make me stand for the people, you insinuate yourself into my favour by embracing those principles, to which, you know, I have always expressed a particular attachment."
   ],
-  "conclusion": "You find certain phenomena in nature. You seek a cause or author. You imagine that you have found him. You afterwards become so enamoured of this offspring of your brain, that you imagine it impossible, but he must produce something greater and more perfect than the present scene of things, which is so full of ill and disorder. You forget, that this superlative intelligence and benevolence are entirely imaginary, or, at least, without any foundation in reason; and that you have no ground to ascribe to him any qualities, but what you see he has actually exerted and displayed in his productions. Let your gods, therefore, O philosophers, be suited to the present appearances of nature: and presume not to alter these appearances by arbitrary suppositions, in order to suit them to the attributes, which you so fondly ascribe to your deities.\n\n107. When priests and poets, supported by your authority, O Athenians, talk of a golden or silver age, which preceded the present state of vice and misery, I hear them with attention and with reverence. But when philosophers, who pretend to neglect authority, and to cultivate reason, hold the same discourse, I pay them not, I own, the same obsequious submission and pious deference. I ask; who carried them into the celestial regions, who admitted them into the councils of the gods, who opened to them the book of fate, that they thus rashly affirm, that their deities have executed, or will execute, any purpose beyond what has actually appeared? If they tell me, that they have mounted on the steps or by the gradual ascent of reason, and by drawing inferences from effects to causes, I still insist, that they have aided the ascent of reason by the wings of imagination; otherwise they could not thus change their manner of inference, and argue from causes to effects; presuming, that a more perfect production than the present world would be more suitable to such perfect beings as the gods, and forgetting that they have no reason to ascribe to these celestial beings any perfection or any attribute, but what can be found in the present world.",
+  "conclusion": null,
   "index_terms": [
     "Abstraction",
     "Academic",

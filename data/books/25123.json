@@ -1,0 +1,42 @@
+{
+  "gutenberg_id": 25123,
+  "title": "脾胃論",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Li, Gao, 1180-1251",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "zh",
+  "issued": "2008-04-22",
+  "description": "\"脾胃論\" by Gao Li is a scientific publication written in the late 14th century. This text explores intricate theories and practices related to the digestive system and its vital role in overall health from a traditional Chinese medicine perspective. It discusses various aspects of the spleen and stomach, addressing how their function influences the balance of energies within the body and can lead to different health conditions.  The opening of the work delves into complex concepts such as the relationship between the five organs and their corresponding functions, particularly focusing on the spleen and stomach. It explains how food intake affects the body's energy balance and how emotional states can harm digestive health. It also introduces various concepts of treatment, emphasizing that many ailments arise from disturbances in the spleen and stomach, suggesting a comprehensive approach to healing that integrates dietary practices, herbal medicine, and an understanding of internal bodily energies.",
+  "subjects": [
+    "Health & Medicine"
+  ],
+  "topic_subjects": [
+    "Medicine, Chinese -- Early works to 1800",
+    "Stomach -- Diseases -- Early works to 1800",
+    "Spleen -- Diseases -- Early works to 1800",
+    "Gastroenterology -- Early works to 1800"
+  ],
+  "locc": [
+    "RC"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/25123",
+  "published_year": null,
+  "published_year_source": null,
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "腎水反來侮土，所勝者妄行也，作涎及清涕唾多溺多而惡寒者是也，土火復之，及二脈為邪，則足不任身，足下痛，不踐地，骨乏無力，喜睡，兩丸冷，腹陰陰而痛，妄聞妄見，腰脊背脾皆痛。\n\n夫飲食入胃，陽氣上行，津液與氣入於心，貫於肺，充貫皮毛，散于百脈，脾稟氣于胃而澆灌四旁，榮養氣血者也，今飲食損胃，勞倦傷脾，脾胃虛則火邪乘之而生大熱，當先於心分，補脾之源，蓋土生於火，兼於脾胃中瀉火，主生化之源，足陽明為十二經之海，主經營之氣，諸經皆稟之，言陽明厥陰與何經相併而為病，酌中以用藥如權之在衡，在兩則有在兩之中，在斤則有在斤之中也，所以言此者，發明脾胃之病，不可一例而推之，不可一途而取之，欲人知百病皆由脾胃衰而生也，毫釐之失，則災害立生，假如時在長夏，於長夏之令中立方，謂正當主氣衰而客氣旺之時也，後之處方者，當從此法加時令藥，名曰補脾胃瀉陰火升陽湯。",
+    "古之至人，窮於陰陽之化，究乎生死之際，所著內外經悉言人以胃氣為本，蓋人受水穀之氣以生，所謂清氣榮氣運氣衛氣春升之氣，皆胃氣之別稱也，夫胃為水穀之海，飲食入胃，遊溢精氣，上輸於脾，脾氣散精，上歸於肺，通調水道，下輸膀胱，水精四布，五經並行，合於四時五臟陰陽揆度以為常也，若飲食失節，寒溫不適，則脾胃乃傷，喜怒憂恐，損耗元氣，既脾胃氣衰，元氣不足而心火獨盛，心火者，陰火也，起於下焦，其系繫於心，心不主令，相火代之，相火，下焦包絡之火，元氣之賊也，火與元氣不兩立，一勝則一負，脾胃氣虛則下流於腎，陰火得以乘其土位，故脾證始得則氣高而喘，身熱而煩，其脈洪大而頭痛，或渴不止，其皮膚不任風寒而生寒熱，蓋陰火上衝則氣高喘而煩熱，為頭痛為渴而脈洪，脾胃之氣下流，使穀氣不得升浮，是春生之令不行，則無陽以護其榮衛，則不任風寒乃生寒熱，此皆脾胃之氣不足所致也，然而與外感風寒所得之證，頗同而實異，內傷胃乃傷其氣，外感",
+    "如行步不正，腳膝痿弱，兩足欹側者，已中痿邪，加酒洗黃柏知母（三分或五分），令二足湧出氣力矣。\n\n如汗大泄者，津脫也，急止之，加五味子（六枚），炒黃柏（五分），炒知母（三分），不令妨其食，當以意斟酌，若妨食則止，候食進則再服，三里氣街以三稜鍼出血，若汗不減，不止者，於二里穴下三寸上廉穴出血，禁酒濕麵。\n\n夫痿者，濕熱乘腎肝也，當急去之，不然則下焦元氣竭盡而成軟癱，必腰下不能動，心煩冤而不止也，若身重減，氣不短，小便如常，及濕熱之令退時或所增之病，氣退者，不用五味子澤瀉茯苓豬苓黃柏知母蒼朮白朮之藥，只依本病中證候加減，常服藥亦須用酒黃柏（二分或三分），如更時令，清燥之氣大行，卻加辛溫瀉之，若濕氣勝，風證不退，眩運麻木不已，除風濕羌活湯主之。",
+    "如此證餐泄不禁，以此藥導其濕，如餐泄及泄不止，以風藥升陽，蒼朮益胃去濕，脈實P脹，閉塞不通，從權以苦多甘少藥泄之，如得通，復以升陽湯助其陽，或便以升陽湯中加下泄藥。",
+    "黃帝鍼經云：寒熱少氣，血上下行，夫氣虛不能寒，血虛不能熱，血氣俱虛不能寒熱，而胃虛不能上行，則肺氣無所養，故少氣，衛氣既虛不能寒也，下行乘腎肝，助火為毒，則陰分氣衰血虧，故寒熱少氣，血上下行者，足陽明胃之脈衰，則衝脈并陽明之脈上行於陽分，逆行七十二度，脈之火大旺，逆陽明脈中血上行，其血衝滿於上，若火時退伏於下，則血下行，故言血上下行，俗謂之忽肥忽瘦者是也，經曰：熱傷氣，又曰：壯火食氣，故脾胃虛而火勝則必少氣不能衛護皮毛，通貫上焦之氣而短少也，陰分血虧，陽分氣削，陰陽之分，周身血氣俱少，不能寒熱，故言寒熱也，靈樞經云：上焦開發，宣五穀味，薰膚充身澤毛，若霧露之溉，此則胃氣平而上行也。",
+    "蘇木，紅花（各一分），豬苓（二分），麥門冬，生地黃（各三分），半夏（湯洗七次），生黃芩，生甘草，當歸梢（各五分），羌活（七分），麻黃根，黃耆（各一錢），五味子（七枚）。\n\n右i咀，如麻豆大，作一服，水二盞煎至一盞，去柤，稍熱服，中風證必自汗，汗多不得重發汗，故禁麻黃而用根節也。\n\n六七月之間，濕令大行，子能令母實而熱旺，濕熱相合而刑庚大腸，故寒涼以救之，燥金受濕熱之邪，絕寒水生化之源，源絕則腎虧痿厥之病大作，腰已下痿軟癱瘓不能動，行走不正，兩足欹側，以清燥湯主之。\n\n黃連（去鬚），酒黃柏，柴胡（各一分），麥門冬，當歸身，生地黃，炙甘草，豬苓，q（各二分），人參，白茯苓，升麻（各三分），橘皮，白朮，澤瀉（各五分），蒼朮（一錢），黃耆（一錢五分），五味子（九枚）。\n\n治眼發後上，熱壅白睛，紅多眵淚，無疼痛而癮澀難開，此服苦寒藥太過而真氣不能通九竅也，故眼昏花不明，宜助陽和血補氣。"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

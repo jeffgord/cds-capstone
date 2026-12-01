@@ -1,0 +1,41 @@
+{
+  "gutenberg_id": 23911,
+  "title": "國語",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Zuoqiu, Ming",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "zh",
+  "issued": "2007-12-19",
+  "description": "\"國語\" by Ming Zuoqiu is a historical account written in the late 19th century. The book serves as a discourse on the political and moral philosophies of ancient China, weaving narratives about prominent figures and events that highlight the importance of virtue, governance, and the relationship between rulers and the people. The text promises to explore various themes related to leadership, ethics, and the historical context of the Zhou dynasty.  The opening of \"國語\" presents a series of philosophical dialogues and historical anecdotes where characters such as King Mu and various advisors engage in discussions about the duties and responsibilities of rulers. It examines the contrast between virtuous governance and tyranny, using allegories from past rulers to illustrate the consequences of moral failure. Through these initial reflections, the text establishes a framework for understanding the lessons of the past in political ethics, suggesting the enduring relevance of these discussions for both rulers and subjects.",
+  "subjects": [
+    "History - Other",
+    "History - Ancient",
+    "Philosophy & Ethics"
+  ],
+  "topic_subjects": [
+    "China -- History -- Spring and Autumn period, 722-481 B.C."
+  ],
+  "locc": [
+    "DS"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/23911",
+  "published_year": null,
+  "published_year_source": null,
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [
+    "「昔共工棄此道也，虞于湛樂，淫失其身，欲壅防百川，墮高堙庳，以害天下。皇天弗福，庶民弗助，禍亂并興，共工用滅。其在有虞，有崇伯鯀，播其淫心，稱遂共工之過，堯用殛之于羽山。其後伯禹念前之非度，厘改制量，象物天地，比類百則，儀之于民，而度之于群生，共之從孫四岳佐之，高高下下，疏川導滯，鍾水豐物，封崇九山，決汨九川，陂鄣九澤，豐殖九藪，汨越九原，宅居九隩，合通四海。故天無伏陰，地無散陽，水無沈氣，火無災燀，神無間行，民無淫心，時無逆數，物無害生。帥象禹之功，度之于軌儀，莫非嘉績，克厭帝心。皇天嘉之，祚以天下，賜姓曰『姒』、氏曰『有夏』，謂其能以嘉祉殷富生物也。祚四岳國，命以侯伯，賜姓曰『姜』、氏曰『有呂』，謂其能為禹股肱心膂，以養物豐民人也。",
+    "穆子歸，武子勞之，日中不出。其人曰：「可以出矣。」穆子曰：「吾不難為戮，養吾棟也。夫棟折而榱崩，吾懼壓焉。故曰雖死于外，而庇宗與內，可也。今既免大恥，而不忍小忿，可以為能乎？」乃出見之。\n\n平丘之會，晉昭公使叔向辭昭公，弗與盟。子服惠伯曰：「晉信蠻夷而棄兄弟，其執政貳也。貳心必失諸侯，豈唯魯然？夫失其政者，必毒于人，魯懼及焉，不可以不恭。必使上卿從之。」季平子曰：「然則意如乎！若我往，晉必患我，誰為之貳？」子服惠伯曰：「椒既言之矣，敢逃難乎？椒請從。」",
+    "十七年冬，公使太子伐東山。里克諫曰：「臣聞皋落氏將戰，君其釋申生也！」公曰：「行也！」里克對曰：「非故也。君行，太子居，以監國也；君行，太子從，以撫軍也。今君居，太子行，未有此也。」公曰：「非子之所知也。寡人聞之，立太子之道三：身鈞以年，年同以愛，愛疑決之以卜、筮。子無謀吾父子之間，吾以此觀之。」公不說。里克退，見太子。太子曰：「君賜我以偏衣、金玦，何也？」里克曰：「孺子懼乎？衣躬之偏，而握金玦，令不偷矣。孺子何懼！夫為人子者，懼不孝，不懼不得。且吾聞之曰：『敬賢于請。』孺子勉之乎！」君子曰：「善處父子之間矣。」",
+    "叔詹曰：「若不禮焉，則請殺之。《諺》曰：『黍稷無成，不能為榮。黍不為黍，不能蕃廡。稷不為稷，不能蕃殖。所生不疑，唯德之基。』」公弗聽。\n\n遂如楚，楚成王以周禮享之，九獻，庭實旅百。公子欲辭，子犯曰：「天命也，君其饗之。亡人而國薦之，非敵而君設之，非天，誰啟之心！」既饗，楚子問于公子曰：「子若克復晉國，何以報我？」公子再拜稽首對曰：「子女玉帛，則君有之。羽旄齒革，則君地生焉。其波及晉國者，君之餘也，又何以報？」王曰：「雖然，不穀愿聞之。」對曰：「若以君之靈，得復晉國，晉、楚治兵，會于中原，其避君三舍，若不獲命，其左執鞭弭，右屬櫜鞬，以與君周旋。」",
+    "欒伯請公族大夫，公曰：「荀家惇惠，荀會文敏，黶也果敢，無忌鎮靜，使茲四人者為之。夫膏梁之性難正也，故使惇惠者教之，使文敏者導之，使果敢者諗之，使鎮靜者修之。惇惠者教之，則遍而不倦；文敏者導之，則婉而入；果敢者諗之，則過不隱；鎮靜者修之，則壹。使茲四人者為公族大夫?！?\n\n公知祁奚之果而不淫也，使為元尉。知羊舌職之聰敏肅給也，使佐之，知魏絳之勇而不亂也，使為元司馬。知張老之智而不詐也，使為元候。知鐸遏寇之恭敬而信強也，使為輿尉。知籍偃之惇帥舊職而恭給也，使為輿司馬。知程鄭端而不淫，且好諫而不隱也，使為贊仆。",
+    "公曰：「若周衰，諸姬其孰興？」對曰：「臣聞之，武實昭文之功，文之祚盡，武其嗣乎！武王之子，應、韓不在，其在晉乎！距險而鄰于小，若加之以德，可以大啟。」公曰：「姜、嬴其孰興？」對曰：「夫國大而有德者近興，秦仲、齊侯、姜、嬴之雋也，且大，其將興乎？」公說，乃東寄帑與賄，虢、鄶受之，十邑皆有寄地。\n\n幽王八年而桓公為司徒，九年而王室始騷，十一年而斃。及平王之末，而秦、晉、齊、楚代興，秦景、襄于是乎取周土，晉文侯于是乎定天子，齊莊、僖于是乎小伯，楚?冒于是乎始啟濮。\n\n《楚語上》莊王使士亹傅太子箴，辭曰：「臣不才，無能益焉。」曰：「賴子之善善之也。」對曰：「夫善在太子，太子欲善，善人將至；若不欲善，善則不用。故堯有丹朱，舜有商均，啟有五觀，湯有太甲，文王有管、蔡。是五王者，皆有元德也，而有奸子。夫豈不欲其善，不能故也。若民煩，可教訓。蠻、夷、戎、狄，其不賓也久矣，中國所不能用也。」王卒使傅之。"
+  ],
+  "conclusion": null,
+  "index_terms": []
+}

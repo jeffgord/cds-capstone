@@ -1,0 +1,35 @@
+{
+  "gutenberg_id": 27017,
+  "title": "尹文子",
+  "subtitle": "",
+  "contributors": [
+    {
+      "name": "Yin, Wen, 351 BCE-285 BCE",
+      "role": "Author",
+      "order": 1
+    }
+  ],
+  "language": "zh",
+  "issued": "2008-10-24",
+  "description": "\"尹文子\" by Wen Yin is a philosophical text written during the pre-modern era in China. The book delves into the concepts of morality, governance, and the relationship between individuals and society, likely reflecting the teachings of Confucianism and Daoism. Its examination of ethics and the importance of proper naming and roles within society suggests it is a significant discourse on political and social philosophy.  In the text, Wen Yin discusses various principles of governance, the nature of authority, and the role of morality in political affairs. He emphasizes the significance of correctly labeling things and individuals to maintain order, proposing that societal harmony relies on proper understanding and assignment of names and roles. Through allegorical references and historical anecdotes, the author critiques the dynamics of power, illustrating how ignorance and mismanagement can lead to societal discord. He advocates for a balanced approach to governance, where both virtuous and unvirtuous individuals play a role, suggesting that a ruler must know how to recognize and utilize the qualities of both types to achieve a well-functioning state. Thus, the book serves as a profound reflection on virtue, authority, and the intricate web of human relationships within the framework of governance.",
+  "subjects": [
+    "Philosophy & Ethics",
+    "Politics"
+  ],
+  "topic_subjects": [
+    "Philosophy, Chinese",
+    "Chinese classics"
+  ],
+  "locc": [
+    "AC",
+    "B"
+  ],
+  "url": "https://www.gutenberg.org/ebooks/27017",
+  "published_year": null,
+  "published_year_source": null,
+  "table_of_contents": [],
+  "introduction": null,
+  "passages": [],
+  "conclusion": null,
+  "index_terms": []
+}
