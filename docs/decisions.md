@@ -96,7 +96,12 @@ This file records the main design decisions behind the API and UI: what, why, an
 - **Gave up:** a second source to confirm each year, and coverage: about 77% of books get a year, exact about 85% of the time (within a year about 92%), on ~100 books checked by hand. A book with no clear title page gets no year rather than a guess from its prose.
 - **UI:** cards show a plain "Published 1887" when there's a year; the detail panel adds where it came from ("from the title page") and a one-line note that it's an estimate, often the edition's year for translations and reprints. Keeping the caveat in the panel keeps cards short.
 
-**Publication year filter: a menu of eras, not year boxes.** (2026-12-01)
+**Publication year filter: a menu of eras, not year boxes.** (2026-12-01; replaced, see "a histogram with a draggable range" below)
 - **What:** "Published: Any time / Before 1800 / 1800–1849 / 1850–1899 / 1900–1924 / 1925–1974 / 1975 and later" next to the language menu; the API takes `published_from` / `published_to`, so other eras are a UI change only.
 - **Why:** one click instead of typing two years, and the eras follow how the books are spread (952 in 1850–1899 and 1,158 in 1900–1924; 117 in 1925–1974 and 26 after). Browsing an era needs no search or bookshelf.
 - **Gave up:** arbitrary ranges, and the books without an estimated year (25%, and nearly all Chinese books) whenever an era is picked; the menu says "only books with a known year" so the drop isn't a surprise.
+
+**Publication year filter: a histogram with a draggable range, instead of the era menu.** (2026-12-01)
+- **What:** a small bar chart of books per decade with two range thumbs under it, in the filter bar. The counts follow the language, bookshelf and class filters (`/api/published-years`).
+- **Why:** the books are very unevenly spread (84% of dated books fall between 1850 and 1949), and a menu of eras hides that. The bars show where the books are before you pick, so nobody picks a period with 20 books by surprise, and any range is possible, not only the fixed eras.
+- **Gave up:** the one-click simplicity of the menu, and some precision at the edges: the earliest and latest 1% of dated books are folded into the first and last bars, so the busy 1850-1950 part gets the width. Books without a year still drop out while a range is set; the filter says how many.

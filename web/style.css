@@ -1753,3 +1753,99 @@ button.graph-bar:hover {
 .graph-tip span {
   color: var(--muted);
 }
+
+/* "Published": books per decade, with two range thumbs under the bars (one input each, stacked; only the
+   thumbs take the pointer, so either can be dragged). The bars are padded by the thumb's radius so a
+   thumb sits under the decade it picks. */
+.year-field {
+  flex-wrap: wrap;
+}
+
+.year-chart {
+  position: relative;
+  display: inline-block;
+  width: 240px;
+  height: 46px;
+}
+
+.year-bars {
+  position: absolute;
+  inset: 0 0 16px;
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  padding: 0 7px;
+  border-bottom: 1px solid var(--band-line);
+}
+
+.year-bar {
+  flex: 1;
+  min-width: 1px;
+  background: var(--accent-soft);
+}
+
+.year-bar.is-in {
+  background: var(--accent);
+}
+
+.year-thumb {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 16px;
+  margin: 0;
+  background: transparent;
+  pointer-events: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.year-thumb::-webkit-slider-runnable-track {
+  background: transparent;
+}
+
+.year-thumb::-moz-range-track {
+  background: transparent;
+}
+
+.year-thumb::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--page);
+  border-radius: 50%;
+  background: var(--accent-strong);
+  box-shadow: 0 0 0 1px var(--accent-strong);
+  cursor: grab;
+  pointer-events: auto;
+}
+
+.year-thumb::-moz-range-thumb {
+  width: 10px;
+  height: 10px;
+  border: 2px solid var(--page);
+  border-radius: 50%;
+  background: var(--accent-strong);
+  box-shadow: 0 0 0 1px var(--accent-strong);
+  cursor: grab;
+  pointer-events: auto;
+}
+
+.year-thumb:focus-visible {
+  outline: none;
+}
+
+.year-thumb:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 1px var(--accent-strong), 0 0 0 4px var(--accent-soft);
+}
+
+.year-thumb:focus-visible::-moz-range-thumb {
+  box-shadow: 0 0 0 1px var(--accent-strong), 0 0 0 4px var(--accent-soft);
+}
+
+.year-readout {
+  min-width: 9ch;
+  font-weight: 600;
+  color: var(--ink-2);
+}

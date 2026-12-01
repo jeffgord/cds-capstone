@@ -190,6 +190,38 @@ def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, 
             } for i, gid in enumerate(page)],
         }
 
+    # The histogram's axis is fixed for the collection, so it doesn't jump when a filter changes. The thin
+    # tails (the earliest and latest 1% of dated books) go into the first and last bars, otherwise
+    # centuries with a handful of books squeeze the 1850-1950 bulk into a few pixels.
+    all_years = sorted(r["published_year"] for r in books.values() if r.get("published_year")) or [1800, 1900]
+    first_decade = all_years[len(all_years) // 100] // 10 * 10
+    last_decade = all_years[-1 - len(all_years) // 100] // 10 * 10
+
+    @app.get("/api/published-years")
+    def published_years(lang: str = "", shelf: str = "", lcc: str = ""):
+        """How many books were published in each decade, for the UI's date histogram. The first bar also
+        counts every earlier book and the last every later one. Takes the same language, bookshelf and
+        class filters as search (no `lang` means every language); `unknown` counts the matching books with
+        no estimated year."""
+        lang = lang.strip().lower()
+        shelf = shelf.strip()
+        lcc = lcc.strip().upper()
+        if lang and lang != "all" and lang not in L.LANGUAGES:
+            raise HTTPException(400, f"Unknown language: {lang}")
+        counts = dict.fromkeys(range(first_decade, last_decade + 1, 10), 0)
+        unknown = 0
+        for record in books.values():
+            if (lang and lang != "all" and record.get("language") != lang) \
+                    or (shelf and shelf not in (record.get("subjects") or [])) \
+                    or not B.locc_matches(record.get("locc") or [], lcc):
+                continue
+            year = record.get("published_year")
+            if year:
+                counts[min(last_decade, max(first_decade, year // 10 * 10))] += 1
+            else:
+                unknown += 1
+        return {"decades": [{"decade": d, "count": n} for d, n in counts.items()], "unknown": unknown}
+
     @app.get("/api/books/{gutenberg_id}")
     def book(gutenberg_id: int):
         record = books.get(gutenberg_id)

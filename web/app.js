@@ -32,12 +32,8 @@ const MULTILINGUAL_EXAMPLES = [
   "道家思想",
   "η φιλοσοφία του Σωκράτους",
 ];
-// Publication eras for the "Published" menu, as the URL writes them (published=1850-1899). Books are mostly
-// 1850-1924; the later eras are small (about 120 and 25 books).
-const ERAS = [
-  ["-1799", "Before 1800"], ["1800-1849", "1800–1849"], ["1850-1899", "1850–1899"],
-  ["1900-1924", "1900–1924"], ["1925-1974", "1925–1974"], ["1975-", "1975 and later"],
-];
+// A publication year range as the URL writes it: published=1850-1899, or -1799 / 1850- for open ends.
+const PUBLISHED_RE = /^(\d{3,4})?-(\d{3,4})?$/;
 const ROLE_PHRASE = {
   Editor: "edited by", Translator: "translated by", Illustrator: "illustrated by",
   Compiler: "compiled by", "Author of introduction, etc.": "introduction by",
@@ -55,6 +51,7 @@ const els = {
 const state = {
   query: "", shelf: "", lcc: "", lang: "", published: "", lccLabel: "", language: null, detected: null,
   results: [], hasMore: false, health: null, searchToken: 0, bookToken: 0,
+  years: { key: null, data: null },  // the date histogram's counts, for the filters they were fetched with
 };
 
 // ---------- small DOM helpers (text goes in via textContent only; data is never parsed as HTML) ----------
@@ -188,7 +185,7 @@ function readUrl() {
   return {
     q: (p.get("q") || "").trim(), shelf: (p.get("shelf") || "").trim(), lcc: (p.get("lcc") || "").trim().toUpperCase(),
     lang: (p.get("lang") || "").trim().toLowerCase(), book: Number.isFinite(book) ? book : null,
-    published: ERAS.some(([v]) => v === p.get("published")) ? p.get("published") : "",
+    published: PUBLISHED_RE.test(p.get("published") || "") && p.get("published") !== "-" ? p.get("published") : "",
   };
 }
 
@@ -544,7 +541,7 @@ function countText() {
 
 // One chip per active filter, each with a × that removes just that filter.
 function renderFilter() {
-  const menu = [languageMenu(), eraMenu()].filter(Boolean);
+  const menu = [languageMenu(), yearFilter()].filter(Boolean);
   const active = [];
   if (state.lcc) active.push(["Class", `${state.lccLabel || displayCode(state.lcc)} (${displayCode(state.lcc)})`, { lcc: "" }]);
   if (state.shelf) active.push(["Bookshelf", state.shelf, { shelf: "" }]);
@@ -575,15 +572,76 @@ function languageMenu() {
   return h("span", { class: "filter-item lang-field" }, h("label", { class: "filter-label", for: "lang-select" }, "Language:"), select);
 }
 
-// "Published: 1850–1899". Books without an estimated year can't be placed, so a period hides them, and the
-// menu says so while one is picked.
-function eraMenu() {
-  const select = h("select", { id: "era-select", onchange: (e) => setFilters({ published: e.target.value }) },
-    h("option", { value: "", selected: !state.published }, "Any time"),
-    ERAS.map(([value, label]) => h("option", { value, selected: state.published === value }, label)));
-  return h("span", { class: "filter-item lang-field" },
-    h("label", { class: "filter-label", for: "era-select" }, "Published:"), select,
-    state.published ? h("span", { class: "filter-label" }, "only books with a known year") : null);
+// "Published": a small histogram of books per decade with a draggable range under it. The bars count the
+// books that match the language, bookshelf and class filters, so you can see where the books are before
+// picking a range. Books without an estimated year can't be placed, so a range hides them, and it says so.
+function yearFilter() {
+  const field = h("span", { class: "filter-item year-field" }, h("span", { class: "filter-label" }, "Published:"));
+  const key = new URLSearchParams({
+    ...(state.language && { lang: state.language }), ...(state.shelf && { shelf: state.shelf }), ...(state.lcc && { lcc: state.lcc }),
+  }).toString();
+  if (state.years.key === key && state.years.data) field.append(...yearHistogram(state.years.data));
+  else {
+    state.years = { key, data: null };
+    api(`/api/published-years?${key}`).then((data) => {
+      if (state.years.key !== key) return;  // the filters changed while this was loading
+      state.years.data = data;
+      field.append(...yearHistogram(data));
+    }).catch(() => field.remove());
+  }
+  return field;
+}
+
+function yearRangeText(from, to, first, last) {
+  if (from <= first && to >= last) return "Any time";
+  if (from <= first) return `Up to ${to + 9}`;
+  if (to >= last) return `${from} and later`;
+  return `${from} to ${to + 9}`;
+}
+
+function yearHistogram({ decades, unknown }) {
+  const first = decades[0].decade, last = decades[decades.length - 1].decade;
+  const [fromText, toText] = (state.published || "-").split("-");
+  const clamp = (y, fallback) => (y ? Math.min(last, Math.max(first, Math.floor(Number(y) / 10) * 10)) : fallback);
+  let from = clamp(fromText, first), to = clamp(toText, last);
+  const max = Math.max(1, ...decades.map((d) => d.count));
+  const bars = decades.map((d) => {
+    const when = d.decade === first ? `Before ${first + 10}` : d.decade === last ? `${last} and later` : `${d.decade}s`;
+    const bar = h("span", { class: "year-bar", title: `${when}: ${d.count} book${d.count === 1 ? "" : "s"}` });
+    bar.style.height = d.count ? `${Math.max(6, (d.count / max) * 100)}%` : "0";  // a few books still show
+    return bar;
+  });
+  const readout = h("span", { class: "year-readout" });
+  const slider = (label, value) => h("input", {
+    type: "range", min: first, max: last, step: 10, value, "aria-label": label, class: "year-thumb",
+  });
+  const lo = slider("Published from", from), hi = slider("Published until", to);
+  const paint = () => {
+    bars.forEach((bar, i) => bar.classList.toggle("is-in", decades[i].decade >= from && decades[i].decade <= to));
+    readout.textContent = yearRangeText(from, to, first, last);
+    lo.setAttribute("aria-valuetext", String(from));
+    hi.setAttribute("aria-valuetext", String(to + 9));
+  };
+  let timer = null;
+  const commit = () => {  // waits a moment, so holding an arrow key runs one search, not one per decade
+    clearTimeout(timer);
+    timer = setTimeout(() => setFilters({
+      published: from <= first && to >= last ? "" : `${from <= first ? "" : from}-${to >= last ? "" : to + 9}`,
+    }), 350);
+  };
+  lo.addEventListener("input", () => { from = Math.min(Number(lo.value), to); lo.value = from; paint(); });
+  hi.addEventListener("input", () => { to = Math.max(Number(hi.value), from); hi.value = to; paint(); });
+  lo.addEventListener("change", commit);
+  hi.addEventListener("change", commit);
+  paint();
+  const chart = h("span", { class: "year-chart" }, h("span", { class: "year-bars", "aria-hidden": "true" }, bars), lo, hi);
+  const note = state.published && unknown
+    ? h("span", { class: "filter-label" }, `${unknown.toLocaleString()} book${unknown === 1 ? "" : "s"} with no known year left out`)
+    : null;
+  const clear = state.published
+    ? h("button", { type: "button", class: "chip-remove", "aria-label": "Clear the date range", onclick: () => setFilters({ published: "" }) }, "\u00d7")
+    : null;
+  return [chart, readout, clear, note];
 }
 
 function renderResults() {

@@ -272,6 +272,24 @@ def test_filter_by_lcc_range():
     assert all(any(cl["code"] == "D" for cl in r["book"]["classes"]) for r in body["results"])
 
 
+def test_published_years_counts_every_book_once():
+    c = TestClient(create_app(load_in_background=False))  # needs no model
+    body = c.get("/api/published-years").json()
+    decades = [d["decade"] for d in body["decades"]]
+    assert decades == list(range(decades[0], decades[-1] + 1, 10))  # every decade, empty ones included
+    assert sum(d["count"] for d in body["decades"]) + body["unknown"] == len(BOOKS)
+
+
+def test_published_years_follow_the_filters_but_keep_the_axis():
+    c = TestClient(create_app(load_in_background=False))
+    everything = c.get("/api/published-years").json()
+    greek = c.get("/api/published-years", params={"lang": "el"}).json()
+    n_greek = sum(1 for r in BOOKS.values() if r.get("language") == "el")
+    assert sum(d["count"] for d in greek["decades"]) + greek["unknown"] == n_greek
+    assert [d["decade"] for d in greek["decades"]] == [d["decade"] for d in everything["decades"]]
+    assert c.get("/api/published-years", params={"lang": "xx"}).status_code == 400
+
+
 
 def _multilingual_client():
     # Fake hits for books in every language: the first 40 English books plus 10 of each other language.

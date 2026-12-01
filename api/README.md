@@ -80,6 +80,18 @@ The server starts in about a second and loads the model in the background. Until
 | `classes` | The Library of Congress main classes of the book's call numbers, e.g. `{"code": "J", "label": "Political Science"}`, from `embedding/lcc_hierarchy.json`. Used for the result chips and the `lcc` filter. |
 | `cover_url` | `/covers/{id}.jpg` when the cover was saved with `ingestion/download_covers.py`, otherwise the gutenberg.org URL. The UI falls back to Gutenberg's mirror, then a letter placeholder. |
 
+### `GET /api/published-years?lang=&shelf=&lcc=`
+
+Books per decade of estimated publication year, for the UI's date histogram. Takes the same `lang`, `shelf` and `lcc` filters as search (no `lang` means every language; an unknown one is a 400). Needs no model.
+
+```json
+{ "decades": [{"decade": 1630, "count": 26}, {"decade": 1640, "count": 3}, ...], "unknown": 882 }
+```
+
+- Every decade on the axis is listed, empty ones included, and the axis is the same whatever the filters, so the chart doesn't jump.
+- The axis runs from the decade of the earliest 1% of dated books to the latest 1%: the first bar also counts every earlier book and the last every later one.
+- `unknown` counts the matching books with no estimated year.
+
 ### `GET /api/books/{id}`
 
 The card fields plus `table_of_contents`, `introduction`, `passages` and `has_text` (false for the 7 books with no extracted text). 404 for an unknown id.
