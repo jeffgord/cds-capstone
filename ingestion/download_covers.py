@@ -1,7 +1,7 @@
 """Save a cover image for every book in data/books/, so the app can serve covers itself.
 
 Covers come from gutenberg.pglaf.org, Gutenberg's official mirror, and go to
-data/raw/covers/{id}.jpg (gitignored, about 18 MB for 1,000 books). Books already saved are
+data/raw/covers/{id}.jpg (gitignored, about 54 MB for 3,307 books). Books already saved are
 skipped, so rerunning only fetches what's missing. A book without a cover is skipped and the app
 shows a letter placeholder for it.
 

@@ -1,6 +1,6 @@
 # Full-Text FAISS Sandbox
 
-Experimental scripts and workflow for building, searching, and evaluating a full-text FAISS index (`BAAI/bge-base-en-v1.5`) over the 1,000-book Gutenberg collection without modifying baseline/shared code or cluttering the repository root.
+Experimental scripts and workflow for building, searching, and evaluating a full-text FAISS index (`BAAI/bge-base-en-v1.5`) over the Gutenberg collection in `data/books/` without modifying baseline/shared code or cluttering the repository root.
 
 ## Directory & Related Files
 

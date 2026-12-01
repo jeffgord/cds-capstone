@@ -17,7 +17,7 @@ release, and the summary's era with a 10-year margin (the summaries are machine-
 "high" confidence when two sources agree within a year. Open Library alone is not trusted when there
 are no author dates or era to check it against, because its years are often modern reprints.
 
-Run: python ingestion/publication_years.py [--limit N]   (~25 min for 1,000 books; title pages are
+Run: python ingestion/publication_years.py [--limit N]   (~25 min per 1,000 books; title pages are
 cached in data/raw/title_pages/ so reruns are fast)
 """
 import argparse

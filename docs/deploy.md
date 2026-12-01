@@ -71,7 +71,7 @@ The index (`gutenberg_faiss_test/`) and covers (`data/raw/covers/`) aren't in gi
 
 ```sh
 nohup .venv/bin/python build_index.py > build.log 2>&1 &     # ~40 min on 2 CPU cores, vs ~1 min on a laptop GPU
-nohup .venv/bin/python ingestion/download_covers.py > covers.log 2>&1 &   # optional, ~11 min, ~18 MB
+nohup .venv/bin/python ingestion/download_covers.py > covers.log 2>&1 &   # optional, ~35 min, ~54 MB
 ```
 
 Using `nohup` keeps them running if SSH drops. To save the 40 minutes, you can build on a laptop and copy the folder over instead: `scp -r gutenberg_faiss_test azureuser@<hostname>:cds-capstone/`. It has to be built with the same model the server uses. Without covers, the UI loads them from gutenberg.org.

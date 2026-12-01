@@ -13,7 +13,7 @@ flowchart TB
     subgraph preparation["Dataset preparation - only when rebuilding the dataset"]
         source["Gutenberg catalog, RDF summaries, and full texts"]
         ingest["ingestion/ingest.py<br/>Metadata + extracted text fields"]
-        books[("data/books/{id}.json<br/>1,000 books")]
+        books[("data/books/{id}.json<br/>3,307 books")]
         source --> ingest --> books
     end
 
@@ -73,7 +73,7 @@ Each book JSON in `data/books/` is expanded into up to **7 dense vector document
 ```text
 .
 ├── data/
-│   └── books/                     # 1,000 pre-ingested Project Gutenberg JSON records
+│   └── books/                     # 3,307 pre-ingested Project Gutenberg JSON records
 ├── embedding/
 │   ├── preprocess.py              # LoCC mapping and format_book() metadata formatter
 │   ├── extract_locc.py            # Optional: rebuilds lcc_outline.json (needs `pip install requests pdfplumber`)
@@ -127,7 +127,7 @@ Rank the complete shortlist before paging, and preserve that ordering across pag
 
 See [evaluation/README.md](../evaluation/README.md) for the starter query set, blank candidate-labeling worksheet, and step-by-step grading instructions.
 
-Start with 40–60 queries spanning subjects actually present in the corpus, including clear topical queries, ambiguous terms with disambiguating context, and queries with no useful answer in this 1,000-book subset. Pool candidate books from the compared systems, hide system identity/order, and assign book-level judgments: 0 = irrelevant, 1 = tangential, 2 = useful. Agree what counts as useful with the team; double-label a subset to catch disagreements.
+Start with 40–60 queries spanning subjects actually present in the corpus, including clear topical queries, ambiguous terms with disambiguating context, and queries with no useful answer in this 3,307-book subset. Pool candidate books from the compared systems, hide system identity/order, and assign book-level judgments: 0 = irrelevant, 1 = tangential, 2 = useful. Agree what counts as useful with the team; double-label a subset to catch disagreements.
 
 Compare the current baseline, contents-only enrichment, introduction-only enrichment, reranking alone, and the best enrichment plus reranking. Track candidate Recall@20 against the known judged relevant books (not exhaustive corpus recall), Precision@5, graded nDCG@10, and query latency. Also record how often a no-answer query displays any result. Do not inject known relevant books into the reranker's candidate list: retrieval misses must remain misses in the end-to-end evaluation.
 

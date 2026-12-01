@@ -40,7 +40,7 @@ def display_name(catalog_name: str) -> str:
     'Davy, Humphry, Sir, 1778-1829' -> 'Sir Humphry Davy (1778-1829)'.
     'Birkenhead, Frederick Edwin Smith, Earl of, 1872-1930' -> 'Frederick Edwin Smith, Earl of Birkenhead (1872-1930)'.
     'Thomas, Aquinas, Saint, 1225?-1274' -> 'Saint Thomas Aquinas (1225?-1274)'. No comma: unchanged.
-    Cases come from the 1,206 contributor names in the 1,000-book dataset (see tests/test_api.py)."""
+    Cases come from the 1,206 contributor names in the 1,000 English books (see tests/test_api.py)."""
     catalog_name = re.sub(r"[​-‏]", "", catalog_name)  # stray direction marks ('Wycliffe, John‏')
     # Commas inside parentheses aren't name parts: 'McCormick & Co. (Baltimore, Md.)' stays as it is.
     parts = [p.strip() for p in re.split(r",(?![^()]*\))", catalog_name) if p.strip()]
