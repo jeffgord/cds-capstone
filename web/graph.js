@@ -4,7 +4,7 @@
 
 const DATA = "graph-data/";
 const LCC_FILE = "lcc-itself-reference";
-const N_COLORS = 12; // the 12 biggest classes get a color token each, the rest share --class-other
+const N_COLORS = 8; // the 8 biggest classes get a color token each, the rest share --class-other (more is hard to tell apart)
 
 // Display names and a short note on where each method comes from and how it works. Keys are the model and
 // measure names in index.json.
@@ -77,7 +77,9 @@ const langName = (l) => state.index.languages?.[l] || l;
 // Colors show LCC; shapes show language (one shape per language, on by default when there's more than one).
 const shapesOn = () => params().shapes && state.langOrder.length > 1;
 // Short names for map labels: "Philosophy. Psychology. Religion" -> "Philosophy".
-const shortName = (c) => className(c).split(". ")[0].split(" and ")[0];
+// E and F get their own: cutting at the first ". " would leave "U.S".
+const SHORT_NAMES = { E: "U.S. History", F: "Local U.S., Latin America" };
+const shortName = (c) => SHORT_NAMES[c] || className(c).split(". ")[0].split(" and ")[0];
 const modelName = (m) => MODELS[m]?.[0] || m;
 // "MPNet, shared neighbors"; acronyms like CSLS keep their capitals
 const lowerFirst = (s) => (/^[A-Z][a-z]/.test(s) ? s[0].toLowerCase() + s.slice(1) : s);

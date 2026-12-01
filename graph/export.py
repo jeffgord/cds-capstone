@@ -29,6 +29,10 @@ K = 10
 SHOWN_MODELS = ("bge-m3", "mpnet-ml")
 LANGUAGES = {"en": "English", "de": "German", "fr": "French", "nl": "Dutch", "fi": "Finnish", "it": "Italian",
              "es": "Spanish", "pt": "Portuguese", "zh": "Chinese", "el": "Greek"}
+# LCC calls both E and F "History of the Americas"; on a map they need different names. E is America in
+# general and the United States as a whole, F is local U.S. history (states, regions, cities), Canada and
+# Latin America.
+CLASS_NAMES = {"E": "U.S. History", "F": "Local U.S. History, Canada, Latin America"}
 MEASURES = {"cosine": "Cosine", "shared neighbours": "Shared neighbors"}
 
 
@@ -111,7 +115,7 @@ def main() -> None:
                         "scores": scores.get(v["key"], {})})
         print("exported", v["key"])
     outline = B.load_lcc()
-    classes = {c: B._clean_label((outline.get(c) or {}).get("title") or c)
+    classes = {c: CLASS_NAMES.get(c) or B._clean_label((outline.get(c) or {}).get("title") or c)
                for c in sorted({c for m in labels.main for c in m})}
     index = {"books": book_list(records, labels), "classes": classes, "languages": LANGUAGES, "variants": listing,
              "random": results["similarity"]["random"]}  # the floor, for the leaderboard

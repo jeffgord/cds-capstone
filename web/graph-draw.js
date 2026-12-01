@@ -222,8 +222,9 @@ class GraphView {
     ctx.translate(-x, -y);
   }
 
-  // Names each class where its books cluster most densely, and only if at least 8 of them sit within a
-  // small radius there. A class scattered over the map gets no label rather than a misleading one.
+  // Names every class where its books cluster most densely (the spot with the most of its books within a
+  // small radius), so the grey classes are named too. A label that would overlap another moves below or
+  // further out; only when all four spots are taken is it left off.
   drawClassLabels(ctx, w, h, highlight) {
     const placed = [];
     ctx.font = "700 12px 'Open Sans', sans-serif";
@@ -231,14 +232,18 @@ class GraphView {
     ctx.textBaseline = "middle";
     for (const { text, x, y } of this.classSpots(w, h, highlight)) {
       const [mx, my] = this.t.apply([x, y]);
-      const cy = my - 14; // just above the cluster
       const half = ctx.measureText(text).width / 2 + 4;
-      if (mx < 0 || mx > w || cy < 0 || cy > h) continue;
+      if (mx < 0 || mx > w || my < 0 || my > h) continue;
       const cx = Math.min(Math.max(mx, half), w - half); // keep the whole label on the canvas
-      const box = [cx - half, cy - 9, 2 * half, 18];
-      if (placed.some((b) => overlaps(b, box))) continue;
-      placed.push(box);
-      label(ctx, text, cx, cy, css("--ink"), css("--page"));
+      // Just above the cluster; when another label is there, below it, then a step further out each way
+      for (const dy of [-14, 14, -32, 32]) {
+        const cy = my + dy;
+        const box = [cx - half, cy - 9, 2 * half, 18];
+        if (cy < 9 || cy > h - 9 || placed.some((b) => overlaps(b, box))) continue;
+        placed.push(box);
+        label(ctx, text, cx, cy, css("--ink"), css("--page"));
+        break;
+      }
     }
   }
 
@@ -256,13 +261,11 @@ class GraphView {
     const radius = Math.min(w, h) * 0.07;
     const list = [];
     for (const [c, ps] of Object.entries(groups).sort((a, b) => b[1].length - a[1].length)) {
-      if (ps.length < 8) continue;
       let best = [];
       for (const p of ps) {
         const near = ps.filter((q) => (q[0] - p[0]) ** 2 + (q[1] - p[1]) ** 2 < radius * radius);
         if (near.length > best.length) best = near;
       }
-      if (best.length < 8) continue;
       list.push({ text: this.opts.classLabel(c), x: best.reduce((t, p) => t + p[0], 0) / best.length,
                   y: best.reduce((t, p) => t + p[1], 0) / best.length });
     }
