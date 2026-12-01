@@ -417,8 +417,10 @@ button {
   color: var(--muted);
 }
 
-.meta span+span {
-  margin-left: var(--s3);
+/* "Português · Published 1915 · Added to Gutenberg 2008": the dot is CSS, so it isn't part of the data. */
+.meta span+span::before {
+  content: "·";
+  margin: 0 var(--s2);
 }
 
 .summary {

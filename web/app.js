@@ -19,15 +19,18 @@ const LANGUAGE_NAMES = {
   de: "Deutsch", en: "English", es: "Español", fr: "Français",
   it: "Italiano", nl: "Nederlands", pt: "Português", fi: "Suomi", el: "Ελληνικά", zh: "中文",
 };
-// On a multilingual server: two English examples swapped for Spanish and German ones, so the home page shows
-// that other languages work. Checked against the bge-m3 index on 2026-11-29: each is detected as its
-// language and returns an on-topic top 3 of different books. Recheck whenever the index changes.
+// On a multilingual server: one English example swapped for Spanish, plus German, Chinese and Greek ones, so
+// the home page shows that other languages and scripts work. Checked against the bge-m3 index (2026-11-29,
+// Chinese and Greek 2026-12-01): each is detected as its language and returns an on-topic top 3 of different
+// books. Recheck whenever the index changes.
 const MULTILINGUAL_EXAMPLES = [
   "peaceful diplomacy without military conflict",
   "daily life of pioneer settlers on the American frontier",
   "women fighting for the right to vote",
   "la vida de los indios de América",
   "geschichte der philosophie",
+  "道家思想",
+  "η φιλοσοφία του Σωκράτους",
 ];
 const ROLE_PHRASE = {
   Editor: "edited by", Translator: "translated by", Illustrator: "illustrated by",
