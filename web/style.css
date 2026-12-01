@@ -1084,10 +1084,16 @@ mark {
 }
 
 /* ---- book graph page ---- */
+/* The graph page is wider than the search page; its header matches it, so the wordmark lines up with the
+   page title instead of sitting further in. */
+.band-inner-wide,
+.graph-page {
+  max-width: 1320px;
+}
+
 .graph-page {
   flex: 1;
   width: 100%;
-  max-width: 1320px;
   margin: 0 auto;
   padding: var(--s5) var(--s4) var(--s6);
 }
