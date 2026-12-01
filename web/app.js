@@ -548,7 +548,7 @@ function countText() {
 
 // One chip per active filter, each with a × that removes just that filter.
 // The language menu always shows; the date range sits behind "More filters". A range that's set shows as a
-// chip like the class and bookshelf, so it stays visible with the panel closed.
+// chip like the class and bookshelf while the panel is closed; open, the histogram's own readout says it.
 function renderFilter() {
   if (state.moreOpen === null) state.moreOpen = Boolean(state.published);
   const more = h("button", {
@@ -558,7 +558,7 @@ function renderFilter() {
   const panel = state.moreOpen ? h("div", { class: "more-filters-panel", id: "more-filters" }, yearFilter()) : null;
   const menu = [languageMenu(), more].filter(Boolean);
   const active = [];
-  if (state.published) active.push(["Published", publishedText(state.published), { published: "" }]);
+  if (state.published && !state.moreOpen) active.push(["Published", publishedText(state.published), { published: "" }]);
   if (state.lcc) active.push(["Class", `${state.lccLabel || displayCode(state.lcc)} (${displayCode(state.lcc)})`, { lcc: "" }]);
   if (state.shelf) active.push(["Bookshelf", state.shelf, { shelf: "" }]);
   els.filter.hidden = !active.length && !menu.length;
