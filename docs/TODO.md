@@ -24,7 +24,8 @@ Open work on the search app. Reasons and history are in `decisions.md`.
 - [x] Full ingestion run: 3,473 books, 2,591 with a publication year (2026-11-30).
 - [x] Rebuild the bge-m3 index and redeploy (2026-12-01: 24,074 vectors, live with Chinese, Greek and publication years).
 - [x] Show the publication year in the app (cards and detail panel, labeled as an estimate in the panel).
-- [ ] Maybe: filter or sort by publication year.
+- [x] Filter by publication era (menu in the filter bar).
+- [ ] Maybe: sort by publication year.
 
 ## Index
 

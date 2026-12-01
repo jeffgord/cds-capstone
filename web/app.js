@@ -1,5 +1,5 @@
 // Gutenberg Semantic Search UI. Talks only to /api (contract in api/README.md).
-// The URL (?q=&lang=&book=) is the one source of truth for what's on screen: every action writes it,
+// The URL (?q=&lang=&published=&book=) is the one source of truth for what's on screen: every action writes it,
 // render() reads it, so back/forward and shared links always show the same thing.
 "use strict";
 
@@ -32,6 +32,12 @@ const MULTILINGUAL_EXAMPLES = [
   "道家思想",
   "η φιλοσοφία του Σωκράτους",
 ];
+// Publication eras for the "Published" menu, as the URL writes them (published=1850-1899). Books are mostly
+// 1850-1924; the later eras are small (about 120 and 25 books).
+const ERAS = [
+  ["-1799", "Before 1800"], ["1800-1849", "1800–1849"], ["1850-1899", "1850–1899"],
+  ["1900-1924", "1900–1924"], ["1925-1974", "1925–1974"], ["1975-", "1975 and later"],
+];
 const ROLE_PHRASE = {
   Editor: "edited by", Translator: "translated by", Illustrator: "illustrated by",
   Compiler: "compiled by", "Author of introduction, etc.": "introduction by",
@@ -47,7 +53,7 @@ const els = {
 // `lang` is the language picked in the menu (the URL's lang=, "" = none picked); `language` is the one the API
 // used (null = all) and `detected` the one it detected in the query.
 const state = {
-  query: "", shelf: "", lcc: "", lang: "", lccLabel: "", language: null, detected: null,
+  query: "", shelf: "", lcc: "", lang: "", published: "", lccLabel: "", language: null, detected: null,
   results: [], hasMore: false, health: null, searchToken: 0, bookToken: 0,
 };
 
@@ -170,7 +176,7 @@ function loccPills(locc) {
 // time: picking a class clears the bookshelf and the other way round.
 function setFilters(changes) {
   const only = changes.lcc ? { shelf: "" } : changes.shelf ? { lcc: "" } : {};
-  writeUrl({ q: state.query, shelf: state.shelf, lcc: state.lcc, lang: state.lang, book: null, ...changes, ...only });
+  writeUrl({ q: state.query, shelf: state.shelf, lcc: state.lcc, lang: state.lang, published: state.published, book: null, ...changes, ...only });
   render();
   window.scrollTo({ top: 0 });
 }
@@ -182,13 +188,15 @@ function readUrl() {
   return {
     q: (p.get("q") || "").trim(), shelf: (p.get("shelf") || "").trim(), lcc: (p.get("lcc") || "").trim().toUpperCase(),
     lang: (p.get("lang") || "").trim().toLowerCase(), book: Number.isFinite(book) ? book : null,
+    published: ERAS.some(([v]) => v === p.get("published")) ? p.get("published") : "",
   };
 }
 
-function writeUrl({ q, shelf, lcc, lang, book }, push = true) {
+function writeUrl({ q, shelf, lcc, lang, published, book }, push = true) {
   const p = new URLSearchParams();
   if (q) p.set("q", q);
   if (lang) p.set("lang", lang);
+  if (published) p.set("published", published);
   if (shelf) p.set("shelf", shelf);
   if (lcc) p.set("lcc", lcc);
   if (book) p.set("book", String(book));
@@ -536,12 +544,12 @@ function countText() {
 
 // One chip per active filter, each with a × that removes just that filter.
 function renderFilter() {
-  const menu = languageMenu();
+  const menu = [languageMenu(), eraMenu()].filter(Boolean);
   const active = [];
   if (state.lcc) active.push(["Class", `${state.lccLabel || displayCode(state.lcc)} (${displayCode(state.lcc)})`, { lcc: "" }]);
   if (state.shelf) active.push(["Bookshelf", state.shelf, { shelf: "" }]);
-  els.filter.hidden = !active.length && !menu;
-  els.filter.replaceChildren(...(menu ? [menu] : []), ...active.map(([kind, text, clear]) => h("span", { class: "filter-item" },
+  els.filter.hidden = !active.length && !menu.length;
+  els.filter.replaceChildren(...menu, ...active.map(([kind, text, clear]) => h("span", { class: "filter-item" },
     h("span", { class: "filter-label" }, `${kind}:`),
     h("span", { class: "chip chip-active" }, text,
       h("button", {
@@ -567,6 +575,17 @@ function languageMenu() {
   return h("span", { class: "filter-item lang-field" }, h("label", { class: "filter-label", for: "lang-select" }, "Language:"), select);
 }
 
+// "Published: 1850–1899". Books without an estimated year can't be placed, so a period hides them, and the
+// menu says so while one is picked.
+function eraMenu() {
+  const select = h("select", { id: "era-select", onchange: (e) => setFilters({ published: e.target.value }) },
+    h("option", { value: "", selected: !state.published }, "Any time"),
+    ERAS.map(([value, label]) => h("option", { value, selected: state.published === value }, label)));
+  return h("span", { class: "filter-item lang-field" },
+    h("label", { class: "filter-label", for: "era-select" }, "Published:"), select,
+    state.published ? h("span", { class: "filter-label" }, "only books with a known year") : null);
+}
+
 function renderResults() {
   els.section.hidden = false;
   renderFilter();
@@ -579,20 +598,26 @@ function renderResults() {
 function filterParams() {
   return {
     ...(state.query && { q: state.query }), ...(state.lang && { lang: state.lang }),
+    ...(state.published && { published: state.published }),
     ...(state.shelf && { shelf: state.shelf }), ...(state.lcc && { lcc: state.lcc }),
   };
 }
 
 function searchParams(offset) {
-  return new URLSearchParams({ ...filterParams(), k: PAGE_SIZE, offset });
+  const { published, ...rest } = filterParams();
+  const [from, to] = (published || "-").split("-");
+  return new URLSearchParams({
+    ...rest, ...(from && { published_from: from }), ...(to && { published_to: to }), k: PAGE_SIZE, offset,
+  });
 }
 
-async function runSearch(q, shelf, lcc, lang) {
+async function runSearch(q, shelf, lcc, lang, published) {
   const token = ++state.searchToken;
   state.query = q;
   state.shelf = shelf;
   state.lcc = lcc;
   state.lang = lang;
+  state.published = published;
   els.q.value = q;
   els.guide.hidden = true;
   els.results.setAttribute("aria-busy", "true");
@@ -647,6 +672,7 @@ function showHome() {
   state.shelf = "";
   state.lcc = "";
   state.lang = "";
+  state.published = "";
   state.results = [];
   els.q.value = "";
   els.guide.hidden = false;
@@ -748,13 +774,13 @@ function hideBook() {
 }
 
 function openBook(id) {
-  writeUrl({ q: state.query, shelf: state.shelf, lcc: state.lcc, lang: state.lang, book: id });
+  writeUrl({ q: state.query, shelf: state.shelf, lcc: state.lcc, lang: state.lang, published: state.published, book: id });
   render();
 }
 
 function closeBook() {
-  const { q, shelf, lcc, lang, book } = readUrl();
-  writeUrl({ q, shelf, lcc, lang, book: null });
+  const { q, shelf, lcc, lang, published, book } = readUrl();
+  writeUrl({ q, shelf, lcc, lang, published, book: null });
   render();
   // Return focus to the title that opened the panel, so keyboard users don't lose their place.
   const link = els.results.querySelector(`[data-id="${CSS.escape(String(book))}"] .result-title a`);
@@ -764,11 +790,12 @@ function closeBook() {
 // ---------- render from URL ----------
 let lastBook = null;
 async function render() {
-  const { q, shelf, lcc, lang, book } = readUrl();
-  if (!q && !shelf && !lcc) showHome();
-  else if (q !== state.query || shelf !== state.shelf || lcc !== state.lcc || lang !== state.lang || !state.results.length) {
+  const { q, shelf, lcc, lang, published, book } = readUrl();
+  if (!q && !shelf && !lcc && !published) showHome();
+  else if (q !== state.query || shelf !== state.shelf || lcc !== state.lcc || lang !== state.lang
+    || published !== state.published || !state.results.length) {
     // Browsing by filter needs no model, so it doesn't wait for the search model to load.
-    if (!q || (state.health && state.health.ready)) await runSearch(q, shelf, lcc, lang);
+    if (!q || (state.health && state.health.ready)) await runSearch(q, shelf, lcc, lang, published);
     else { els.q.value = q; els.guide.hidden = true; }
   }
   if (book && book !== lastBook) showBook(book);
@@ -781,8 +808,8 @@ function submit(q) {
   if (!q) { els.q.focus(); return; }
   saveRecent(q);
   hideRecent();
-  const { shelf, lcc } = readUrl();
-  writeUrl({ q, shelf, lcc, book: null });  // a new search keeps the active filters, but detects the language again
+  const { shelf, lcc, published } = readUrl();
+  writeUrl({ q, shelf, lcc, published, book: null });  // a new search keeps the active filters, but detects the language again
   state.query = ""; // force a fresh search even when the query is unchanged
   render();
 }

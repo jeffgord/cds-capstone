@@ -86,19 +86,24 @@ def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, 
         }
 
     @app.get("/api/search")
-    def search(q: str = "", shelf: str = "", lcc: str = "", lang: str = "", k: int = Query(10, ge=1),
-               offset: int = Query(0, ge=0)):
+    def search(q: str = "", shelf: str = "", lcc: str = "", lang: str = "", published_from: int | None = None,
+               published_to: int | None = None, k: int = Query(10, ge=1), offset: int = Query(0, ge=0)):
         """Semantic search, optionally only among books on one Gutenberg bookshelf and/or in one Library
         of Congress main class (a letter, e.g. "J"). With a filter and no query, it lists the matching
         books by title (no scores), for browsing.
 
         `lang` limits results to one language ("es"), or "all". Without it, a multilingual server limits
-        a search to the query's detected language; browsing (no query) shows all languages."""
+        a search to the query's detected language; browsing (no query) shows all languages.
+
+        `published_from` / `published_to` (years, inclusive, either may be left out) keep only books whose
+        estimated publication year is in that range, so books without a year drop out. They also work on
+        their own, without a query or other filter, for browsing a period."""
         query = " ".join(q.split())
         shelf = shelf.strip()
         lcc = lcc.strip().upper()
         lang = lang.strip().lower()
-        if not query and not shelf and not lcc:
+        dated = published_from is not None or published_to is not None
+        if not query and not shelf and not lcc and not dated:
             raise HTTPException(400, "Empty query")
         if lang and lang != "all" and lang not in L.LANGUAGES:
             raise HTTPException(400, f"Unknown language: {lang}")
@@ -107,15 +112,20 @@ def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, 
         k = min(k, MAX_K)
         started = time.perf_counter()
 
+        def in_years(year) -> bool:
+            return year is not None and (published_from is None or year >= published_from) \
+                and (published_to is None or year <= published_to)
+
         def on_filter(gid: int) -> bool:
             record = books.get(gid)
             return record is not None \
                 and (not language or record.get("language") == language) \
+                and (not dated or in_years(record.get("published_year"))) \
                 and (not shelf or shelf in (record.get("subjects") or [])) \
                 and B.locc_matches(record.get("locc") or [], lcc)
 
         if not query:
-            return browse(shelf, lcc, language, on_filter, k, offset, started)
+            return browse(shelf, lcc, language, published_from, published_to, on_filter, k, offset, started)
         if slot.searcher is None:
             raise HTTPException(503, slot.error or "The search model is still loading")
         want = offset + k + 1  # one extra book tells us whether there's a next page
@@ -139,6 +149,8 @@ def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, 
         return {
             "query": query,
             "language": language,
+            "published_from": published_from,
+            "published_to": published_to,
             "detected_language": detected,
             "shelf": shelf or None,
             "lcc": lcc or None,
@@ -151,13 +163,16 @@ def create_app(searcher: Searcher | None = None, books_dir: Path = B.BOOKS_DIR, 
             "results": results,
         }
 
-    def browse(shelf: str, lcc: str, language: str | None, on_filter, k: int, offset: int, started: float) -> dict:
+    def browse(shelf: str, lcc: str, language: str | None, published_from: int | None, published_to: int | None,
+               on_filter, k: int, offset: int, started: float) -> dict:
         """All books matching the filters, by title. There's no query, so there are no scores."""
         ids = sorted((gid for gid in books if on_filter(gid)), key=lambda gid: (books[gid].get("title") or "").lower())
         page = ids[offset:offset + k]
         return {
             "query": "",
             "language": language,
+            "published_from": published_from,
+            "published_to": published_to,
             "detected_language": None,
             "shelf": shelf or None,
             "lcc": lcc or None,

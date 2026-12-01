@@ -374,3 +374,19 @@ def test_feedback_on_an_unknown_book_is_404(feedback_client):
     client, path = feedback_client
     assert client.post("/api/feedback", json={"query": "q", "gutenberg_id": 999999999, "vote": "up"}).status_code == 404
     assert not path.exists()
+
+
+def test_filter_by_publication_years():
+    c = TestClient(create_app(searcher=FakeSearcher(n_books=len(IDS))))
+    body = c.get("/api/search", params={"q": "x", "published_from": 1850, "published_to": 1899, "k": 50}).json()
+    assert body["published_from"] == 1850 and body["published_to"] == 1899 and body["results"]
+    assert all(1850 <= r["book"]["published_year"] <= 1899 for r in body["results"])
+    open_ended = c.get("/api/search", params={"q": "x", "published_to": 1799, "k": 50}).json()["results"]
+    assert open_ended and all(r["book"]["published_year"] <= 1799 for r in open_ended)
+
+
+def test_browse_a_period_without_a_query():
+    c = TestClient(create_app(load_in_background=False))  # browsing needs no model
+    body = c.get("/api/search", params={"published_from": 1975, "k": 5}).json()
+    assert body["total"] == sum(1 for g in IDS if (BOOKS[g].get("published_year") or 0) >= 1975)
+    assert all(r["book"]["published_year"] >= 1975 for r in body["results"])
