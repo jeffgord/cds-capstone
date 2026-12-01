@@ -5,7 +5,7 @@ A graph of all 3,473 books, in ten languages, where each book links to the books
 ```sh
 python graph/features.py      # book vectors from 2 multilingual models (~20 min first time for 3,473 books), cached in graph/cache/
 python graph/experiments.py   # scores every variant, writes graph/results.md (~10 min)
-python graph/export.py        # t-SNE layouts + neighbour lists for web/graph.html, in web/graph-data/ (<1 min)
+python graph/export.py        # t-SNE layouts + neighbour lists for web/graph.html, in web/graph-data/ (~3 min)
 ```
 
 ## What's compared
@@ -44,3 +44,23 @@ These are exploratory. LCC is one librarian's view of a book, not ground truth f
 - **How the graph is built matters less than the similarity.** A global threshold gives the cleanest links (69% same class) and the best communities (NMI .410), but leaves 17% of books with no links. kNN keeps every book connected.
 - **The graph carries information beyond the vectors.** GraphSAGE reaches macro-F1 .460 against .382 for the same network with no graph. LDA learned from LCC lifts p10_class to .616 but drops the subclass score to .196 and pulls same-language down to 26%, so it learns the main classes and blurs everything finer.
 - **Earlier English-only run** (1,000 English books, four English models; [results-english.md](results-english.md)): `mpnet` with shared neighbours was closest (.578), and the search index's `bge-base` with cosine (.509) barely beat TF-IDF (.500).
+
+## The map's layout
+
+The scores above come from the network itself (each book's 10 most similar books, in the model's 1,024 dimensions). The map in `web/graph.html` is a 2D picture of it, and no 2D picture keeps everything, so the layout was chosen by measuring what each method keeps. On `bge-m3` with cosine, 3 runs each (Spearman correlations between the model's own distances and the map's):
+
+| Layout | Neighbours kept | Random pairs | Class links | Class energy distance |
+|---|---|---|---|---|
+| PCA | 3% | .47 | .53 | .38 |
+| t-SNE, random start | 38% | .46 | .82 | .56 |
+| **t-SNE, PCA start (used)** | **38%** | .47 | **.84** | .59 |
+| UMAP | 26% | .47 | .79 | .60 |
+| PaCMAP | 21% | .46 | .80 | .61 |
+
+- **Neighbours kept:** of each book's 10 nearest books in the model, the share also among its 10 nearest on the map.
+- **Random pairs:** whether far apart in the model means far apart on the map, on 50,000 random pairs. Every method lands near .46, even PCA, so this is a limit of squeezing the data into 2D, not of one method: distances between far-apart books on the map shouldn't be read literally.
+- **Class links:** for each pair of LCC classes, how often one's books are among the other's 10 nearest, against chance; compared between the model and the map. It leans a little toward t-SNE, since it's built from nearest neighbours.
+- **Class energy distance:** how far apart two classes' whole spreads of books are. It doesn't average a class into one point, which misleads for spread-out classes like D (history).
+
+t-SNE with a PCA start keeps the most neighbours and class links, is within run-to-run noise of the best on energy distance (PaCMAP's three runs ranged .59 to .64), and gives the same map on every run. UMAP and PaCMAP place classes about as well but keep far fewer of each book's neighbours, which is what the map is for.
+

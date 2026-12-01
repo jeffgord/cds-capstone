@@ -105,3 +105,9 @@ This file records the main design decisions behind the API and UI: what, why, an
 - **What:** a small bar chart of books per decade with two range thumbs under it, in the filter bar. The counts follow the language, bookshelf and class filters (`/api/published-years`).
 - **Why:** the books are very unevenly spread (84% of dated books fall between 1850 and 1949), and a menu of eras hides that. The bars show where the books are before you pick, so nobody picks a period with 20 books by surprise, and any range is possible, not only the fixed eras.
 - **Gave up:** the one-click simplicity of the menu, and some precision at the edges: the earliest and latest 1% of dated books are folded into the first and last bars, so the busy 1850-1950 part gets the width. Books without a year still drop out while a range is set; the filter says how many.
+
+**The book graph's map is t-SNE started from PCA, chosen by measurement.** (2026-12-01)
+- **What:** the 2D layout on the graph page is t-SNE with a PCA start, instead of t-SNE from random positions. UMAP and PaCMAP were compared too.
+- **Why:** each layout was scored on what it keeps from the model's own distances: each book's 10 nearest neighbours, distances between random pairs, and distances between LCC classes measured two ways that don't average a class into one point (how often the classes link, and energy distance). The PCA start kept as many neighbours as before (38%) and placed classes slightly better (class links .84 vs .82), and it gives the same map on every run. UMAP and PaCMAP kept far fewer neighbours (26% and 21%) for at most a small gain on class distances. Numbers in `graph/README.md`.
+- **Gave up:** the slightly better class spacing of PaCMAP on one of the two class measures. No layout keeps distances between far-apart books (all about .46), so the page should not suggest that cluster distances are exact.
+

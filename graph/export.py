@@ -40,12 +40,26 @@ def slug(name: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
+def pca_start(sim: np.ndarray) -> np.ndarray:
+    """Starting positions for t-SNE: the 2 main directions of the similarity matrix (PCA done on the
+    similarities, which for cosine equals PCA of the vectors), shrunk the way t-SNE's own PCA start is."""
+    centred = sim - sim.mean(0) - sim.mean(1)[:, None] + sim.mean()
+    vals, vecs = np.linalg.eigh(centred)
+    xy = vecs[:, -2:][:, ::-1] * np.sqrt(np.clip(vals[-2:][::-1], 0, None))
+    return xy / xy[:, 0].std().clip(1e-12) * 1e-4
+
+
 def layout(sim: np.ndarray) -> list[list[int]]:
     """t-SNE on 'how far apart' (the top similarity minus each similarity), scaled to 0..1000. Scaled by
-    the 1st to 99th percentile so a few far-off books don't squeeze everything else into the middle."""
+    the 1st to 99th percentile so a few far-off books don't squeeze everything else into the middle.
+
+    It starts from PCA rather than random positions: on 3 runs (bge-m3, cosine) that kept the same share of
+    each book's true neighbours (38%), placed classes slightly more faithfully (class links .84 vs .82,
+    energy distance .59 vs .56), and gives the same map on every run. UMAP and PaCMAP kept fewer
+    neighbours (26% and 21%); see graph/README.md."""
     d = sim.max() - sim
     np.fill_diagonal(d, 0)
-    xy = TSNE(2, metric="precomputed", init="random", perplexity=30, random_state=0).fit_transform(d)
+    xy = TSNE(2, metric="precomputed", init=pca_start(sim), perplexity=30, random_state=0).fit_transform(d)
     lo, hi = np.percentile(xy, 1, axis=0), np.percentile(xy, 99, axis=0)
     xy = ((xy - lo) / (hi - lo).clip(1e-9)).clip(-0.02, 1.02)
     return np.round(xy * 1000).astype(int).tolist()
