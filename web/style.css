@@ -1000,6 +1000,13 @@ mark {
   margin-left: var(--s2);
 }
 
+/* How to read the estimated publication year, right under the facts table. */
+.panel .facts-note {
+  margin: calc(-1 * var(--s2)) 0 var(--s3);
+  font-size: 12px;
+  color: var(--muted);
+}
+
 .panel p {
   margin: 0 0 var(--s2);
   font-size: 14px;

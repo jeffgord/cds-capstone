@@ -236,6 +236,14 @@ def test_filter_by_lcc_class_and_shelf():
     assert 0 < both["total"] <= body["total"] and all(shelf in r["book"]["subjects"] for r in both["results"])
 
 
+def test_card_has_the_estimated_publication_year():
+    with_year = next(r for r in BOOKS.values() if r.get("published_year"))
+    card = B.card(with_year, LCC)
+    assert card["published_year"] == with_year["published_year"]
+    assert card["published_year_source"] in ("summary", "title_page")
+    assert B.card({"gutenberg_id": 1}, LCC)["published_year"] is None
+
+
 def test_card_classes_use_main_class_names():
     rec = {"gutenberg_id": 1, "locc": ["JX", "JZ", "D501"]}
     assert [c["label"] for c in B.card(rec, LCC)["classes"]] == ["Political Science", "World History and History of Europe"]

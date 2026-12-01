@@ -57,7 +57,7 @@ The server starts in about a second and loads the model in the background. Until
     "book": {
       "title": "...", "subtitle": null, "language": "en",
       "authors": [{"name": "Sylvain, Adrien, 1826-1914", "display": "Adrien Sylvain (1826-1914)", "role": "Author"}],
-      "added_year": 2009, "description": "...", "subjects": ["..."], "topic_subjects": ["..."],
+      "added_year": 2009, "published_year": 1887, "published_year_source": "title_page", "description": "...", "subjects": ["..."], "topic_subjects": ["..."],
       "locc": [{"code": "BV", "label": "Practical Theology"}],
       "url": "https://www.gutenberg.org/ebooks/12345",
       "cover_url": "/covers/12345.jpg"
@@ -73,6 +73,7 @@ The server starts in about a second and loads the model in the background. Until
 | `passage_index` | Which entry of the book's `passages` matched, if the chunk was one. |
 | `snippet` | Text to quote in "Why this book". It's the book's own text, never the embedded string with its "Title: ... \| Excerpt:" header. |
 | `added_year` | Year of the Gutenberg release (`issued`), not the original publication. |
+| `published_year` | Estimated publication year, or `null` (about 25% of books). Exact about 85% of the time on a hand-checked sample; for translations and reprints it's often that edition's year. `published_year_source` says where it came from: `"summary"` (Gutenberg's summary states it) or `"title_page"`. |
 | `description` | Gutenberg's auto-generated summary, or `null` (16 books have none). |
 | `locc` | One trail per call number, from the main class down to the narrowest range that contains it, e.g. `D501` gives `D` World History, `D1-2027` History (General), `D501-680` World War I. Labels come from `embedding/lcc_hierarchy.json`. |
 | `classes` | The Library of Congress main classes of the book's call numbers, e.g. `{"code": "J", "label": "Political Science"}`, from `embedding/lcc_hierarchy.json`. Used for the result chips and the `lcc` filter. |

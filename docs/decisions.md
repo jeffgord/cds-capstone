@@ -52,7 +52,7 @@ This file records the main design decisions behind the API and UI: what, why, an
   - `issued` is the Gutenberg release date, not the publication date.
   - The `description` field is Gutenberg's machine-generated summary. 59 of 1,000 hedge with "likely written in...", and 16 are empty.
   - A metadata librarian will catch either mislabel.
-- **Gave up:** a "published" year on cards. The author's life dates now carry the age of the book.
+- **Gave up:** a "published" year on cards. The author's life dates now carry the age of the book. (Since 2026-11-30 cards do show an estimated "Published" year; see "Publication year is guessed during ingestion".)
 
 **Author names are shown in reading order.**
 - **Why:** Catalog form ("Sylvain, Adrien, 1826-1914") is hard to scan. `display_name()` handles all 1,206 contributor names in the dataset, including Sir, peers, saints, post-nominals and open dates. Cases are pinned in `tests/test_api.py`.
@@ -94,3 +94,4 @@ This file records the main design decisions behind the API and UI: what, why, an
 - **What:** `ingest.py` adds `published_year` and `published_year_source` to each book, from the summary and the title page, checked against the author's dates. Our mentor asked for publication dates, and Gutenberg's `issued` is only when a book was added to Gutenberg.
 - **Why offline:** the full text is already downloaded at that point, so it costs nothing extra. Open Library and Wikidata (which a teammate's exploratory `ingestion/publication_years.py` also used) would add about 80 minutes of API calls per run and make the dataset depend on those services, and Open Library's years are often modern reprints. Searching the whole text was ruled out: a history book mentions hundreds of years, nearly all of them what it's about.
 - **Gave up:** a second source to confirm each year, and coverage: about 77% of books get a year, exact about 85% of the time (within a year about 92%), on ~100 books checked by hand. A book with no clear title page gets no year rather than a guess from its prose.
+- **UI:** cards show a plain "Published 1887" when there's a year; the detail panel adds where it came from ("from the title page") and a one-line note that it's an estimate, often the edition's year for translations and reprints. Keeping the caveat in the panel keeps cards short.

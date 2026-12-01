@@ -261,6 +261,9 @@ def card(record: dict, outline: dict, covers_dir: Path = COVERS_DIR) -> dict:
         ],
         # `issued` is the Gutenberg release date, not the original publication date.
         "added_year": int(issued[:4]) if issued[:4].isdigit() else None,
+        # Estimated during ingestion from the summary or the title page; null for about a quarter of books.
+        "published_year": record.get("published_year"),
+        "published_year_source": record.get("published_year_source"),  # "summary", "title_page" or null
         # Gutenberg's summaries are auto-generated; the UI labels them that way.
         "description": (record.get("description") or "").strip() or None,
         "subjects": record.get("subjects") or [],

@@ -23,7 +23,8 @@ Open work on the search app. Reasons and history are in `decisions.md`.
 - [ ] Chinese and Greek in language detection (`api/language.py`), the UI menu (中文, Ελληνικά) and `tests/test_language.py`.
 - [x] Full ingestion run: 3,473 books, 2,591 with a publication year (2026-11-30).
 - [ ] Rebuild the bge-m3 index and redeploy.
-- [ ] Show the publication year in the app.
+- [x] Show the publication year in the app (cards and detail panel, labeled as an estimate in the panel).
+- [ ] Maybe: filter or sort by publication year.
 
 ## Index
 
