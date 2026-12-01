@@ -661,7 +661,7 @@ function yearHistogram({ decades, unknown }) {
   paint();
   const chart = h("span", { class: "year-chart" }, h("span", { class: "year-bars", "aria-hidden": "true" }, bars), lo, hi);
   const note = state.published && unknown
-    ? h("span", { class: "filter-label" }, `${unknown.toLocaleString()} with no year hidden`)
+    ? h("span", { class: "filter-label" }, `${unknown.toLocaleString()} with no publication year hidden`)
     : null;
   return [chart, readout, note].filter(Boolean);  // append() would print a null as "null"
 }
