@@ -275,10 +275,7 @@ async function checkHealth() {
     setStatus(API_DOWN());
     return false;
   }
-  if (state.health.ready) {
-    $("tagline").textContent = `Search ${state.health.n_books.toLocaleString()} nonfiction books by what they're about`;
-    return true;
-  }
+  if (state.health.ready) return true;
   if (state.health.loading) {
     setStatus(statusBox("Loading the search model. This takes a few seconds the first time."));
     setTimeout(() => { checkHealth().then((ok) => ok && render()); }, 1500);
