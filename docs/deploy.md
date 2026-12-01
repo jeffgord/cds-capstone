@@ -2,7 +2,7 @@
 
 How to put the API and UI on one small Linux VM with HTTPS. The steps use Azure, but any Ubuntu VM works: skip the `az` commands and open ports 80 and 443 in your provider's firewall instead.
 
-There are two versions of the app. **English** searches the 1,000 English books with `BAAI/bge-base-en-v1.5` (index `gutenberg_faiss_test/`). **Multilingual** searches all 3,307 books in eight languages with `BAAI/bge-m3` (index `gutenberg_faiss_multilingual/`), detects the query's language and adds a language menu. The steps below cover both; where they differ, it says so. If the VM already runs the English version, see [Switching an English deployment to multilingual](#switching-an-english-deployment-to-multilingual).
+There are two versions of the app. **English** searches the 1,000 English books with `BAAI/bge-base-en-v1.5` (index `gutenberg_faiss_test/`). **Multilingual** searches all 3,473 books in ten languages with `BAAI/bge-m3` (index `gutenberg_faiss_multilingual/`), detects the query's language and adds a language menu. The steps below cover both; where they differ, it says so. If the VM already runs the English version, see [Switching an English deployment to multilingual](#switching-an-english-deployment-to-multilingual).
 
 The setup is one process and one proxy:
 
@@ -71,7 +71,7 @@ The index (`gutenberg_faiss_test/`) and covers (`data/raw/covers/`) aren't in gi
 
 ```sh
 nohup .venv/bin/python build_index.py > build.log 2>&1 &     # ~40 min on 2 CPU cores, vs ~1 min on a laptop GPU
-nohup .venv/bin/python ingestion/download_covers.py > covers.log 2>&1 &   # optional, ~35 min, ~54 MB
+nohup .venv/bin/python ingestion/download_covers.py > covers.log 2>&1 &   # optional, ~35 min, ~56 MB
 ```
 
 Using `nohup` keeps them running if SSH drops. To save the 40 minutes, you can build on a laptop and copy the folder over instead: `scp -r gutenberg_faiss_test azureuser@<hostname>:cds-capstone/`. It has to be built with the same model the server uses. Without covers, the UI loads them from gutenberg.org.

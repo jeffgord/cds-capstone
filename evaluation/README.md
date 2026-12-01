@@ -1,6 +1,6 @@
 # Building the evaluation set
 
-The evaluation set pairs realistic search requests with human judgments of which books are useful for each request. It measures book discovery in the committed 3,307-book collection. The existing API tests check software behavior; they do not measure relevance.
+The evaluation set pairs realistic search requests with human judgments of which books are useful for each request. It measures book discovery in the committed 3,473-book collection. The existing API tests check software behavior; they do not measure relevance.
 
 ## Start here
 
