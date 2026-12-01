@@ -5,7 +5,7 @@
 - GNNs (GCN, GraphSAGE, GAT) and an MLP with no graph: predict each held-out book's class. If a GNN
   beats the MLP, the graph's links carry information the book's own vector doesn't.
 
-Small dense PyTorch versions: 3,307 nodes fit in memory, so no graph library is needed.
+Small dense PyTorch versions: 3,473 nodes fit in memory, so no graph library is needed.
 """
 import numpy as np
 import torch

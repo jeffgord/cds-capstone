@@ -1,16 +1,30 @@
 // Drawing for the book graph page, on D3 (web/vendor/). GraphView is the big map, drawn on a canvas
-// (3,307 dots stay fast), with d3-zoom for zoom, pan and pinch, animated moves between layouts, class labels
+// (3,473 dots stay fast), with d3-zoom for zoom, pan and pinch, animated moves between layouts, class labels
 // on clusters, language shapes, and a labelled focus mode. It doesn't know about the page; graph.js feeds it
 // positions, neighbor lists, colors and shapes.
 
 const TAU = 2 * Math.PI;
 const MORPH_MS = 900;
 const REDUCED_MOTION = matchMedia("(prefers-reduced-motion: reduce)").matches;
+// Two shapes D3 doesn't have, in its symbol-type format: draw(context, area), centered on 0,0. (A hexagon
+// was tried first: at map size it reads as a circle.)
+const symbolBar = { // a wide, flat bar, 2.5 times as wide as it is tall
+  draw(ctx, area) {
+    const hh = Math.sqrt(area / 10); // a bar of 5hh by 2hh has area 10hh^2
+    ctx.rect(-2.5 * hh, -hh, 5 * hh, 2 * hh);
+  },
+};
+const symbolHourglass = { // two triangles meeting at their tips
+  draw(ctx, area) {
+    const h = Math.sqrt(area / 2); // two triangles of base 2h and height h make 2h^2, the same area as the others
+    ctx.moveTo(-h, -h); ctx.lineTo(h, -h); ctx.lineTo(-h, h); ctx.lineTo(h, h); ctx.closePath();
+  },
+};
 // Shapes for a second category (language), when the page turns them on.
 const SHAPES = [d3.symbolCircle, d3.symbolSquare, d3.symbolTriangle, d3.symbolDiamond, d3.symbolCross,
-  d3.symbolStar, d3.symbolWye, "triangle-down"];
+  d3.symbolStar, d3.symbolWye, "triangle-down", symbolBar, symbolHourglass];
 const SHAPE_R = 3.6; // with shapes on, dots grow to at least this radius on a full-width map (scaled down on
-// narrower ones, where 3,307 bigger marks would cover the whole map), so the shapes stay tellable apart
+// narrower ones, where 3,473 bigger marks would cover the whole map), so the shapes stay tellable apart
 
 // SVG path for shape s at a given area, centered on 0,0 (also used by the page's legend).
 function shapePath(s, area) {
@@ -25,7 +39,7 @@ function css(name) {
 
 class GraphView {
   // opts: colorOf(i), shapeOf(i) (index into SHAPES, or -1 for plain dots), classOf(i), titleOf(i), classLabel(code), matches(i) -> bool (search),
-  //       onHover(i, event), onSelect(i), linkedState() -> {hover, selected, highlight}
+  //       langOf(i), onHover(i, event), onSelect(i), linkedState() -> {hover, selected, highlight, lang}
   constructor(canvas, opts) {
     this.canvas = canvas;
     this.opts = opts;
@@ -148,10 +162,11 @@ class GraphView {
     ctx.clearRect(0, 0, w, h);
     const n = this.pos.length / 2;
     const pts = Array.from({ length: n }, (_, i) => this.toScreen(i, w, h));
-    const { hover, selected, highlight } = this.opts.linkedState();
+    const { hover, selected, highlight, lang } = this.opts.linkedState();
     const focus = selected >= 0 ? selected : hover;
     const near = new Set(focus >= 0 ? [focus, ...this.nb[focus]] : []);
-    const lit = (i) => (!highlight || this.opts.classOf(i) === highlight) && this.opts.matches(i);
+    const lit = (i) => (!highlight || this.opts.classOf(i) === highlight) && (!lang || this.opts.langOf(i) === lang)
+      && this.opts.matches(i);
     const dimmed = (i) => (selected >= 0 ? !near.has(i) : !lit(i));
 
     // Faint links to each book's 3 closest, so clusters read as connected without a hairball.
@@ -188,7 +203,7 @@ class GraphView {
   }
 
   // Fills (and, with stroke, outlines) book i at x, y: its shape when shapes are on, else a circle. A shape
-  // is built once per size and moved into place, since making 3,307 new paths per redraw is slow.
+  // is built once per size and moved into place, since making 3,473 new paths per redraw is slow.
   mark(ctx, [x, y], r, i, stroke = false) {
     const s = this.opts.shapeOf(i);
     if (s <= 0) {
@@ -228,7 +243,7 @@ class GraphView {
   }
 
   // Each class's densest spot, in unzoomed coordinates, biggest class first. Finding it compares every book
-  // with every book of its class (millions of distances for 3,307 books), so it's cached per layout, canvas
+  // with every book of its class (millions of distances for 3,473 books), so it's cached per layout, canvas
   // size and highlight; zooming and panning only move the cached spots.
   classSpots(w, h, highlight) {
     const key = `${this.layoutId}|${w}x${h}|${highlight}`;

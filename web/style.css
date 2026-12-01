@@ -1357,10 +1357,26 @@ mark {
   display: none;
 }
 
-.graph-lang-key li {
+.graph-lang-item {
   display: inline-flex;
   align-items: center;
   gap: 4px;
+  padding: 1px 4px;
+  font: inherit;
+  color: inherit;
+  border: 1px solid transparent;
+  border-radius: var(--radius-input);
+  background: none;
+  cursor: pointer;
+}
+
+.graph-lang-item:hover {
+  background: var(--tint);
+}
+
+.graph-lang-item[aria-pressed="true"] {
+  border-color: var(--accent);
+  font-weight: 600;
 }
 
 .graph-side {

@@ -1,6 +1,6 @@
 """Ways to score how similar two books are, and ways to turn those scores into a graph.
 
-Every similarity function returns a dense n x n matrix (n = 3,307 books, about 44 MB as float32). The
+Every similarity function returns a dense n x n matrix (n = 3,473 books, about 48 MB as float32). The
 diagonal is meaningless and the graph builders ignore it.
 """
 import numpy as np

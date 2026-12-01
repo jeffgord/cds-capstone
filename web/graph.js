@@ -20,7 +20,7 @@ const MEASURES = {
 };
 
 const $ = (id) => document.getElementById(id);
-const state = { index: null, graphs: {}, hover: -1, highlight: "", query: "", colorOf: {}, colorVar: {}, langOrder: [] };
+const state = { index: null, graphs: {}, hover: -1, highlight: "", lang: "", query: "", colorOf: {}, colorVar: {}, langOrder: [] };
 
 function h(tag, props = {}, ...kids) {
   const el = document.createElement(tag);
@@ -95,10 +95,11 @@ const viewOpts = {
   colorOf: (i) => state.colorOf[classOf(i)] || state.colorOf[""],
   shapeOf: (i) => (shapesOn() ? state.langOrder.indexOf(book(i).lang) : -1),
   classOf,
+  langOf: (i) => book(i).lang,
   titleOf: (i) => book(i).title,
   classLabel: shortName,
   matches,
-  linkedState: () => ({ hover: state.hover, selected: params().book, highlight: state.highlight }),
+  linkedState: () => ({ hover: state.hover, selected: params().book, highlight: state.highlight, lang: state.lang }),
   onHover(i, e) {
     if (i !== state.hover) {
       state.hover = i;
@@ -155,12 +156,27 @@ function renderControls(cur) {
   $("shapes").hidden = state.langOrder.length < 2;
   $("shapes").setAttribute("aria-pressed", String(p.shapes));
   $("shapes").classList.toggle("is-active", p.shapes);
-  // Which shape is which language, on the map itself so it stays visible with a book selected
+  // Which shape is which language, on the map itself so it stays visible with a book selected. Clicking a
+  // language fades the others, the same way the class legend does (both can be on at once).
   $("lang-key").hidden = !shapesOn();
-  $("lang-key").replaceChildren(...state.langOrder.map((l) =>
-    h("li", {}, shapeIcon(l), h("span", { textContent: langName(l) }))));
+  renderLangKey();
   $("kicker-main").textContent = p.arrange === "lcc" ? "Grouped by LCC, links from" : "Grouped by";
   $("caption-main").textContent = variantName(cur.variant);
+}
+
+function renderLangKey() {
+  const counts = {};
+  for (const b of state.index.books) counts[b.lang] = (counts[b.lang] || 0) + 1;
+  $("lang-key").replaceChildren(...state.langOrder.map((l) => {
+    const btn = h("button", { type: "button", className: "graph-lang-item", ariaPressed: String(state.lang === l) },
+      shapeIcon(l), h("span", { textContent: langName(l) }), h("span", { className: "graph-count", textContent: counts[l] || 0 }));
+    btn.addEventListener("click", () => {
+      state.lang = state.lang === l ? "" : l;
+      renderLangKey();
+      view.draw();
+    });
+    return h("li", {}, btn);
+  }));
 }
 
 function wireControls() {
@@ -168,7 +184,10 @@ function wireControls() {
   $("measure").addEventListener("change", (e) => setParams({ measure: e.target.value }));
   $("arrange-model").addEventListener("click", () => setParams({ arrange: "" }));
   $("arrange-lcc").addEventListener("click", () => setParams({ arrange: "lcc" }));
-  $("shapes").addEventListener("click", () => setParams({ shapes: !params().shapes }, { animate: false }));
+  $("shapes").addEventListener("click", () => {
+    if (params().shapes) state.lang = ""; // the key hides with the shapes, so its highlight goes too
+    setParams({ shapes: !params().shapes }, { animate: false });
+  });
   $("find").addEventListener("input", (e) => {
     state.query = e.target.value.trim().toLowerCase();
     const n = state.query ? state.index.books.filter((_, i) => matches(i)).length : 0;

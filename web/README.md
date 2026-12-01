@@ -105,7 +105,7 @@ Covers hotlink `https://www.gutenberg.org/cache/epub/{id}/pg{id}.cover.medium.jp
 
 ## Book graph page
 
-`graph.html` shows the experiment in `graph/`: how all 3,307 books, in eight languages, connect under each embedding model and similarity measure. Color is the book's LCC main class; shape is its language. `graph.js` runs the page; `graph-draw.js` draws it with D3 (`vendor/d3.v7.9.0.min.js`, saved in the repo so there's no build step or CDN). It reads only `graph-data/`, which `python graph/export.py` builds, so it works without the search model loaded.
+`graph.html` shows the experiment in `graph/`: how all 3,473 books, in ten languages, connect under each embedding model and similarity measure. Color is the book's LCC main class; shape is its language. `graph.js` runs the page; `graph-draw.js` draws it with D3 (`vendor/d3.v7.9.0.min.js`, saved in the repo so there's no build step or CDN). It reads only `graph-data/`, which `python graph/export.py` builds, so it works without the search model loaded.
 
 - **Map:** each dot is a book, placed by t-SNE on that variant's similarities and drawn on a canvas, with faint links to its 3 closest books. d3-zoom handles zoom, pan and pinch. Class names sit where at least 8 books of a class cluster; a scattered class gets no label.
 - **Group by LCC:** animates every book to the LCC layout and keeps the model's links, so links crossing between clusters show where the model disagrees with LCC. This is the one comparison view: an earlier side-by-side second map made the page too busy for what it added. Off under `prefers-reduced-motion`.

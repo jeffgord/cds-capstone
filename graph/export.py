@@ -28,7 +28,7 @@ K = 10
 # Both multilingual models, with plain cosine and the measure that helped most
 SHOWN_MODELS = ("bge-m3", "mpnet-ml")
 LANGUAGES = {"en": "English", "de": "German", "fr": "French", "nl": "Dutch", "fi": "Finnish", "it": "Italian",
-             "es": "Spanish", "pt": "Portuguese"}
+             "es": "Spanish", "pt": "Portuguese", "zh": "Chinese", "el": "Greek"}
 MEASURES = {"cosine": "Cosine", "shared neighbours": "Shared neighbors"}
 
 
