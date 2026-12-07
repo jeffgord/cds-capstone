@@ -7,15 +7,19 @@ optional `full_text_chunk` documents from `data_dir` for FAISS indexing.
 """
 
 import json
+import os
 import re
+import time
 from pathlib import Path
 
 from embedding.preprocess import format_book
-from langchain_text_splitters import RecursiveCharacterTextSplitter
 from langchain_core.documents import Document
+from langchain_text_splitters import RecursiveCharacterTextSplitter
 from transformers import AutoTokenizer
 
 MODEL_NAME = "BAAI/bge-base-en-v1.5"
+SCRATCH_DIR = Path(os.environ.get("SCRATCH") or f"/scratch/{os.environ.get('USER', 'user')}")
+
 
 def _clean_index_terms(raw_terms: list[str] | None) -> list[str]:
     if not raw_terms:
@@ -31,10 +35,12 @@ def _clean_index_terms(raw_terms: list[str] | None) -> list[str]:
             cleaned.append(t)
     return cleaned
 
+
 def _build_header(book: dict) -> str:
     title = book.get("title") or ""
     subjects = "; ".join(book.get("subjects") or [])
     return f"Title: {title}" + (f" | Subjects: {subjects}" if subjects else "")
+
 
 def _build_base_meta(book: dict) -> dict:
     return {
@@ -45,7 +51,55 @@ def _build_base_meta(book: dict) -> dict:
         "url": book.get("url") or "",
     }
 
-def _budgeted_chunks(text: str, prefix_builder, tokenizer, chunk_tokens: int, chunk_overlap: int) -> list[str]:
+def _apply_doc_prefix(docs: list[Document], model_name: str) -> list[Document]:
+    if "e5" not in model_name.lower():
+        return docs
+    for d in docs:
+        if not d.page_content.startswith("passage: "):
+            d.page_content = f"passage: {d.page_content}"
+    return docs
+
+
+def _save_book_cache(cache_file: Path, book_docs: list[Document]) -> None:
+    tmp_file = cache_file.with_suffix(".jsonl.tmp")
+    with tmp_file.open("w", encoding="utf-8") as f:
+        for d in book_docs:
+            f.write(
+                json.dumps(
+                    {"page_content": d.page_content, "metadata": d.metadata},
+                    ensure_ascii=False,
+                )
+                + "\n"
+            )
+    tmp_file.replace(cache_file)
+
+
+def _load_book_cache(cache_file: Path) -> list[Document]:
+    book_docs: list[Document] = []
+    with cache_file.open("r", encoding="utf-8") as f:
+        for line in f:
+            if line.strip():
+                row = json.loads(line)
+                book_docs.append(
+                    Document(page_content=row["page_content"], metadata=row["metadata"])
+                )
+    return book_docs
+
+
+def _normalize_languages(languages: list[str] | tuple[str, ...] | set[str] | None) -> set[str] | None:
+    if not languages:
+        return None
+    normalized = {lang.strip().lower() for lang in languages if lang and lang.strip()}
+    return normalized or None
+
+
+def _budgeted_chunks(
+    text: str,
+    prefix_builder,
+    tokenizer,
+    chunk_tokens: int,
+    chunk_overlap: int,
+) -> list[str]:
     cleaned = text.strip()
     if not cleaned:
         return []
@@ -56,38 +110,53 @@ def _budgeted_chunks(text: str, prefix_builder, tokenizer, chunk_tokens: int, ch
     max_model_tokens = getattr(tokenizer, "model_max_length", 512)
     if not isinstance(max_model_tokens, int) or max_model_tokens <= 0 or max_model_tokens > 100_000:
         max_model_tokens = 512
-    budget = max_model_tokens - 2
+    budget = min(max_model_tokens, 512) - 2
 
-    single_prefix = prefix_builder(1, 1)
-    single_tokens = len(
-        tokenizer.encode(f"{single_prefix}{cleaned}", add_special_tokens=False)
-    )
-    if single_tokens <= budget:
-        return [f"{single_prefix}{cleaned}"]
+    old_max_len = tokenizer.model_max_length
+    try:
+        tokenizer.model_max_length = 10_000_000
 
-    def _split_for_total(est_total: int) -> list[str]:
-        safe_total = max(1, est_total)
-        sample_prefix = prefix_builder(safe_total, safe_total)
-        prefix_tokens = len(tokenizer.encode(sample_prefix, add_special_tokens=False))
-        per_chunk_size = max(128, min(chunk_tokens, budget - prefix_tokens))
-        splitter = RecursiveCharacterTextSplitter.from_huggingface_tokenizer(
-            tokenizer,
-            chunk_size=per_chunk_size,
-            chunk_overlap=min(chunk_overlap, per_chunk_size // 4),
+        single_prefix = prefix_builder(1, 1)
+        single_tokens = len(
+            tokenizer.encode(f"{single_prefix}{cleaned}", add_special_tokens=False)
         )
-        return [c.strip() for c in splitter.split_text(cleaned) if c.strip()]
+        if single_tokens <= budget:
+            return [f"{single_prefix}{cleaned}"]
 
-    chunks = _split_for_total(est_total=10)
-    if len(chunks) != 10:
-        chunks = _split_for_total(est_total=max(1, len(chunks)))
+        def _split_for_total(est_total: int) -> list[str]:
+            safe_total = max(1, est_total)
+            sample_prefix = prefix_builder(safe_total, safe_total)
+            prefix_tokens = len(tokenizer.encode(sample_prefix, add_special_tokens=False))
+            per_chunk_size = max(128, min(chunk_tokens, budget - prefix_tokens))
+            splitter = RecursiveCharacterTextSplitter.from_huggingface_tokenizer(
+                tokenizer,
+                chunk_size=per_chunk_size,
+                chunk_overlap=min(chunk_overlap, per_chunk_size // 4),
+            )
+            return [c.strip() for c in splitter.split_text(cleaned) if c.strip()]
 
-    total_chunks = len(chunks)
-    return [
-        f"{prefix_builder(i + 1, total_chunks)}{chunk}"
-        for i, chunk in enumerate(chunks)
-    ]
+        approx_total = max(1, (single_tokens + max(1, chunk_tokens) - 1) // max(1, chunk_tokens))
+        chunks = _split_for_total(est_total=approx_total)
+        if len(chunks) != approx_total:
+            chunks = _split_for_total(est_total=max(1, len(chunks)))
 
-def _build_section_documents(book: dict, header: str, base_meta: dict, tokenizer=None, chunk_tokens: int = 350, chunk_overlap: int = 50) -> list[Document]:
+        total_chunks = len(chunks)
+        return [
+            f"{prefix_builder(i + 1, total_chunks)}{chunk}"
+            for i, chunk in enumerate(chunks)
+        ]
+    finally:
+        tokenizer.model_max_length = old_max_len
+
+
+def _build_section_documents(
+    book: dict,
+    header: str,
+    base_meta: dict,
+    tokenizer=None,
+    chunk_tokens: int = 350,
+    chunk_overlap: int = 50,
+) -> list[Document]:
     section_docs: list[Document] = []
 
     sources = [
@@ -136,25 +205,62 @@ def _build_section_documents(book: dict, header: str, base_meta: dict, tokenizer
 
     return section_docs
 
-def build_documents(data_dir: Path, limit: int | None = None, *, model_name: str = MODEL_NAME, include_sections: bool = False, include_full_text: bool = False, chunk_tokens: int = 350, chunk_overlap: int = 50) -> list[Document]:
+
+def build_documents(
+    data_dir: Path,
+    limit: int | None = None,
+    *,
+    model_name: str = MODEL_NAME,
+    include_sections: bool = False,
+    include_full_text: bool = False,
+    chunk_tokens: int = 350,
+    chunk_overlap: int = 50,
+    languages: list[str] | tuple[str, ...] | set[str] | None = None,
+) -> list[Document]:
     book_files = sorted(data_dir.rglob("*.json"))
     if limit is not None:
         book_files = book_files[:limit]
+
+    allowed_langs = _normalize_languages(languages)
+    lang_tag = "-".join(sorted(allowed_langs)) if allowed_langs else "all"
 
     tokenizer = None
     if include_sections or include_full_text:
         tokenizer = AutoTokenizer.from_pretrained(model_name)
 
-    docs: list[Document] = []
-    for file_path in book_files:
-        with file_path.open("r", encoding="utf-8") as f:
-            book = json.load(f)
+    model_tag = re.sub(r"[^a-zA-Z0-9_-]+", "_", model_name)
+    variant_tag = f"{model_tag}_s{int(include_sections)}_f{int(include_full_text)}_t{chunk_tokens}_o{chunk_overlap}_l{lang_tag}"
+    cache_dir = SCRATCH_DIR / "_doc_cache" / variant_tag
+    cache_dir.mkdir(parents=True, exist_ok=True)
 
+    docs: list[Document] = []
+    t0 = time.time()
+    total_books = len(book_files)
+
+    for b_idx, file_path in enumerate(book_files, start=1):
+        cache_file = cache_dir / f"{file_path.stem}.jsonl"
+        if cache_file.is_file():
+            docs.extend(_load_book_cache(cache_file))
+        else:
+            with file_path.open("r", encoding="utf-8") as f:
+                book = json.load(f)
+
+            book_lang = (book.get("language") or "").strip().lower()
+            if allowed_langs is not None and book_lang not in allowed_langs:
+                _save_book_cache(cache_file, [])
+                if b_idx % 50 == 0 or b_idx == total_books:
+                    print(
+                        f"[build_documents] Processed {b_idx}/{total_books} books | {len(docs)} docs so far ({time.time() - t0:.1f}s)",
+                        flush=True,
+                    )
+                continue
+
+            book_docs: list[Document] = []
             base_meta = _build_base_meta(book)
             header = _build_header(book)
 
             # 1. Main catalog + summary document
-            docs.append(
+            book_docs.append(
                 Document(
                     page_content=format_book(book),
                     metadata={
@@ -169,7 +275,7 @@ def build_documents(data_dir: Path, limit: int | None = None, *, model_name: str
 
             # 2. Optional front/back/reference section documents
             if include_sections:
-                docs.extend(
+                book_docs.extend(
                     _build_section_documents(
                         book=book,
                         header=header,
@@ -184,7 +290,7 @@ def build_documents(data_dir: Path, limit: int | None = None, *, model_name: str
             for idx, passage in enumerate(book.get("passages") or []):
                 if not passage or not passage.strip():
                     continue
-                docs.append(
+                book_docs.append(
                     Document(
                         page_content=f"{header} | Excerpt: {passage.strip()}",
                         metadata={
@@ -192,7 +298,7 @@ def build_documents(data_dir: Path, limit: int | None = None, *, model_name: str
                             "doc_type": "passage",
                             "passage_index": idx,
                             "chunk_index": -1,
-                            "total_chunks": 0
+                            "total_chunks": 0,
                         },
                     )
                 )
@@ -209,7 +315,7 @@ def build_documents(data_dir: Path, limit: int | None = None, *, model_name: str
                 )
                 total_chunks = len(formatted_chunks)
                 for c_idx, page_content in enumerate(formatted_chunks):
-                    docs.append(
+                    book_docs.append(
                         Document(
                             page_content=page_content,
                             metadata={
@@ -221,5 +327,15 @@ def build_documents(data_dir: Path, limit: int | None = None, *, model_name: str
                             },
                         )
                     )
+
+            book_docs = _apply_doc_prefix(book_docs, model_name)
+            _save_book_cache(cache_file, book_docs)
+            docs.extend(book_docs)
+
+        if b_idx % 50 == 0 or b_idx == total_books:
+            print(
+                f"[build_documents] Processed {b_idx}/{total_books} books | {len(docs)} docs so far ({time.time() - t0:.1f}s)",
+                flush=True,
+            )
 
     return docs

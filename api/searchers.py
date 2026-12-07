@@ -5,6 +5,7 @@ import os
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Protocol
+import numpy as np
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 
@@ -23,13 +24,21 @@ class Searcher(Protocol):
     """`similarity(query, texts) -> list[float]` is optional: with it, "Why this book" scores each
     sentence and each part of a book against the query with the search model itself."""
 
-    def search(self, query: str, n: int) -> list[ChunkHit]:
+    def search(self, query: str, n: int, source_lang: str | None = None) -> list[ChunkHit]:
         """Up to n chunk hits, best first. Several hits per book are fine."""
         ...
 
     def info(self) -> dict:
         """Shown by /api/health: name, model, index_dir, n_vectors, score_kind."""
-        ...
+        return {
+            "searcher": "langchain-faiss",
+            "model": self.model_name,
+            "index_dir": str(self.index_dir),
+            "n_vectors": self.store.index.ntotal,
+            "score_kind": "cosine",
+            "query_prefix": self.query_prefix or None,
+            "centered": self.lang_means is not None,
+        }
 
 
 class LangChainFaissSearcher:
@@ -53,11 +62,22 @@ class LangChainFaissSearcher:
         # (EUCLIDEAN_DISTANCE, and COSINE, which LangChain also stores as IndexFlatL2) returns squared L2,
         # which on unit vectors is 2 - 2*cos, so cos = 1 - d/2.
         self.inner_product = self.store.distance_strategy == DistanceStrategy.MAX_INNER_PRODUCT
+        means_path = index_dir / "lang_means.npz"
+        self.lang_means = dict(np.load(means_path)) if means_path.exists() else None
 
-    def search(self, query: str, n: int) -> list[ChunkHit]:
+    def search(self, query: str, n: int, source_lang: str | None = None) -> list[ChunkHit]:
         n = min(n, self.store.index.ntotal)
+        if self.lang_means is not None:
+            q = np.array(self.embeddings.embed_query(self.query_prefix + query), dtype="float32")
+            if source_lang and source_lang.lower() in self.lang_means:
+                q = q - self.lang_means[source_lang.lower()]
+            q /= np.linalg.norm(q) + 1e-12
+            raw_hits = self.store.similarity_search_with_score_by_vector(q.tolist(), k=n)
+        else:
+            raw_hits = self.store.similarity_search_with_score(self.query_prefix + query, k=n)
+
         hits = []
-        for doc, raw in self.store.similarity_search_with_score(self.query_prefix + query, k=n):
+        for doc, raw in raw_hits:
             meta = doc.metadata
             passage_index = meta.get("passage_index")
             hits.append(ChunkHit(
@@ -99,13 +119,16 @@ def load_searcher() -> Searcher:
     )
 
 
-def best_per_book(searcher: Searcher, query: str, n_books: int, keep=lambda gutenberg_id: True) -> list[ChunkHit]:
-    """Each book's best chunk, best first, with at least n_books books if the index has them. Backends
-    return chunks and several can belong to one book (up to 7 in the current index), so this asks for
-    more chunks until dedupe leaves enough books. The API and search_cli.py both rank through here."""
+def best_per_book(
+    searcher: Searcher,
+    query: str,
+    n_books: int,
+    keep=lambda gutenberg_id: True,
+    source_lang: str | None = None,
+) -> list[ChunkHit]:
     n_chunks = max(200, n_books * 8)
     while True:
-        hits = searcher.search(query, n_chunks)
+        hits = searcher.search(query, n_chunks, source_lang=source_lang)
         best = {}
         for hit in hits:
             if keep(hit.gutenberg_id) and hit.gutenberg_id not in best:
