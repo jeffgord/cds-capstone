@@ -1,0 +1,62 @@
+{
+ "DeepSeek free (ours)": {
+  "rated": 2469,
+  "Y": 0.476,
+  "I": 0.462,
+  "N": 0.062
+ },
+ "DeepSeek mapped to nearest LCSH (ours, adapted from Liu et al. 2025)": {
+  "rated": 2468,
+  "Y": 0.475,
+  "I": 0.46,
+  "N": 0.064
+ },
+ "DeepSeek two-step LLM (adapted from DNB-AI, SemEval-2025 LLMs4Subjects)": {
+  "rated": 1874,
+  "Y": 0.498,
+  "I": 0.452,
+  "N": 0.05
+ },
+ "Haiku free (ours)": {
+  "rated": 2254,
+  "Y": 0.516,
+  "I": 0.426,
+  "N": 0.059
+ },
+ "Haiku mapped to nearest LCSH (ours, adapted from Liu et al. 2025)": {
+  "rated": 2253,
+  "Y": 0.504,
+  "I": 0.423,
+  "N": 0.073
+ },
+ "Haiku two-step LLM (adapted from DNB-AI, SemEval-2025 LLMs4Subjects)": {
+  "rated": 2052,
+  "Y": 0.487,
+  "I": 0.419,
+  "N": 0.094
+ },
+ "Qwen free (ours)": {
+  "rated": 2215,
+  "Y": 0.302,
+  "I": 0.57,
+  "N": 0.129
+ },
+ "kNN on bge-m3 (copies similar books' headings)": {
+  "rated": 2500,
+  "Y": 0.064,
+  "I": 0.246,
+  "N": 0.69
+ },
+ "kNN + subclass filter (Chou & Chu 2022)": {
+  "rated": 1330,
+  "Y": 0.033,
+  "I": 0.443,
+  "N": 0.524
+ },
+ "Real catalog headings (check)": {
+  "rated": 950,
+  "Y": 0.683,
+  "I": 0.298,
+  "N": 0.019
+ }
+}

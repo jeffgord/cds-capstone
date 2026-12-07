@@ -1,0 +1,98 @@
+{
+ "answer_key": "Gutenberg 'Original Publication' field (books released 2022+)",
+ "all_books": {
+  "title-page rule": {
+   "books": 587,
+   "answered": 0.842,
+   "exact_of_answered": 0.866,
+   "within_10_of_answered": 0.957
+  },
+  "Claude Haiku 5.5, first and last pages": {
+   "books": 587,
+   "answered": 0.988,
+   "exact_of_answered": 0.91,
+   "within_10_of_answered": 0.981
+  },
+  "DeepSeek V3.2, first and last pages": {
+   "books": 587,
+   "answered": 0.963,
+   "exact_of_answered": 0.927,
+   "within_10_of_answered": 0.981
+  },
+  "Claude Haiku 5.5, excerpts only": {
+   "books": 587,
+   "answered": 0.995,
+   "exact_of_answered": 0.113,
+   "within_10_of_answered": 0.637
+  },
+  "DeepSeek V3.2, excerpts only": {
+   "books": 587,
+   "answered": 0.864,
+   "exact_of_answered": 0.138,
+   "within_10_of_answered": 0.606
+  }
+ },
+ "rule_finds_a_year": {
+  "title-page rule": {
+   "books": 494,
+   "answered": 1.0,
+   "exact_of_answered": 0.866,
+   "within_10_of_answered": 0.957
+  },
+  "Claude Haiku 5.5, first and last pages": {
+   "books": 494,
+   "answered": 0.998,
+   "exact_of_answered": 0.937,
+   "within_10_of_answered": 0.988
+  },
+  "DeepSeek V3.2, first and last pages": {
+   "books": 494,
+   "answered": 0.994,
+   "exact_of_answered": 0.937,
+   "within_10_of_answered": 0.986
+  },
+  "Claude Haiku 5.5, excerpts only": {
+   "books": 494,
+   "answered": 0.996,
+   "exact_of_answered": 0.114,
+   "within_10_of_answered": 0.648
+  },
+  "DeepSeek V3.2, excerpts only": {
+   "books": 494,
+   "answered": 0.858,
+   "exact_of_answered": 0.139,
+   "within_10_of_answered": 0.625
+  }
+ },
+ "rule_finds_none": {
+  "Claude Haiku 5.5, first and last pages": {
+   "books": 93,
+   "answered": 0.935,
+   "exact_of_answered": 0.759,
+   "within_10_of_answered": 0.943
+  },
+  "DeepSeek V3.2, first and last pages": {
+   "books": 93,
+   "answered": 0.796,
+   "exact_of_answered": 0.865,
+   "within_10_of_answered": 0.946
+  },
+  "Claude Haiku 5.5, excerpts only": {
+   "books": 93,
+   "answered": 0.989,
+   "exact_of_answered": 0.109,
+   "within_10_of_answered": 0.576
+  },
+  "DeepSeek V3.2, excerpts only": {
+   "books": 93,
+   "answered": 0.892,
+   "exact_of_answered": 0.133,
+   "within_10_of_answered": 0.506
+  }
+ },
+ "books_with_no_year_in_record": {
+  "books": 882,
+  "haiku_gives_a_year": 536,
+  "year_printed_on_first_pages": 309
+ }
+}

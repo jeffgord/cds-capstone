@@ -1,0 +1,2721 @@
+{
+ "per_language": {
+  "de": {
+   "books": 58,
+   "DeepSeek V3.2 (text)": {
+    "lcc_acc": 0.6551724137931034,
+    "year": {
+     "n": 49,
+     "median_err": 4.0,
+     "within_10": 0.7346938775510204
+    },
+    "main_f1@5": 0.29072406471923273
+   },
+   "Claude Haiku 5.5 (text)": {
+    "lcc_acc": 0.603448275862069,
+    "year": {
+     "n": 49,
+     "median_err": 4.0,
+     "within_10": 0.7755102040816326
+    },
+    "main_f1@5": 0.2929510451385877
+   },
+   "Qwen3-32B (text)": {
+    "lcc_acc": 0.6379310344827587,
+    "year": {
+     "n": 49,
+     "median_err": 8.0,
+     "within_10": 0.6122448979591837
+    },
+    "main_f1@5": 0.1825746059684775
+   },
+   "kNN (bge-m3)": {
+    "lcc_acc": 0.6724137931034483,
+    "year": {
+     "n": 49,
+     "median_err": 13.0,
+     "within_10": 0.40816326530612246
+    },
+    "main_f1@5": 0.08659347456316686
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "lcc_acc": 0.7241379310344828,
+    "year": {
+     "n": 49,
+     "median_err": 15.8709716796875,
+     "within_10": 0.3469387755102041
+    },
+    "main_f1@5": 0.1000107422924052
+   },
+   "author dates": {
+    "year": {
+     "n": 49,
+     "median_err": 9.0,
+     "within_10": 0.5306122448979592
+    }
+   }
+  },
+  "el": {
+   "books": 5,
+   "DeepSeek V3.2 (text)": {
+    "lcc_acc": 1.0,
+    "year": {
+     "n": 5,
+     "median_err": 10.0,
+     "within_10": 0.6
+    },
+    "main_f1@5": 0.3
+   },
+   "Claude Haiku 5.5 (text)": {
+    "lcc_acc": 1.0,
+    "year": {
+     "n": 5,
+     "median_err": 34.0,
+     "within_10": 0.2
+    },
+    "main_f1@5": 0.24242424242424243
+   },
+   "Qwen3-32B (text)": {
+    "lcc_acc": 0.8,
+    "year": {
+     "n": 5,
+     "median_err": 25.0,
+     "within_10": 0.2
+    },
+    "main_f1@5": 0.18461538461538465
+   },
+   "kNN (bge-m3)": {
+    "lcc_acc": 1.0,
+    "year": {
+     "n": 5,
+     "median_err": 9.0,
+     "within_10": 0.6
+    },
+    "main_f1@5": 0.12631578947368421
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "lcc_acc": 1.0,
+    "year": {
+     "n": 5,
+     "median_err": 9.17919921875,
+     "within_10": 0.6
+    },
+    "main_f1@5": 0.11428571428571428
+   },
+   "author dates": {
+    "year": {
+     "n": 5,
+     "median_err": 16.0,
+     "within_10": 0.4
+    }
+   }
+  },
+  "en": {
+   "books": 145,
+   "DeepSeek V3.2 (text)": {
+    "lcc_acc": 0.7724137931034483,
+    "year": {
+     "n": 102,
+     "median_err": 5.5,
+     "within_10": 0.6666666666666666
+    },
+    "main_f1@5": 0.32755172413793104
+   },
+   "Claude Haiku 5.5 (text)": {
+    "lcc_acc": 0.7793103448275862,
+    "year": {
+     "n": 102,
+     "median_err": 3.0,
+     "within_10": 0.7450980392156863
+    },
+    "main_f1@5": 0.2778362190593056
+   },
+   "Qwen3-32B (text)": {
+    "lcc_acc": 0.6689655172413793,
+    "year": {
+     "n": 102,
+     "median_err": 14.5,
+     "within_10": 0.43137254901960786
+    },
+    "main_f1@5": 0.19221341417203486
+   },
+   "kNN (bge-m3)": {
+    "lcc_acc": 0.6758620689655173,
+    "year": {
+     "n": 102,
+     "median_err": 19.25,
+     "within_10": 0.28431372549019607
+    },
+    "main_f1@5": 0.10979725175006483
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "lcc_acc": 0.696551724137931,
+    "year": {
+     "n": 102,
+     "median_err": 20.371337890625,
+     "within_10": 0.24509803921568626
+    },
+    "main_f1@5": 0.11371523465300938
+   },
+   "author dates": {
+    "year": {
+     "n": 102,
+     "median_err": 14.0,
+     "within_10": 0.3627450980392157
+    }
+   }
+  },
+  "es": {
+   "books": 34,
+   "DeepSeek V3.2 (text)": {
+    "lcc_acc": 0.7941176470588235,
+    "year": {
+     "n": 26,
+     "median_err": 13.0,
+     "within_10": 0.38461538461538464
+    },
+    "main_f1@5": 0.3103329308262895
+   },
+   "Claude Haiku 5.5 (text)": {
+    "lcc_acc": 0.7352941176470589,
+    "year": {
+     "n": 26,
+     "median_err": 13.0,
+     "within_10": 0.4230769230769231
+    },
+    "main_f1@5": 0.2396200330018285
+   },
+   "Qwen3-32B (text)": {
+    "lcc_acc": 0.6176470588235294,
+    "year": {
+     "n": 26,
+     "median_err": 20.0,
+     "within_10": 0.2692307692307692
+    },
+    "main_f1@5": 0.187877432341758
+   },
+   "kNN (bge-m3)": {
+    "lcc_acc": 0.7058823529411765,
+    "year": {
+     "n": 26,
+     "median_err": 27.5,
+     "within_10": 0.2692307692307692
+    },
+    "main_f1@5": 0.13149875334749284
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "lcc_acc": 0.6764705882352942,
+    "year": {
+     "n": 26,
+     "median_err": 21.27264404296875,
+     "within_10": 0.23076923076923078
+    },
+    "main_f1@5": 0.11078777800872998
+   },
+   "author dates": {
+    "year": {
+     "n": 26,
+     "median_err": 20.0,
+     "within_10": 0.34615384615384615
+    }
+   }
+  },
+  "fi": {
+   "books": 53,
+   "DeepSeek V3.2 (text)": {
+    "lcc_acc": 0.7358490566037735,
+    "year": {
+     "n": 48,
+     "median_err": 9.0,
+     "within_10": 0.5833333333333334
+    },
+    "main_f1@5": 0.25738218123360684
+   },
+   "Claude Haiku 5.5 (text)": {
+    "lcc_acc": 0.5849056603773585,
+    "year": {
+     "n": 48,
+     "median_err": 11.5,
+     "within_10": 0.4375
+    },
+    "main_f1@5": 0.21726700971983995
+   },
+   "Qwen3-32B (text)": {
+    "lcc_acc": 0.5849056603773585,
+    "year": {
+     "n": 48,
+     "median_err": 14.0,
+     "within_10": 0.375
+    },
+    "main_f1@5": 0.1509433962264151
+   },
+   "kNN (bge-m3)": {
+    "lcc_acc": 0.660377358490566,
+    "year": {
+     "n": 48,
+     "median_err": 11.0,
+     "within_10": 0.5
+    },
+    "main_f1@5": 0.1394991642699032
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "lcc_acc": 0.6981132075471698,
+    "year": {
+     "n": 48,
+     "median_err": 11.4798583984375,
+     "within_10": 0.4166666666666667
+    },
+    "main_f1@5": 0.1896788704235912
+   },
+   "author dates": {
+    "year": {
+     "n": 48,
+     "median_err": 10.0,
+     "within_10": 0.5208333333333334
+    }
+   }
+  },
+  "fr": {
+   "books": 58,
+   "DeepSeek V3.2 (text)": {
+    "lcc_acc": 0.7413793103448276,
+    "year": {
+     "n": 44,
+     "median_err": 11.0,
+     "within_10": 0.5
+    },
+    "main_f1@5": 0.2693620277047933
+   },
+   "Claude Haiku 5.5 (text)": {
+    "lcc_acc": 0.6551724137931034,
+    "year": {
+     "n": 44,
+     "median_err": 6.0,
+     "within_10": 0.6363636363636364
+    },
+    "main_f1@5": 0.261667286668652
+   },
+   "Qwen3-32B (text)": {
+    "lcc_acc": 0.5862068965517241,
+    "year": {
+     "n": 44,
+     "median_err": 17.0,
+     "within_10": 0.38636363636363635
+    },
+    "main_f1@5": 0.17642231515821036
+   },
+   "kNN (bge-m3)": {
+    "lcc_acc": 0.603448275862069,
+    "year": {
+     "n": 44,
+     "median_err": 21.0,
+     "within_10": 0.2727272727272727
+    },
+    "main_f1@5": 0.09601002546792256
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "lcc_acc": 0.6206896551724138,
+    "year": {
+     "n": 44,
+     "median_err": 19.89404296875,
+     "within_10": 0.22727272727272727
+    },
+    "main_f1@5": 0.11304098081100002
+   },
+   "author dates": {
+    "year": {
+     "n": 44,
+     "median_err": 14.5,
+     "within_10": 0.4090909090909091
+    }
+   }
+  },
+  "it": {
+   "books": 40,
+   "DeepSeek V3.2 (text)": {
+    "lcc_acc": 0.85,
+    "year": {
+     "n": 29,
+     "median_err": 10.0,
+     "within_10": 0.5862068965517241
+    },
+    "main_f1@5": 0.3325936199722608
+   },
+   "Claude Haiku 5.5 (text)": {
+    "lcc_acc": 0.8,
+    "year": {
+     "n": 29,
+     "median_err": 8.0,
+     "within_10": 0.5862068965517241
+    },
+    "main_f1@5": 0.27248171074845245
+   },
+   "Qwen3-32B (text)": {
+    "lcc_acc": 0.675,
+    "year": {
+     "n": 29,
+     "median_err": 12.0,
+     "within_10": 0.3448275862068966
+    },
+    "main_f1@5": 0.2522605591909577
+   },
+   "kNN (bge-m3)": {
+    "lcc_acc": 0.775,
+    "year": {
+     "n": 29,
+     "median_err": 11.0,
+     "within_10": 0.4482758620689655
+    },
+    "main_f1@5": 0.1767002518891688
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "lcc_acc": 0.775,
+    "year": {
+     "n": 29,
+     "median_err": 10.9876708984375,
+     "within_10": 0.4827586206896552
+    },
+    "main_f1@5": 0.17387267904509285
+   },
+   "author dates": {
+    "year": {
+     "n": 29,
+     "median_err": 14.0,
+     "within_10": 0.4482758620689655
+    }
+   }
+  },
+  "nl": {
+   "books": 58,
+   "DeepSeek V3.2 (text)": {
+    "lcc_acc": 0.6724137931034483,
+    "year": {
+     "n": 27,
+     "median_err": 10.0,
+     "within_10": 0.5185185185185185
+    },
+    "main_f1@5": 0.2987618160031953
+   },
+   "Claude Haiku 5.5 (text)": {
+    "lcc_acc": 0.6896551724137931,
+    "year": {
+     "n": 27,
+     "median_err": 13.0,
+     "within_10": 0.4444444444444444
+    },
+    "main_f1@5": 0.26239666343933865
+   },
+   "Qwen3-32B (text)": {
+    "lcc_acc": 0.5344827586206896,
+    "year": {
+     "n": 27,
+     "median_err": 18.0,
+     "within_10": 0.37037037037037035
+    },
+    "main_f1@5": 0.16672246401071308
+   },
+   "kNN (bge-m3)": {
+    "lcc_acc": 0.7241379310344828,
+    "year": {
+     "n": 27,
+     "median_err": 14.0,
+     "within_10": 0.4074074074074074
+    },
+    "main_f1@5": 0.12657141414651388
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "lcc_acc": 0.6724137931034483,
+    "year": {
+     "n": 27,
+     "median_err": 16.20654296875,
+     "within_10": 0.18518518518518517
+    },
+    "main_f1@5": 0.13352464707243694
+   },
+   "author dates": {
+    "year": {
+     "n": 27,
+     "median_err": 10.0,
+     "within_10": 0.5185185185185185
+    }
+   }
+  },
+  "pt": {
+   "books": 31,
+   "DeepSeek V3.2 (text)": {
+    "lcc_acc": 0.7096774193548387,
+    "year": {
+     "n": 24,
+     "median_err": 5.0,
+     "within_10": 0.625
+    },
+    "main_f1@5": 0.2111745099146941
+   },
+   "Claude Haiku 5.5 (text)": {
+    "lcc_acc": 0.7096774193548387,
+    "year": {
+     "n": 24,
+     "median_err": 4.5,
+     "within_10": 0.8333333333333334
+    },
+    "main_f1@5": 0.2435148846558821
+   },
+   "Qwen3-32B (text)": {
+    "lcc_acc": 0.6129032258064516,
+    "year": {
+     "n": 24,
+     "median_err": 11.0,
+     "within_10": 0.4583333333333333
+    },
+    "main_f1@5": 0.11910669975186104
+   },
+   "kNN (bge-m3)": {
+    "lcc_acc": 0.5806451612903226,
+    "year": {
+     "n": 24,
+     "median_err": 16.75,
+     "within_10": 0.4166666666666667
+    },
+    "main_f1@5": 0.10278840896664844
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "lcc_acc": 0.6129032258064516,
+    "year": {
+     "n": 24,
+     "median_err": 16.9197998046875,
+     "within_10": 0.3333333333333333
+    },
+    "main_f1@5": 0.14112903225806456
+   },
+   "author dates": {
+    "year": {
+     "n": 24,
+     "median_err": 10.5,
+     "within_10": 0.5
+    }
+   }
+  },
+  "zh": {
+   "books": 18,
+   "DeepSeek V3.2 (text)": {
+    "lcc_acc": 0.5555555555555556,
+    "main_f1@5": 0.2701754385964913
+   },
+   "Claude Haiku 5.5 (text)": {
+    "lcc_acc": 0.5,
+    "main_f1@5": 0.23297491039426527
+   },
+   "Qwen3-32B (text)": {
+    "lcc_acc": 0.6111111111111112,
+    "main_f1@5": 0.16058394160583941
+   },
+   "kNN (bge-m3)": {
+    "lcc_acc": 0.6111111111111112,
+    "main_f1@5": 0.2635658914728682
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "lcc_acc": 0.6111111111111112,
+    "main_f1@5": 0.2635658914728682
+   },
+   "author dates": {}
+  }
+ },
+ "confusions": {
+  "DeepSeek V3.2 (text)": [
+   {
+    "true": "D",
+    "predicted": "G",
+    "books": 20
+   },
+   {
+    "true": "D",
+    "predicted": "B",
+    "books": 9
+   },
+   {
+    "true": "C",
+    "predicted": "D",
+    "books": 4
+   },
+   {
+    "true": "H",
+    "predicted": "B",
+    "books": 4
+   },
+   {
+    "true": "G",
+    "predicted": "D",
+    "books": 4
+   },
+   {
+    "true": "B",
+    "predicted": "D",
+    "books": 4
+   },
+   {
+    "true": "F",
+    "predicted": "E",
+    "books": 4
+   },
+   {
+    "true": "T",
+    "predicted": "Z",
+    "books": 4
+   },
+   {
+    "true": "E",
+    "predicted": "F",
+    "books": 4
+   },
+   {
+    "true": "D",
+    "predicted": "F",
+    "books": 3
+   },
+   {
+    "true": "J",
+    "predicted": "K",
+    "books": 3
+   },
+   {
+    "true": "D",
+    "predicted": "H",
+    "books": 3
+   }
+  ],
+  "embedding classifier (bge-m3)": [
+   {
+    "true": "G",
+    "predicted": "D",
+    "books": 14
+   },
+   {
+    "true": "D",
+    "predicted": "B",
+    "books": 10
+   },
+   {
+    "true": "B",
+    "predicted": "D",
+    "books": 10
+   },
+   {
+    "true": "C",
+    "predicted": "D",
+    "books": 9
+   },
+   {
+    "true": "D",
+    "predicted": "G",
+    "books": 6
+   },
+   {
+    "true": "H",
+    "predicted": "D",
+    "books": 6
+   },
+   {
+    "true": "F",
+    "predicted": "D",
+    "books": 5
+   },
+   {
+    "true": "H",
+    "predicted": "B",
+    "books": 4
+   },
+   {
+    "true": "E",
+    "predicted": "D",
+    "books": 4
+   },
+   {
+    "true": "T",
+    "predicted": "Z",
+    "books": 4
+   },
+   {
+    "true": "L",
+    "predicted": "B",
+    "books": 4
+   },
+   {
+    "true": "E",
+    "predicted": "F",
+    "books": 4
+   }
+  ]
+ },
+ "undated_books": {
+  "undated": 1047,
+  "language_undated": {
+   "en": 0.24,
+   "nl": 0.214,
+   "zh": 0.124,
+   "fr": 0.115,
+   "de": 0.083,
+   "es": 0.069,
+   "it": 0.057,
+   "pt": 0.049,
+   "fi": 0.038,
+   "el": 0.011
+  },
+  "language_dated": {
+   "en": 0.309,
+   "fi": 0.136,
+   "de": 0.129,
+   "fr": 0.115,
+   "it": 0.091,
+   "nl": 0.073,
+   "es": 0.069,
+   "pt": 0.069,
+   "el": 0.01
+  },
+  "author_era_undated": {
+   "1900+": 0.306,
+   "unknown": 0.294,
+   "1800s": 0.216,
+   "<1700": 0.128,
+   "1700s": 0.056
+  },
+  "author_era_dated": {
+   "1900+": 0.564,
+   "1800s": 0.219,
+   "unknown": 0.195,
+   "1700s": 0.011,
+   "<1700": 0.011
+  },
+  "undated_share_with_no_dated_lookalike": 0.21,
+  "reweighted": {
+   "DeepSeek V3.2 (text)": {
+    "plain_median_err": 7.0,
+    "reweighted_median_err": 10.0,
+    "plain_within_10": 0.6016949152542372,
+    "reweighted_within_10": 0.541020493377483
+   },
+   "Claude Haiku 5.5 (text)": {
+    "plain_median_err": 6.5,
+    "reweighted_median_err": 8.0,
+    "plain_within_10": 0.632768361581921,
+    "reweighted_within_10": 0.5828739879592647
+   },
+   "Qwen3-32B (text)": {
+    "plain_median_err": 14.0,
+    "reweighted_median_err": 19.0,
+    "plain_within_10": 0.4180790960451977,
+    "reweighted_within_10": 0.3637088373598162
+   },
+   "kNN (bge-m3)": {
+    "plain_median_err": 15.5,
+    "reweighted_median_err": 18.5,
+    "plain_within_10": 0.3644067796610169,
+    "reweighted_within_10": 0.29845865506161817
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "plain_median_err": 16.61309814453125,
+    "reweighted_median_err": 20.224365234375,
+    "plain_within_10": 0.3050847457627119,
+    "reweighted_within_10": 0.2491196483059218
+   },
+   "author dates": {
+    "plain_median_err": 12.0,
+    "reweighted_median_err": 14.0,
+    "plain_within_10": 0.4406779661016949,
+    "reweighted_within_10": 0.4073575584296938
+   }
+  }
+ },
+ "agreement": {
+  "lcc_llm_agreement": {
+   "all_3_agree": {
+    "share": 0.66,
+    "accuracy": 0.8151515151515152
+   },
+   "exactly_2_agree": {
+    "share": 0.286,
+    "majority_accuracy": 0.5804195804195804
+   },
+   "all_differ": {
+    "share": 0.054,
+    "deepseek_accuracy": 0.5555555555555556
+   },
+   "3_llms_and_knn_agree": {
+    "share": 0.52,
+    "accuracy": 0.8807692307692307
+   }
+  },
+  "lcc_confidence_curve_linear · bge-m3": [
+   {
+    "accepted": 1.0,
+    "accuracy": 0.7105263157894737
+   },
+   {
+    "accepted": 0.9,
+    "accuracy": 0.7544987146529563
+   },
+   {
+    "accepted": 0.8,
+    "accuracy": 0.7928416485900217
+   },
+   {
+    "accepted": 0.7,
+    "accuracy": 0.8351239669421487
+   },
+   {
+    "accepted": 0.6,
+    "accuracy": 0.8635486981677917
+   },
+   {
+    "accepted": 0.5,
+    "accuracy": 0.8895315211104685
+   },
+   {
+    "accepted": 0.4,
+    "accuracy": 0.911062906724512
+   },
+   {
+    "accepted": 0.3,
+    "accuracy": 0.9276759884281581
+   }
+  ],
+  "year_llm_spread": [
+   {
+    "spread": "models within 5 years of each other",
+    "share": 0.24293785310734464,
+    "within_10": 0.7906976744186046,
+    "median_err": 2.0
+   },
+   {
+    "spread": "6 to 25 years apart",
+    "share": 0.4406779661016949,
+    "within_10": 0.5833333333333334,
+    "median_err": 9.0
+   },
+   {
+    "spread": "more than 25 years apart",
+    "share": 0.3163841807909605,
+    "within_10": 0.5267857142857143,
+    "median_err": 10.0
+   }
+  ]
+ },
+ "combinations": {
+  "lcc": {
+   "majority_vote_of_3_llms": {
+    "acc": 0.73,
+    "macro_f1": 0.5989042285624444
+   },
+   "tuned_mix": {
+    "acc": 0.742,
+    "macro_f1": 0.6162147624587578,
+    "weights_per_fold": [
+     {
+      "DeepSeek V3.2": 2,
+      "Claude Haiku 5.5": 0.5,
+      "Qwen3-32B": 0,
+      "embedding classifier": 1
+     },
+     {
+      "DeepSeek V3.2": 2,
+      "Claude Haiku 5.5": 0.5,
+      "Qwen3-32B": 0,
+      "embedding classifier": 1
+     },
+     {
+      "DeepSeek V3.2": 1,
+      "Claude Haiku 5.5": 0.5,
+      "Qwen3-32B": 0.5,
+      "embedding classifier": 1
+     },
+     {
+      "DeepSeek V3.2": 0.5,
+      "Claude Haiku 5.5": 0,
+      "Qwen3-32B": 0,
+      "embedding classifier": 0
+     },
+     {
+      "DeepSeek V3.2": 2,
+      "Claude Haiku 5.5": 0,
+      "Qwen3-32B": 0.5,
+      "embedding classifier": 2
+     }
+    ]
+   }
+  },
+  "year": {
+   "median_of_3_llms": {
+    "n": 354,
+    "median_err": 8.0,
+    "within_10": 0.615819209039548
+   },
+   "tuned_mix": {
+    "n": 354,
+    "median_err": 6.5,
+    "within_10": 0.6666666666666666,
+    "weights_per_fold": [
+     {
+      "DeepSeek V3.2": 1,
+      "Claude Haiku 5.5": 1,
+      "Qwen3-32B": 0,
+      "author dates": 0,
+      "embedding regressor": 0
+     },
+     {
+      "DeepSeek V3.2": 2,
+      "Claude Haiku 5.5": 1,
+      "Qwen3-32B": 0,
+      "author dates": 0,
+      "embedding regressor": 0
+     },
+     {
+      "DeepSeek V3.2": 1,
+      "Claude Haiku 5.5": 1,
+      "Qwen3-32B": 0,
+      "author dates": 0,
+      "embedding regressor": 0
+     },
+     {
+      "DeepSeek V3.2": 1,
+      "Claude Haiku 5.5": 1,
+      "Qwen3-32B": 0,
+      "author dates": 0,
+      "embedding regressor": 0
+     },
+     {
+      "DeepSeek V3.2": 0,
+      "Claude Haiku 5.5": 1,
+      "Qwen3-32B": 0,
+      "author dates": 0,
+      "embedding regressor": 0
+     }
+    ]
+   }
+  },
+  "headings_main": {
+   "equal_fusion_of_all": {
+    "p@1": 0.518,
+    "r@1": 0.3689357142857143,
+    "f1@1": 0.4309414919747767,
+    "p@3": 0.28,
+    "r@3": 0.5492690476190476,
+    "f1@3": 0.37091781919246153,
+    "p@5": 0.18840000000000004,
+    "r@5": 0.6039071428571429,
+    "f1@5": 0.28720201941887624,
+    "ndcg@5": 0.5497697038218143,
+    "set_micro_p": 0.1884,
+    "set_micro_r": 0.521594684385382,
+    "set_micro_f1": 0.2768145753746694,
+    "set_macro_f1": 0.3649964905741158,
+    "set_size": 5.0
+   },
+   "tuned_fusion": {
+    "p@1": 0.578,
+    "r@1": 0.4154690476190476,
+    "f1@1": 0.4834395396602094,
+    "p@3": 0.29933333333333334,
+    "r@3": 0.5854214285714285,
+    "f1@3": 0.39612366084763867,
+    "p@5": 0.202,
+    "r@5": 0.6359547619047619,
+    "f1@5": 0.3066104943726364,
+    "ndcg@5": 0.5927302404663528,
+    "set_micro_p": 0.202,
+    "set_micro_r": 0.5592469545957918,
+    "set_micro_f1": 0.29679694387305317,
+    "set_macro_f1": 0.4252299811426661,
+    "set_size": 5.0,
+    "weights_per_fold": [
+     {
+      "DeepSeek V3.2": 1,
+      "Claude Haiku 5.5": 1,
+      "Qwen3-32B": 0,
+      "kNN (bge-m3)": 0,
+      "Chou-Chu (bge-m3)": 0
+     },
+     {
+      "DeepSeek V3.2": 2,
+      "Claude Haiku 5.5": 1,
+      "Qwen3-32B": 0,
+      "kNN (bge-m3)": 0,
+      "Chou-Chu (bge-m3)": 0
+     },
+     {
+      "DeepSeek V3.2": 2,
+      "Claude Haiku 5.5": 2,
+      "Qwen3-32B": 0,
+      "kNN (bge-m3)": 1,
+      "Chou-Chu (bge-m3)": 0
+     },
+     {
+      "DeepSeek V3.2": 2,
+      "Claude Haiku 5.5": 1,
+      "Qwen3-32B": 0,
+      "kNN (bge-m3)": 1,
+      "Chou-Chu (bge-m3)": 0
+     },
+     {
+      "DeepSeek V3.2": 2,
+      "Claude Haiku 5.5": 1,
+      "Qwen3-32B": 0,
+      "kNN (bge-m3)": 0,
+      "Chou-Chu (bge-m3)": 0
+     }
+    ]
+   }
+  }
+ },
+ "by_era": {
+  "before 1800": {
+   "books": 6,
+   "DeepSeek V3.2 (text)": {
+    "year": {
+     "n": 6,
+     "median_err": 51.5,
+     "within_10": 0.3333333333333333
+    },
+    "lcc_acc": 0.8333333333333334
+   },
+   "Claude Haiku 5.5 (text)": {
+    "year": {
+     "n": 6,
+     "median_err": 1.5,
+     "within_10": 0.6666666666666666
+    },
+    "lcc_acc": 0.6666666666666666
+   },
+   "Qwen3-32B (text)": {
+    "year": {
+     "n": 6,
+     "median_err": 78.0,
+     "within_10": 0.16666666666666666
+    },
+    "lcc_acc": 1.0
+   },
+   "kNN (bge-m3)": {
+    "year": {
+     "n": 6,
+     "median_err": 191.5,
+     "within_10": 0.0
+    },
+    "lcc_acc": 0.8333333333333334
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "year": {
+     "n": 6,
+     "median_err": 146.1192626953125,
+     "within_10": 0.0
+    },
+    "lcc_acc": 0.8333333333333334
+   },
+   "author dates": {
+    "year": {
+     "n": 6,
+     "median_err": 14.0,
+     "within_10": 0.3333333333333333
+    }
+   }
+  },
+  "1800-1849": {
+   "books": 25,
+   "DeepSeek V3.2 (text)": {
+    "year": {
+     "n": 25,
+     "median_err": 33.0,
+     "within_10": 0.32
+    },
+    "lcc_acc": 0.92
+   },
+   "Claude Haiku 5.5 (text)": {
+    "year": {
+     "n": 25,
+     "median_err": 13.0,
+     "within_10": 0.36
+    },
+    "lcc_acc": 0.84
+   },
+   "Qwen3-32B (text)": {
+    "year": {
+     "n": 25,
+     "median_err": 53.0,
+     "within_10": 0.16
+    },
+    "lcc_acc": 0.72
+   },
+   "kNN (bge-m3)": {
+    "year": {
+     "n": 25,
+     "median_err": 46.0,
+     "within_10": 0.12
+    },
+    "lcc_acc": 0.68
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "year": {
+     "n": 25,
+     "median_err": 37.8192138671875,
+     "within_10": 0.08
+    },
+    "lcc_acc": 0.68
+   },
+   "author dates": {
+    "year": {
+     "n": 25,
+     "median_err": 21.0,
+     "within_10": 0.24
+    }
+   }
+  },
+  "1850-1899": {
+   "books": 139,
+   "DeepSeek V3.2 (text)": {
+    "year": {
+     "n": 139,
+     "median_err": 6.0,
+     "within_10": 0.6618705035971223
+    },
+    "lcc_acc": 0.7194244604316546
+   },
+   "Claude Haiku 5.5 (text)": {
+    "year": {
+     "n": 139,
+     "median_err": 8.0,
+     "within_10": 0.6187050359712231
+    },
+    "lcc_acc": 0.6906474820143885
+   },
+   "Qwen3-32B (text)": {
+    "year": {
+     "n": 139,
+     "median_err": 9.0,
+     "within_10": 0.5467625899280576
+    },
+    "lcc_acc": 0.5755395683453237
+   },
+   "kNN (bge-m3)": {
+    "year": {
+     "n": 139,
+     "median_err": 16.5,
+     "within_10": 0.31654676258992803
+    },
+    "lcc_acc": 0.6906474820143885
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "year": {
+     "n": 139,
+     "median_err": 14.055908203125,
+     "within_10": 0.3597122302158273
+    },
+    "lcc_acc": 0.697841726618705
+   },
+   "author dates": {
+    "year": {
+     "n": 139,
+     "median_err": 12.0,
+     "within_10": 0.4460431654676259
+    }
+   }
+  },
+  "1900-1929": {
+   "books": 171,
+   "DeepSeek V3.2 (text)": {
+    "year": {
+     "n": 171,
+     "median_err": 7.0,
+     "within_10": 0.5964912280701754
+    },
+    "lcc_acc": 0.7368421052631579
+   },
+   "Claude Haiku 5.5 (text)": {
+    "year": {
+     "n": 171,
+     "median_err": 5.0,
+     "within_10": 0.672514619883041
+    },
+    "lcc_acc": 0.6900584795321637
+   },
+   "Qwen3-32B (text)": {
+    "year": {
+     "n": 171,
+     "median_err": 14.0,
+     "within_10": 0.3508771929824561
+    },
+    "lcc_acc": 0.6081871345029239
+   },
+   "kNN (bge-m3)": {
+    "year": {
+     "n": 171,
+     "median_err": 11.0,
+     "within_10": 0.47953216374269003
+    },
+    "lcc_acc": 0.6432748538011696
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "year": {
+     "n": 171,
+     "median_err": 15.6119384765625,
+     "within_10": 0.3216374269005848
+    },
+    "lcc_acc": 0.7076023391812866
+   },
+   "author dates": {
+    "year": {
+     "n": 171,
+     "median_err": 11.0,
+     "within_10": 0.4853801169590643
+    }
+   }
+  },
+  "1930 and later": {
+   "books": 13,
+   "DeepSeek V3.2 (text)": {
+    "year": {
+     "n": 13,
+     "median_err": 3.0,
+     "within_10": 0.6923076923076923
+    },
+    "lcc_acc": 0.7692307692307693
+   },
+   "Claude Haiku 5.5 (text)": {
+    "year": {
+     "n": 13,
+     "median_err": 3.0,
+     "within_10": 0.7692307692307693
+    },
+    "lcc_acc": 0.8461538461538461
+   },
+   "Qwen3-32B (text)": {
+    "year": {
+     "n": 13,
+     "median_err": 10.0,
+     "within_10": 0.5384615384615384
+    },
+    "lcc_acc": 0.7692307692307693
+   },
+   "kNN (bge-m3)": {
+    "year": {
+     "n": 13,
+     "median_err": 80.0,
+     "within_10": 0.0
+    },
+    "lcc_acc": 0.6923076923076923
+   },
+   "embedding classifier/regressor (bge-m3)": {
+    "year": {
+     "n": 13,
+     "median_err": 50.0223388671875,
+     "within_10": 0.07692307692307693
+    },
+    "lcc_acc": 0.6923076923076923
+   },
+   "author dates": {
+    "year": {
+     "n": 13,
+     "median_err": 61.0,
+     "within_10": 0.23076923076923078
+    }
+   }
+  }
+ },
+ "prompt_sensitivity": {
+  "DeepSeek V3.2": {
+   "books": 200,
+   "same_lcc_answer": 0.87,
+   "lcc_acc": {
+    "original": 0.72,
+    "reworded": 0.745
+   },
+   "same_year_answer": 0.47580645161290325,
+   "year_median_err": {
+    "original": 9.0,
+    "reworded": 6.0
+   },
+   "main_heading_overlap": 0.6042599206349206,
+   "main_f1@5": {
+    "original": 0.3000448331456083,
+    "reworded": 0.2923486205580623
+   }
+  },
+  "Claude Haiku 5.5": {
+   "books": 200,
+   "same_lcc_answer": 0.855,
+   "lcc_acc": {
+    "original": 0.7,
+    "reworded": 0.72
+   },
+   "same_year_answer": 0.31451612903225806,
+   "year_median_err": {
+    "original": 7.0,
+    "reworded": 5.0
+   },
+   "main_heading_overlap": 0.508484126984127,
+   "main_f1@5": {
+    "original": 0.2556680756622138,
+    "reworded": 0.2629949567069194
+   }
+  }
+ },
+ "date_filter_gain": {
+  "books_without_any_year": 882,
+  "filled_by_deepseek_text": 882,
+  "decade_histogram_of_filled": {
+   "-90": 1,
+   "0": 1,
+   "310": 1,
+   "500": 1,
+   "640": 2,
+   "780": 1,
+   "940": 1,
+   "1060": 1,
+   "1070": 1,
+   "1080": 1,
+   "1120": 1,
+   "1140": 1,
+   "1170": 1,
+   "1340": 1,
+   "1430": 2,
+   "1470": 1,
+   "1490": 1,
+   "1530": 1,
+   "1550": 1,
+   "1560": 1,
+   "1580": 1,
+   "1590": 2,
+   "1600": 5,
+   "1610": 4,
+   "1620": 1,
+   "1630": 1,
+   "1650": 1,
+   "1660": 2,
+   "1670": 1,
+   "1680": 2,
+   "1690": 4,
+   "1700": 4,
+   "1710": 1,
+   "1720": 1,
+   "1730": 5,
+   "1740": 3,
+   "1750": 6,
+   "1760": 5,
+   "1770": 5,
+   "1780": 6,
+   "1790": 14,
+   "1800": 10,
+   "1810": 3,
+   "1820": 8,
+   "1830": 7,
+   "1840": 20,
+   "1850": 22,
+   "1860": 15,
+   "1870": 21,
+   "1880": 29,
+   "1890": 245,
+   "1900": 304,
+   "1910": 52,
+   "1920": 17,
+   "1930": 9,
+   "1940": 2,
+   "1960": 5,
+   "1970": 3,
+   "1980": 1,
+   "1990": 2,
+   "2000": 4,
+   "2010": 2,
+   "2020": 5
+  },
+  "right_decade_on_test_DeepSeek V3.2": 0.3983050847457627,
+  "right_decade_on_test_Claude Haiku 5.5": 0.4180790960451977,
+  "right_decade_on_test_Qwen3-32B": 0.2627118644067797
+ },
+ "suspected_catalog_errors": {
+  "count": 22,
+  "of": 500,
+  "books": [
+   {
+    "id": 14830,
+    "title": "Aljaska en de Canada-spoorweg",
+    "language": "nl",
+    "catalog": [
+     "F"
+    ],
+    "catalog_codes": [
+     "F850.5",
+     "F1001"
+    ],
+    "all_methods_say": "G",
+    "lcsh": [
+     "Canada -- Description and travel",
+     "Alaska -- Description and travel"
+    ]
+   },
+   {
+    "id": 19774,
+    "title": "Geschiedenis der Europeesche Volken",
+    "language": "nl",
+    "catalog": [
+     "G"
+    ],
+    "catalog_codes": [
+     "GN"
+    ],
+    "all_methods_say": "D",
+    "lcsh": [
+     "Ethnology -- Europe"
+    ]
+   },
+   {
+    "id": 23945,
+    "title": "新序",
+    "language": "zh",
+    "catalog": [
+     "D"
+    ],
+    "catalog_codes": [
+     "DS"
+    ],
+    "all_methods_say": "B",
+    "lcsh": [
+     "China -- History -- Anecdotes"
+    ]
+   },
+   {
+    "id": 26915,
+    "title": "A Guerra: Depoimentos de Herejes",
+    "language": "pt",
+    "catalog": [
+     "D"
+    ],
+    "catalog_codes": [
+     "D501"
+    ],
+    "all_methods_say": "B",
+    "lcsh": [
+     "World War, 1914-1918"
+    ]
+   },
+   {
+    "id": 27931,
+    "title": "Les Ruines, ou méditation sur les révolutions des empires",
+    "language": "fr",
+    "catalog": [
+     "D"
+    ],
+    "catalog_codes": [
+     "D"
+    ],
+    "all_methods_say": "B",
+    "lcsh": [
+     "Revolutions",
+     "Ethics",
+     "History -- Philosophy"
+    ]
+   },
+   {
+    "id": 31297,
+    "title": "Van strak gespannen snaren",
+    "language": "nl",
+    "catalog": [
+     "H"
+    ],
+    "catalog_codes": [
+     "HX"
+    ],
+    "all_methods_say": "B",
+    "lcsh": [
+     "Rudolph, R. J. W. (Roelof Jan Willem), 1862-1914",
+     "Socialism and Christianity -- Netherlands"
+    ]
+   },
+   {
+    "id": 37783,
+    "title": "I mesi dell'anno ebraico",
+    "language": "it",
+    "catalog": [
+     "C"
+    ],
+    "catalog_codes": [
+     "CE"
+    ],
+    "all_methods_say": "B",
+    "lcsh": [
+     "Jewish calendar"
+    ]
+   },
+   {
+    "id": 39894,
+    "title": "Roman Sepulchral Inscriptions",
+    "language": "en",
+    "catalog": [
+     "C"
+    ],
+    "catalog_codes": [
+     "CN"
+    ],
+    "all_methods_say": "D",
+    "lcsh": [
+     "Epitaphs -- Rome",
+     "Inscriptions, Latin"
+    ]
+   },
+   {
+    "id": 40724,
+    "title": "Descripción colonial, libro segundo (2/2)",
+    "language": "es",
+    "catalog": [
+     "E"
+    ],
+    "catalog_codes": [
+     "E011"
+    ],
+    "all_methods_say": "F",
+    "lcsh": [
+     "South America -- Description and travel",
+     "America -- Early accounts to 1600"
+    ]
+   },
+   {
+    "id": 43438,
+    "title": "Erotika Biblion",
+    "language": "de",
+    "catalog": [
+     "H"
+    ],
+    "catalog_codes": [
+     "HQ"
+    ],
+    "all_methods_say": "B",
+    "lcsh": [
+     "Erotic literature -- Early works to 1800",
+     "Paraphilias -- Early works to 1800",
+     "Sex customs -- Early works to 1800"
+    ]
+   },
+   {
+    "id": 46896,
+    "title": "Beitrag zur Beurteilung der Lehren Machs",
+    "language": "de",
+    "catalog": [
+     "Q"
+    ],
+    "catalog_codes": [
+     "Q"
+    ],
+    "all_methods_say": "B",
+    "lcsh": [
+     "Knowledge, Theory of",
+     "Science -- Philosophy",
+     "Mach, Ernst, 1838-1916"
+    ]
+   },
+   {
+    "id": 50789,
+    "title": "De Geest van China",
+    "language": "nl",
+    "catalog": [
+     "D"
+    ],
+    "catalog_codes": [
+     "DS"
+    ],
+    "all_methods_say": "B",
+    "lcsh": [
+     "China -- Civilization",
+     "Philosophy, Chinese",
+     "China -- Intellectual Life"
+    ]
+   },
+   {
+    "id": 52999,
+    "title": "Lihan evankeliumi: Moraalin arvostelua",
+    "language": "fi",
+    "catalog": [
+     "H"
+    ],
+    "catalog_codes": [
+     "HN"
+    ],
+    "all_methods_say": "B",
+    "lcsh": [
+     "Social history -- 20th century",
+     "Socialism -- Philosophy",
+     "Evolution -- Philosophy"
+    ]
+   },
+   {
+    "id": 55999,
+    "title": "Die schöpferische Pause",
+    "language": "de",
+    "catalog": [
+     "L"
+    ],
+    "catalog_codes": [
+     "LB"
+    ],
+    "all_methods_say": "B",
+    "lcsh": [
+     "Education",
+     "Educational psychology",
+     "Human beings -- Constitution"
+    ]
+   },
+   {
+    "id": 59915,
+    "title": "Suomi Jäämerellä",
+    "language": "fi",
+    "catalog": [
+     "G"
+    ],
+    "catalog_codes": [
+     "G"
+    ],
+    "all_methods_say": "D",
+    "lcsh": [
+     "Arctic regions",
+     "Arctic regions -- Discovery and exploration -- Finnish"
+    ]
+   },
+   {
+    "id": 64909,
+    "title": "Les caravanes d'un chirurgien d'ambulances pendant le siége de Paris et sous la commune",
+    "language": "fr",
+    "catalog": [
+     "R"
+    ],
+    "catalog_codes": [
+     "RD"
+    ],
+    "all_methods_say": "D",
+    "lcsh": [
+     "Medicine, Military -- France",
+     "Paris (France) -- History -- Commune, 1871",
+     "Paris (France) -- History -- Siege, 1870-1871"
+    ]
+   },
+   {
+    "id": 65644,
+    "title": "Germaine Berton, die rote Jungfrau",
+    "language": "de",
+    "catalog": [
+     "H"
+    ],
+    "catalog_codes": [
+     "HV"
+    ],
+    "all_methods_say": "D",
+    "lcsh": [
+     "Berton, Germaine, 1902-1942 -- Trials, litigation, etc.",
+     "Plateau, Marius, 1886-1923 -- Assassination"
+    ]
+   },
+   {
+    "id": 69120,
+    "title": "Naar den equator, met een voorspel: van pastoor soldaat",
+    "language": "nl",
+    "catalog": [
+     "G"
+    ],
+    "catalog_codes": [
+     "GT"
+    ],
+    "all_methods_say": "D",
+    "lcsh": [
+     "Ethnology",
+     "Brazil -- Description and travel",
+     "Java (Indonesia) -- Description and travel"
+    ]
+   },
+   {
+    "id": 70511,
+    "title": "De republiek van Plato",
+    "language": "nl",
+    "catalog": [
+     "J"
+    ],
+    "catalog_codes": [
+     "JC"
+    ],
+    "all_methods_say": "B",
+    "lcsh": [
+     "Political science -- Early works to 1800",
+     "Utopias -- Early works to 1800",
+     "Justice -- Early works to 1800"
+    ]
+   },
+   {
+    "id": 75292,
+    "title": "Travels to Tana and Persia",
+    "language": "en",
+    "catalog": [
+     "G"
+    ],
+    "catalog_codes": [
+     "G"
+    ],
+    "all_methods_say": "D",
+    "lcsh": [
+     "Voyages and travels",
+     "Iran -- Description and travel"
+    ]
+   },
+   {
+    "id": 77044,
+    "title": "Una misura eccezionale dei Romani, Il senatus-consultum ultimum",
+    "language": "it",
+    "catalog": [
+     "K"
+    ],
+    "catalog_codes": [
+     "KJ"
+    ],
+    "all_methods_say": "D",
+    "lcsh": [
+     "Senatus consulta",
+     "Roman law -- History"
+    ]
+   },
+   {
+    "id": 78927,
+    "title": "Strange marriage customs",
+    "language": "en",
+    "catalog": [
+     "G"
+    ],
+    "catalog_codes": [
+     "GT"
+    ],
+    "all_methods_say": "H",
+    "lcsh": [
+     "Courtship",
+     "Marriage customs and rites"
+    ]
+   }
+  ]
+ },
+ "contamination": {
+  "DeepSeek V3.2 · text": {
+   "released 2025+": {
+    "books": 35,
+    "lcc_acc": 0.7428571428571429,
+    "year": {
+     "n": 32,
+     "median_err": 6.0,
+     "within_10": 0.65625
+    }
+   },
+   "released before 2025": {
+    "books": 465,
+    "lcc_acc": 0.7376344086021506,
+    "year": {
+     "n": 322,
+     "median_err": 7.0,
+     "within_10": 0.5962732919254659
+    }
+   }
+  },
+  "DeepSeek V3.2 · title": {
+   "released 2025+": {
+    "books": 35,
+    "lcc_acc": 0.8285714285714286,
+    "year": {
+     "n": 32,
+     "median_err": 3.5,
+     "within_10": 0.65625
+    }
+   },
+   "released before 2025": {
+    "books": 465,
+    "lcc_acc": 0.7440860215053764,
+    "year": {
+     "n": 322,
+     "median_err": 4.0,
+     "within_10": 0.6490683229813664
+    }
+   }
+  },
+  "Claude Haiku 5.5 · text": {
+   "released 2025+": {
+    "books": 35,
+    "lcc_acc": 0.6857142857142857,
+    "year": {
+     "n": 32,
+     "median_err": 6.0,
+     "within_10": 0.65625
+    }
+   },
+   "released before 2025": {
+    "books": 465,
+    "lcc_acc": 0.7010752688172043,
+    "year": {
+     "n": 322,
+     "median_err": 7.0,
+     "within_10": 0.6304347826086957
+    }
+   }
+  },
+  "Claude Haiku 5.5 · title": {
+   "released 2025+": {
+    "books": 35,
+    "lcc_acc": 0.6571428571428571,
+    "year": {
+     "n": 32,
+     "median_err": 4.5,
+     "within_10": 0.625
+    }
+   },
+   "released before 2025": {
+    "books": 465,
+    "lcc_acc": 0.7139784946236559,
+    "year": {
+     "n": 322,
+     "median_err": 7.0,
+     "within_10": 0.6086956521739131
+    }
+   }
+  },
+  "Qwen3-32B · text": {
+   "released 2025+": {
+    "books": 35,
+    "lcc_acc": 0.5428571428571428,
+    "year": {
+     "n": 32,
+     "median_err": 14.5,
+     "within_10": 0.34375
+    }
+   },
+   "released before 2025": {
+    "books": 465,
+    "lcc_acc": 0.6301075268817204,
+    "year": {
+     "n": 322,
+     "median_err": 14.0,
+     "within_10": 0.4254658385093168
+    }
+   }
+  },
+  "Qwen3-32B · title": {
+   "released 2025+": {
+    "books": 35,
+    "lcc_acc": 0.5714285714285714,
+    "year": {
+     "n": 32,
+     "median_err": 10.5,
+     "within_10": 0.5
+    }
+   },
+   "released before 2025": {
+    "books": 465,
+    "lcc_acc": 0.6344086021505376,
+    "year": {
+     "n": 322,
+     "median_err": 11.0,
+     "within_10": 0.468944099378882
+    }
+   }
+  }
+ },
+ "search_sets": {
+  "seed": {
+   "real": {
+    "queries": 70,
+    "hit@1": 0.8285714285714286,
+    "hit@5": 0.9714285714285714,
+    "mrr": 0.8892788129744652,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.7430555555555556
+     },
+     "specific": {
+      "n": 31,
+      "mrr": 0.8700561009817672
+     },
+     "thematic": {
+      "n": 31,
+      "mrr": 0.9462365591397849
+     }
+    }
+   },
+   "none": {
+    "queries": 70,
+    "hit@1": 0.6428571428571429,
+    "hit@5": 0.8285714285714286,
+    "mrr": 0.7260655140995256,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.7916666666666666,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 31,
+      "mrr": 0.7083629164599878,
+      "p": 0.011718685599768632
+     },
+     "thematic": {
+      "n": 31,
+      "mrr": 0.726838782044317,
+      "p": 0.0032834609860690435
+     }
+    },
+    "p": 0.0002176945730352877
+   },
+   "no-lcsh": {
+    "queries": 70,
+    "hit@1": 0.7857142857142857,
+    "hit@5": 0.9714285714285714,
+    "mrr": 0.8714793844367016,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.6744791666666666,
+      "p": 0.5
+     },
+     "specific": {
+      "n": 31,
+      "mrr": 0.8583136637817992,
+      "p": 1.0
+     },
+     "thematic": {
+      "n": 31,
+      "mrr": 0.9354838709677419,
+      "p": 0.6547208460185769
+     }
+    },
+    "p": 0.30701389803382517
+   },
+   "imputed-lcsh": {
+    "queries": 70,
+    "hit@1": 0.8,
+    "hit@5": 0.9714285714285714,
+    "mrr": 0.873767006802721,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.7369791666666666,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 31,
+      "mrr": 0.8527265745007679,
+      "p": 0.5929800980174267
+     },
+     "thematic": {
+      "n": 31,
+      "mrr": 0.9301075268817204,
+      "p": 0.31731050786291415
+     }
+    },
+    "p": 0.22491588401596185
+   },
+   "no-lcc": {
+    "queries": 70,
+    "hit@1": 0.8142857142857143,
+    "hit@5": 0.9714285714285714,
+    "mrr": 0.881655328798186,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.738095238095238,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 31,
+      "mrr": 0.8541218637992831,
+      "p": 0.6547208460185769
+     },
+     "thematic": {
+      "n": 31,
+      "mrr": 0.9462365591397849,
+      "p": 1.0
+     }
+    },
+    "p": 0.28504940740261275
+   },
+   "imputed-lcc": {
+    "queries": 70,
+    "hit@1": 0.8285714285714286,
+    "hit@5": 0.9714285714285714,
+    "mrr": 0.8892788129744652,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.7430555555555556,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 31,
+      "mrr": 0.8700561009817672,
+      "p": 1.0
+     },
+     "thematic": {
+      "n": 31,
+      "mrr": 0.9462365591397849,
+      "p": 1.0
+     }
+    },
+    "p": 1.0
+   },
+   "no-summary": {
+    "queries": 70,
+    "hit@1": 0.6428571428571429,
+    "hit@5": 0.8714285714285714,
+    "mrr": 0.740609931821112,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.7916666666666666,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 31,
+      "mrr": 0.7140300403975018,
+      "p": 0.017960477526078763
+     },
+     "thematic": {
+      "n": 31,
+      "mrr": 0.7540138916716758,
+      "p": 0.004920313984442514
+     }
+    },
+    "p": 0.0004502749472119037
+   },
+   "imputed-summary": {
+    "queries": 70,
+    "hit@1": 0.8142857142857143,
+    "hit@5": 0.9714285714285714,
+    "mrr": 0.8863056835637481,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.8541666666666666,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 31,
+      "mrr": 0.8615504682622268,
+      "p": 0.8648125041589424
+     },
+     "thematic": {
+      "n": 31,
+      "mrr": 0.9193548387096774,
+      "p": 0.3572725590318747
+     }
+    },
+    "p": 1.0
+   },
+   "imputed-all": {
+    "queries": 70,
+    "hit@1": 0.7714285714285715,
+    "hit@5": 0.9714285714285714,
+    "mrr": 0.8648597521200262,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.7916666666666666,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 31,
+      "mrr": 0.8453822359699513,
+      "p": 0.670597057757767
+     },
+     "thematic": {
+      "n": 31,
+      "mrr": 0.9032258064516129,
+      "p": 0.10880943004054569
+     }
+    },
+    "p": 0.34278171114791145
+   },
+   "summary-gutenberg": {
+    "queries": 70,
+    "hit@1": 0.7571428571428571,
+    "hit@5": 0.8857142857142857,
+    "mrr": 0.8154354109758245,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.6904468201754386
+     },
+     "specific": {
+      "n": 31,
+      "mrr": 0.7115130389323938
+     },
+     "thematic": {
+      "n": 31,
+      "mrr": 0.9516129032258065
+     }
+    }
+   },
+   "summary-ours": {
+    "queries": 70,
+    "hit@1": 0.7428571428571429,
+    "hit@5": 0.9428571428571428,
+    "mrr": 0.8292627792627792,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.8541666666666666,
+      "p": 0.25
+     },
+     "specific": {
+      "n": 31,
+      "mrr": 0.7463915528431656,
+      "p": 0.6150827526692051
+     },
+     "thematic": {
+      "n": 31,
+      "mrr": 0.9057071960297767,
+      "p": 0.2578990352923395
+     }
+    },
+    "p": 0.7939445578231226
+   }
+  },
+  "ours": {
+   "real": {
+    "queries": 1496,
+    "hit@1": 0.4445187165775401,
+    "hit@5": 0.6844919786096256,
+    "mrr": 0.5543641634253774,
+    "by_type": {
+     "specific": {
+      "n": 499,
+      "mrr": 0.2799986638759964
+     },
+     "thematic": {
+      "n": 997,
+      "mrr": 0.6916845087364517
+     }
+    }
+   },
+   "none": {
+    "queries": 1496,
+    "hit@1": 0.30213903743315507,
+    "hit@5": 0.5147058823529411,
+    "mrr": 0.4015898994706086,
+    "by_type": {
+     "specific": {
+      "n": 499,
+      "mrr": 0.2401171555885051,
+      "p": 0.02393234521768777
+     },
+     "thematic": {
+      "n": 997,
+      "mrr": 0.48240725072153107,
+      "p": 2.656731766829805e-57
+     }
+    },
+    "p": 1.760223501759781e-61
+   },
+   "no-lcsh": {
+    "queries": 1496,
+    "hit@1": 0.43716577540106955,
+    "hit@5": 0.6744652406417112,
+    "mrr": 0.5466897382723882,
+    "by_type": {
+     "specific": {
+      "n": 499,
+      "mrr": 0.2802309196871061,
+      "p": 0.5692078226568872
+     },
+     "thematic": {
+      "n": 997,
+      "mrr": 0.6800527778652224,
+      "p": 0.001107436701467095
+     }
+    },
+    "p": 0.0017973141234480894
+   },
+   "imputed-lcsh": {
+    "queries": 1496,
+    "hit@1": 0.46189839572192515,
+    "hit@5": 0.696524064171123,
+    "mrr": 0.5684301742316715,
+    "by_type": {
+     "specific": {
+      "n": 499,
+      "mrr": 0.28461832359959593,
+      "p": 0.04536810655864284
+     },
+     "thematic": {
+      "n": 997,
+      "mrr": 0.7104784324717976,
+      "p": 0.0013775258260868679
+     }
+    },
+    "p": 0.0003870452039456618
+   },
+   "no-lcc": {
+    "queries": 1496,
+    "hit@1": 0.44585561497326204,
+    "hit@5": 0.6798128342245989,
+    "mrr": 0.555150181009329,
+    "by_type": {
+     "specific": {
+      "n": 499,
+      "mrr": 0.2817187671420638,
+      "p": 0.052599462467906685
+     },
+     "thematic": {
+      "n": 997,
+      "mrr": 0.6920030150311599,
+      "p": 0.8793243371321632
+     }
+    },
+    "p": 0.3315646946674462
+   },
+   "imputed-lcc": {
+    "queries": 1496,
+    "hit@1": 0.44184491978609625,
+    "hit@5": 0.6811497326203209,
+    "mrr": 0.5532637981724768,
+    "by_type": {
+     "specific": {
+      "n": 499,
+      "mrr": 0.279135853836451,
+      "p": 0.2623305601061272
+     },
+     "thematic": {
+      "n": 997,
+      "mrr": 0.6904652467418619,
+      "p": 0.7786780825558401
+     }
+    },
+    "p": 0.6829189384598795
+   },
+   "no-summary": {
+    "queries": 1496,
+    "hit@1": 0.34157754010695185,
+    "hit@5": 0.5641711229946524,
+    "mrr": 0.44394446512058694,
+    "by_type": {
+     "specific": {
+      "n": 499,
+      "mrr": 0.24591415506786335,
+      "p": 0.11194748538827924
+     },
+     "thematic": {
+      "n": 997,
+      "mrr": 0.543058933241258,
+      "p": 2.3798207157511394e-41
+     }
+    },
+    "p": 5.988238009093654e-43
+   },
+   "imputed-summary": {
+    "queries": 1496,
+    "hit@1": 0.5093582887700535,
+    "hit@5": 0.7546791443850267,
+    "mrr": 0.6185395519102512,
+    "by_type": {
+     "specific": {
+      "n": 499,
+      "mrr": 0.31398016255499606,
+      "p": 0.0036274992741636477
+     },
+     "thematic": {
+      "n": 997,
+      "mrr": 0.7709719844962816,
+      "p": 3.886330086497368e-15
+     }
+    },
+    "p": 2.9275951489764347e-19
+   },
+   "imputed-all": {
+    "queries": 1496,
+    "hit@1": 0.5086898395721925,
+    "hit@5": 0.7513368983957219,
+    "mrr": 0.6169092041584098,
+    "by_type": {
+     "specific": {
+      "n": 499,
+      "mrr": 0.31584218178201406,
+      "p": 0.0001892124032364905
+     },
+     "thematic": {
+      "n": 997,
+      "mrr": 0.7675937018172078,
+      "p": 2.678656334184115e-13
+     }
+    },
+    "p": 4.0133554808458524e-18
+   },
+   "summary-gutenberg": {
+    "queries": 1496,
+    "hit@1": 0.4298128342245989,
+    "hit@5": 0.6310160427807486,
+    "mrr": 0.5185663269068538,
+    "by_type": {
+     "specific": {
+      "n": 499,
+      "mrr": 0.20864216856995918
+     },
+     "thematic": {
+      "n": 997,
+      "mrr": 0.6736838344395623
+     }
+    }
+   },
+   "summary-ours": {
+    "queries": 1496,
+    "hit@1": 0.5581550802139037,
+    "hit@5": 0.785427807486631,
+    "mrr": 0.660550979044663,
+    "by_type": {
+     "specific": {
+      "n": 499,
+      "mrr": 0.37089085031681096,
+      "p": 1.3688038570754981e-29
+     },
+     "thematic": {
+      "n": 997,
+      "mrr": 0.8055263092705386,
+      "p": 6.162492776264566e-22
+     }
+    },
+    "p": 7.68348394016495e-44
+   }
+  },
+  "both": {
+   "real": {
+    "queries": 1566,
+    "hit@1": 0.4616858237547893,
+    "hit@5": 0.6973180076628352,
+    "mrr": 0.5693348054869586,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.7430555555555556
+     },
+     "specific": {
+      "n": 530,
+      "mrr": 0.31451145736708863
+     },
+     "thematic": {
+      "n": 1028,
+      "mrr": 0.6993606892447235
+     }
+    }
+   },
+   "none": {
+    "queries": 1566,
+    "hit@1": 0.3173690932311622,
+    "hit@5": 0.5287356321839081,
+    "mrr": 0.41609391800446827,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.7916666666666666,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 530,
+      "mrr": 0.26750511518664843,
+      "p": 0.003727218641858331
+     },
+     "thematic": {
+      "n": 1028,
+      "mrr": 0.4897782404793193,
+      "p": 2.7734967555541004e-59
+     }
+    },
+    "p": 8.187199751945298e-65
+   },
+   "no-lcsh": {
+    "queries": 1566,
+    "hit@1": 0.45274584929757344,
+    "hit@5": 0.6877394636015326,
+    "mrr": 0.5612077939757738,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.6744791666666666,
+      "p": 0.5
+     },
+     "specific": {
+      "n": 530,
+      "mrr": 0.3140433066058522,
+      "p": 0.6143437049376922
+     },
+     "thematic": {
+      "n": 1028,
+      "mrr": 0.687755466470454,
+      "p": 0.0011145509450762683
+     }
+    },
+    "p": 0.001336780068966445
+   },
+   "imputed-lcsh": {
+    "queries": 1566,
+    "hit@1": 0.47701149425287354,
+    "hit@5": 0.7088122605363985,
+    "mrr": 0.5820786916518335,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.7369791666666666,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 530,
+      "mrr": 0.3178472967655136,
+      "p": 0.056721291320398506
+     },
+     "thematic": {
+      "n": 1028,
+      "mrr": 0.7171014888207349,
+      "p": 0.001907326650277061
+     }
+    },
+    "p": 0.0007503584567333489
+   },
+   "no-lcc": {
+    "queries": 1566,
+    "hit@1": 0.4623243933588761,
+    "hit@5": 0.6928480204342273,
+    "mrr": 0.5697449194162383,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.738095238095238,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 530,
+      "mrr": 0.31519894826729733,
+      "p": 0.060148139503813224
+     },
+     "thematic": {
+      "n": 1028,
+      "mrr": 0.6996695907776261,
+      "p": 0.8793243371321632
+     }
+    },
+    "p": 0.39029971157053134
+   },
+   "imputed-lcc": {
+    "queries": 1566,
+    "hit@1": 0.4591315453384419,
+    "hit@5": 0.6941251596424011,
+    "mrr": 0.5682836264203307,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.7430555555555556,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 530,
+      "mrr": 0.31369911357513935,
+      "p": 0.2623305601061272
+     },
+     "thematic": {
+      "n": 1028,
+      "mrr": 0.6981781948783751,
+      "p": 0.7786780825558401
+     }
+    },
+    "p": 0.6829189384598795
+   },
+   "no-summary": {
+    "queries": 1566,
+    "hit@1": 0.3550446998722861,
+    "hit@5": 0.5779054916985952,
+    "mrr": 0.4572053735937905,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.7916666666666666,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 530,
+      "mrr": 0.27329451817204975,
+      "p": 0.029087266818850942
+     },
+     "thematic": {
+      "n": 1028,
+      "mrr": 0.5494204154507356,
+      "p": 3.348847032118568e-43
+     }
+    },
+    "p": 7.058799054160756e-46
+   },
+   "imputed-summary": {
+    "queries": 1566,
+    "hit@1": 0.5229885057471264,
+    "hit@5": 0.764367816091954,
+    "mrr": 0.6305086637977,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.8541666666666666,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 530,
+      "mrr": 0.3460078596812681,
+      "p": 0.008126654146350821
+     },
+     "thematic": {
+      "n": 1028,
+      "mrr": 0.7754465647303431,
+      "p": 1.0915818590331791e-14
+     }
+    },
+    "p": 2.0978846690345938e-18
+   },
+   "imputed-all": {
+    "queries": 1566,
+    "hit@1": 0.520434227330779,
+    "hit@5": 0.7611749680715197,
+    "mrr": 0.6279925619855574,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.7916666666666666,
+      "p": 1.0
+     },
+     "specific": {
+      "n": 530,
+      "mrr": 0.34681527929111977,
+      "p": 0.0007936325726080591
+     },
+     "thematic": {
+      "n": 1028,
+      "mrr": 0.7716837750114359,
+      "p": 8.958325067600313e-13
+     }
+    },
+    "p": 6.278486724985344e-17
+   },
+   "summary-gutenberg": {
+    "queries": 1566,
+    "hit@1": 0.4444444444444444,
+    "hit@5": 0.6424010217113666,
+    "mrr": 0.5318363370504221,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.6904468201754386
+     },
+     "specific": {
+      "n": 530,
+      "mrr": 0.23805537042134683
+     },
+     "thematic": {
+      "n": 1028,
+      "mrr": 0.6820649639457623
+     }
+    }
+   },
+   "summary-ours": {
+    "queries": 1566,
+    "hit@1": 0.566411238825032,
+    "hit@5": 0.7924648786717752,
+    "mrr": 0.6680923749675672,
+    "by_type": {
+     "polysemy": {
+      "n": 8,
+      "mrr": 0.8541666666666666,
+      "p": 0.25
+     },
+     "specific": {
+      "n": 530,
+      "mrr": 0.39285409895514484,
+      "p": 3.5948224179224876e-28
+     },
+     "thematic": {
+      "n": 1028,
+      "mrr": 0.8085473282292316,
+      "p": 2.2724759386518936e-21
+     }
+    },
+    "p": 8.757741959016234e-43
+   }
+  }
+ },
+ "tokens": {
+  "anthropic_claude-haiku-5.5 · anon": {
+   "calls": 500,
+   "median_prompt_tokens": 1807.0,
+   "median_completion_tokens": 89.0,
+   "total_tokens": 974100,
+   "cost_usd": 0.1161396
+  },
+  "anthropic_claude-haiku-5.5 · masked": {
+   "calls": 500,
+   "median_prompt_tokens": 1797.5,
+   "median_completion_tokens": 100.0,
+   "total_tokens": 969796,
+   "cost_usd": 0.1171272
+  },
+  "anthropic_claude-haiku-5.5 · rag": {
+   "calls": 500,
+   "median_prompt_tokens": 2271.0,
+   "median_completion_tokens": 96.0,
+   "total_tokens": 1218866,
+   "cost_usd": 0.142045
+  },
+  "anthropic_claude-haiku-5.5 · text": {
+   "calls": 500,
+   "median_prompt_tokens": 1793.0,
+   "median_completion_tokens": 99.0,
+   "total_tokens": 967870,
+   "cost_usd": 0.1168658
+  },
+  "anthropic_claude-haiku-5.5 · text+title": {
+   "calls": 500,
+   "median_prompt_tokens": 1839.5,
+   "median_completion_tokens": 99.0,
+   "total_tokens": 989662,
+   "cost_usd": 0.1190826
+  },
+  "anthropic_claude-haiku-5.5 · text-alt": {
+   "calls": 200,
+   "median_prompt_tokens": 1700.5,
+   "median_completion_tokens": 89.0,
+   "total_tokens": 368449,
+   "cost_usd": 0.0443049
+  },
+  "anthropic_claude-haiku-5.5 · title": {
+   "calls": 500,
+   "median_prompt_tokens": 475.0,
+   "median_completion_tokens": 90.0,
+   "total_tokens": 287262,
+   "cost_usd": 0.0481518
+  },
+  "deepseek_deepseek-v3.2 · anon": {
+   "calls": 500,
+   "median_prompt_tokens": 1188.5,
+   "median_completion_tokens": 69.0,
+   "total_tokens": 654974,
+   "cost_usd": 0.16902226
+  },
+  "deepseek_deepseek-v3.2 · masked": {
+   "calls": 500,
+   "median_prompt_tokens": 1180.5,
+   "median_completion_tokens": 73.0,
+   "total_tokens": 648693,
+   "cost_usd": 0.16094806
+  },
+  "deepseek_deepseek-v3.2 · rag": {
+   "calls": 500,
+   "median_prompt_tokens": 1510.5,
+   "median_completion_tokens": 70.5,
+   "total_tokens": 813272,
+   "cost_usd": 0.218376292
+  },
+  "deepseek_deepseek-v3.2 · text": {
+   "calls": 3473,
+   "median_prompt_tokens": 1193.0,
+   "median_completion_tokens": 74.0,
+   "total_tokens": 4555053,
+   "cost_usd": 1.292290766
+  },
+  "deepseek_deepseek-v3.2 · text+title": {
+   "calls": 500,
+   "median_prompt_tokens": 1205.5,
+   "median_completion_tokens": 74.0,
+   "total_tokens": 663511,
+   "cost_usd": 0.182822179
+  },
+  "deepseek_deepseek-v3.2 · text-alt": {
+   "calls": 200,
+   "median_prompt_tokens": 1106.0,
+   "median_completion_tokens": 70.0,
+   "total_tokens": 244222,
+   "cost_usd": 0.067495335
+  },
+  "deepseek_deepseek-v3.2 · title": {
+   "calls": 500,
+   "median_prompt_tokens": 323.0,
+   "median_completion_tokens": 72.0,
+   "total_tokens": 198757,
+   "cost_usd": 0.059300572
+  },
+  "qwen_qwen3-32b · masked": {
+   "calls": 500,
+   "median_prompt_tokens": 1234.5,
+   "median_completion_tokens": 64.5,
+   "total_tokens": 677839,
+   "cost_usd": 0.0853546
+  },
+  "qwen_qwen3-32b · rag": {
+   "calls": 500,
+   "median_prompt_tokens": 1587.0,
+   "median_completion_tokens": 64.0,
+   "total_tokens": 858409,
+   "cost_usd": 0.10901056
+  },
+  "qwen_qwen3-32b · text": {
+   "calls": 500,
+   "median_prompt_tokens": 1236.5,
+   "median_completion_tokens": 65.0,
+   "total_tokens": 680441,
+   "cost_usd": 0.08680867
+  },
+  "qwen_qwen3-32b · text+title": {
+   "calls": 500,
+   "median_prompt_tokens": 1269.0,
+   "median_completion_tokens": 68.0,
+   "total_tokens": 698357,
+   "cost_usd": 0.09105266
+  },
+  "qwen_qwen3-32b · title": {
+   "calls": 500,
+   "median_prompt_tokens": 349.0,
+   "median_completion_tokens": 45.0,
+   "total_tokens": 198729,
+   "cost_usd": 0.02805803
+  },
+  "summaries · deepseek_deepseek-v3.2": {
+   "calls": 3473,
+   "median_prompt_tokens": 1019.0,
+   "median_completion_tokens": 198.0,
+   "total_tokens": 4389172,
+   "cost_usd": 1.40984801
+  },
+  "momen · anthropic_claude-haiku-5.5": {
+   "calls": 587,
+   "median_prompt_tokens": 18021.0,
+   "median_completion_tokens": 146.0,
+   "total_tokens": 10649789,
+   "cost_usd": 1.0981693
+  },
+  "momen · google_gemma-3-12b-it": {
+   "calls": 587,
+   "median_prompt_tokens": 11609.0,
+   "median_completion_tokens": 61.0,
+   "total_tokens": 6998876,
+   "cost_usd": 0.435054925
+  },
+  "select · anthropic_claude-haiku-5.5__select": {
+   "calls": 496,
+   "median_prompt_tokens": 2114.5,
+   "median_completion_tokens": 23.0,
+   "total_tokens": 1100158,
+   "cost_usd": 0.117217
+  },
+  "select · deepseek_deepseek-v3.2__select": {
+   "calls": 496,
+   "median_prompt_tokens": 1392.5,
+   "median_completion_tokens": 23.0,
+   "total_tokens": 732856,
+   "cost_usd": 0.194463902
+  },
+  "select · qwen_qwen3-32b__select": {
+   "calls": 496,
+   "median_prompt_tokens": 1411.5,
+   "median_completion_tokens": 27.0,
+   "total_tokens": 749735,
+   "cost_usd": 0.07758316
+  },
+  "embedding (bge-m3), per book": {
+   "median_tokens": 1017.0,
+   "total_tokens": 3551184
+  }
+ },
+ "original_publication_books": 587
+}
