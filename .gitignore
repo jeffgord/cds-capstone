@@ -6,3 +6,4 @@ graph/cache/
 .DS_Store
 gutenberg_faiss_multilingual/
 data/feedback.jsonl
+metadata/cache/
