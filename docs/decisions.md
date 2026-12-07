@@ -111,3 +111,29 @@ This file records the main design decisions behind the API and UI: what, why, an
 - **Why:** each layout was scored on what it keeps from the model's own distances: each book's 10 nearest neighbours, distances between random pairs, and distances between LCC classes measured two ways that don't average a class into one point (how often the classes link, and energy distance). The PCA start kept as many neighbours as before (38%) and placed classes slightly better (class links .84 vs .82), and it gives the same map on every run. UMAP and PaCMAP kept far fewer neighbours (26% and 21%) for at most a small gain on class distances. Numbers in `graph/README.md`.
 - **Gave up:** the slightly better class spacing of PaCMAP on one of the two class measures. No layout keeps distances between far-apart books (all about .46), so the page should not suggest that cluster distances are exact.
 
+
+**Metadata in-filling is a separate experiment folder, not part of the app.** (2026-12-07)
+- **What:** `metadata/` tests whether LCC class and subclass, publication year, subject headings, and summaries can be filled from a book's own text, and whether filled metadata helps search. Results are in `metadata/results/`.
+- **Why separate:** it's research that needs paid LLM calls and a 2 GB cache; keeping it out of `ingestion/` and the API means the app and the dataset don't change until a method is chosen.
+- **Gave up:** filled fields in the app for now. Nothing in `data/books/` comes from these experiments.
+
+**Metadata experiments split books by author, and methods never see the title page or Gutenberg's summary.** (2026-12-07)
+- **Why:** with a random split, books by the same author (often volumes of the same work) land on both sides and share headings, which flatters copying methods (kNN headings scored about 21% higher). The title page prints the year and Gutenberg's summaries state the century in almost every case, so either would hand methods the answer.
+- **Gave up:** comparability with published numbers that used random splits; ours are lower for that reason.
+
+**The year question asks for this edition's year, and the year is read from the printed pages.** (2026-12-07)
+- **Why:** catalogs record the edition held, and asking for the "original" year makes a knowledgeable model date the work instead (an 1876 journal held as its 1898 translation). An LLM reading the first and last pages beats the hand-written title-page rule (answers 99% vs 84% of books; exact on 91% vs 87% of its answers) and finds printed years the rule misses.
+- **Gave up:** nothing for books with a printed year; for books with none, the year can only be estimated from content (median error 6 to 7 years) and should be shown as an estimate.
+
+**LLM subject headings are mapped to real LCSH on the main heading only, with a similarity cutoff.** (2026-12-07)
+- **What:** adapted from Liu et al. 2025: when a heading's main heading (before the first "--") isn't in LCSH or the LC name file, it's swapped for the nearest real main heading if their similarity is at least 0.80 (tuned on books outside the test sample), keeping the subdivisions.
+- **Why:** matching whole headings let the subdivision decide ("Samoan Islands -- Description and travel" became "Faroe Islands -- Description and travel"); the cutoff stops swaps to a wrong topic when nothing real is close. It keeps the LLM's accuracy and cuts made-up main headings.
+- **Gave up:** a fully real vocabulary: about 3% of main headings stay unofficial, mostly people and places written in a non-authorized form. A two-step method (adapted from DNB-AI, SemEval-2025 LLMs4Subjects) reaches 0% but matches the catalog less often.
+
+**Headings are also judged blind, because exact match undercounts.** (2026-12-07)
+- **Why:** a catalog record lists only a few of the many correct headings, so a right but different heading scores zero against it. A blind LLM judge, given the book's text but not the record or the source, rates whether a cataloger would assign each heading; the record's own headings are mixed in as a check.
+- **Gave up:** a human judge for now; two LLM judges from different companies give the same ranking (agreement kappa .60).
+
+**Search queries for the benchmark are written from the book's pages, never from any summary, class, or heading.** (2026-12-07)
+- **Why:** queries written from the fields being compared would favor whichever catalog card they came from. LLM agents read each book's table of contents, introduction, conclusion, and 10 pages spread through the full text, and wrote two whole-book queries and one topic query without the title or author.
+- **Gave up:** human-written queries; the queries and the generated summaries are both LLM-written and may share wording habits.
