@@ -22,7 +22,7 @@ class FakeSearcher:
             self.hits.append(ChunkHit(gid, score, "summary", None, f"Title: x | Author: y | Summary: z"))
             self.hits.append(ChunkHit(gid, score - 0.005, "passage", 0, "Title: x | Subjects: y | Excerpt: some text"))
 
-    def search(self, query, n):
+    def search(self, query, n, source_lang=None):
         return self.hits[:n]
 
     def similarity(self, query, texts):
@@ -176,7 +176,7 @@ def test_why_errors(client):
     assert client.get("/api/books/999999999/why", params={"q": "x"}).status_code == 404
 
     class NoScorer:
-        def search(self, query, n): return []
+        def search(self, query, n, source_lang=None): return []
         def info(self): return {}
     c = TestClient(create_app(searcher=NoScorer()))
     assert c.get(f"/api/books/{IDS[0]}/why", params={"q": "x"}).status_code == 501
