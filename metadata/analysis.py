@@ -17,7 +17,7 @@ from scipy.stats import wilcoxon
 from sklearn.metrics import f1_score
 from sklearn.model_selection import KFold
 
-from metadata.data import CACHE, Books, author_dates
+from metadata.data import CACHE, ROOT, Books, author_dates
 from metadata.score import heading_metrics, load_heads, load_llm, norm, original_years
 
 LLMS = {"DeepSeek V3.2": "deepseek_deepseek-v3.2", "Claude Haiku 5.5": "anthropic_claude-haiku-5.5",
@@ -380,7 +380,7 @@ def search_sets():
         return float(wilcoxon(1 / a, 1 / b).pvalue) if (a != b).any() else 1.0
 
     out = {}
-    for name in ("seed", "ours", "both"):
+    for name in ("seed", "ours", "both", "multi"):
         sets = ["seed", "ours"] if name == "both" else [name]
         real, types = ranks(sets, "real")
         rows = {}
@@ -397,6 +397,23 @@ def search_sets():
                 if "p" in rows[c]:
                     rows[c]["by_type"][t]["p"] = test(base[m], rk[m])
         out[name] = rows
+    out["multi_by_language"] = multi_by_language(r)
+    return out
+
+
+def multi_by_language(r: dict) -> dict:
+    """The multilingual query set (each query in its book's language) per language: catalog card current,
+    removed and filled, and each summary searched alone, with paired tests. Detail queries left out."""
+    langs = [json.loads(line)["source_lang"] for line in (ROOT / "sample_eval" / "all_queries_multilingual.jsonl").read_text().splitlines() if line.strip()]
+    langs, types = np.array(langs), np.array(r["multi"]["real"]["types"])
+    rank = {c: np.array(v["rank"]) for c, v in r["multi"].items()}
+    out = {}
+    for lang in ["all", "non-English", *sorted(set(langs))]:
+        m = (types != "passage") & ((langs != "en") if lang == "non-English" else (langs == lang) if lang != "all" else True)
+        mrr = {c: float(np.mean(1 / rank[c][m])) for c in ("real", "none", "imputed-all", "summary-gutenberg", "summary-ours")}
+        test = lambda a, b: float(wilcoxon(1 / rank[a][m], 1 / rank[b][m]).pvalue) if (rank[a][m] != rank[b][m]).any() else 1.0
+        out[lang] = {"queries": int(m.sum()), "mrr": mrr, "p_filled_vs_real": test("real", "imputed-all"),
+                     "p_summary_ours_vs_gutenberg": test("summary-gutenberg", "summary-ours")}
     return out
 
 

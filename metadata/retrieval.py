@@ -30,7 +30,8 @@ sys.path.insert(0, str(ROOT / "embedding"))
 from preprocess import format_book  # noqa: E402
 
 OUT = CACHE / "retrieval"
-QUERY_FILES = {"seed": ROOT / "sample_eval" / "seed_eval.jsonl", "ours": CACHE / "queries_opus.jsonl"}
+QUERY_FILES = {"seed": ROOT / "sample_eval" / "seed_eval.jsonl", "ours": CACHE / "queries_opus.jsonl",
+               "multi": ROOT / "sample_eval" / "all_queries_multilingual.jsonl"}  # each in its book's language
 FIELDS = ("lcsh", "lcc", "summary")
 
 

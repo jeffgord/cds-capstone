@@ -72,6 +72,24 @@ Search with the app's own index, on 1,496 queries about 500 test books, ranked a
 - Searched alone, our generated summaries find the book more often than Gutenberg's (MRR .66 vs .52), and
   cover the 74 books that have none.
 
+## Search in 10 languages (`analysis.json`, `search_sets.multi_by_language`)
+
+The app's multilingual evaluation queries, each written in its book's language (538 queries on 294 books,
+detail queries left out). Our filled fields are in English; the queries mostly aren't.
+
+| Queries | n | Current catalog | Fields removed | Filled by an LLM |
+|---|---|---|---|---|
+| All | 538 | .80 | .67 | .81 (same, p = .11) |
+| Non-English | 468 | .79 | .66 | .81 (better, p = .02) |
+| Chinese | 52 | .65 | .49 | .69 |
+| Greek | 52 | .69 | .60 | .72 |
+| Spanish | 52 | .86 | .69 | .81 (worse, p = .05) |
+
+- Removing class, headings, and summary costs 13 points; filling them recovers it in every language but
+  Spanish, even though the filled fields are English (the multilingual model matches across languages).
+- Searched alone, our summaries beat Gutenberg's on non-English queries (.71 vs .68, p = .02).
+- Chinese and Greek are the hardest languages for search, with or without filled fields.
+
 ## Cost
 
 An LLM call is about 1,300 to 1,900 tokens per book, $0.0002 to $0.0004; an embedding model is about 300
