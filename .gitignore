@@ -8,3 +8,4 @@ gutenberg_faiss_multilingual/
 data/feedback.jsonl
 metadata/cache/
 evaluation2/cache/
+conda-overlay.ext3
